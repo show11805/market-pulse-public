@@ -50,7 +50,7 @@ a{color:var(--accent);text-decoration:none;}
 .stat,.item,.callout{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:10px 0;}
 .callout{border-left:3px solid var(--accent);}
 .tag,.dchip{display:inline-block;padding:2px 7px;border-radius:999px;font-size:0.78rem;background:#1e293b;color:#cbd5e1;border:1px solid var(--line);margin-right:4px;white-space:nowrap;}
-.tblwrap{overflow-x:auto;max-width:100%;margin:10px 0;border:1px solid var(--line);border-radius:8px;}
+.tbl-wrap,.tblwrap{background:var(--card);overflow-x:auto;max-width:100%;margin:10px 0;border:1px solid var(--line);border-radius:8px;}
 table{width:100%;border-collapse:collapse;font-size:0.9rem;}
 th,td{padding:7px 9px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top;}
 th{background:#111820;color:#cbd5e1;font-weight:600;white-space:nowrap;}
@@ -61,22 +61,44 @@ th{background:#111820;color:#cbd5e1;font-weight:600;white-space:nowrap;}
 .flat{color:var(--flat);}
 .cb-empty{color:var(--muted);font-style:italic;}
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;}
-@media (max-width:640px){.wrap,main{padding:14px 12px 36px;}.stats{grid-template-columns:1fr;}}
+@media (max-width:640px){
+  .wrap,main{padding:14px 12px 36px;}
+  .stats{grid-template-columns:1fr;}
+  .tbl-wrap,.tblwrap{background:transparent;border:0;border-radius:0;overflow:visible;}
+  .tbl-wrap table,.tbl-wrap tbody,.tbl-wrap tr,.tbl-wrap td,.tblwrap table,.tblwrap tbody,.tblwrap tr,.tblwrap td{display:block;width:auto;min-width:0;}
+  .tbl-wrap thead,.tblwrap thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;}
+  .tbl-wrap tbody,.tblwrap tbody{display:flex;flex-direction:column;gap:0.7rem;}
+  .tbl-wrap tr,.tblwrap tr{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:0.4rem 0.9rem;}
+  .tbl-wrap td,.tblwrap td{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 0.8rem;text-align:right;padding:0.35rem 0;}
+  .tbl-wrap td::before,.tblwrap td::before{content:attr(data-label);color:var(--muted);font-size:0.84rem;text-align:left;flex-shrink:0;}
+  .tbl-wrap td:first-child,.tblwrap td:first-child{display:block;text-align:left;font-weight:700;}
+  .tbl-wrap td:first-child::before,.tblwrap td:first-child::before{content:none;}
+}
 </style>"""
 
 DEFAULT_THEME_TAIL = """<script>
-document.querySelectorAll('.sizer button').forEach(b=>b.addEventListener('click',()=>{
-  document.documentElement.style.setProperty('--scale',b.dataset.scale||'1');
-  document.querySelectorAll('.sizer button').forEach(x=>x.setAttribute('aria-pressed',x===b?'true':'false'));
-}));
+(function(){
+  document.querySelectorAll('.tbl-wrap table,.tblwrap table').forEach(function(t){
+    var h=Array.prototype.map.call(t.querySelectorAll('thead th'),function(th){return th.textContent.trim();});
+    t.querySelectorAll('tbody tr').forEach(function(tr){
+      Array.prototype.forEach.call(tr.children,function(td,i){if(h[i])td.setAttribute('data-label',h[i]);});
+    });
+  });
+  document.querySelectorAll('.sizer button').forEach(function(b){
+    b.addEventListener('click',function(){
+      document.documentElement.style.setProperty('--scale',b.dataset.scale||'1');
+      document.querySelectorAll('.sizer button').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false');});
+    });
+  });
+})();
 </script>"""
 
 ROLE_SUMMARY_CFG: dict[str, dict[str, int]] = {
-    "prev": {"items": 5, "key_items": 7, "char_limit": 100, "key_char_limit": 140, "max_secs": 20, "max_rows": 12, "row_chars": 135},
-    "morning": {"items": 4, "key_items": 8, "char_limit": 95, "key_char_limit": 145, "max_secs": 16, "max_rows": 8, "row_chars": 130},
-    "industry": {"items": 4, "key_items": 5, "char_limit": 90, "key_char_limit": 120, "max_secs": 10, "max_rows": 8, "row_chars": 120},
-    "breadth": {"items": 4, "key_items": 5, "char_limit": 100, "key_char_limit": 110, "max_secs": 3, "max_rows": 6, "row_chars": 120},
-    "taifex": {"items": 4, "key_items": 5, "char_limit": 100, "key_char_limit": 110, "max_secs": 2, "max_rows": 6, "row_chars": 120},
+    "prev": {"items": 3, "key_items": 7, "char_limit": 85, "key_char_limit": 135, "max_secs": 18, "max_rows": 12, "row_chars": 130},
+    "morning": {"items": 3, "key_items": 8, "char_limit": 85, "key_char_limit": 140, "max_secs": 14, "max_rows": 8, "row_chars": 125},
+    "industry": {"items": 3, "key_items": 5, "char_limit": 80, "key_char_limit": 115, "max_secs": 9, "max_rows": 8, "row_chars": 115},
+    "breadth": {"items": 4, "key_items": 5, "char_limit": 95, "key_char_limit": 110, "max_secs": 3, "max_rows": 6, "row_chars": 115},
+    "taifex": {"items": 4, "key_items": 5, "char_limit": 95, "key_char_limit": 110, "max_secs": 2, "max_rows": 6, "row_chars": 115},
     "generic": {"items": 12, "key_items": 12, "char_limit": 180, "key_char_limit": 180, "max_secs": 50, "max_rows": 12, "row_chars": 160},
 }
 
@@ -503,7 +525,7 @@ def render_pool_table(rows: list[dict[str, Any]]) -> str:
     if not rows:
         return '<p class="cb-empty">本期無表格資料。</p>'
     parts = [
-        '<div class="tblwrap"><table><thead><tr>',
+        '<div class="tbl-wrap"><table><thead><tr>',
         '<th>代號／名稱</th><th class="r">收盤</th><th class="r">今日%</th><th class="r">前日%</th>',
         '<th class="r">近5日%</th><th class="r">外資(張)</th><th class="r">投信(張)</th><th class="r">三大法人(張)</th><th>標註</th>',
         '</tr></thead><tbody>',

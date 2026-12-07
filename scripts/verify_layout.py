@@ -19,14 +19,16 @@ CHECK_JS = """() => {
   const inkLum = lum(bodyInk);
   const docOverflow = document.documentElement.scrollWidth > vw + 1;
   const badNodes = [];
-  for (const el of document.querySelectorAll('h1,h2,h3,p,a,button,li,section,.stat,.item')) {
+  for (const el of document.querySelectorAll('h1,h2,h3,p,a,button,li,section,.stat,.item,.tbl-wrap,.tblwrap,table,pre,code,img,svg')) {
     const cs = getComputedStyle(el);
     if (cs.display === 'none' || cs.visibility === 'hidden' || parseFloat(cs.opacity) === 0) continue;
+    if (cs.clip === 'rect(0px, 0px, 0px, 0px)' || el.classList.contains('sr-only')) continue;
     const r = el.getBoundingClientRect();
     if (r.width <= 2 || r.height <= 2) continue;
-    if (el.closest('.tblwrap')) continue;  // 寬表格容器內部允許獨立水平捲動，不計入全頁溢出
+    const tblBox = el.closest('.tbl-wrap, .tblwrap');
+    if (tblBox && tblBox !== el && getComputedStyle(tblBox).overflowX === 'auto') continue;  // 可橫向捲動表格內部不計入全頁溢出
     if (r.right > vw + 2 || r.left < -2) {
-      badNodes.push(el.tagName + ':' + (el.textContent || '').trim().slice(0, 24) + `(right=${Math.round(r.right)}>vw=${vw})`);
+      badNodes.push(el.tagName + (el.className ? '.' + String(el.className).trim().split(/\\s+/)[0] : '') + ':' + (el.textContent || '').trim().slice(0, 20) + `(right=${Math.round(r.right)}>vw=${vw})`);
     }
   }
   return { vw, bgLum: +bgLum.toFixed(3), inkLum: +inkLum.toFixed(3), docOverflow, badCount: badNodes.length, badNodes: badNodes.slice(0, 5) };
