@@ -1,5 +1,5 @@
 {
-  "generated_at_taipei": "2026-12-07T21:37:46+08:00",
+  "generated_at_taipei": "2026-12-07T21:50:09+08:00",
   "mode": "all",
   "yahoo": {
     "us_indices": [
@@ -102,12 +102,12 @@
         "symbol": "^TNX",
         "name": "美國10年債殖利率(%)",
         "date": "2026-12-07",
-        "close": 5.004,
+        "close": 5.008,
         "prev_close": 5.022,
-        "chg_1d_pct": -0.36,
-        "chg_5d_pct": 1.65,
+        "chg_1d_pct": -0.28,
+        "chg_5d_pct": 1.73,
         "ma20": 5.01,
-        "dev_20ma_pct": -0.04,
+        "dev_20ma_pct": 0.04,
         "market_state": null,
         "source": "yahoo"
       },
@@ -115,12 +115,12 @@
         "symbol": "^FVX",
         "name": "美國5年債殖利率(%)",
         "date": "2026-12-07",
-        "close": 4.833,
+        "close": 4.837,
         "prev_close": 4.859,
-        "chg_1d_pct": -0.54,
-        "chg_5d_pct": 1.62,
+        "chg_1d_pct": -0.45,
+        "chg_5d_pct": 1.7,
         "ma20": 4.83,
-        "dev_20ma_pct": 0.14,
+        "dev_20ma_pct": 0.22,
         "market_state": null,
         "source": "yahoo"
       },
@@ -128,12 +128,12 @@
         "symbol": "DX-Y.NYB",
         "name": "美元指數",
         "date": "2026-12-07",
-        "close": 104.67,
+        "close": 104.6,
         "prev_close": 104.9,
-        "chg_1d_pct": -0.22,
-        "chg_5d_pct": 0.27,
-        "ma20": 103.82,
-        "dev_20ma_pct": 0.82,
+        "chg_1d_pct": -0.29,
+        "chg_5d_pct": 0.2,
+        "ma20": 103.81,
+        "dev_20ma_pct": 0.76,
         "market_state": null,
         "source": "yahoo"
       },
@@ -141,12 +141,12 @@
         "symbol": "TWD=X",
         "name": "美元兌新台幣",
         "date": "2026-12-07",
-        "close": 32.97,
+        "close": 32.96,
         "prev_close": 32.92,
-        "chg_1d_pct": 0.15,
-        "chg_5d_pct": -0.06,
+        "chg_1d_pct": 0.14,
+        "chg_5d_pct": -0.07,
         "ma20": 32.93,
-        "dev_20ma_pct": 0.1,
+        "dev_20ma_pct": 0.09,
         "market_state": null,
         "source": "yahoo"
       }
@@ -552,12 +552,12 @@
         "symbol": "BZ=F",
         "name": "布蘭特原油",
         "date": "2026-12-07",
-        "close": 92.22,
+        "close": 92.32,
         "prev_close": 91.63,
-        "chg_1d_pct": 0.64,
-        "chg_5d_pct": -3.6,
+        "chg_1d_pct": 0.75,
+        "chg_5d_pct": -3.49,
         "ma20": 93.2,
-        "dev_20ma_pct": -1.05,
+        "dev_20ma_pct": -0.95,
         "market_state": null,
         "source": "yahoo"
       },
@@ -565,12 +565,12 @@
         "symbol": "CL=F",
         "name": "WTI原油",
         "date": "2026-12-07",
-        "close": 83.32,
+        "close": 83.48,
         "prev_close": 83.15,
-        "chg_1d_pct": 0.2,
-        "chg_5d_pct": 1.12,
+        "chg_1d_pct": 0.4,
+        "chg_5d_pct": 1.31,
         "ma20": 84.73,
-        "dev_20ma_pct": -1.66,
+        "dev_20ma_pct": -1.48,
         "market_state": null,
         "source": "yahoo"
       },
@@ -578,12 +578,12 @@
         "symbol": "NG=F",
         "name": "美國天然氣",
         "date": "2026-12-07",
-        "close": 3.487,
+        "close": 3.502,
         "prev_close": 3.584,
-        "chg_1d_pct": -2.71,
-        "chg_5d_pct": 3.07,
-        "ma20": 3.35,
-        "dev_20ma_pct": 3.94,
+        "chg_1d_pct": -2.29,
+        "chg_5d_pct": 3.52,
+        "ma20": 3.36,
+        "dev_20ma_pct": 4.36,
         "market_state": null,
         "source": "yahoo"
       },
@@ -591,12 +591,12 @@
         "symbol": "HG=F",
         "name": "COMEX銅",
         "date": "2026-12-07",
-        "close": 5.575,
+        "close": 5.574,
         "prev_close": 5.578,
-        "chg_1d_pct": -0.05,
-        "chg_5d_pct": 2.07,
+        "chg_1d_pct": -0.07,
+        "chg_5d_pct": 2.05,
         "ma20": 5.75,
-        "dev_20ma_pct": -3.03,
+        "dev_20ma_pct": -3.05,
         "market_state": null,
         "source": "yahoo"
       },
@@ -604,12 +604,12 @@
         "symbol": "GC=F",
         "name": "黃金",
         "date": "2026-12-07",
-        "close": 3784.0,
+        "close": 3783.4,
         "prev_close": 3783.3,
-        "chg_1d_pct": 0.02,
-        "chg_5d_pct": 3.22,
-        "ma20": 3763.84,
-        "dev_20ma_pct": 0.54,
+        "chg_1d_pct": 0.0,
+        "chg_5d_pct": 3.21,
+        "ma20": 3763.81,
+        "dev_20ma_pct": 0.52,
         "market_state": null,
         "source": "yahoo"
       },
@@ -617,12 +617,12 @@
         "symbol": "SI=F",
         "name": "白銀",
         "date": "2026-12-07",
-        "close": 45.38,
+        "close": 45.27,
         "prev_close": 45.68,
-        "chg_1d_pct": -0.65,
-        "chg_5d_pct": 5.75,
+        "chg_1d_pct": -0.92,
+        "chg_5d_pct": 5.47,
         "ma20": 45.65,
-        "dev_20ma_pct": -0.59,
+        "dev_20ma_pct": -0.84,
         "market_state": null,
         "source": "yahoo"
       },
@@ -643,12 +643,12 @@
         "symbol": "ZS=F",
         "name": "黃豆",
         "date": "2026-12-07",
-        "close": 1252.5,
+        "close": 1252.75,
         "prev_close": 1258.0,
-        "chg_1d_pct": -0.44,
-        "chg_5d_pct": -0.67,
-        "ma20": 1237.8,
-        "dev_20ma_pct": 1.19,
+        "chg_1d_pct": -0.42,
+        "chg_5d_pct": -0.65,
+        "ma20": 1237.81,
+        "dev_20ma_pct": 1.21,
         "market_state": null,
         "source": "yahoo"
       },
@@ -656,12 +656,12 @@
         "symbol": "ZC=F",
         "name": "玉米",
         "date": "2026-12-07",
-        "close": 460.0,
+        "close": 461.0,
         "prev_close": 444.5,
-        "chg_1d_pct": 3.49,
-        "chg_5d_pct": 4.43,
-        "ma20": 443.68,
-        "dev_20ma_pct": 3.68,
+        "chg_1d_pct": 3.71,
+        "chg_5d_pct": 4.65,
+        "ma20": 443.73,
+        "dev_20ma_pct": 3.89,
         "market_state": null,
         "source": "yahoo"
       },
@@ -669,12 +669,12 @@
         "symbol": "ZW=F",
         "name": "小麥",
         "date": "2026-12-07",
-        "close": 582.25,
+        "close": 583.0,
         "prev_close": 557.5,
-        "chg_1d_pct": 4.44,
-        "chg_5d_pct": 3.88,
-        "ma20": 576.6,
-        "dev_20ma_pct": 0.98,
+        "chg_1d_pct": 4.57,
+        "chg_5d_pct": 4.01,
+        "ma20": 576.64,
+        "dev_20ma_pct": 1.1,
         "market_state": null,
         "source": "yahoo"
       }
@@ -767,7 +767,32 @@
         "oi": null
       }
     ],
-    "tx_institutional_error": "Expecting value: line 1 column 1 (char 0)",
+    "tx_institutional_oi": [
+      {
+        "date": "20261204",
+        "item": "自營商",
+        "trading_net": 2116.0,
+        "oi_long": 3431.0,
+        "oi_short": 5397.0,
+        "oi_net": -1966.0
+      },
+      {
+        "date": "20261204",
+        "item": "投信",
+        "trading_net": -4013.0,
+        "oi_long": 104730.0,
+        "oi_short": 3207.0,
+        "oi_net": 101523.0
+      },
+      {
+        "date": "20261204",
+        "item": "外資及陸資",
+        "trading_net": 3116.0,
+        "oi_long": 7311.0,
+        "oi_short": 110897.0,
+        "oi_net": -103586.0
+      }
+    ],
     "tx_large_traders": [
       {
         "Date": "20261204",
@@ -842,7 +867,19 @@
         "OIOfMarket": "137453"
       }
     ],
-    "fx_error": "Expecting value: line 1 column 1 (char 0)"
+    "fx_official_latest": {
+      "Date": "20261204",
+      "USD/NTD": "32.981",
+      "RMB/NTD": "4.943786",
+      "EUR/USD": "1.0808",
+      "USD/JPY": "161.01",
+      "GBP/USD": "1.29375",
+      "AUD/USD": "0.6574",
+      "USD/HKD": "7.8345",
+      "USD/RMB": "6.6712",
+      "USD/ZAR": "17.52965",
+      "NZD/USD": "0.53735"
+    }
   },
   "tw_alerts_mops": {
     "notice": {
@@ -958,7 +995,8 @@
         "watchlist_hits": []
       },
       "tpex": {
-        "error": "Expecting value: line 1 column 1 (char 0)"
+        "total_count": 4,
+        "watchlist_hits": []
       }
     },
     "all_notice_items": [
