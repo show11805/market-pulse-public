@@ -1,6 +1,7 @@
 import json
 import os
 import re
+import subprocess
 import sys
 import tempfile
 import unittest
@@ -109,6 +110,57 @@ class TestEveningTools(unittest.TestCase):
         self.assertIn("2026-12-07 20:35", full)
         self.assertIn("<table><tr><td>3037</td></tr></table>", full)
         self.assertNotIn("@@", full)
+
+    def test_ensure_theme_parts_fallback_and_assemble_cli(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            # 1) 僅傳 prev_report（含深色 CSS）且省略 theme_ref 時應從 prev_report 抽取
+            prev_p = os.path.join(tmp, "prev.html")
+            with open(prev_p, "w", encoding="utf-8") as f:
+                f.write('<html><head><title>舊標題</title><style>:root{--bg:#0e1319;--ink:#e7ecf1;}</style></head><body><main>x</main></body></html>')
+            src = ep.ensure_theme_parts(tmp, theme_ref="", prev_report=prev_p)
+            self.assertEqual(src, "prev_report")
+            self.assertTrue(os.path.exists(os.path.join(tmp, "theme_head.txt")))
+            self.assertTrue(os.path.exists(os.path.join(tmp, "theme_tail.txt")))
+
+            # 2) 兩者皆空時應退回 builtin 深色版型
+            empty_dir = os.path.join(tmp, "empty_work")
+            src2 = ep.ensure_theme_parts(empty_dir, theme_ref="", prev_report="")
+            self.assertEqual(src2, "builtin")
+            with open(os.path.join(empty_dir, "theme_head.txt"), "r", encoding="utf-8") as f:
+                self.assertIn("--bg:#0e1319", f.read())
+
+            # 3) evening_assemble.py 即使 work_dir 缺少 theme_head.txt 也能正常組裝而不報錯
+            no_theme_dir = os.path.join(tmp, "no_theme")
+            os.makedirs(no_theme_dir)
+            body_p = os.path.join(no_theme_dir, "body.html")
+            out_p = os.path.join(no_theme_dir, "index.html")
+            with open(body_p, "w", encoding="utf-8") as f:
+                f.write('<main><p class="edition">資料截止：@@CUTOFF@@</p><div class="sizer"><button data-scale="1.3">大</button></div></main>')
+            res = subprocess.run(
+                [sys.executable, os.path.join(SCRIPTS_DIR, "evening_assemble.py"), "--work-dir", no_theme_dir, "--body", body_p, "--out", out_p, "--cutoff", "2026-12-07 20:30"],
+                capture_output=True, text=True, check=True,
+            )
+            self.assertIn("index.html", res.stdout)
+            with open(out_p, "r", encoding="utf-8") as f:
+                built = f.read()
+            self.assertIn("<title>每日財經晚報</title>", built)
+            self.assertIn("background:var(--bg)", built)
+            self.assertIn("2026-12-07 20:30", built)
+
+    def test_role_summary_slims_breadth_and_preserves_key_sections(self):
+        secs = []
+        for i in range(6):
+            rows = "".join(f"<tr><td>{1100 + i*100 + j} 測試</td><td>100</td></tr>" for j in range(25))
+            secs.append(f'<section id="s-{i}"><h2>區塊{i}</h2><div class="item">這是一段比較長的摘要文字{"測試內容" * 20}</div><table>{rows}</table></section>')
+        html = f"<html><body><main><h1>廣度日報</h1>{''.join(secs)}</main></body></html>"
+        with tempfile.TemporaryDirectory() as tmp:
+            bp = os.path.join(tmp, "breadth.html")
+            with open(bp, "w", encoding="utf-8") as f:
+                f.write(html)
+            txt, _ = ep.parse_artifact_summary(bp, role="breadth")
+            self.assertIn("[s-0]", txt)
+            self.assertNotIn("[s-4]", txt)
+            self.assertLess(len(txt.encode("utf-8")), 2500)
 
     def test_security_no_private_urls_or_keys(self):
         secret_pat = re.compile(r"(AIza[0-9A-Za-z\-_]{20,}|ghp_[0-9A-Za-z]{20,}|github_pat_[0-9A-Za-z_]{20,}|sk-ant-[0-9A-Za-z\-_]+|claude\.ai/artifact/|claude\.ai/project/)")
