@@ -175,9 +175,9 @@ def http_get(
     cmd.append(url)
     last_err = ""
     for attempt in range(retries + 1):
-        res = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8", errors="replace")
+        res = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8-sig", errors="replace")
         if res.returncode == 0 and res.stdout:
-            return res.stdout
+            return res.stdout.lstrip("\ufeff")
         last_err = f"curl failed ({res.returncode}): {res.stderr.strip()}"
         if attempt < retries:
             time.sleep(1.5 * (attempt + 1))
@@ -528,6 +528,8 @@ def fetch_tw_alerts_and_mops() -> Dict[str, Any]:
         "notice": {"twse": [], "tpex": []},
         "punish": {"twse": [], "tpex": []},
         "mops_watchlist": {"twse": [], "tpex": []},
+        "all_notice_items": [],
+        "all_punish_items": [],
     }
 
     # 1. 上市櫃注意股 & 處置股
@@ -543,6 +545,11 @@ def fetch_tw_alerts_and_mops() -> Dict[str, Any]:
             matched = []
             for r in rows:
                 c = str(r.get(code_key) or "").strip()
+                if len(c) == 4 and c.isdigit() and not c.startswith("0"):
+                    if kind == "notice":
+                        out["all_notice_items"].append({"code": c, "date": str(r.get("Date") or "").strip()})
+                    else:
+                        out["all_punish_items"].append({"code": c, "period": str(r.get("DispositionPeriod") or "").strip()})
                 if c in watch:
                     matched.append(r)
             out[kind][mkt] = {"total_market_count": len(rows), "watchlist_hits": matched}
