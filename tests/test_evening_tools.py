@@ -95,6 +95,7 @@ class TestEveningTools(unittest.TestCase):
         self.assertIn("外資賣・投信接", m["tags"])
 
         tbl = ep.render_pool_table([m])
+        self.assertIn('<div class="tbl-wrap">', tbl)
         self.assertIn("3037", tbl)
         self.assertIn("外資賣・投信接", tbl)
 
