@@ -8,6 +8,8 @@ import json
 import os
 import re
 
+from evening_prep import DEFAULT_THEME_HEAD, DEFAULT_THEME_TAIL
+
 TAIPEI_TZ = dt.timezone(dt.timedelta(hours=8), name="Asia/Taipei")
 
 ALIAS_MAP = {
@@ -73,10 +75,16 @@ def main() -> None:
     tail_p = os.path.join(args.work_dir, "theme_tail.txt")
     tables_p = os.path.join(args.work_dir, "tables.json")
 
-    with open(head_p, "r", encoding="utf-8") as f:
-        head = f.read()
-    with open(tail_p, "r", encoding="utf-8") as f:
-        tail = f.read()
+    if os.path.exists(head_p):
+        with open(head_p, "r", encoding="utf-8") as f:
+            head = f.read().strip() or DEFAULT_THEME_HEAD
+    else:
+        head = DEFAULT_THEME_HEAD
+    if os.path.exists(tail_p):
+        with open(tail_p, "r", encoding="utf-8") as f:
+            tail = f.read().strip() or DEFAULT_THEME_TAIL
+    else:
+        tail = DEFAULT_THEME_TAIL
     with open(args.body, "r", encoding="utf-8") as f:
         body = f.read()
     tables = {}

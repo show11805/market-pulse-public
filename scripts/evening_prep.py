@@ -27,6 +27,59 @@ URL_PULSE_PUBLIC = "https://raw.githubusercontent.com/show11805/market-pulse-pub
 PAT_CODE = re.compile(r"(?<![0-9A-Za-z])([1-9]\d{3})(?![0-9A-Za-z])")
 TAIPEI_TZ = dt.timezone(dt.timedelta(hours=8), name="Asia/Taipei")
 
+DEFAULT_THEME_HEAD = """<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>每日財經晚報</title>
+<style>
+:root{--bg:#0e1319;--card:#151c24;--line:#24303d;--ink:#e7ecf1;--muted:#98a6b5;--up:#f87171;--down:#4ade80;--flat:#94a3b8;--accent:#38bdf8;--scale:1;}
+*{box-sizing:border-box;}
+html{font-size:calc(16px * var(--scale,1));-webkit-text-size-adjust:100%;}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;line-height:1.68;overflow-wrap:anywhere;}
+.wrap,main{max-width:1040px;margin:0 auto;padding:18px 16px 48px;}
+h1{font-size:1.55rem;line-height:1.3;margin:0 0 8px;}
+h2{font-size:1.22rem;line-height:1.35;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid var(--line);color:#f1f5f9;}
+h3{font-size:1.04rem;margin:0 0 6px;color:#f8fafc;}
+p{margin:6px 0;}
+a{color:var(--accent);text-decoration:none;}
+.edition,.scope,.lead{color:var(--muted);font-size:0.9rem;}
+.sizer{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 14px;}
+.sizer button{background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:4px 10px;cursor:pointer;font-size:0.86rem;}
+.sizer button[aria-pressed="true"]{border-color:var(--accent);color:var(--accent);}
+.toc{display:flex;flex-wrap:wrap;gap:6px 10px;margin:10px 0 18px;padding:10px 12px;background:var(--card);border:1px solid var(--line);border-radius:10px;font-size:0.88rem;}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(165px,1fr));gap:10px;margin:12px 0;}
+.stat,.item,.callout{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:10px 0;}
+.callout{border-left:3px solid var(--accent);}
+.tag,.dchip{display:inline-block;padding:2px 7px;border-radius:999px;font-size:0.78rem;background:#1e293b;color:#cbd5e1;border:1px solid var(--line);margin-right:4px;white-space:nowrap;}
+.tblwrap{overflow-x:auto;max-width:100%;margin:10px 0;border:1px solid var(--line);border-radius:8px;}
+table{width:100%;border-collapse:collapse;font-size:0.9rem;}
+th,td{padding:7px 9px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top;}
+th{background:#111820;color:#cbd5e1;font-weight:600;white-space:nowrap;}
+.r,.num{text-align:right;font-variant-numeric:tabular-nums;}
+.m{color:var(--muted);font-size:0.82rem;}
+.up{color:var(--up);font-weight:600;}
+.down{color:var(--down);font-weight:600;}
+.flat{color:var(--flat);}
+.cb-empty{color:var(--muted);font-style:italic;}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;}
+@media (max-width:640px){.wrap,main{padding:14px 12px 36px;}.stats{grid-template-columns:1fr;}}
+</style>"""
+
+DEFAULT_THEME_TAIL = """<script>
+document.querySelectorAll('.sizer button').forEach(b=>b.addEventListener('click',()=>{
+  document.documentElement.style.setProperty('--scale',b.dataset.scale||'1');
+  document.querySelectorAll('.sizer button').forEach(x=>x.setAttribute('aria-pressed',x===b?'true':'false'));
+}));
+</script>"""
+
+ROLE_SUMMARY_CFG: dict[str, dict[str, int]] = {
+    "prev": {"items": 5, "key_items": 7, "char_limit": 100, "key_char_limit": 140, "max_secs": 20, "max_rows": 12, "row_chars": 135},
+    "morning": {"items": 4, "key_items": 8, "char_limit": 95, "key_char_limit": 145, "max_secs": 16, "max_rows": 8, "row_chars": 130},
+    "industry": {"items": 4, "key_items": 5, "char_limit": 90, "key_char_limit": 120, "max_secs": 10, "max_rows": 8, "row_chars": 120},
+    "breadth": {"items": 4, "key_items": 5, "char_limit": 100, "key_char_limit": 110, "max_secs": 3, "max_rows": 6, "row_chars": 120},
+    "taifex": {"items": 4, "key_items": 5, "char_limit": 100, "key_char_limit": 110, "max_secs": 2, "max_rows": 6, "row_chars": 120},
+    "generic": {"items": 12, "key_items": 12, "char_limit": 180, "key_char_limit": 180, "max_secs": 50, "max_rows": 12, "row_chars": 160},
+}
+
 
 def fetch_bytes(url: str, timeout: int = 30, tries: int = 3) -> bytes:
     """下載二進位／文字內容（優先 urllib，異常時以系統 curl 備援）。"""
@@ -83,6 +136,22 @@ def unwrap_artifact_html(raw: str) -> str:
     return raw.strip()
 
 
+def _write_theme_files(head_inner: str, tail_js: str, out_dir: str) -> tuple[str, str]:
+    os.makedirs(out_dir, exist_ok=True)
+    head_path = os.path.join(out_dir, "theme_head.txt")
+    tail_path = os.path.join(out_dir, "theme_tail.txt")
+    with open(head_path, "w", encoding="utf-8") as f:
+        f.write(head_inner.strip() + "\n")
+    with open(tail_path, "w", encoding="utf-8") as f:
+        f.write(tail_js.strip() + "\n")
+    return head_path, tail_path
+
+
+def _has_dark_theme(head_inner: str) -> bool:
+    low = head_inner.lower()
+    return "<style" in low and ("--bg" in low or "#0" in low or "#1" in low or "background" in low)
+
+
 def extract_theme_parts(theme_html_path: str, out_dir: str) -> tuple[str, str]:
     """從版型參考頁或舊版晚報抽取 <head>/<style> 與字級切換 <script> 模板（不塞入 LLM 上下文）。"""
     with open(theme_html_path, "r", encoding="utf-8", errors="replace") as f:
@@ -99,21 +168,20 @@ def extract_theme_parts(theme_html_path: str, out_dir: str) -> tuple[str, str]:
 
     scripts = re.findall(r"<script\b[^>]*>.*?</script>", doc, re.S | re.I)
     scale_scripts = [s for s in scripts if "scale" in s or "sizer" in s or "data-scale" in s]
-    tail_js = "\n".join(scale_scripts[-1:]) if scale_scripts else (
-        "<script>\n"
-        "document.querySelectorAll('.sizer button').forEach(b=>b.addEventListener('click',()=>{\n"
-        "  document.documentElement.style.setProperty('--scale',b.dataset.scale||'1');\n"
-        "  document.querySelectorAll('.sizer button').forEach(x=>x.setAttribute('aria-pressed',x===b?'true':'false'));\n"
-        "}));\n"
-        "</script>"
-    )
-    head_path = os.path.join(out_dir, "theme_head.txt")
-    tail_path = os.path.join(out_dir, "theme_tail.txt")
-    with open(head_path, "w", encoding="utf-8") as f:
-        f.write(head_inner + "\n")
-    with open(tail_path, "w", encoding="utf-8") as f:
-        f.write(tail_js + "\n")
-    return head_path, tail_path
+    tail_js = "\n".join(scale_scripts[-1:]) if scale_scripts else DEFAULT_THEME_TAIL
+    return _write_theme_files(head_inner, tail_js, out_dir)
+
+
+def ensure_theme_parts(out_dir: str, theme_ref: str = "", prev_report: str = "") -> str:
+    """依序從版型參考頁、前一期晚報或內建深色模板確保產出 theme_head.txt 與 theme_tail.txt。"""
+    for src_name, fp in (("theme_ref", theme_ref), ("prev_report", prev_report)):
+        if fp and os.path.exists(fp):
+            head_p, _ = extract_theme_parts(fp, out_dir)
+            with open(head_p, "r", encoding="utf-8", errors="replace") as f:
+                if _has_dark_theme(f.read()):
+                    return src_name
+    _write_theme_files(DEFAULT_THEME_HEAD, DEFAULT_THEME_TAIL, out_dir)
+    return "builtin"
 
 
 class _DocParser(HTMLParser):
@@ -158,11 +226,15 @@ class _DocParser(HTMLParser):
         elif t in ("th", "td") and self._in_tr:
             self._in_cell = True
             self._cell_buf = []
+        if self._capture_tag and t in ("code", "strong") and self._buf and not self._buf[-1].endswith((" ", "\n")):
+            self._buf.append(" ")
 
     def handle_endtag(self, tag: str) -> None:
         t = tag.lower()
         if self._tag_stack:
             self._tag_stack.pop()
+        if self._capture_tag and t in ("code", "strong") and self._buf and not self._buf[-1].endswith((" ", "\n")):
+            self._buf.append(" ")
         if t == self._capture_tag or (self._capture_tag == "p_meta" and t == "p") or (self._capture_tag == "block" and t == "div"):
             text = re.sub(r"\s+", " ", "".join(self._buf)).strip()
             if text:
@@ -175,8 +247,6 @@ class _DocParser(HTMLParser):
                 elif self._capture_tag == "h2" and self._cur_sec is not None:
                     self._cur_sec["heading"] = text
                 elif self._cur_sec is not None:
-                    if len(text) > 180:
-                        text = text[:177] + "..."
                     self._cur_sec["items"].append(text)
             self._capture_tag = None
             self._buf = []
@@ -200,7 +270,11 @@ class _DocParser(HTMLParser):
             self._buf.append(data)
 
 
-def parse_artifact_summary(html_path: str, max_items_per_sec: int = 12) -> tuple[str, dict[str, list[str]]]:
+def parse_artifact_summary(
+    html_path: str,
+    max_items_per_sec: int = 12,
+    role: str = "generic",
+) -> tuple[str, dict[str, list[str]]]:
     """抽取單份大型 HTML 報表之極精簡純文字摘要，並回傳各區塊出現之 4 碼股票代號池。"""
     with open(html_path, "r", encoding="utf-8", errors="replace") as f:
         doc = unwrap_artifact_html(f.read())
@@ -210,8 +284,13 @@ def parse_artifact_summary(html_path: str, max_items_per_sec: int = 12) -> tuple
     for ed in p.edition_lines[:3]:
         lines.append(f"  Meta: {ed[:180]}")
 
+    cfg = dict(ROLE_SUMMARY_CFG.get(role, ROLE_SUMMARY_CFG["generic"]))
+    if role == "generic":
+        cfg["items"] = max_items_per_sec
+        cfg["key_items"] = max_items_per_sec
+
     pools: dict[str, list[str]] = {}
-    for sec in p.sections:
+    for idx, sec in enumerate(p.sections):
         sid = sec["id"] or "sec"
         hd = sec["heading"] or sid
         codes: list[str] = []
@@ -226,15 +305,24 @@ def parse_artifact_summary(html_path: str, max_items_per_sec: int = 12) -> tuple
         if codes:
             pools[sid] = codes
 
+        if idx >= cfg["max_secs"]:
+            continue
+        is_key = any(k in hd for k in ("目標價", "早報", "觀察", "重點", "結論", "補列", "看什麼"))
+        item_lim = cfg["key_items"] if is_key else cfg["items"]
+        char_lim = cfg["key_char_limit"] if is_key else cfg["char_limit"]
+
         sec_lines = [f"[{sid}] {hd}"]
-        for item in sec["items"][:max_items_per_sec]:
+        for raw_item in sec["items"][:item_lim]:
+            item = raw_item if len(raw_item) <= char_lim else raw_item[: char_lim - 3] + "..."
             sec_lines.append(f"  - {item}")
-        # 若為目標價或重點觀察／無報導區塊，保留關鍵列表列
-        if any(k in hd for k in ("目標價", "早報", "觀察", "重點", "補列")) or len(sec["rows"]) <= 6:
-            for row in sec["rows"][:12]:
-                sec_lines.append("  | " + " / ".join(row)[:160])
+        # 目標價、早報觀察或小型總覽表保留關鍵列，其餘個股大表僅摘要筆數（完整數據已在 tables.json）
+        show_rows = is_key or (role == "generic" and len(sec["rows"]) <= 6) or (role == "breadth" and len(sec["rows"]) <= 12)
+        if show_rows and sec["rows"]:
+            for row in sec["rows"][:cfg["max_rows"]]:
+                sec_lines.append("  | " + " / ".join(row)[:cfg["row_chars"]])
         elif codes:
-            sec_lines.append(f"  | 表格共 {max(0, len(sec['rows']) - 1)} 檔，代號: {','.join(codes)}")
+            suffix = f"，代號: {','.join(codes)}" if role == "generic" else ""
+            sec_lines.append(f"  | 表格共 {max(0, len(sec['rows']) - 1)} 檔{suffix}")
         lines.extend(sec_lines)
     return "\n".join(lines), pools
 
@@ -457,20 +545,19 @@ def main() -> None:
     digest_parts: list[str] = []
     extracted_pools: dict[str, list[str]] = {}
 
-    if args.theme_ref and os.path.exists(args.theme_ref):
-        extract_theme_parts(args.theme_ref, args.out_dir)
+    theme_source = ensure_theme_parts(args.out_dir, args.theme_ref, args.prev_report)
 
-    for label, fp in (
-        ("前一期晚報摘要（供去重與補漏）", args.prev_report),
-        ("今日台股美股早報（供早報回看）", args.morning),
-        ("PCB×CPO×散熱 產業日報（供去重）", args.industry),
-        ("台股均線多空廣度（引用指標）", args.breadth),
-        ("每日外資期貨未平倉（引用指標）", args.taifex),
+    for role, label, fp in (
+        ("prev", "前一期晚報摘要（供去重與補漏）", args.prev_report),
+        ("morning", "今日台股美股早報（供早報回看）", args.morning),
+        ("industry", "PCB×CPO×散熱 產業日報（供去重）", args.industry),
+        ("breadth", "台股均線多空廣度（引用指標）", args.breadth),
+        ("taifex", "每日外資期貨未平倉（引用指標）", args.taifex),
     ):
         if fp and os.path.exists(fp):
-            txt, pools = parse_artifact_summary(fp)
+            txt, pools = parse_artifact_summary(fp, role=role)
             digest_parts.append(f"=== {label} ===\n{txt}")
-            if fp == args.prev_report:
+            if role == "prev":
                 extracted_pools.update(pools)
         elif fp:
             digest_parts.append(f"=== {label} ===\n未提供或檔案不存在：{fp}")
@@ -488,7 +575,7 @@ def main() -> None:
         f.write("\n\n".join(digest_parts) + "\n")
 
     if args.skip_network:
-        print(json.dumps({"digest_bytes": len("\n\n".join(digest_parts)), "pools": {k: len(v) for k, v in extracted_pools.items()}}, ensure_ascii=False))
+        print(json.dumps({"digest_bytes": len("\n\n".join(digest_parts).encode("utf-8")), "theme_source": theme_source, "pools": {k: len(v) for k, v in extracted_pools.items()}}, ensure_ascii=False))
         return
 
     # 下載公開底座資料（全部免權杖、高可靠 CDN）
@@ -585,6 +672,7 @@ def main() -> None:
         "twse_latest": tw_latest,
         "tpex_latest": tp_dates[-1] if tp_dates else "",
         "digest_bytes": os.path.getsize(os.path.join(args.out_dir, "digest.txt")),
+        "theme_source": theme_source,
         "pool_summaries": pool_summaries,
     }, ensure_ascii=False))
 
