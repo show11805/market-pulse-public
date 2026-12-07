@@ -47,6 +47,9 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Run unit and security checks
+        run: python -B -m unittest discover -s tests -v
+
       - name: Run market_pulse.py
         env:
           FINNHUB_API_KEY: ${{ secrets.FINNHUB_API_KEY }}
