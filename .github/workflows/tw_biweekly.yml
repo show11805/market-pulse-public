@@ -1,0 +1,222 @@
+name: Taiwan Biweekly Rankings
+on:
+  schedule:
+    - cron: '48 3 * * 6'
+  workflow_dispatch:
+    inputs:
+      smoke:
+        description: 'Verify recent quotes and rankings without publishing a snapshot'
+        type: boolean
+        default: false
+permissions:
+  contents: write
+concurrency:
+  group: taiwan-biweekly-rankings
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 100
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/cache@v4
+        if: ${{ inputs.smoke != true }}
+        with:
+          path: .rank-quotes
+          key: rank-quotes-v1-${{ github.run_id }}
+          restore-keys: rank-quotes-v1-
+      - name: Build and validate rankings
+        env:
+          SMOKE: ${{ inputs.smoke }}
+        run: |
+          python3 - <<'PY'
+          import gzip
+          import json
+          import os
+          import re
+          import time
+          from datetime import date, datetime, timedelta
+          from pathlib import Path
+                    from urllib.request import Request, urlopen
+          from zoneinfo import ZoneInfo
+
+          tw = 'https://www.twse.com.tw/rwd/zh/'
+          otc = 'https://www.tpex.org.tw/www/zh-tw/'
+          now = datetime.now(ZoneInfo('Asia/Taipei'))
+          smoke = os.environ.get('SMOKE') == 'true'
+          end = now.date() - timedelta(days=(now.weekday() - 4) % 7)
+          if now.weekday() == 4 and now.hour < 18:
+              end -= timedelta(days=7)
+          second = end - timedelta(days=4)
+          start = second - timedelta(days=7)
+          earliest = start - timedelta(days=12 if smoke else 500)
+          cache = Path('.rank-quotes')
+          cache.mkdir(exist_ok=True)
+          last_request = 0
+
+          def fetch(url):
+              global last_request
+              for attempt in range(3):
+                  time.sleep(max(0, 2.5 - (time.monotonic() - last_request)))
+                  last_request = time.monotonic()
+                  try:
+                      req = Request(url, headers={'User-Agent': 'Mozilla/5.0', 'Accept': 'application/json'})
+                      with urlopen(req, timeout=22) as response:
+                          return json.load(response)
+                  except (OSError, ValueError):
+                      if attempt == 2:
+                          raise RuntimeError(f'Unable to read {url}') from None
+                      time.sleep(4 * (attempt + 1))
+
+          def roc(value):
+              y, m, d = map(int, value.strip().split('/'))
+              return date(y + 1911 if y < 1911 else y, m, d)
+
+          def num(value):
+              return float(re.sub('<[^>]*>', '', str(value)).strip().replace(',', '').replace('−', '-'))
+
+          def stock(code):
+              return re.fullmatch(r'[1-9]\d{3}', code) and not code.startswith('91')
+
+          days = {}
+          month = earliest.replace(day=1)
+          while month <= end:
+              data = fetch(f'{tw}afterTrading/FMTQIK?date={month:%Y%m%d}&response=json')
+              if not data.get('data'):
+                  if month != end.replace(day=1) or '沒有符合' not in data.get('stat', ''):
+                      raise ValueError(f'Missing trading calendar for {month}')
+              for row in data.get('data', []):
+                  day = roc(row[0])
+                  if earliest <= day <= end:
+                      days[day] = num(row[4])
+              month = (month.replace(day=28) + timedelta(days=4)).replace(day=1)
+          sessions = sorted(days)
+          period = [d for d in sessions if d >= start]
+          if not any(d >= second for d in period):
+              raise ValueError('No confirmed trading session in the current week')
+          baseline = max(d for d in sessions if d < start)
+          last = period[-1]
+          if not smoke and len(sessions) < 300:
+              raise ValueError('Insufficient market history for MA240')
+
+          def quotes(day):
+              file = cache / f'{day}.json.gz'
+              if file.exists():
+                  with gzip.open(file, 'rt', encoding='utf-8') as src:
+                      return json.load(src)
+              listed = fetch(f'{tw}afterTrading/MI_INDEX?date={day:%Y%m%d}&type=ALLBUT0999&response=json')
+              if listed.get('date') != day.strftime('%Y%m%d'):
+                  raise ValueError(f'Unexpected TWSE response date on {day}')
+              lt = next(t for t in listed['tables'] if '每日收盤行情' in t.get('title', ''))
+              o = fetch(f'{otc}afterTrading/dailyQuotes?date={day:%Y%%2F%m%%2F%d}&type=EW&response=json')
+              ot = o['tables'][0]
+              dates = re.findall(r'\d{3,4}/\d{1,2}/\d{1,2}', str(o.get('date', '')) + ' ' + ot.get('title', ''))
+              if dates and day not in [roc(d) for d in dates]:
+                  raise ValueError(f'Unexpected TPEx response date on {day}')
+              result = {}
+              for market, rows, cols in [('TWSE', lt['data'], [5,6,7,8,2,4]), ('TPEx', ot['data'], [4,5,6,2,8,9])]:
+                  added = 0
+                  for row in rows:
+                      code = row[0].strip()
+                      if not stock(code):
+                          continue
+                      try:
+                          values = [num(row[c]) for c in cols]
+                          if values[3] <= 0 or values[4] <= 0:
+                              continue
+                          change = num(row[3]) if market == 'TPEx' else None
+                      except (ValueError, TypeError):
+                          continue
+                      if code in result:
+                          raise ValueError(f'Duplicate stock {code} on {day}')
+                      result[code] = [market, row[1].strip(), *values, change]
+                      added += 1
+                  if added < 500:
+                      raise ValueError(f'Incomplete {market} quotes on {day}: {added}')
+              with gzip.open(file, 'wt', encoding='utf-8') as out:
+                  json.dump(result, out, ensure_ascii=False, separators=(',', ':'))
+              return result
+
+          adjustments = fetch(f'{tw}exRight/TWT49U?startDate={start:%Y%m%d}&endDate={last:%Y%m%d}&response=json')
+          if not adjustments.get('data') and not any(x in adjustments.get('stat', '') for x in ('沒有符合', '查無')):
+              raise ValueError('TWSE corporate action data unavailable')
+          rights = {(roc(row[0]), row[1].strip()): num(row[4]) for row in adjustments.get('data', []) if stock(row[1].strip())}
+          data = {day: quotes(day) for day in [baseline, *period]}
+          results = []
+          for code in set(data[baseline]) & set(data[last]):
+              initial = data[baseline][code]
+              final = data[last][code]
+              if initial[0] != final[0]:
+                  continue
+              prior = initial[5]
+              previous_day = baseline
+              returns = [1.0, 1.0]
+              amount = up = down = streak = longest = 0
+              adjusted = False
+              for day in period:
+                  row = data[day].get(code)
+                  if not row:
+                      streak = 0
+                      previous_day = day
+                      continue
+                  close = row[5]
+                  ref = rights.get((day, code), prior) if row[0] == 'TWSE' else prior
+                  if row[0] == 'TPEx' and previous_day in data and code in data[previous_day]:
+                      candidate = close - row[8]
+                      if abs(candidate - prior) >= .005:
+                          ref = candidate
+                  ratio = close / ref
+                  adjusted |= abs(ref - prior) >= .005
+                  returns[int(day >= second)] *= ratio
+                  amount += row[7]
+                  up += ratio >= 1.095 - 1e-10
+                  down += ratio <= .905 + 1e-10
+                  streak = streak + 1 if ratio > 1 else 0
+                  longest = max(longest, streak)
+                  prior, previous_day = close, day
+              results.append(dict(k=code, n=final[1], m=final[0], c0=initial[5], c1=final[5],
+                                  r=(returns[0]*returns[1]-1)*100, w1=(returns[0]-1)*100,
+                                  w2=(returns[1]-1)*100, amt=amount/1e8, lu=up, ld=down, mu=longest, adj=adjusted))
+          if len(results) < 1400:
+              raise ValueError(f'Incomplete ranking universe: {len(results)}')
+          gain = sorted(results, key=lambda row: (-row['r'], row['k']))[:100]
+          loss = sorted(results, key=lambda row: (row['r'], row['k']))[:100]
+          strongest = sorted(results, key=lambda row: (-row['w2'], row['k']))[:100]
+          print(f'{baseline} to {last}: {len(period)} trading days, {len(results)} stocks, 100 per ranking', flush=True)
+          if smoke:
+              raise SystemExit(0)
+          tracked = {row['k'] for row in gain + strongest}
+          chart_days = [day for day in sessions if day >= last - timedelta(weeks=9)]
+          radar = dict(d=[d.strftime('%Y%m%d') for d in chart_days], p0=start.strftime('%Y%m%d'), s={}, a={}, pre={}, m60={}, m240={})
+          histories = {code: [] for code in tracked}
+          for day in sessions:
+              daily = data.get(day) or quotes(day)
+              for code in tracked:
+                  row = daily.get(code)
+                  if day == chart_days[0]:
+                      radar['pre'][code] = histories[code][-19:]
+                      for key in ('s', 'm60', 'm240'):
+                          radar[key][code] = []
+                  if row:
+                      histories[code].append(row[5])
+                  if day >= chart_days[0]:
+                      radar['s'][code].append([*row[2:6], round(row[6]/1000)] if row else 0)
+                      for n in (60, 240):
+                          hist = histories[code]
+                          radar[f'm{n}'][code].append(round(sum(hist[-n:])/n, 2) if row and len(hist) >= n else None)
+                  if day == last:
+                      radar['a'][code] = round(row[7]/1e8, 2)
+          Path('tw_biweekly.json').write_text(json.dumps(dict(generated_at_taipei=now.isoformat(), start=start.isoformat(),
+              end=last.isoformat(), baseline=baseline.isoformat(), days=[d.isoformat() for d in period],
+              twse_index=[days[d] for d in period], gain=gain, loss=loss, strongest=strongest,
+              universe=results, radar=radar), ensure_ascii=False, separators=(',', ':'), allow_nan=False), encoding='utf-8')
+          PY
+      - name: Publish public market data
+        if: ${{ inputs.smoke != true }}
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- tw_biweekly.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'Update public Taiwan biweekly rankings'
+          git pull --rebase origin main
+          git push
