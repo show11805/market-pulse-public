@@ -8,6 +8,8 @@ on:
     - cron: "52 9 * * 1-5"
     # 台北時間 週六 11:48 (UTC 週六 03:48) - 週六產業日報與原物料日報前預取（含 TDCC 集保大戶）
     - cron: "48 3 * * 6"
+    # 台北時間 週日 18:30 (UTC 週日 10:30) - 週日晚報前預取
+    - cron: "30 10 * * 0"
   workflow_dispatch:
     inputs:
       mode:
@@ -21,6 +23,11 @@ on:
           - evening
           - industry
           - commodity
+      sunday_snapshot:
+        description: "輸出週日晚報快照（手動驗證用）"
+        required: false
+        default: false
+        type: boolean
       include_tdcc:
         description: "強制抓取集保股權分散表 (--tdcc)"
         required: false
@@ -37,6 +44,8 @@ permissions:
 
 jobs:
   fetch-and-commit:
+    env:
+      SNAPSHOT_FILE: ${{ (github.event.schedule == '30 10 * * 0' || inputs.sunday_snapshot == true) && 'pulse_sunday.json' || 'pulse_latest.json' }}
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -63,18 +72,18 @@ jobs:
           if [ "$DOW" = "3" ] || [ "$DOW" = "6" ] || [ "${{ github.event.inputs.include_sec }}" = "true" ]; then
             EXTRA_ARGS="$EXTRA_ARGS --sec"
           fi
-          echo "Taipei DayOfWeek=$DOW, Running: python3 market_pulse.py --mode $MODE $EXTRA_ARGS --refresh --out pulse_latest.json"
-          python3 market_pulse.py --mode "$MODE" $EXTRA_ARGS --refresh --out pulse_latest.json
+          echo "Taipei DayOfWeek=$DOW, mode=$MODE, output=$SNAPSHOT_FILE"
+          python3 market_pulse.py --mode "$MODE" $EXTRA_ARGS --refresh --out "$SNAPSHOT_FILE"
 
-      - name: Commit and push pulse_latest.json
+      - name: Commit and push snapshot
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add pulse_latest.json
+          git add -- "$SNAPSHOT_FILE"
           if git diff --cached --quiet; then
-            echo "pulse_latest.json 無變更，略過 commit。"
+            echo "$SNAPSHOT_FILE 無變更，略過 commit。"
           else
             STAMP=$(TZ='Asia/Taipei' date +'%Y-%m-%d %H:%M TPE')
-            git commit -m "chore: update market pulse snapshot ($STAMP)"
+            git commit -m "chore: update $SNAPSHOT_FILE ($STAMP)"
             git push
           fi
