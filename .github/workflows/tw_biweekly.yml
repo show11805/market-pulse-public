@@ -68,7 +68,7 @@ jobs:
                       time.sleep(4 * (attempt + 1))
 
           def roc(value):
-              y, m, d = map(int, value.strip().split('/'))
+              y, m, d = map(int, value.strip().replace('年', '/').replace('月', '/').removesuffix('日').split('/'))
               return date(y + 1911 if y < 1911 else y, m, d)
 
           def num(value):
