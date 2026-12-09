@@ -1,0 +1,84 @@
+name: Validate public Taiwan monthly revenue sources
+on:
+  schedule:
+    - cron: '50 10 17 * *'
+  workflow_dispatch:
+    inputs:
+      month:
+        description: 'Optional last month to validate (YYYY-MM)'
+        required: false
+        type: string
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install beautifulsoup4 lxml requests
+      - name: Verify monthly MOPS tables without storing company detail
+        env:
+          TARGET_MONTH: ${{ inputs.month }}
+        run: |
+          python - <<'PY'
+          from datetime import date, datetime, timedelta
+          import os, re, time
+          from zoneinfo import ZoneInfo
+          from bs4 import BeautifulSoup
+          import requests
+
+          value = os.environ.get('TARGET_MONTH', '').strip()
+          target = (date.fromisoformat(f'{value}-01') if value else
+                    datetime.now(ZoneInfo('Asia/Taipei')).date().replace(day=1) - timedelta(days=1))
+          previous = target.replace(day=1) - timedelta(days=1)
+          session = requests.Session()
+          session.headers['User-Agent'] = 'Mozilla/5.0 (compatible; Public Monthly Revenue Check)'
+
+          def read_market(period, market):
+              companies = {}
+              year = period.year - 1911
+              for segment in (0, 1):
+                  url = f'https://mopsov.twse.com.tw/nas/t21/{market}/t21sc03_{year}_{period.month}_{segment}.html'
+                  for attempt in range(3):
+                      try:
+                          response = session.get(url, timeout=15)
+                          response.raise_for_status()
+                          break
+                      except requests.RequestException:
+                          if attempt == 2:
+                              raise
+                          time.sleep(5*(attempt+1))
+                  soup = BeautifulSoup(response.content, 'lxml')
+                  page = re.sub(r'\s+', '', soup.get_text())
+                  if not re.search(fr'{year}年0?{period.month}月份.*?營業收入', page):
+                      raise ValueError(f'{period:%Y-%m} {market}/{segment}: report date missing')
+                  if not any('當月營收' in th.get_text(strip=True) for th in soup.find_all('th')):
+                      raise ValueError(f'{period:%Y-%m} {market}/{segment}: revenue header missing')
+                  part = {}
+                  for tr in soup.find_all('tr'):
+                      cells = [td.get_text(strip=True) for td in tr.find_all('td', recursive=False)]
+                      if len(cells) < 10 or not re.fullmatch(r'[0-9A-Z]{4,6}', cells[0]):
+                          continue
+                      amount = cells[2].replace(',', '')
+                      if not re.fullmatch(r'-?\d+', amount):
+                          raise ValueError(f'{period:%Y-%m} {market}/{segment}: malformed revenue')
+                      code, value = cells[0], int(amount)
+                      if code in part and part[code] != value:
+                          raise ValueError(f'{period:%Y-%m} {market}/{segment}: conflicting revenue rows')
+                      part[code] = value
+                  if not part or companies.keys() & part.keys():
+                      raise ValueError(f'{period:%Y-%m} {market}/{segment}: missing or overlapping company rows')
+                  companies.update(part)
+                  print(f'{period:%Y-%m} {market}/{segment}: {len(part)} distinct companies', flush=True)
+              return companies
+
+          for period in (previous, target):
+              listed = read_market(period, 'sii')
+              otc = read_market(period, 'otc')
+              if listed.keys() & otc.keys():
+                  raise ValueError(f'{period:%Y-%m}: overlapping listed and OTC codes')
+              print(f'{period:%Y-%m}: listed={len(listed)}, OTC={len(otc)}, total={len(listed)+len(otc)}', flush=True)
+          PY
