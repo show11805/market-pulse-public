@@ -51,7 +51,8 @@ jobs:
                           if attempt == 2:
                               raise
                           time.sleep(5*(attempt+1))
-                  soup = BeautifulSoup(response.content, 'lxml')
+                  # MOPS declares big5 but uses cp950-only characters (e.g. 碁 in 宏碁), so decode explicitly
+                  soup = BeautifulSoup(response.content.decode('cp950', errors='replace'), 'lxml')
                   page = re.sub(r'\s+', '', soup.get_text())
                   if not re.search(fr'{year}年0?{period.month}月份.*?營業收入', page):
                       raise ValueError(f'{period:%Y-%m} {market}/{segment}: report date missing')
