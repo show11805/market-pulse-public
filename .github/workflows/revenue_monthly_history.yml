@@ -164,6 +164,41 @@ jobs:
               done.append(ym)
               print(f'{ym}: sii={len(sii)} otc={len(otc)} (pages so far {pages})', flush=True)
 
+          # 興櫃（rotc）歷史：只用來判斷歷史最高與首次申報月份，不列入上市櫃母體
+          emerging_dir = base / 'emerging'
+          emerging_dir.mkdir(parents=True, exist_ok=True)
+          have_e = {p.stem for p in emerging_dir.glob('*.csv')}
+          todo_e = [(y, m) for y, m in all_months if f'{y}-{m:02d}' not in have_e or f'{y}-{m:02d}' in recent]
+          todo_e = sorted(todo_e, key=lambda t: (f'{t[0]}-{t[1]:02d}' not in recent, t))
+          print(f'emerging: stored {len(have_e)} months; to fetch {len(todo_e)}', flush=True)
+          failed_e = []
+          for y, m in todo_e:
+              if pages + 3 > budget or time.monotonic() - started > 120 * 60:
+                  print('page or time budget reached (emerging); remaining months continue next run', flush=True)
+                  break
+              ym = f'{y}-{m:02d}'
+              try:
+                  try:
+                      rows = fetch_market(y, m, 'rotc')
+                  except RuntimeError as error:
+                      if 'no page found' in str(error) or 'no company rows' in str(error):
+                          rows = {}
+                      else:
+                          raise
+              except Exception as error:
+                  failed_e.append(ym)
+                  print(f'{ym} emerging: FAILED {error}', flush=True)
+                  continue
+              buf = io.StringIO()
+              w = csv.writer(buf, lineterminator='\n')
+              w.writerow(['mkt', 'code', 'name', 'industry', 'revenue_k'])
+              for code in sorted(rows):
+                  name, industry, amount = rows[code]
+                  w.writerow(['rotc', code, name, industry, amount])
+              (emerging_dir / f'{ym}.csv').write_text(buf.getvalue(), encoding='utf-8')
+              print(f'{ym} emerging: {len(rows)} companies (pages so far {pages})', flush=True)
+          stored_e = sorted(p.stem for p in emerging_dir.glob('*.csv'))
+
           stored = sorted(p.stem for p in months_dir.glob('*.csv'))
           expected = [f'{y}-{m:02d}' for y, m in all_months]
           missing = [ym for ym in expected if ym not in stored]
@@ -171,7 +206,8 @@ jobs:
               'updated_at_taipei': datetime.now(tz).strftime('%Y-%m-%d %H:%M'),
               'target_month': f'{target:%Y-%m}', 'first_month': '2002-01',
               'months_stored': len(stored), 'months_missing': missing,
-              'complete': not missing, 'fetched_this_run': done, 'failed_this_run': failed,
+              'complete': not missing and not [ym for ym in expected if ym not in stored_e], 'fetched_this_run': done, 'failed_this_run': failed,
+              'emerging_months_stored': len(stored_e), 'emerging_months_missing': [ym for ym in expected if ym not in stored_e], 'emerging_failed_this_run': failed_e,
               'unit': 'revenue_k = 當月營收（千元）', 'source': 'MOPS t21sc03 monthly revenue tables (sii/otc)',
           }
           (base / 'meta.json').write_text(json.dumps(meta, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
