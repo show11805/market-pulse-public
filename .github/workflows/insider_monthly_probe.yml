@@ -1,5 +1,7 @@
 name: Validate public insider monthly sources
 on:
+  schedule:
+    - cron: '20 11 16 * *'
   workflow_dispatch:
 permissions:
   contents: read
@@ -13,13 +15,20 @@ jobs:
           python-version: '3.12'
       - run: pip install playwright requests
       - run: playwright install --with-deps chromium
-      - name: Compare November 2026 public-source aggregates
+      - name: Validate previous full month public-source aggregates
         run: |
           python - <<'PY'
           import re
+          from datetime import datetime, timedelta
+          from zoneinfo import ZoneInfo
           import requests
           from playwright.sync_api import sync_playwright
 
+          target = datetime.now(ZoneInfo('Asia/Taipei')).date().replace(day=1) - timedelta(days=1)
+          roc_year = str(target.year - 1911)
+          month = str(target.month)
+          month_prefix = f'{roc_year}/{target.month:02d}/'
+          print(f'Validating report month {target:%Y-%m}', flush=True)
           mops = 'https://mopsov.twse.com.tw/mops/web/t56sb21_q3'
           market = {
               'sii': ('https://openapi.twse.com.tw/v1/exchangeReport/STOCK_DAY_ALL', (153, 58, 42986543)),
@@ -56,24 +65,26 @@ jobs:
                       response = page.goto(mops, wait_until='domcontentloaded', timeout=35000)
                       print(f'{key}: MOPS form HTTP status={response.status}', flush=True)
                       page.locator('#TYPEK:visible').select_option(key, timeout=12000)
-                      page.locator('#year:visible').fill('115')
+                      page.locator('#year:visible').fill(roc_year)
                       for selector in ('#smonth','#emonth'):
-                          page.locator(selector + ":visible").select_option(label='11')
+                          page.locator(selector + ":visible").select_option(label=month)
                       page.get_by_role('button', name='查詢', exact=True).first.click()
                       table = page.locator('table.hasBorder').filter(has_text='預定轉讓總股數').first
                       table.wait_for(timeout=30000)
                       rows = table.locator('tr').evaluate_all('rs => rs.map(r => Array.from(r.cells, c => c.innerText.trim()))')
-                      detail = [tuple(r) for r in rows if len(r) == 18 and r[1].startswith('115/11/')]
+                      detail = [tuple(r) for r in rows if len(r) == 18 and r[1].startswith(month_prefix)]
                       unique = set(detail)
                       companies = {r[2] for r in unique}
                       planned_method_shares = sum(int(r[7].replace(',', '') or 0) for r in unique)
                       observed = (len(unique), len(companies), planned_method_shares)
+                      if (target.year, target.month) != (2026, 11):
+                          expected = None
                       print(f'{key}: source rows={len(detail)}, exact-dedup rows={observed[0]}, companies={observed[1]}, transfer-method shares={observed[2]}, source baseline={expected}', flush=True)
                       if quotes is not None:
                           missing = len(companies - quotes.keys())
                           print(f'{key}: closing-price coverage={len(companies)-missing}/{len(companies)}', flush=True)
                           failed |= missing > 0
-                      failed |= observed != expected
+                      failed |= not detail or (expected is not None and observed != expected)
                   except Exception as error:
                       failed = True
                       message = str(error).splitlines()[0][:220]
