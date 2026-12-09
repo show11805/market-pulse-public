@@ -55,11 +55,11 @@ jobs:
                   try:
                       response = page.goto(mops, wait_until='domcontentloaded', timeout=35000)
                       print(f'{key}: MOPS form HTTP status={response.status}', flush=True)
-                      page.locator('#TYPEK').select_option(key, timeout=12000)
-                      page.locator('#year').fill('115')
+                      page.locator('#TYPEK:visible').select_option(key, timeout=12000)
+                      page.locator('#year:visible').fill('115')
                       for selector in ('#smonth','#emonth'):
-                          page.locator(selector).select_option(label='11')
-                      page.get_by_role('button', name='查詢', exact=True).click()
+                          page.locator(selector + ":visible").select_option(label='11')
+                      page.get_by_role('button', name='查詢', exact=True).first.click()
                       table = page.locator('table.hasBorder').filter(has_text='預定轉讓總股數').first
                       table.wait_for(timeout=30000)
                       rows = table.locator('tr').evaluate_all('rs => rs.map(r => Array.from(r.cells, c => c.innerText.trim()))')
