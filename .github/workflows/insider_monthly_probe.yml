@@ -1,0 +1,84 @@
+name: Validate public insider monthly sources
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install playwright requests
+      - run: playwright install --with-deps chromium
+      - name: Compare November 2026 public-source aggregates
+        run: |
+          python - <<'PY'
+          import re
+          import requests
+          from playwright.sync_api import sync_playwright
+
+          mops = 'https://mopsov.twse.com.tw/mops/web/t56sb21_q3'
+          market = {
+              'sii': ('https://openapi.twse.com.tw/v1/exchangeReport/STOCK_DAY_ALL', (153, 58, 42986543)),
+              'otc': ('https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes', (64, 25, 26698610)),
+          }
+          def prices(url):
+              response = requests.get(url, timeout=25)
+              response.raise_for_status()
+              data = response.json()
+              result = {}
+              for row in data:
+                  values = {str(k).strip().lower(): v for k, v in row.items()}
+                  code = str(values.get('code', values.get('securitiescompanycode', ''))).strip()
+                  close = str(values.get('closingprice', values.get('close', ''))).replace(',', '')
+                  if code and re.fullmatch(r'\d+(?:\.\d+)?', close) and float(close) > 0:
+                      result[code] = close
+              if not result:
+                  raise RuntimeError(f'No usable close prices; source columns: {list(data[0]) if data else []}')
+              return result
+
+          failed = False
+          with sync_playwright() as tool:
+              browser = tool.chromium.launch()
+              for key, (price_url, expected) in market.items():
+                  quotes = None
+                  try:
+                      quotes = prices(price_url)
+                      print(f'{key}: official close-price feed returned {len(quotes)} valid codes', flush=True)
+                  except Exception as error:
+                      failed = True
+                      print(f'{key}: price source failed ({type(error).__name__}): {error}', flush=True)
+                  page = browser.new_page()
+                  try:
+                      page.goto(mops, wait_until='domcontentloaded', timeout=35000)
+                      page.locator('#TYPEK').select_option(key, timeout=12000)
+                      page.locator('#year').fill('115')
+                      for selector in ('#smonth','#emonth'):
+                          page.locator(selector).select_option(label='11')
+                      page.get_by_role('button', name='查詢', exact=True).click()
+                      table = page.locator('table.hasBorder').filter(has_text='預定轉讓總股數').first
+                      table.wait_for(timeout=30000)
+                      rows = table.locator('tr').evaluate_all('rs => rs.map(r => Array.from(r.cells, c => c.innerText.trim()))')
+                      detail = [tuple(r) for r in rows if len(r) == 18 and r[1].startswith('115/11/')]
+                      unique = set(detail)
+                      companies = {r[2] for r in unique}
+                      planned_method_shares = sum(int(r[7].replace(',', '') or 0) for r in unique)
+                      observed = (len(unique), len(companies), planned_method_shares)
+                      print(f'{key}: source rows={len(detail)}, exact-dedup rows={observed[0]}, companies={observed[1]}, transfer-method shares={observed[2]}, source baseline={expected}', flush=True)
+                      if quotes is not None:
+                          missing = len(companies - quotes.keys())
+                          print(f'{key}: closing-price coverage={len(companies)-missing}/{len(companies)}', flush=True)
+                          failed |= missing > 0
+                      failed |= observed != expected
+                  except Exception as error:
+                      failed = True
+                      print(f'{key}: public MOPS query failed ({type(error).__name__}); no personal data logged', flush=True)
+                  finally:
+                      page.close()
+              browser.close()
+          if failed:
+              raise SystemExit('Source access, aggregate comparison, or price coverage did not pass')
+          PY
