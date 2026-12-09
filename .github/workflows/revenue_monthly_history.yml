@@ -1,0 +1,179 @@
+name: Update monthly revenue history
+on:
+  schedule:
+    - cron: '20 10 17 * *'
+  workflow_dispatch:
+    inputs:
+      max_pages:
+        description: 'Optional page budget for this run (default 2000)'
+        required: false
+        type: string
+permissions:
+  contents: write
+concurrency:
+  group: revenue-monthly-history
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install beautifulsoup4 lxml requests
+      - name: Fetch missing months from MOPS monthly revenue tables
+        env:
+          MAX_PAGES: ${{ inputs.max_pages }}
+        run: |
+          python - <<'PY'
+          import csv, io, json, os, re, time
+          from datetime import date, datetime, timedelta
+          from pathlib import Path
+          from zoneinfo import ZoneInfo
+          import requests
+          from bs4 import BeautifulSoup
+
+          tz = ZoneInfo('Asia/Taipei')
+          started = time.monotonic()
+          budget = int((os.environ.get('MAX_PAGES') or '2000').strip())
+          target = datetime.now(tz).date().replace(day=1) - timedelta(days=1)
+          base = Path('revenue_monthly')
+          months_dir = base / 'months'
+          months_dir.mkdir(parents=True, exist_ok=True)
+
+          def month_list(start, end):
+              y, m = start
+              while (y, m) <= end:
+                  yield y, m
+                  y, m = (y + 1, 1) if m == 12 else (y, m + 1)
+
+          all_months = list(month_list((2002, 1), (target.year, target.month)))
+          have = {p.stem for p in months_dir.glob('*.csv')}
+          recent = {f'{y}-{m:02d}' for y, m in all_months[-2:]}
+          todo = [(y, m) for y, m in all_months if f'{y}-{m:02d}' not in have or f'{y}-{m:02d}' in recent]
+          todo = sorted(todo, key=lambda t: (f'{t[0]}-{t[1]:02d}' not in recent, t))  # recent first, then oldest
+          print(f'target {target:%Y-%m}; stored {len(have)} months; to fetch {len(todo)}', flush=True)
+
+          session = requests.Session()
+          session.headers['User-Agent'] = 'Mozilla/5.0 (compatible; Public Monthly Revenue History)'
+          pages = 0
+
+          def get(url):
+              global pages
+              for attempt in range(4):
+                  try:
+                      pages += 1
+                      r = session.get(url, timeout=30)
+                      time.sleep(1.0)
+                      if r.status_code == 404:
+                          return None
+                      r.raise_for_status()
+                      text = r.content.decode('cp950', errors='replace')
+                      if 'FOR SECURITY REASONS' in text.upper():
+                          raise RuntimeError('blocked by MOPS')
+                      return text
+                  except Exception as error:
+                      print(f'  retry {attempt + 1} {url}: {type(error).__name__}: {str(error)[:120]}', flush=True)
+                      time.sleep(20 * (attempt + 1))
+              raise RuntimeError(f'failed: {url}')
+
+          def parse(text, roc, m, label):
+              page = re.sub(r'\s+', '', BeautifulSoup(text, 'lxml').get_text())
+              if not re.search(fr'{roc}年0?{m}月份', page) or '營業收入' not in page:
+                  raise ValueError(f'{label}: report date missing')
+              soup = BeautifulSoup(text, 'lxml')
+              industry, rows = '', {}
+              for tr in soup.find_all('tr'):
+                  for th in tr.find_all('th'):
+                      hit = re.search(r'產業別：\s*(\S+)', th.get_text(' ', strip=True))
+                      if hit:
+                          industry = hit.group(1)
+                  cells = [td.get_text(strip=True) for td in tr.find_all('td', recursive=False)]
+                  if len(cells) < 5 or not re.fullmatch(r'[0-9A-Z]{4,6}', cells[0]):
+                      continue
+                  amount = cells[2].replace(',', '')
+                  if not re.fullmatch(r'-?\d+', amount):
+                      continue
+                  if cells[0] in rows:
+                      if rows[cells[0]][2] != int(amount):
+                          print(f'  {label}: conflicting rows for {cells[0]}, keeping first', flush=True)
+                      continue
+                  rows[cells[0]] = (cells[1], industry, int(amount))
+              return rows
+
+          def fetch_market(y, m, mkt):
+              roc = y - 1911
+              url = f'https://mopsov.twse.com.tw/nas/t21/{mkt}/t21sc03_{roc}_{m}'
+              first = get(f'{url}_0.html')
+              texts = []
+              if first is None:
+                  plain = get(f'{url}.html')
+                  if plain is None:
+                      raise RuntimeError(f'{y}-{m:02d} {mkt}: no page found')
+                  texts.append(('plain', plain))
+              else:
+                  texts.append(('0', first))
+                  foreign = get(f'{url}_1.html')
+                  if foreign is not None:
+                      texts.append(('1', foreign))
+              merged = {}
+              for seg, text in texts:
+                  for code, row in parse(text, roc, m, f'{y}-{m:02d} {mkt}/{seg}').items():
+                      merged.setdefault(code, row)
+              if not merged:
+                  raise RuntimeError(f'{y}-{m:02d} {mkt}: no company rows')
+              return merged
+
+          done, failed = [], []
+          for y, m in todo:
+              if pages + 6 > budget or time.monotonic() - started > 120 * 60:
+                  print('page or time budget reached; remaining months continue next run', flush=True)
+                  break
+              ym = f'{y}-{m:02d}'
+              try:
+                  sii, otc = fetch_market(y, m, 'sii'), fetch_market(y, m, 'otc')
+              except Exception as error:
+                  failed.append(ym)
+                  print(f'{ym}: FAILED {error}', flush=True)
+                  continue
+              buf = io.StringIO()
+              w = csv.writer(buf, lineterminator='\n')
+              w.writerow(['mkt', 'code', 'name', 'industry', 'revenue_k'])
+              for mkt, rows in (('sii', sii), ('otc', otc)):
+                  for code in sorted(rows):
+                      name, industry, amount = rows[code]
+                      w.writerow([mkt, code, name, industry, amount])
+              (months_dir / f'{ym}.csv').write_text(buf.getvalue(), encoding='utf-8')
+              done.append(ym)
+              print(f'{ym}: sii={len(sii)} otc={len(otc)} (pages so far {pages})', flush=True)
+
+          stored = sorted(p.stem for p in months_dir.glob('*.csv'))
+          expected = [f'{y}-{m:02d}' for y, m in all_months]
+          missing = [ym for ym in expected if ym not in stored]
+          meta = {
+              'updated_at_taipei': datetime.now(tz).strftime('%Y-%m-%d %H:%M'),
+              'target_month': f'{target:%Y-%m}', 'first_month': '2002-01',
+              'months_stored': len(stored), 'months_missing': missing,
+              'complete': not missing, 'fetched_this_run': done, 'failed_this_run': failed,
+              'unit': 'revenue_k = 當月營收（千元）', 'source': 'MOPS t21sc03 monthly revenue tables (sii/otc)',
+          }
+          (base / 'meta.json').write_text(json.dumps(meta, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
+          print(json.dumps({k: meta[k] for k in ('target_month', 'months_stored', 'complete')}), flush=True)
+          if missing:
+              print(f'still missing {len(missing)} months: {missing[:6]}...', flush=True)
+          if f'{target:%Y-%m}' not in stored:
+              raise SystemExit('target month not stored')
+          PY
+      - name: Commit history
+        if: always()
+        run: |
+          git add -A revenue_monthly
+          if git diff --cached --quiet; then echo "No change"; exit 0; fi
+          git -c user.name="revenue-bot" -c user.email= commit -m "Update monthly revenue history"
+          for i in 1 2 3; do
+            git -c user.name="revenue-bot" -c user.email= pull --rebase origin main && git push origin HEAD:main && exit 0
+            sleep 15
+          done
+          exit 1
