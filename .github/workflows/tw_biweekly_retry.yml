@@ -1,7 +1,7 @@
 name: Retry Market Data Workflows
 on:
   workflow_run:
-    workflows: [Taiwan Biweekly Rankings, TWSE Weekly Snapshot, Market Pulse Snapshot, Daily foreign TX futures, Validate public insider monthly sources]
+    workflows: [Taiwan Biweekly Rankings, TWSE Weekly Snapshot, Market Pulse Snapshot, Daily foreign TX futures, Validate public insider monthly sources, Validate public Taiwan monthly revenue sources]
     types: [completed]
     branches: [main]
 permissions:
@@ -12,7 +12,7 @@ jobs:
     if: >-
       github.event.workflow_run.conclusion == 'failure' &&
       github.event.workflow_run.run_attempt == 1 &&
-      contains(fromJSON('[".github/workflows/tw_biweekly.yml",".github/workflows/tw_weekly.yml",".github/workflows/market_pulse.yml",".github/workflows/foreign_tx_report.yml",".github/workflows/insider_monthly_probe.yml"]'), github.event.workflow_run.path) &&
+      contains(fromJSON('[".github/workflows/tw_biweekly.yml",".github/workflows/tw_weekly.yml",".github/workflows/market_pulse.yml",".github/workflows/foreign_tx_report.yml",".github/workflows/insider_monthly_probe.yml",".github/workflows/revenue_monthly_probe.yml"]'), github.event.workflow_run.path) &&
       github.event.workflow_run.head_repository.full_name == github.repository &&
       contains(fromJSON('["schedule","workflow_dispatch"]'), github.event.workflow_run.event)
     runs-on: ubuntu-latest
