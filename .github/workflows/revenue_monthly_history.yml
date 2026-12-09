@@ -60,21 +60,36 @@ jobs:
           session.headers['User-Agent'] = 'Mozilla/5.0 (compatible; Public Monthly Revenue History)'
           pages = 0
 
+          import signal
+          class Hang(Exception):
+              pass
+          def _alarm(signum, frame):
+              raise Hang('page took longer than 60 s')
+          signal.signal(signal.SIGALRM, _alarm)
+
           def get(url):
-              global pages
+              global pages, session
               for attempt in range(4):
                   try:
                       pages += 1
-                      r = session.get(url, timeout=30)
-                      time.sleep(1.0)
+                      signal.alarm(60)
+                      try:
+                          r = session.get(url, timeout=(10, 30))
+                          body = r.content
+                      finally:
+                          signal.alarm(0)
+                      time.sleep(1.5)
                       if r.status_code == 404:
                           return None
                       r.raise_for_status()
-                      text = r.content.decode('cp950', errors='replace')
+                      text = body.decode('cp950', errors='replace')
                       if 'FOR SECURITY REASONS' in text.upper():
                           raise RuntimeError('blocked by MOPS')
                       return text
-                  except Exception as error:
+                  except (Exception, Hang) as error:
+                      session.close()
+                      session = requests.Session()
+                      session.headers['User-Agent'] = 'Mozilla/5.0 (compatible; Public Monthly Revenue History)'
                       print(f'  retry {attempt + 1} {url}: {type(error).__name__}: {str(error)[:120]}', flush=True)
                       time.sleep(20 * (attempt + 1))
               raise RuntimeError(f'failed: {url}')
