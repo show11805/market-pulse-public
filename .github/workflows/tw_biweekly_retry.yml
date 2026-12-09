@@ -30,7 +30,9 @@ jobs:
           run="$repo/actions/runs/$RUN_ID"
           jobs=$(gh api "$run/attempts/1/jobs" --jq '.jobs[] | select(.conclusion == "failure" or .conclusion == "cancelled") | .id')
           if [[ ! "$jobs" =~ ^[0-9]+$ ]]; then exit 0; fi
-          annotations=$(gh api --paginate "$repo/check-runs/$jobs/annotations" --jq '.[] | select(.annotation_level == "failure") | .message')
+          annotations=$(while IFS= read -r job; do
+            gh api --paginate "$repo/check-runs/$job/annotations" --jq '.[] | select(.annotation_level == "failure") | .message'
+          done <<< "$jobs")
           if ! grep -Fxiq 'GitHub Actions has encountered an internal error when running your job.' <<< "$annotations"; then
             echo 'No matching platform error.'
             exit 0
