@@ -1,7 +1,7 @@
-name: Retry Taiwan Biweekly Rankings
+name: Retry Market Data Workflows
 on:
   workflow_run:
-    workflows: [Taiwan Biweekly Rankings]
+    workflows: [Taiwan Biweekly Rankings, TWSE Weekly Snapshot, Market Pulse Snapshot]
     types: [completed]
     branches: [main]
 permissions:
@@ -12,12 +12,12 @@ jobs:
     if: >-
       github.event.workflow_run.conclusion == 'failure' &&
       github.event.workflow_run.run_attempt == 1 &&
-      github.event.workflow_run.path == '.github/workflows/tw_biweekly.yml' &&
+      contains(fromJSON('[".github/workflows/tw_biweekly.yml",".github/workflows/tw_weekly.yml",".github/workflows/market_pulse.yml"]'), github.event.workflow_run.path) &&
       github.event.workflow_run.head_repository.full_name == github.repository &&
       contains(fromJSON('["schedule","workflow_dispatch"]'), github.event.workflow_run.event)
     runs-on: ubuntu-latest
     timeout-minutes: 15
-    concurrency: biweekly-retry-${{ github.event.workflow_run.id }}
+    concurrency: market-data-retry-${{ github.event.workflow_run.id }}
     steps:
       - name: Retry once after a confirmed GitHub Actions internal error
         env:
@@ -28,7 +28,7 @@ jobs:
           set -euo pipefail
           repo="repos/$GITHUB_REPOSITORY"
           run="$repo/actions/runs/$RUN_ID"
-          jobs=$(gh api "$run/attempts/1/jobs" --jq '.jobs[] | select(.name == "snapshot") | .id')
+          jobs=$(gh api "$run/attempts/1/jobs" --jq '.jobs[] | select(.conclusion == "failure" or .conclusion == "cancelled") | .id')
           if [[ ! "$jobs" =~ ^[0-9]+$ ]]; then exit 0; fi
           annotations=$(gh api --paginate "$repo/check-runs/$jobs/annotations" --jq '.[] | select(.annotation_level == "failure") | .message')
           if ! grep -Fxiq 'GitHub Actions has encountered an internal error when running your job.' <<< "$annotations"; then
