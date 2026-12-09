@@ -1,0 +1,169 @@
+name: Export insider monthly source data
+on:
+  schedule:
+    - cron: '5 11 16 * *'
+  workflow_dispatch:
+    inputs:
+      month:
+        description: 'Optional month to export (YYYY-MM)'
+        required: false
+        type: string
+permissions:
+  contents: write
+concurrency:
+  group: insider-monthly-export
+  cancel-in-progress: false
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install playwright requests
+      - run: playwright install --with-deps chromium
+      - name: Export MOPS transfer declarations and official close prices
+        env:
+          TARGET_MONTH: ${{ inputs.month }}
+        run: |
+          python - <<'PY'
+          import json, os, shutil, time
+          from datetime import date, datetime, timedelta
+          from pathlib import Path
+          from zoneinfo import ZoneInfo
+          import requests
+          from playwright.sync_api import sync_playwright
+
+          tz = ZoneInfo('Asia/Taipei')
+          now = datetime.now(tz)
+          value = os.environ.get('TARGET_MONTH', '').strip()
+          target = date.fromisoformat(f'{value}-01') if value else now.date().replace(day=1) - timedelta(days=1)
+          roc, mm = target.year - 1911, f'{target.month:02d}'
+          ym = f'{target.year}-{mm}'
+          print(f'Exporting {ym} (ROC {roc}/{mm})', flush=True)
+
+          # Same extraction as tools/extract_rows.js of the monthly report page
+          JS = r'''
+          async ([Y, M]) => {
+            const RARE = new RegExp('[' + String.fromCharCode(0xE000) + '-' + String.fromCharCode(0xF8FF) + ']', 'g');
+            async function q(mkt) {
+              const body = new URLSearchParams({run: '', step: '1', TYPEK: mkt, year: String(Y), smonth: M, emonth: M, sstep: '1', firstin: 'true'});
+              const h = await fetch('/mops/web/ajax_t56sb21', {method: 'POST', body, headers: {'Content-Type': 'application/x-www-form-urlencoded'}}).then(r => r.text());
+              const d = new DOMParser().parseFromString(h, 'text/html');
+              const n = s => (s || '').replace(/,/g, '');
+              return [...d.querySelectorAll('tr')]
+                .map(tr => [...tr.querySelectorAll('td')].map(c => c.textContent.replace(/\s+/g, ' ').trim().replace(RARE, '○').replace(/\|/g, '/')))
+                .filter(r => r.length >= 17 && /^\d{3}\/\d{2}\/\d{2}$/.test(r[1]))
+                .map(r => [mkt, r[1], r[2], r[3], r[4], r[5], r[6], (r[9] || '').slice(0, 24), n(r[10]), n(r[11]), n(r[12]), n(r[13]), n(r[14]), n(r[15]), r[16], r[0], r[17] || '']);
+            }
+            const sii = await q('sii');
+            await new Promise(r => setTimeout(r, 2000));
+            const otc = await q('otc');
+            const all = [...sii, ...otc];
+            const shares = all.reduce((s, r) => s + (+r[10] || 0) + (+r[11] || 0), 0);
+            const codes = m => [...new Set(all.filter(r => r[0] === m).map(r => r[2]))].join(',');
+            const OUT = [`#check n=${all.length} shares=${shares}`, `#codes sii=${codes('sii')} otc=${codes('otc')}`,
+             'mkt|date|code|name|role|person|method|transferee|hold_own|hold_trust|plan_own|plan_trust|after_own|after_trust|period|status|unfinished',
+             ...all.map(r => r.join('|'))];
+            return {text: OUT.join('\n'), sii: sii.length, otc: otc.length,
+                    inMonth: all.filter(r => r[1].startsWith(`${Y}/${M}/`)).length};
+          }
+          '''
+
+          result, last_error = None, None
+          with sync_playwright() as tool:
+              browser = tool.chromium.launch()
+              for attempt in range(1, 5):
+                  page = browser.new_page()
+                  try:
+                      page.goto('https://mopsov.twse.com.tw/mops/web/t56sb21_q3', wait_until='domcontentloaded', timeout=45000)
+                      got = page.evaluate(JS, [roc, mm])
+                      print(f'attempt {attempt}: sii={got["sii"]} otc={got["otc"]} in-month={got["inMonth"]}', flush=True)
+                      if got['sii'] + got['otc'] == 0 or got['inMonth'] == 0:
+                          raise RuntimeError('no declaration rows for the target month')
+                      result = got
+                      break
+                  except Exception as error:
+                      last_error = error
+                      print(f'attempt {attempt} failed: {type(error).__name__}: {str(error)[:200]}', flush=True)
+                      time.sleep(30 * attempt)
+                  finally:
+                      page.close()
+              browser.close()
+          if result is None:
+              raise SystemExit(f'MOPS export failed: {last_error}')
+          rows_text = result['text']
+
+          def get_json(url):
+              error = None
+              for attempt in range(4):
+                  try:
+                      response = requests.get(url, timeout=60)
+                      response.raise_for_status()
+                      return response.json()
+                  except Exception as exc:
+                      error = exc
+                      time.sleep(10 * (attempt + 1))
+              raise SystemExit(f'price source failed: {url}: {error}')
+
+          def usable(v):
+              try:
+                  return float(v) != 0
+              except (TypeError, ValueError):
+                  return False
+
+          def segment(rows, code_key, price_key, codes):
+              table = {str(x.get(code_key, '')).strip(): str(x.get(price_key, '')).strip() for x in rows}
+              px = [f'{c}:{table[c]}' for c in codes if c in table and usable(table[c])]
+              total = sum(float(t.split(':')[1]) for t in px)
+              return [f'#check n={len(px)} sum={total:.2f}', ' '.join(px)], len(px)
+
+          codes_line = rows_text.split('\n')[1]
+          sii_codes = [c for c in codes_line.split(' otc=')[0].removeprefix('#codes sii=').split(',') if c]
+          otc_codes = [c for c in codes_line.split(' otc=')[1].split(',') if c]
+
+          twse = get_json('https://openapi.twse.com.tw/v1/exchangeReport/STOCK_DAY_ALL')
+          tpex = get_json('https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes')
+          price_lines = [f'#date={twse[0]["Date"]}']
+          coverage = {}
+          if sii_codes:
+              seg, coverage['sii'] = segment(twse, 'Code', 'ClosingPrice', sii_codes)
+              price_lines += seg
+          if otc_codes:
+              seg, coverage['otc'] = segment(tpex, 'SecuritiesCompanyCode', 'Close', otc_codes)
+              price_lines += seg
+          print(f'price coverage: sii {coverage.get("sii", 0)}/{len(sii_codes)}, otc {coverage.get("otc", 0)}/{len(otc_codes)}', flush=True)
+
+          base = Path('insider_monthly')
+          out = base / ym
+          out.mkdir(parents=True, exist_ok=True)
+          (out / 'rows.psv').write_text(rows_text + '\n', encoding='utf-8')
+          (out / 'prices.txt').write_text('\n'.join(price_lines) + '\n', encoding='utf-8')
+          (out / 'meta.json').write_text(json.dumps({
+              'ym': ym, 'generated_at_taipei': datetime.now(tz).strftime('%Y-%m-%d %H:%M'),
+              'rows': result['sii'] + result['otc'], 'sii_rows': result['sii'], 'otc_rows': result['otc'],
+              'companies': len(sii_codes) + len(otc_codes), 'price_date': twse[0]['Date'],
+              'price_coverage': coverage, 'source': 'MOPS t56sb21; TWSE STOCK_DAY_ALL; TPEx tpex_mainboard_daily_close_quotes',
+          }, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
+
+          # keep only the newest 3 months, after the new month is written
+          months = sorted(p.name for p in base.iterdir() if p.is_dir() and len(p.name) == 7 and p.name[4] == '-')
+          for old in months[:-3]:
+              shutil.rmtree(base / old)
+              print(f'removed old export {old}', flush=True)
+          print(rows_text.split('\n')[0], flush=True)
+          PY
+      - name: Commit export
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add -A insider_monthly
+          if git diff --cached --quiet; then echo "No change"; exit 0; fi
+          git commit -m "Update insider monthly export"
+          for i in 1 2 3; do
+            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            sleep 15
+          done
+          exit 1
