@@ -1,0 +1,14 @@
+{
+ "ym": "2026-11",
+ "generated_at_taipei": "2026-12-09 19:58",
+ "rows": 217,
+ "sii_rows": 153,
+ "otc_rows": 64,
+ "companies": 83,
+ "price_date": "1151208",
+ "price_coverage": {
+  "sii": 58,
+  "otc": 25
+ },
+ "source": "MOPS t56sb21; TWSE STOCK_DAY_ALL; TPEx tpex_mainboard_daily_close_quotes"
+}
