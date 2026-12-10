@@ -301,17 +301,40 @@ def main():
                       prev_close_exchange=round(u['c'] - u['chg'], 4),
                       prev_close_chart=closes[-2] if len(closes) > 1 else None))
 
-    # 9. 上市以來最高價（雅虎月線；失敗則只用 370 日內最高並標註）
+    # 9. 上市以來最高價（證交所／櫃買歷年最高價；雅虎月線備援；都失敗才只用 370 日內最高並標註）
+    def yearly_highs(code, listed_tw):
+        highs, srcs = [], []
+        if listed_tw:
+            try:
+                j = fetch(f'{TW}afterTrading/FMNPTK?stockNo={code}&response=json')
+                rows = (j.get('tables') or [{}])[0].get('data') or j.get('data') or []
+                hv = [num(r[4]) for r in rows if len(r) > 4 and str(r[4]).strip() not in ('', '--')]
+                if hv:
+                    highs.append(max(hv)); srcs.append('證交所')
+            except Exception:
+                pass
+        try:
+            j = fetch(f'{OTC}statistics/yearlyStock?code={code}&response=json')
+            rows = (j.get('tables') or [{}])[0].get('data') or []
+            hv = [num(r[5]) for r in rows if len(r) > 5 and str(r[5]).strip() not in ('', '--')]
+            if hv:
+                highs.append(max(hv)); srcs.append('櫃買')
+        except Exception:
+            pass
+        if not highs:
+            try:
+                sfx = '.TW' if listed_tw else '.TWO'
+                j = fetch(f'https://query1.finance.yahoo.com/v8/finance/chart/{code}{sfx}?range=max&interval=1mo', gap=0.35, tries=2)
+                hv = [x for x in j['chart']['result'][0]['indicators']['quote'][0]['high'] if x is not None]
+                if hv:
+                    highs.append(max(hv)); srcs.append('雅虎月線')
+            except Exception:
+                pass
+        return (max(highs) if highs else None), '、'.join(srcs)
+
     for s in S:
         code = s['k']
-        sfx = '.TW' if s['m'] == '市' else '.TWO'
-        monthly = None
-        try:
-            j = fetch(f'https://query1.finance.yahoo.com/v8/finance/chart/{code}{sfx}?range=max&interval=1mo', gap=0.35, tries=2)
-            hs = [x for x in j['chart']['result'][0]['indicators']['quote'][0]['high'] if x is not None]
-            monthly = max(hs) if hs else None
-        except Exception:
-            monthly = None
+        monthly, src = yearly_highs(code, s['m'] == '市')
         ch = CH[code]
         dates = [chart_days[i] for i in (ch['g'] or range(ch['s'], ch['s'] + len(ch['c'])))]
         daily_high = max(ch['h'])
@@ -321,7 +344,7 @@ def main():
         ath = int(bool(recent) and rh >= all_high * 0.999)
         s.update(ath=ath, ath_date=rd.isoformat() if ath else '', ath_price=rh if ath else 0,
                  off_high=round((s['c'] / all_high - 1) * 100, 2), all_high=all_high,
-                 high_basis='雅虎月線＋日線' if monthly else '僅近 370 個交易日（雅虎月線未取得）')
+                 high_basis=(src + '歷年最高＋日線') if monthly else '僅近 370 個交易日（歷年最高價未取得）')
 
     # 10. 新聞（谷歌新聞 RSS 原始標題，雲端再判讀）
     def rss(q):
@@ -364,7 +387,7 @@ def main():
                    market=market, S=S, D=D, CH=CH, F=F, news=news, market_news=market_news,
                    universe=[{k: v for k, v in u.items() if k != 'amt_raw'} for u in uni],
                    counts=dict(twse=sum(u['m'] == '市' for u in uni), tpex=sum(u['m'] == '櫃' for u in uni),
-                               news_fail=news_fail, high_from_yahoo=sum(s['high_basis'].startswith('雅虎') for s in S)))
+                               news_fail=news_fail, high_full_history=sum(not s['high_basis'].startswith('僅') for s in S)))
     OUT.write_text(json.dumps(payload, ensure_ascii=False, separators=(',', ':'), allow_nan=False), encoding='utf-8')
     status('ok', '資料完整', **payload['counts'])
     print(json.dumps(payload['counts'], ensure_ascii=False))
