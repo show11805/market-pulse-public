@@ -13,6 +13,7 @@ on:
     paths:
       - .github/workflows/tw_double100.yml
       - scripts/double100_fetch.py
+      - scripts/double100_breadth.py
 permissions:
   contents: write
 concurrency:
@@ -42,7 +43,7 @@ jobs:
           if git diff --cached --quiet; then exit 0; fi
           git commit -m 'Update public Taiwan double-hundred daily data'
           for i in 1 2 3 4 5; do
-            git pull --rebase origin main && git push && exit 0
+            git pull --rebase origin "$GITHUB_REF_NAME" && git push origin "HEAD:$GITHUB_REF_NAME" && exit 0
             sleep $((i * 10))
           done
           exit 1

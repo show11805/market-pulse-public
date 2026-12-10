@@ -143,6 +143,58 @@ def calendar(start, end):
     return sorted(days)
 
 
+def index_history(taiex_row):
+    """加權（證交所 MI_5MINS_HIST）與櫃買（櫃買中心 inx）近 14 個月每日開高低收，由舊到新。"""
+    out = {'tw': {}, 'tp': {}}
+    m = (T.replace(day=1) - timedelta(days=420)).replace(day=1)
+    while m <= T:
+        try:
+            j = fetch(f'{TW}TAIEX/MI_5MINS_HIST?date={m:%Y%m%d}&response=json', gap=1.5)
+            for r in j.get('data') or []:
+                d = roc(r[0])
+                if d <= T:
+                    out['tw'][d] = [d, num(r[1]), num(r[2]), num(r[3]), num(r[4])]
+        except (RuntimeError, ValueError, IndexError):
+            pass
+        try:
+            j = fetch(f'{OTC}indexInfo/inx?date={m:%Y%%2F%m%%2F%d}&response=json', gap=1.5)
+            for r in ((j.get('tables') or [{}])[0].get('data') or []):
+                d = date.fromisoformat(r[0].strip().replace('/', '-'))
+                if d <= T:
+                    out['tp'][d] = [d, num(r[1]), num(r[2]), num(r[3]), num(r[4])]
+        except (RuntimeError, ValueError, IndexError):
+            pass
+        m = (m.replace(day=28) + timedelta(days=4)).replace(day=1)
+    if T not in out['tw'] and taiex_row:
+        c = num(taiex_row[1])
+        out['tw'][T] = [T, None, None, None, c]
+    return {k: [v[d] for d in sorted(v)] for k, v in out.items()}
+
+
+def inst_totals():
+    """上市三大法人買賣超（證交所 BFI82U，億元）。"""
+    inst = None
+    try:
+        j = fetch(f'{TW}fund/BFI82U?dayDate={T:%Y%m%d}&type=day&response=json')
+        rows = {r[0].strip(): num(r[3]) / 1e8 for r in j.get('data') or []}
+        if rows:
+            dealer = sum(v for k, v in rows.items() if k.startswith('自營商'))
+            foreign = sum(v for k, v in rows.items() if k.startswith('外資及陸資'))
+            trust = next((v for k, v in rows.items() if k.startswith('投信')), 0.0)
+            total = next((v for k, v in rows.items() if k.startswith('合計')), foreign + trust + dealer)
+            inst = dict(date=T.isoformat(), scope='上市', foreign=round(foreign, 2), trust=round(trust, 2),
+                        dealer=round(dealer, 2), total=round(total, 2))
+    except (RuntimeError, ValueError, IndexError, TypeError):
+        pass
+    return inst
+
+
+def breadth_block(sessions, hist, uni, taiex_row):
+    import double100_breadth as br
+    idx = index_history(taiex_row)
+    return br.build(sessions, hist, uni, idx, inst=inst_totals())
+
+
 def main():
     if T.weekday() >= 5:
         status('weekend', '週末不出刊')
@@ -301,6 +353,13 @@ def main():
                       prev_close_exchange=round(u['c'] - u['chg'], 4),
                       prev_close_chart=closes[-2] if len(closes) > 1 else None))
 
+    # 8.5 均線多空廣度、等權重、大盤與台積電、股王股后、法人一行（失敗不影響雙百本體）
+    try:
+        B = breadth_block(sessions, hist, uni, taiex_row)
+    except Exception as e:
+        traceback.print_exc()
+        B = dict(error=f'{type(e).__name__}: {e}')
+
     # 9. 上市以來最高價（證交所／櫃買歷年最高價；雅虎月線備援；都失敗才只用 370 日內最高並標註）
     def yearly_highs(code, listed_tw):
         highs, srcs = [], []
@@ -384,7 +443,7 @@ def main():
     market_news = {q: rss(q) or [] for q in [f'台股 {md} 收盤', f'台股 今日 {md}', f'櫃買 {md} 收盤', '台股 盤後 族群']}
 
     payload = dict(generated_at_taipei=datetime.now(TZ).isoformat(timespec='seconds'), date=T.isoformat(),
-                   market=market, S=S, D=D, CH=CH, F=F, news=news, market_news=market_news,
+                   market=market, S=S, D=D, CH=CH, F=F, B=B, news=news, market_news=market_news,
                    universe=[{k: v for k, v in u.items() if k != 'amt_raw'} for u in uni],
                    counts=dict(twse=sum(u['m'] == '市' for u in uni), tpex=sum(u['m'] == '櫃' for u in uni),
                                news_fail=news_fail, high_full_history=sum(not s['high_basis'].startswith('僅') for s in S)))
