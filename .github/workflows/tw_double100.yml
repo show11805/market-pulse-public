@@ -1,0 +1,48 @@
+name: Taiwan Double Hundred Daily
+on:
+  schedule:
+    - cron: '20 8 * * 1-5'
+  workflow_dispatch:
+    inputs:
+      target_date:
+        description: '資料日期 YYYY-MM-DD（留空＝台北今天）'
+        required: false
+        default: ''
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/tw_double100.yml
+      - scripts/double100_fetch.py
+permissions:
+  contents: write
+concurrency:
+  group: taiwan-double-hundred
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/cache@v4
+        with:
+          path: .rank-quotes
+          key: rank-quotes-v1-${{ github.run_id }}
+          restore-keys: rank-quotes-v1-
+      - name: Fetch public exchange data and news
+        env:
+          TARGET_DATE: ${{ inputs.target_date }}
+        run: python3 scripts/double100_fetch.py
+      - name: Publish public data and status
+        if: always()
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- tw_double100_status.json
+          if [ -f tw_double100.json ]; then git add -- tw_double100.json; fi
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'Update public Taiwan double-hundred daily data'
+          for i in 1 2 3 4 5; do
+            git pull --rebase origin main && git push && exit 0
+            sleep $((i * 10))
+          done
+          exit 1
