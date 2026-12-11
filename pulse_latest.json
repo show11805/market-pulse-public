@@ -1,5 +1,5 @@
 {
-  "generated_at_taipei": "2026-12-11T07:47:58+08:00",
+  "generated_at_taipei": "2026-12-11T19:18:41+08:00",
   "mode": "all",
   "yahoo": {
     "us_indices": [
@@ -46,7 +46,7 @@
         "symbol": "^SOX",
         "name": "費城半導體",
         "date": "2026-12-10",
-        "close": 8794.94,
+        "close": 8794.95,
         "prev_close": 9228.14,
         "chg_1d_pct": -4.69,
         "chg_5d_pct": -12.07,
@@ -60,39 +60,39 @@
       {
         "symbol": "^TWII",
         "name": "台灣加權",
-        "date": "2026-12-09",
-        "close": 38633.29,
-        "prev_close": 38976.81,
-        "chg_1d_pct": -0.88,
-        "chg_5d_pct": -6.35,
-        "ma20": 39977.92,
-        "dev_20ma_pct": -3.36,
+        "date": "2026-12-11",
+        "close": 36814.39,
+        "prev_close": 38880.12,
+        "chg_1d_pct": -5.31,
+        "chg_5d_pct": -10.13,
+        "ma20": 39424.29,
+        "dev_20ma_pct": -6.62,
         "market_state": null,
         "source": "yahoo"
       },
       {
         "symbol": "^N225",
         "name": "日經225",
-        "date": "2026-12-09",
-        "close": 59354.99,
-        "prev_close": 60012.33,
-        "chg_1d_pct": -1.1,
-        "chg_5d_pct": -2.11,
-        "ma20": 59505.45,
-        "dev_20ma_pct": -0.25,
+        "date": "2026-12-11",
+        "close": 57564.61,
+        "prev_close": 59814.04,
+        "chg_1d_pct": -3.76,
+        "chg_5d_pct": -3.97,
+        "ma20": 59270.99,
+        "dev_20ma_pct": -2.88,
         "market_state": null,
         "source": "yahoo"
       },
       {
         "symbol": "^KS11",
         "name": "韓國綜合",
-        "date": "2026-12-09",
-        "close": 5260.88,
-        "prev_close": 5328.41,
-        "chg_1d_pct": -1.27,
-        "chg_5d_pct": -1.64,
-        "ma20": 5112.21,
-        "dev_20ma_pct": 2.91,
+        "date": "2026-12-11",
+        "close": 5064.32,
+        "prev_close": 5351.09,
+        "chg_1d_pct": -5.36,
+        "chg_5d_pct": -3.38,
+        "ma20": 5101.32,
+        "dev_20ma_pct": -0.73,
         "market_state": null,
         "source": "yahoo"
       }
@@ -127,24 +127,24 @@
       {
         "symbol": "DX-Y.NYB",
         "name": "美元指數",
-        "date": "2026-12-10",
-        "close": 105.7,
-        "prev_close": 104.65,
-        "chg_1d_pct": 1.0,
-        "chg_5d_pct": 0.63,
-        "ma20": 104.23,
-        "dev_20ma_pct": 1.41,
+        "date": "2026-12-11",
+        "close": 105.12,
+        "prev_close": 105.67,
+        "chg_1d_pct": -0.52,
+        "chg_5d_pct": 0.21,
+        "ma20": 104.33,
+        "dev_20ma_pct": 0.76,
         "market_state": null,
         "source": "yahoo"
       },
       {
         "symbol": "TWD=X",
         "name": "美元兌新台幣",
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "close": 33.04,
-        "prev_close": 32.96,
-        "chg_1d_pct": 0.23,
-        "chg_5d_pct": 0.23,
+        "prev_close": 33.0,
+        "chg_1d_pct": 0.13,
+        "chg_5d_pct": 0.38,
         "ma20": 32.96,
         "dev_20ma_pct": 0.25,
         "market_state": null,
@@ -551,130 +551,130 @@
       {
         "symbol": "BZ=F",
         "name": "布蘭特原油",
-        "date": "2026-12-10",
-        "close": 89.53,
-        "prev_close": 89.7,
-        "chg_1d_pct": -0.19,
-        "chg_5d_pct": -3.67,
-        "ma20": 92.74,
-        "dev_20ma_pct": -3.46,
+        "date": "2026-12-11",
+        "close": 83.27,
+        "prev_close": 90.18,
+        "chg_1d_pct": -7.66,
+        "chg_5d_pct": -9.12,
+        "ma20": 92.14,
+        "dev_20ma_pct": -9.63,
         "market_state": null,
         "source": "yahoo"
       },
       {
         "symbol": "CL=F",
         "name": "WTI原油",
-        "date": "2026-12-10",
-        "close": 81.17,
-        "prev_close": 82.01,
-        "chg_1d_pct": -1.02,
-        "chg_5d_pct": -3.78,
-        "ma20": 83.94,
-        "dev_20ma_pct": -3.3,
+        "date": "2026-12-11",
+        "close": 77.15,
+        "prev_close": 81.91,
+        "chg_1d_pct": -5.81,
+        "chg_5d_pct": -7.22,
+        "ma20": 83.4,
+        "dev_20ma_pct": -7.49,
         "market_state": null,
         "source": "yahoo"
       },
       {
         "symbol": "NG=F",
         "name": "美國天然氣",
-        "date": "2026-12-10",
-        "close": 4.03,
-        "prev_close": 3.648,
-        "chg_1d_pct": 10.47,
-        "chg_5d_pct": 10.14,
-        "ma20": 3.43,
-        "dev_20ma_pct": 17.42,
+        "date": "2026-12-11",
+        "close": 4.043,
+        "prev_close": 3.974,
+        "chg_1d_pct": 1.74,
+        "chg_5d_pct": 12.81,
+        "ma20": 3.46,
+        "dev_20ma_pct": 16.7,
         "market_state": null,
         "source": "yahoo"
       },
       {
         "symbol": "HG=F",
         "name": "COMEX銅",
-        "date": "2026-12-10",
-        "close": 5.508,
-        "prev_close": 5.578,
-        "chg_1d_pct": -1.25,
-        "chg_5d_pct": -1.96,
-        "ma20": 5.63,
-        "dev_20ma_pct": -2.21,
+        "date": "2026-12-11",
+        "close": 5.532,
+        "prev_close": 5.475,
+        "chg_1d_pct": 1.04,
+        "chg_5d_pct": -0.82,
+        "ma20": 5.6,
+        "dev_20ma_pct": -1.18,
         "market_state": null,
         "source": "yahoo"
       },
       {
         "symbol": "GC=F",
         "name": "黃金",
-        "date": "2026-12-10",
-        "close": 3700.1,
-        "prev_close": 3801.8,
-        "chg_1d_pct": -2.68,
-        "chg_5d_pct": -1.88,
-        "ma20": 3721.57,
-        "dev_20ma_pct": -0.58,
+        "date": "2026-12-11",
+        "close": 3756.8,
+        "prev_close": 3745.8,
+        "chg_1d_pct": 0.29,
+        "chg_5d_pct": -0.7,
+        "ma20": 3717.43,
+        "dev_20ma_pct": 1.06,
         "market_state": null,
         "source": "yahoo"
       },
       {
         "symbol": "SI=F",
         "name": "白銀",
-        "date": "2026-12-10",
-        "close": 43.2,
-        "prev_close": 45.47,
-        "chg_1d_pct": -4.99,
-        "chg_5d_pct": -5.94,
-        "ma20": 44.52,
-        "dev_20ma_pct": -2.96,
+        "date": "2026-12-11",
+        "close": 44.21,
+        "prev_close": 43.9,
+        "chg_1d_pct": 0.7,
+        "chg_5d_pct": -3.22,
+        "ma20": 44.26,
+        "dev_20ma_pct": -0.12,
         "market_state": null,
         "source": "yahoo"
       },
       {
         "symbol": "ALI=F",
         "name": "鋁期貨",
-        "date": "2026-12-10",
-        "close": 2787.0,
-        "prev_close": 2887.0,
-        "chg_1d_pct": -3.46,
-        "chg_5d_pct": -4.99,
-        "ma20": 2914.36,
-        "dev_20ma_pct": -4.37,
+        "date": "2026-12-11",
+        "close": 2778.25,
+        "prev_close": 2875.75,
+        "chg_1d_pct": -3.39,
+        "chg_5d_pct": -5.15,
+        "ma20": 2899.7,
+        "dev_20ma_pct": -4.19,
         "market_state": null,
         "source": "yahoo"
       },
       {
         "symbol": "ZS=F",
         "name": "黃豆",
-        "date": "2026-12-10",
-        "close": 1271.75,
-        "prev_close": 1269.5,
-        "chg_1d_pct": 0.18,
-        "chg_5d_pct": 0.77,
-        "ma20": 1246.41,
-        "dev_20ma_pct": 2.03,
+        "date": "2026-12-11",
+        "close": 1268.25,
+        "prev_close": 1272.0,
+        "chg_1d_pct": -0.29,
+        "chg_5d_pct": 0.81,
+        "ma20": 1248.49,
+        "dev_20ma_pct": 1.58,
         "market_state": null,
         "source": "yahoo"
       },
       {
         "symbol": "ZC=F",
         "name": "玉米",
-        "date": "2026-12-10",
-        "close": 445.75,
-        "prev_close": 439.25,
-        "chg_1d_pct": 1.48,
-        "chg_5d_pct": -0.94,
-        "ma20": 442.12,
-        "dev_20ma_pct": 0.82,
+        "date": "2026-12-11",
+        "close": 447.5,
+        "prev_close": 431.75,
+        "chg_1d_pct": 3.65,
+        "chg_5d_pct": 0.67,
+        "ma20": 441.68,
+        "dev_20ma_pct": 1.32,
         "market_state": null,
         "source": "yahoo"
       },
       {
         "symbol": "ZW=F",
         "name": "小麥",
-        "date": "2026-12-10",
-        "close": 566.25,
-        "prev_close": 539.5,
-        "chg_1d_pct": 4.96,
-        "chg_5d_pct": 0.85,
-        "ma20": 569.06,
-        "dev_20ma_pct": -0.49,
+        "date": "2026-12-11",
+        "close": 565.0,
+        "prev_close": 541.0,
+        "chg_1d_pct": 4.44,
+        "chg_5d_pct": 1.35,
+        "ma20": 566.84,
+        "dev_20ma_pct": -0.32,
         "market_state": null,
         "source": "yahoo"
       }
@@ -888,8 +888,32 @@
         "watchlist_hits": []
       },
       "tpex": {
-        "total_market_count": 44,
+        "total_market_count": 53,
         "watchlist_hits": [
+          {
+            "Date": "1151211",
+            "SecuritiesCompanyCode": "1815",
+            "CompanyName": "富喬",
+            "TradingInformation": "最近六個營業日(自當日之前一個營業日起)之當日沖銷成交量占總成交量比率達68.37%，當日之前一個營業日當日沖銷成交量占總成交量達79.14%（第十三款)",
+            "ClosePrice": "104.00",
+            "PriceEarningRatio": "25.37"
+          },
+          {
+            "Date": "1151211",
+            "SecuritiesCompanyCode": "6274",
+            "CompanyName": "台燿",
+            "TradingInformation": "最近六個營業日(含當日)累積之最後成交價跌幅達35.11%(第一款)",
+            "ClosePrice": "597.00",
+            "PriceEarningRatio": "20.93"
+          },
+          {
+            "Date": "1151211",
+            "SecuritiesCompanyCode": "7717",
+            "CompanyName": "萊德光電-KY",
+            "TradingInformation": "當日本益比為83.89、股價淨值比為15.29且為其所屬產業類別股價淨值比之3.53倍、當日週轉率達8.1%、美商高盛亞證券公司當日買進該有價證券之成交金額達2.73億元，且占當日該有價證券之總成交金額20.11%、單一投資人當日買進該有價證券之成交金額達2.47億元，且占當日該有價證券之總成交金額18.2%(第六款)",
+            "ClosePrice": "682.00",
+            "PriceEarningRatio": "83.89"
+          },
           {
             "Date": "1151210",
             "SecuritiesCompanyCode": "3105",
@@ -905,14 +929,6 @@
             "TradingInformation": "最近六個營業日(自當日之前一個營業日起)之當日沖銷成交量占總成交量比率達63.62%，當日之前一個營業日當日沖銷成交量占總成交量達75.99%（第十三款)",
             "ClosePrice": "421.50",
             "PriceEarningRatio": "56.96"
-          },
-          {
-            "Date": "1151209",
-            "SecuritiesCompanyCode": "6274",
-            "CompanyName": "台燿",
-            "TradingInformation": "最近六個營業日(自當日之前一個營業日起)之當日沖銷成交量占總成交量比率達61.07%，當日之前一個營業日當日沖銷成交量占總成交量達62.83%（第十三款)",
-            "ClosePrice": "651.00",
-            "PriceEarningRatio": "22.83"
           }
         ]
       }
@@ -948,17 +964,8 @@
         ]
       },
       "tpex": {
-        "total_market_count": 22,
-        "watchlist_hits": [
-          {
-            "Date": "1151203",
-            "SecuritiesCompanyCode": "7717",
-            "CompanyName": "萊德光電-KY",
-            "DispositionPeriod": "1151204~1151210",
-            "DispositionReasons": "連續3個營業日",
-            "DisposalCondition": "* 公布日期：115/12/03* 證券代號：7717* 證券名稱：英屬開曼群島商萊德光電(股)公司* 處置原因：連續3個營業日達本中心「公布注意交易資訊」標準，且最近30個營業日內曾發布處置。* 處置起訖期間：自115年12月4日起5個營業日(115年12月4日至115年12月10日)，如遇：(1)有價證券最後交易日在處置期間，僅處置至其最後交易日；(2)休市、有價證券停止買賣、全日暫停交易，則順延執行。* 處置措施：(1)以人工管制之撮合終端機執行撮合作業(約每2分鐘撮合一次)；(2)證券商應就投資人每日已委託買賣該有價證券，向該投資人收取全部之買進價金或賣出證券；(3)信用交易部分，則收足融資自備款或融券保證金。但信用交易了結及違約專戶委託買賣該有價證券時，不在此限。"
-          }
-        ]
+        "total_market_count": 23,
+        "watchlist_hits": []
       }
     },
     "mops_watchlist": {
@@ -1034,11 +1041,107 @@
         ]
       },
       "tpex": {
-        "total_count": 58,
+        "total_count": 63,
         "watchlist_hits": []
       }
     },
     "all_notice_items": [
+      {
+        "code": "1591",
+        "date": "1151211"
+      },
+      {
+        "code": "1799",
+        "date": "1151211"
+      },
+      {
+        "code": "1815",
+        "date": "1151211"
+      },
+      {
+        "code": "2221",
+        "date": "1151211"
+      },
+      {
+        "code": "3131",
+        "date": "1151211"
+      },
+      {
+        "code": "3498",
+        "date": "1151211"
+      },
+      {
+        "code": "3529",
+        "date": "1151211"
+      },
+      {
+        "code": "4174",
+        "date": "1151211"
+      },
+      {
+        "code": "5464",
+        "date": "1151211"
+      },
+      {
+        "code": "5490",
+        "date": "1151211"
+      },
+      {
+        "code": "6148",
+        "date": "1151211"
+      },
+      {
+        "code": "6223",
+        "date": "1151211"
+      },
+      {
+        "code": "6274",
+        "date": "1151211"
+      },
+      {
+        "code": "6590",
+        "date": "1151211"
+      },
+      {
+        "code": "6693",
+        "date": "1151211"
+      },
+      {
+        "code": "6708",
+        "date": "1151211"
+      },
+      {
+        "code": "6751",
+        "date": "1151211"
+      },
+      {
+        "code": "6865",
+        "date": "1151211"
+      },
+      {
+        "code": "6925",
+        "date": "1151211"
+      },
+      {
+        "code": "7714",
+        "date": "1151211"
+      },
+      {
+        "code": "7717",
+        "date": "1151211"
+      },
+      {
+        "code": "7856",
+        "date": "1151211"
+      },
+      {
+        "code": "8155",
+        "date": "1151211"
+      },
+      {
+        "code": "8272",
+        "date": "1151211"
+      },
       {
         "code": "1591",
         "date": "1151210"
@@ -1126,50 +1229,6 @@
       {
         "code": "8272",
         "date": "1151210"
-      },
-      {
-        "code": "3529",
-        "date": "1151209"
-      },
-      {
-        "code": "3624",
-        "date": "1151209"
-      },
-      {
-        "code": "5490",
-        "date": "1151209"
-      },
-      {
-        "code": "6245",
-        "date": "1151209"
-      },
-      {
-        "code": "6274",
-        "date": "1151209"
-      },
-      {
-        "code": "6590",
-        "date": "1151209"
-      },
-      {
-        "code": "6690",
-        "date": "1151209"
-      },
-      {
-        "code": "6708",
-        "date": "1151209"
-      },
-      {
-        "code": "6865",
-        "date": "1151209"
-      },
-      {
-        "code": "7714",
-        "date": "1151209"
-      },
-      {
-        "code": "8155",
-        "date": "1151209"
       }
     ],
     "all_punish_items": [
@@ -1192,6 +1251,10 @@
       {
         "code": "8996",
         "period": "115/12/07～115/12/11"
+      },
+      {
+        "code": "3529",
+        "period": "1151214~1151218"
       },
       {
         "code": "8155",
@@ -1232,10 +1295,6 @@
       {
         "code": "6870",
         "period": "1151207~1151211"
-      },
-      {
-        "code": "7717",
-        "period": "1151204~1151210"
       }
     ]
   }
