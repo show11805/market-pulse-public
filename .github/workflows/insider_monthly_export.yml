@@ -1,7 +1,7 @@
 name: Export insider monthly source data
 on:
   schedule:
-    - cron: '5 11 16 * *'
+    - cron: '12 8 16 * *'
   workflow_dispatch:
     inputs:
       month:
