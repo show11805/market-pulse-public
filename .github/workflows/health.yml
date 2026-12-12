@@ -1,0 +1,106 @@
+name: Public data health
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '8,38 22 * * 0-4'
+    - cron: '14 0 * * 1-5'
+    - cron: '38 8,9,10,11,12 * * 1-5'
+    - cron: '26 0,3,6,9,11,13 * * 6'
+    - cron: '13 11,12 * * 0'
+    - cron: '9 9,10,11,12,13 16,17 * *'
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: public-health-main
+  cancel-in-progress: false
+jobs:
+  verify:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify data and request missing runs
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY'
+          import datetime as dt, json, os, pathlib, subprocess, urllib.request, re
+          P=pathlib.Path
+          now=dt.datetime.now(dt.timezone(dt.timedelta(hours=8)))
+          d=now.date(); wd=d.weekday(); hm=now.hour*100+now.minute
+          today=str(d); repo=os.environ['GITHUB_REPOSITORY']; base='https://github.com/'+repo
+          fri=str(d-dt.timedelta(days=(wd-4)%7))
+          prev=str(d.replace(day=1)-dt.timedelta(days=1))[:7]
+          rows=[]; errors=[]; repairs=[]
+          def load(path):
+              try: return json.loads(P(path).read_text())
+              except Exception: return {}
+          def fileok(path): return P(path).is_file() and P(path).stat().st_size>10
+          def gh(*args): return subprocess.check_output(['gh',*args],text=True)
+          def check(label,key,actual,due,valid,slot,detail='',inputs=()):
+              state='🟢 驗證通過' if valid else '🔴 待處理' if due else '⚪ 非本時段／待更新'
+              if due and not valid:
+                  errors.append(label)
+                  if os.environ['GITHUB_EVENT_NAME']=='schedule':
+                      try:
+                          runs=json.loads(gh('api','repos/'+repo+'/actions/workflows/'+key+'.yml/runs?branch=main&per_page=20'))['workflow_runs']
+                          current=[r for r in runs if dt.datetime.fromisoformat(r['created_at'].replace('Z','+00:00')).astimezone(now.tzinfo)>=now.replace(hour=slot//100,minute=slot%100,second=0,microsecond=0)]
+                          if any(r['status']!='completed' for r in runs): state='🔵 執行中'
+                          elif any(r['event']=='workflow_dispatch' for r in current): state='🟠 已補跑或手動處理，待核對'
+                          else:
+                              gh('workflow','run',key+'.yml','--ref','main',*inputs)
+                              repairs.append(label); state='🟡 已要求補跑'
+                      except Exception as e: print('dispatch unavailable',key,type(e).__name__)
+              stamp=re.sub(r'[^0-9T:+ /.-]','',str(actual))[:25] or '—'
+              rows.append(f'| [{label}]({base}/actions/workflows/{key}.yml) | {stamp} | {state} | {detail} |')
+          for sun in (False,True):
+              j=load('pulse_sunday.json' if sun else 'pulse_latest.json'); ts=j.get('generated_at_taipei','')
+              slot=1830 if sun else (1002 if wd==5 and hm>=1110 else 712 if wd==5 else 1642 if hm>=1740 else 512)
+              due=(wd==6 and 1900<=hm<2300) if sun else (wd==5 and 820<=hm<1600 or wd<5 and (600<=hm<1000 or 1740<=hm<2200))
+              try: stamp=dt.datetime.fromisoformat(ts); ok=stamp.date()==d and stamp.hour*100+stamp.minute>=slot and len(j)>2
+              except Exception: ok=False
+              check('週日晚間快照' if sun else '共用市場快照','market_pulse',ts,due,ok,slot,'只驗產檔時段，行情日另核',('-f','sunday_snapshot=true') if sun else ())
+          s=load('tw_double100_status.json'); j=load('tw_double100.json'); br=(j.get('B') or {}).get('br',{}); day=j.get('date','')
+          closed=s.get('date')==today and s.get('state')=='holiday' and bool(s.get('holiday_hit'))
+          mas=['5','10','20','60','120','240']; table=[]
+          try:
+              assert len(br['d'])>=1 and br['d'][-1]==day[5:].replace('-','/')
+              for n in mas:
+                  pairs=[br[m][n][-1] for m in ('tw','tp')]
+                  assert all(0<=u<=v and v>0 for u,v in pairs)
+                  def fmt(u,v): return f'{u:,} / {v-u:,} / {u/v:.1%}'
+                  table.append('| '+n+' 日 | '+' | '.join(fmt(*p) for p in pairs+[tuple(map(sum,zip(*pairs)))])+' |')
+          except Exception: table=[]
+          valid=day==today and s.get('date')==today and s.get('state')=='ok' and len(j.get('S',[]))==200 and len(table)==6
+          check('雙百與廣度','tw_double100',day,wd<5 and 1720<=hm<2140 and not closed,valid,1555,'休市紀錄' if closed else '200 筆、兩市場六條均線')
+          try:
+              html=urllib.request.urlopen('https://show11805.github.io/market-pulse-public/index.html?check='+str(int(now.timestamp())),timeout=20).read().decode()
+              tx=re.search(r'交易日 (\d{4}-\d{2}-\d{2})',html)[1]
+          except Exception: tx=''
+          check('外資台指期網頁','foreign_tx_report',tx,wd<5 and 1630<=hm<2110 and not closed,tx==today,1520,'回讀公開頁交易日')
+          j=load('tw_weekly.json'); days=[x['date'] for x in j.get('sessions',[]) if x.get('date')]; end=days[-1] if days else ''
+          weekly=wd==5 and 1430<=hm<2200
+          check('台股週報','tw_weekly',end,weekly,j.get('week_end')==fri and bool(end) and not j.get('missing') and days==sorted(set(days)),1148,'週別、重複日及缺欄')
+          k=load('tw_biweekly.json');check('雙週榜','tw_biweekly',k.get('end'),weekly,j.get('week_end')==fri and bool(end) and end==k.get('end') and len(k.get('gain',[]))==len(k.get('loss',[]))==100,1148,'與週報末日交叉核對')
+          folder='insider_monthly/'+prev+'/'; j=load(folder+'meta.json')
+          check('內部人申讓','insider_monthly_export',j.get('ym'),d.day==16 and 1740<=hm<2300,j.get('ym')==prev and j.get('rows',0)>0 and j.get('rows')==j.get('sii_rows',0)+j.get('otc_rows',0) and all(fileok(folder+f) for f in ['rows.psv','prices.txt']),1612,'月份、筆數及價格檔')
+          j=load('revenue_monthly/meta.json');check('營收歷史','revenue_monthly_history',j.get('target_month'),d.day==17 and 1700<=hm<2300,j.get('target_month')==prev and j.get('complete') is True and fileok('revenue_monthly/months/'+prev+'.csv'),1517,'連續月份及目標月檔案')
+          report=['# 台股研究｜排程健康中心','',f'台北 {now:%Y-%m-%d %H:%M}　·　到期未通過 {len(errors)} 項　·　要求補跑 {len(repairs)} 項','', '僅監測公開資料。私人研究與 Claude 網頁須在 Claude 確認。灰色請看實際日期，非交易日不代表失敗。','', '| 公開來源與執行紀錄 | 資料日期或產檔時間 | 狀態 | 驗證範圍 |','|---|---|---|---|',*rows,'','## 市場廣度　'+day,'','各欄依序為線上家數 / 線下家數 / 線上比例。合計按有效家數加權，等於均線歸線下。','','| 均線 | 上市 | 上櫃 | 合計 |','|---|---|---|---|',*table,'','[巡檢紀錄]('+base+'/actions/workflows/health.yml) · [外資台指期](https://show11805.github.io/market-pulse-public/)','']
+          if not table: report.append('本次無可驗證廣度資料。')
+          text='\n'.join(report);P('HEALTH.md').write_text(text);P(os.environ['GITHUB_STEP_SUMMARY']).write_text(text)
+          if errors: print('::warning::待驗證 '+','.join(errors))
+          PY
+      - name: Publish public status only
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- HEALTH.md
+          git diff --cached --quiet && exit 0
+          git commit -m 'Refresh market data health'
+          for i in 1 2 3; do
+            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            sleep 4
+          done
+          exit 1
