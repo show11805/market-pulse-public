@@ -2,12 +2,13 @@ name: Market Pulse Snapshot
 
 on:
   schedule:
-    # 台北時間 週一～五 06:37 (UTC 週日～四 22:37) - 早報與週三產業日報前預取
-    - cron: "37 22 * * 0-4"
-    # 台北時間 週一～五 17:52 (UTC 週一～五 09:52) - 台股廣度與晚報前預取
-    - cron: "52 9 * * 1-5"
-    # 台北時間 週六 11:48 (UTC 週六 03:48) - 週六產業日報與原物料日報前預取（含 TDCC 集保大戶）
-    - cron: "48 3 * * 6"
+    # 台北時間 週一～五 05:12 (UTC 週日～四 21:12) - 早報與週三產業日報前預取
+    - cron: "12 21 * * 0-4"
+    # 台北時間 週一～五 16:42 (UTC 週一～五 08:42) - 台股廣度與晚報前預取
+    - cron: "42 8 * * 1-5"
+    # 台北時間 週六 07:12、10:02 (UTC 週六 前日23:12、02:02) - 週六產業日報與原物料日報前預取（含 TDCC 集保大戶）
+    - cron: "12 23 * * 5"
+    - cron: "2 2 * * 6"
     # 台北時間 週日 18:30 (UTC 週日 10:30) - 週日晚報前預取
     - cron: "30 10 * * 0"
   workflow_dispatch:
@@ -85,5 +86,6 @@ jobs:
           else
             STAMP=$(TZ='Asia/Taipei' date +'%Y-%m-%d %H:%M TPE')
             git commit -m "chore: update $SNAPSHOT_FILE ($STAMP)"
+            git pull --rebase origin main
             git push
           fi
