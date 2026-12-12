@@ -1,7 +1,8 @@
 name: Daily foreign TX futures
 on:
   schedule:
-    - cron: '20 7,9 * * 1-5'
+    - cron: '20 7 * * 1-5'
+    - cron: '2 8 * * 1-5'
   workflow_dispatch:
 permissions:
   contents: read
