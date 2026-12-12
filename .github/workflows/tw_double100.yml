@@ -1,7 +1,7 @@
 name: Taiwan Double Hundred Daily
 on:
   schedule:
-    - cron: '20 8 * * 1-5'
+    - cron: '55 7 * * 1-5'
   workflow_dispatch:
     inputs:
       target_date:
