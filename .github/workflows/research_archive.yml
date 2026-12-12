@@ -83,8 +83,15 @@ jobs:
               rows[k]=[s['n'],s['m'],s['i'],s['c'],s['pct'],s['amt'],returns.get(k),v,change(v,prior),change(v,year),flag,*ins.get(k,[0,0])]
           cols=['名稱','市場','產業','收盤元','日漲跌%','成交億元','雙週漲跌%','月營收千元','月增%','年增%','連兩月創高','申讓件數','申讓計畫股數']
           require(len(rows)==len(q['universe']) and all(len(row)==len(cols) for row in rows.values()),'shape')
-          require(sum(r[7] is not None for r in rows.values())>1200,'low revenue coverage')
-          index={'schema':1,'行情日':q['date'],'雙週截止':b['end'],'週報末日':wk['sessions'][-1]['date'],'營收月':month,'申讓月':insmonths[-1],'營收起月':months[0].stem,'營收月數':len(months),'行情家數':len(rows),'有營收家數':sum(r[7] is not None for r in rows.values()),'歷史檔數':{k:len(list((home/k).glob('*.gz'))) for k in [*paths,'filings']},'連兩月創高初篩':sorted(high)}
+          missing=sorted(k for k,r in rows.items() if r[7] is None)
+          partial=len(missing)>len(rows)*0.10
+          if partial:
+              print('::warning::Revenue coverage below 90 percent. Record screen withheld.')
+              high=[]
+              for r in rows.values(): r[10]=None
+          save(home/'revenue_trend'/(month+'.json.gz'),{'months':[shift(month,n) for n in reversed(range(13))],'unit':'TWD 1000','rows':{k:[series[k].get(shift(month,n)) for n in reversed(range(13))] for k in rows}})
+          index={'schema':1,'行情日':q['date'],'雙週截止':b['end'],'週報末日':wk['sessions'][-1]['date'],'營收月':month,'申讓月':insmonths[-1],'營收缺值代碼':missing,'營收涵蓋率%':round(100*(1-len(missing)/len(rows)),2),'創高初篩停用':partial,'營收起月':months[0].stem,'營收月數':len(months),'行情家數':len(rows),'有營收家數':sum(r[7] is not None for r in rows.values()),'歷史檔數':{k:len(list((home/k).glob('*.gz'))) for k in [*paths,'filings','revenue_trend']},'連兩月創高初篩':sorted(high)}
+          save(home/'summaries'/(q['date']+'.json.gz'),dict(index,columns=cols,rows=rows))
           save(home/'stocks.json',dict(index,columns=cols,rows=rows));save(home/'index.json',index)
           print(json.dumps(index,ensure_ascii=False)[:550]);print('OK')
           with open(os.environ['GITHUB_STEP_SUMMARY'],'w') as f:
