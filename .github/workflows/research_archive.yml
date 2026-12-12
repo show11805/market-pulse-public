@@ -1,0 +1,105 @@
+name: Market research archive
+on:
+  workflow_dispatch:
+  workflow_run:
+    workflows: [Taiwan Double Hundred Daily, Taiwan Biweekly Rankings, TWSE Weekly Snapshot, Market Pulse Snapshot, Export insider monthly source data, Update monthly revenue history]
+    types: [completed]
+    branches: [main]
+  schedule:
+    - cron: '23 13 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: market-research-archive
+  cancel-in-progress: false
+jobs:
+  archive:
+    if: github.ref == 'refs/heads/main' && (github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success')
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Build and validate public data only
+        run: |
+          python3 - <<'PY'
+          import csv, datetime as dt, gzip, json, math, os, subprocess, collections
+          from pathlib import Path as P
+          home=P('research'); home.mkdir(exist_ok=True)
+          def read(p): return json.loads(P(p).read_text(encoding='utf-8-sig'))
+          def save(p,obj):
+              p.parent.mkdir(exist_ok=True,parents=True)
+              data=json.dumps(obj,ensure_ascii=False,allow_nan=False,separators=(',',':')).encode()
+              p.write_bytes(gzip.compress(data,mtime=0) if p.suffix=='.gz' else data)
+          def git(*args):return subprocess.check_output(['git',*args])
+          def iso(x):return dt.date.fromisoformat(x).isoformat()
+          def require(test,msg):
+              if not test:raise ValueError(msg)
+          paths={'daily':'tw_double100.json','week':'tw_weekly.json','biweekly':'tw_biweekly.json','pulse':'pulse_latest.json','sunday':'pulse_sunday.json'}
+          for kind,path in paths.items():
+              revs=git('log','-40','--format=%H','--',path).decode().split() if not (home/'index.json').exists() else ['HEAD']
+              for rev in reversed(revs):
+                  try:
+                      x=json.loads(git('show',rev+':'+path)); stamp=x.get('generated_at_taipei','')
+                      day=iso({'daily':x.get('date'),'week':x.get('week_end'),'biweekly':x.get('end')}.get(kind,stamp[:10]))
+                      if kind in ('pulse','sunday'):day=dt.datetime.fromisoformat(stamp).strftime('%Y-%m-%d_%H%M%S')
+                      if kind in ('daily','biweekly'):
+                          u=x['universe'];require(len(u)>=1400 and len(set(i['k'] for i in u))==len(u),'universe')
+                          if kind=='daily':require(len(x['S'])==200,'rankings')
+                          x={k:v for k,v in x.items() if k in ('date','generated_at_taipei','start','end','baseline','days','universe','B','F','counts')}
+                      if kind=='week':require(x['sessions'],'sessions')
+                      save(home/kind/(day+'.json.gz'),x)
+                  except Exception as e:
+                      if rev==revs[0]:raise
+                      print('::warning::Skipped incompatible historical version',kind,rev[:8],type(e).__name__)
+          q=read(paths['daily']);b=read(paths['biweekly']);wk=read(paths['week']); meta=read('revenue_monthly/meta.json');month=meta['target_month']
+          require(meta['complete'],'history incomplete')
+          series=collections.defaultdict(dict); months=sorted(P('revenue_monthly/months').glob('????-??.csv'))
+          require(months[-1].stem==month and len(months)==meta['months_stored'],'month count')
+          for p in months:
+              with p.open(encoding='utf-8-sig') as f:
+                  for row in csv.DictReader(f):
+                      value=row['revenue_k'].strip().replace(',','')
+                      if value and value.lstrip('-').isdigit():series[row['code']][p.stem]=int(value)
+          def shift(m,n):
+              y,t=map(int,m.split('-'));a=y*12+t-1-n;return f'{a//12:04d}-{a%12+1:02d}'
+          require([p.stem for p in reversed(months)]==[shift(month,i) for i in range(len(months))],'calendar gaps')
+          def change(x,y):return round((x/y-1)*100,2) if x is not None and y and y>0 else None
+          ins={};insmonths=[]
+          for p in sorted(P('insider_monthly').glob('????-??/rows.psv')):
+              lines=p.read_text().splitlines(); count=collections.Counter();shares=collections.Counter()
+              for row in csv.DictReader(lines[2:],delimiter='|'):
+                  code=row['code'];count[code]+=1;shares[code]+=sum(int(row[k] or 0) for k in ('plan_own','plan_trust'))
+              require(sum(count.values())==read(p.parent/'meta.json')['rows'],'filing count')
+              require(sum(shares.values())==int(lines[0].split('shares=')[1].split()[0]),'filing shares')
+              ins={k:[count[k],shares[k]] for k in count};insmonths.append(p.parent.name);save(home/'filings'/(p.parent.name+'.json.gz'),ins)
+          returns={r['k']:round(r['r'],2) for r in b['universe']};rows={};high=[]
+          for s in q['universe']:
+              k=s['k'];h=series[k];v=h.get(month);prior=h.get(shift(month,1));year=h.get(shift(month,12));old=max((val for m,val in h.items() if m<shift(month,1)),default=None)
+              flag=(v>prior>old) if len(h)>=13 and None not in (v,prior,old) else None
+              if flag:high.append(k)
+              rows[k]=[s['n'],s['m'],s['i'],s['c'],s['pct'],s['amt'],returns.get(k),v,change(v,prior),change(v,year),flag,*ins.get(k,[0,0])]
+          cols=['名稱','市場','產業','收盤元','日漲跌%','成交億元','雙週漲跌%','月營收千元','月增%','年增%','連兩月創高','申讓件數','申讓計畫股數']
+          require(len(rows)==len(q['universe']) and all(len(row)==len(cols) for row in rows.values()),'shape')
+          require(sum(r[7] is not None for r in rows.values())>1200,'low revenue coverage')
+          index={'schema':1,'行情日':q['date'],'雙週截止':b['end'],'週報末日':wk['sessions'][-1]['date'],'營收月':month,'申讓月':insmonths[-1],'營收起月':months[0].stem,'營收月數':len(months),'行情家數':len(rows),'有營收家數':sum(r[7] is not None for r in rows.values()),'歷史檔數':{k:len(list((home/k).glob('*.gz'))) for k in [*paths,'filings']},'連兩月創高初篩':sorted(high)}
+          save(home/'stocks.json',dict(index,columns=cols,rows=rows));save(home/'index.json',index)
+          print(json.dumps(index,ensure_ascii=False)[:550]);print('OK')
+          with open(os.environ['GITHUB_STEP_SUMMARY'],'w') as f:
+              print('## 公開歷史資料庫',file=f)
+              for k,v in index.items():print('-',k,len(v) if isinstance(v,list) else v,file=f)
+          PY
+      - name: Publish validated archive
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- research/
+          git diff --cached --quiet && exit 0
+          git commit -m 'Archive public market data and update stock summaries'
+          for attempt in 1 2 3; do
+            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            sleep 4
+          done
+          exit 1
