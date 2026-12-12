@@ -20,7 +20,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 6
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
       - name: Verify data and request missing runs
         env:
           GH_TOKEN: ${{ github.token }}
@@ -85,8 +85,8 @@ jobs:
           check('台股週報','tw_weekly',end,weekly,j.get('week_end')==fri and bool(end) and not j.get('missing') and days==sorted(set(days)),1148,'週別、重複日及缺欄')
           k=load('tw_biweekly.json');check('雙週榜','tw_biweekly',k.get('end'),weekly,j.get('week_end')==fri and bool(end) and end==k.get('end') and len(k.get('gain',[]))==len(k.get('loss',[]))==100,1148,'與週報末日交叉核對')
           folder='insider_monthly/'+prev+'/'; j=load(folder+'meta.json')
-          check('內部人申讓','insider_monthly_export',j.get('ym'),d.day==16 and 1740<=hm<2300,j.get('ym')==prev and j.get('rows',0)>0 and j.get('rows')==j.get('sii_rows',0)+j.get('otc_rows',0) and all(fileok(folder+f) for f in ['rows.psv','prices.txt']),1612,'月份、筆數及價格檔')
-          j=load('revenue_monthly/meta.json');check('營收歷史','revenue_monthly_history',j.get('target_month'),d.day==17 and 1700<=hm<2300,j.get('target_month')==prev and j.get('complete') is True and fileok('revenue_monthly/months/'+prev+'.csv'),1517,'連續月份及目標月檔案')
+          check('內部人申讓','insider_monthly_export',j.get('ym'),d.day==16 and 1740<=hm<2300,j.get('ym')==prev and (d.day<16 or j.get('generated_at_taipei','')[:10]>=str(d.replace(day=16))) and j.get('rows',0)>0 and j.get('rows')==j.get('sii_rows',0)+j.get('otc_rows',0) and all(fileok(folder+f) for f in ['rows.psv','prices.txt']),1612,'月份、筆數及價格檔')
+          j=load('revenue_monthly/meta.json');check('營收歷史','revenue_monthly_history',j.get('target_month'),d.day==17 and 1700<=hm<2300,j.get('target_month')==prev and (d.day<17 or j.get('updated_at_taipei','')[:10]>=str(d.replace(day=17))) and j.get('complete') is True and fileok('revenue_monthly/months/'+prev+'.csv'),1517,'連續月份及目標月檔案')
           report=['# 台股研究｜排程健康中心','',f'台北 {now:%Y-%m-%d %H:%M}　·　到期未通過 {len(errors)} 項　·　要求補跑 {len(repairs)} 項','', '僅監測公開資料。私人研究與 Claude 網頁須在 Claude 確認。灰色請看實際日期，非交易日不代表失敗。','', '| 公開來源與執行紀錄 | 資料日期或產檔時間 | 狀態 | 驗證範圍 |','|---|---|---|---|',*rows,'','## 市場廣度　'+day,'','各欄依序為線上家數 / 線下家數 / 線上比例。合計按有效家數加權，等於均線歸線下。','','| 均線 | 上市 | 上櫃 | 合計 |','|---|---|---|---|',*table,'','[巡檢紀錄]('+base+'/actions/workflows/health.yml) · [外資台指期](https://show11805.github.io/market-pulse-public/)','']
           if not table: report.append('本次無可驗證廣度資料。')
           text='\n'.join(report);P('HEALTH.md').write_text(text);P(os.environ['GITHUB_STEP_SUMMARY']).write_text(text)
