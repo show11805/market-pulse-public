@@ -1,7 +1,7 @@
 name: Update monthly revenue history
 on:
   schedule:
-    - cron: '20 10 17 * *'
+    - cron: '17 7 17 * *'
   workflow_dispatch:
     inputs:
       max_pages:
