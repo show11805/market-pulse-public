@@ -21,7 +21,7 @@ jobs:
           fetch-depth: 1
       - name: Install parsers
         run: |
-          python -m pip install -q requests beautifulsoup4 lxml
+          python -m pip install -q requests beautifulsoup4 lxml duckdb
           command -v pdftotext || (sudo apt-get update -qq && sudo apt-get install -y poppler-utils)
       - name: Collect infrastructure evidence
         shell: python
@@ -198,6 +198,64 @@ jobs:
                       print('::warning::SEC bulk',part,type(exc).__name__,status)
                       if status in (403,429): break
           sec_bulk()
+          # Independent quarterly copy of SEC financial statement data, never label as live EDGAR.
+          def backup():
+              import duckdb
+              conn=duckdb.connect(config={'enable_external_access':True,'threads':2,'memory_limit':'1500MB'})
+              root='https://huggingface.co/datasets/syncster-data/economic-data'
+              prefix='sec/financial_statements/'
+              tree=get('https://huggingface.co/api/datasets/syncster-data/economic-data/tree/main/'+prefix+'sub').json()
+              quarters=sorted([x['path'].split('/')[-1][:-8] for x in tree if re.fullmatch(r'sec/financial_statements/sub/20\d\dq[1-4]\.parquet',x['path'])])[-5:]
+              if not quarters: raise ValueError('no quarterly releases')
+              def ymd(v): return dt.datetime.strptime(str(v),'%Y%m%d').date().isoformat()
+              ids={v:k for k,v in known.items()}
+              packs={}
+              for q in reversed(quarters):
+                  try:
+                      with tempfile.TemporaryDirectory() as tmp:
+                          def table(kind):
+                              url=root+'/resolve/main/'+prefix+kind+'/'+q+'.parquet'
+                              path=pathlib.Path(tmp)/(kind+'.parquet')
+                              resp=get(url)
+                              if not resp.content.startswith(b'PAR1'): raise ValueError('not parquet')
+                              path.write_bytes(resp.content)
+                              return str(path)
+                          files=conn.execute("select adsh,try_cast(cik as bigint),name,form,period,filed from read_parquet(?) where try_cast(cik as bigint) in (select unnest(?)) and form in ('10-K','10-Q','10-K/A','10-Q/A')",[table('sub'),list(ids)]).fetchall()
+                          docs={}
+                          for acc,cik,name,form,period,filed in files:
+                              if not re.fullmatch(r'\d{10}-\d\d-\d{6}',acc): continue
+                              fdate=ymd(filed)
+                              if fdate>today or ymd(period)>fdate: continue
+                              docs[acc]=dict(form=form,filed=fdate,period=ymd(period),issuer=name,ticker=ids[cik],accession=acc,url=f'https://www.sec.gov/Archives/edgar/data/{cik}/'+acc.replace('-','')+'/'+acc+'-index.htm')
+                          if not docs: raise ValueError('no issuers')
+                          vals=conn.execute("""select adsh,tag,ddate,try_cast(qtrs as int),try_cast(value as double) from read_parquet(?) where adsh in (select unnest(?)) and tag in (select unnest(?)) and uom='USD' and coalesce(coreg,'')='' and version like 'us-gaap%' and try_cast(qtrs as int) in (0,1,2,3,4) and isfinite(try_cast(value as double))""",[table('num'),list(docs),concepts]).fetchall()
+                          print('Quarter',q,'documents',len(docs),'observations',len(vals),flush=True)
+                          if not vals: raise ValueError('no valid facts')
+                          for acc,tag,end,span,v in vals:
+                              doc=docs[acc]
+                              if ymd(end)!=doc['period']: continue
+                              pack=packs.setdefault(doc['ticker'],dict(documents={},metrics={}))
+                              pack['documents'][acc]=doc
+                              pack['metrics'].setdefault(tag,[]).append(dict(end=doc['period'],qtrs=span,val=v,accn=acc,filed=doc['filed'],form=doc['form']))
+                  except Exception as exc:
+                      print('::warning::Quarter',q,type(exc).__name__,str(exc).splitlines()[0][:95])
+                      if not packs: break
+                      continue
+                  if len(packs)==len(watch) and all(len(p['documents'])>=3 for p in packs.values()): break
+              for t,pack in packs.items():
+                  docs=sorted(pack['documents'].values(),key=lambda v:v['filed'],reverse=True)
+                  common=dict(source=root+'/tree/main/'+prefix,as_of_filing=docs[0]['filed'],latest_period=max(x['period'] for x in docs),basis='SEC quarterly mirror, not live. qtrs=0 instant, 1-4 duration, do not sum overlapping periods.')
+                  for part,values in [('filings_',dict(segment=watch[t],name=docs[0]['issuer'],documents=docs)),('facts_',dict(unit='USD',metrics=pack['metrics']))]:
+                      key=part+t
+                      prev=sources[key]
+                      if prev['state']=='ok': continue
+                      before=(prev.get('data') or {})
+                      latest=max([x.get('filed','') for x in before.get('documents',[])]+[x.get('filed','') for series in before.get('metrics',{}).values() for x in series]+[''])
+                      if latest>common['as_of_filing']: continue
+                      sources[key]=dict(state='quarterly_backup',checked_utc=stamp,last_ok_utc=prev.get('last_ok_utc'),primary_error=prev.get('error'),data=dict(**common,**values))
+          if any(sources['facts_'+t]['state']!='ok' or sources['filings_'+t]['state']!='ok' for t in watch):
+              try: backup()
+              except Exception as exc: print('::warning::Quarterly backup unavailable',type(exc).__name__,str(exc)[:95])
           def announcements(name,link):
               feed=BS(get(link).content,'xml')
               out={}
@@ -219,6 +277,9 @@ jobs:
           history[today]={k:v['data']['status'] for k,v in sources.items() if k.startswith('Loudoun') and v['state']=='ok'}
           history={k:v for k,v in history.items() if k>=str(dt.date.fromisoformat(today)-dt.timedelta(days=89))}
           notes=['規劃、核准、施工、完工、送電與正式營運分開判定。地塊、許可和建物計數不可相加。','電網大型負載為區域統計，不能對應單一客戶。財報為公司整體美元數，依起訖日期判別累計值，不代表純 AI 投資或伺服器庫存。','設備與上線公告僅供查證，不以關鍵字推定已交付。stale 為前次資料，unavailable 不代表零。']
+          for p in ('filings_','facts_'):
+              summary[p+'backup']=sum(sources[p+t]['state']=='quarterly_backup' for t in watch)
+          notes.append('quarterly_backup 為 syncster-data 保留的 SEC 季度副本，非即時原站。請先看 latest_period 和 filed，qtrs=0 為期末餘額，1至4為涵蓋季數。')
           report=dict(version=1,collected_utc=stamp,coverage=summary,notes=notes,segments=segments,sources=sources,history=history)
           assert all(v['state']!='ok' or v['last_ok_utc']==stamp for v in sources.values())
           assert len(history)<=90 and len(sources)==8+2*len(watch)
@@ -248,7 +309,7 @@ jobs:
           report=json.load(open('ai_infrastructure.json'))
           stats=report['coverage']
           print('SEC coverage:',stats)
-          if not stats['filings_'] or not stats['facts_']:
-              raise SystemExit('SEC coverage missing, partial snapshot only')
+          if any(stats[p]+stats[p+'backup']<22 for p in ('filings_','facts_')):
+              raise SystemExit('Incomplete company coverage, see partial snapshot')
           if min(stats['filings_'],stats['facts_'])<22:
-              print('::warning::Incomplete SEC coverage. See summary for missing issuers.')
+              print('::warning::SEC direct feed incomplete. Check backup flags and reporting periods.')
