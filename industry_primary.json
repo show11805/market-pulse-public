@@ -1,0 +1,2688 @@
+{
+ "version": 1,
+ "collected_utc": "2026-12-13T13:24:22+00:00",
+ "status": {
+  "JP 2026-12-11": {
+   "state": "ok",
+   "observed": 308,
+   "selected": 0
+  },
+  "JP 2026-12-10": {
+   "state": "ok",
+   "observed": 233,
+   "selected": 3
+  },
+  "JP 2026-12-09": {
+   "state": "ok",
+   "observed": 129,
+   "selected": 0
+  },
+  "JP 2026-12-08": {
+   "state": "ok",
+   "observed": 174,
+   "selected": 1
+  },
+  "JP 2026-12-07": {
+   "state": "ok",
+   "observed": 167,
+   "selected": 1
+  },
+  "JP 2026-12-04": {
+   "state": "ok",
+   "observed": 219,
+   "selected": 2
+  },
+  "JP 2026-12-03": {
+   "state": "ok",
+   "observed": 168,
+   "selected": 2
+  },
+  "JP 2026-12-02": {
+   "state": "ok",
+   "observed": 158,
+   "selected": 3
+  },
+  "KR 009150": {
+   "state": "ConnectTimeout",
+   "observed": 0,
+   "selected": 0
+  },
+  "KR 011070": {
+   "state": "ConnectTimeout",
+   "observed": 0,
+   "selected": 0
+  },
+  "KR 000660": {
+   "state": "ConnectTimeout",
+   "observed": 0,
+   "selected": 0
+  },
+  "KR 007660": {
+   "state": "ConnectTimeout",
+   "observed": 0,
+   "selected": 0
+  },
+  "KR 042700": {
+   "state": "ConnectTimeout",
+   "observed": 0,
+   "selected": 0
+  },
+  "KR 222800": {
+   "state": "ConnectTimeout",
+   "observed": 0,
+   "selected": 0
+  },
+  "CN 深南电路": {
+   "state": "ok",
+   "observed": 5,
+   "selected": 5
+  },
+  "CN 沪电股份": {
+   "state": "ok",
+   "observed": 11,
+   "selected": 11
+  },
+  "CN 胜宏科技": {
+   "state": "ok",
+   "observed": 30,
+   "selected": 30
+  },
+  "CN 生益科技": {
+   "state": "ok",
+   "observed": 24,
+   "selected": 24
+  },
+  "CN 大族数控": {
+   "state": "ok",
+   "observed": 26,
+   "selected": 26
+  },
+  "CN 东山精密": {
+   "state": "ok",
+   "observed": 30,
+   "selected": 30
+  },
+  "CN 南亚新材": {
+   "state": "ok",
+   "observed": 26,
+   "selected": 26
+  },
+  "CN 华正新材": {
+   "state": "ok",
+   "observed": 17,
+   "selected": 17
+  },
+  "TW L": {
+   "state": "ok",
+   "observed": 1077,
+   "selected": 23
+  },
+  "TW O": {
+   "state": "JSONDecodeError",
+   "observed": 0,
+   "selected": 0
+  }
+ },
+ "current_matches": 204,
+ "retained": 204,
+ "items": [
+  {
+   "source": "TW-MOPS-L",
+   "issuer": "金像電",
+   "published": "2026-12-12",
+   "title": "2368 11511 月營收",
+   "url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
+   "category": "monthly",
+   "period": "11511",
+   "metrics": {
+    "營業收入-當月營收": "9369261",
+    "營業收入-上月營收": "9912991",
+    "營業收入-去年當月營收": "5453347",
+    "營業收入-上月比較增減(%)": "-5.485024650985762",
+    "營業收入-去年同月增減(%)": "71.80753397867402",
+    "累計營業收入-當月累計營收": "92660982",
+    "累計營業收入-去年累計營收": "54481909",
+    "累計營業收入-前期比較增減(%)": "70.07660653006855",
+    "備註": "接單量增加"
+   },
+   "signals": {
+    "results": 0
+   }
+  },
+  {
+   "source": "TW-MOPS-L",
+   "issuer": "迅得",
+   "published": "2026-12-12",
+   "title": "6438 11511 月營收",
+   "url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
+   "category": "monthly",
+   "period": "11511",
+   "metrics": {
+    "營業收入-當月營收": "654445",
+    "營業收入-上月營收": "673472",
+    "營業收入-去年當月營收": "570456",
+    "營業收入-上月比較增減(%)": "-2.825210253729925",
+    "營業收入-去年同月增減(%)": "14.723133773682807",
+    "累計營業收入-當月累計營收": "6841137",
+    "累計營業收入-去年累計營收": "5948781",
+    "累計營業收入-前期比較增減(%)": "15.00065307497452",
+    "備註": "-"
+   },
+   "signals": {
+    "results": 0
+   }
+  },
+  {
+   "source": "TW-MOPS-L",
+   "issuer": "辛耘",
+   "published": "2026-12-12",
+   "title": "3583 11511 月營收",
+   "url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
+   "category": "monthly",
+   "period": "11511",
+   "metrics": {
+    "營業收入-當月營收": "1083998",
+    "營業收入-上月營收": "1101175",
+    "營業收入-去年當月營收": "957864",
+    "營業收入-上月比較增減(%)": "-1.559879219924172",
+    "營業收入-去年同月增減(%)": "13.16825770673081",
+    "累計營業收入-當月累計營收": "11382833",
+    "累計營業收入-去年累計營收": "10391853",
+    "累計營業收入-前期比較增減(%)": "9.536124115689473",
+    "備註": "-"
+   },
+   "signals": {
+    "results": 0
+   }
+  },
+  {
+   "source": "TW-MOPS-L",
+   "issuer": "華通",
+   "published": "2026-12-12",
+   "title": "2313 11511 月營收",
+   "url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
+   "category": "monthly",
+   "period": "11511",
+   "metrics": {
+    "營業收入-當月營收": "8279072",
+    "營業收入-上月營收": "8782936",
+    "營業收入-去年當月營收": "6746921",
+    "營業收入-上月比較增減(%)": "-5.736851549413545",
+    "營業收入-去年同月增減(%)": "22.70889195234389",
+    "累計營業收入-當月累計營收": "79186658",
+    "累計營業收入-去年累計營收": "68767492",
+    "累計營業收入-前期比較增減(%)": "15.151295615085104",
+    "備註": "-"
+   },
+   "signals": {
+    "results": 0
+   }
+  },
+  {
+   "source": "TW-MOPS-L",
+   "issuer": "臻鼎-KY",
+   "published": "2026-12-12",
+   "title": "4958 11511 月營收",
+   "url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
+   "category": "monthly",
+   "period": "11511",
+   "metrics": {
+    "營業收入-當月營收": "25745025",
+    "營業收入-上月營收": "27197086",
+    "營業收入-去年當月營收": "18120795",
+    "營業收入-上月比較增減(%)": "-5.339031541835033",
+    "營業收入-去年同月增減(%)": "42.07447852039604",
+    "累計營業收入-當月累計營收": "206725394",
+    "累計營業收入-去年累計營收": "163200324",
+    "累計營業收入-前期比較增減(%)": "26.66972033707482",
+    "備註": "-"
+   },
+   "signals": {
+    "results": 0
+   }
+  },
+  {
+   "source": "TW-MOPS-L",
+   "issuer": "聯茂",
+   "published": "2026-12-12",
+   "title": "6213 11511 月營收",
+   "url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
+   "category": "monthly",
+   "period": "11511",
+   "metrics": {
+    "營業收入-當月營收": "6390225",
+    "營業收入-上月營收": "6035899",
+    "營業收入-去年當月營收": "2996744",
+    "營業收入-上月比較增減(%)": "5.870310288492236",
+    "營業收入-去年同月增減(%)": "113.23893532447217",
+    "累計營業收入-當月累計營收": "48716622",
+    "累計營業收入-去年累計營收": "29927777",
+    "累計營業收入-前期比較增減(%)": "62.78062349903235",
+    "備註": "受惠於漲價效應和AI相關需求成長"
+   },
+   "signals": {
+    "price": 0,
+    "results": 0
+   }
+  },
+  {
+   "source": "TW-MOPS-L",
+   "issuer": "燿華",
+   "published": "2026-12-12",
+   "title": "2367 11511 月營收",
+   "url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
+   "category": "monthly",
+   "period": "11511",
+   "metrics": {
+    "營業收入-當月營收": "1964319",
+    "營業收入-上月營收": "1667670",
+    "營業收入-去年當月營收": "1042226",
+    "營業收入-上月比較增減(%)": "17.788231484646243",
+    "營業收入-去年同月增減(%)": "88.47342131169248",
+    "累計營業收入-當月累計營收": "16211439",
+    "累計營業收入-去年累計營收": "14954530",
+    "累計營業收入-前期比較增減(%)": "8.404871299866997",
+    "備註": "本月營收較去年同期增加88.47%，主係因本月銷售量增加所致。"
+   },
+   "signals": {
+    "results": 0
+   }
+  },
+  {
+   "source": "TW-MOPS-L",
+   "issuer": "欣興",
+   "published": "2026-12-12",
+   "title": "3037 11511 月營收",
+   "url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
+   "category": "monthly",
+   "period": "11511",
+   "metrics": {
+    "營業收入-當月營收": "19751418",
+    "營業收入-上月營收": "18986087",
+    "營業收入-去年當月營收": "11541416",
+    "營業收入-上月比較增減(%)": "4.031009654596021",
+    "營業收入-去年同月增減(%)": "71.13513627790559",
+    "累計營業收入-當月累計營收": "171723613",
+    "累計營業收入-去年累計營收": "119418510",
+    "累計營業收入-前期比較增減(%)": "43.79982885400262",
+    "備註": "受市場需求成長影響"
+   },
+   "signals": {
+    "results": 0
+   }
+  },
+  {
+   "source": "TW-MOPS-L",
+   "issuer": "晶彩科",
+   "published": "2026-12-12",
+   "title": "3535 11511 月營收",
+   "url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
+   "category": "monthly",
+   "period": "11511",
+   "metrics": {
+    "營業收入-當月營收": "6654",
+    "營業收入-上月營收": "74553",
+    "營業收入-去年當月營收": "118066",
+    "營業收入-上月比較增減(%)": "-91.07480584282322",
+    "營業收入-去年同月增減(%)": "-94.36416919350194",
+    "累計營業收入-當月累計營收": "837053",
+    "累計營業收入-去年累計營收": "375452",
+    "累計營業收入-前期比較增減(%)": "122.94540979938847",
+    "備註": "本公司以銷售機台為主，115年11月出售機台較去年同期減少，但115年累計出售機台較去年同期增加，此為產業特性，尚屬正常。"
+   },
+   "signals": {
+    "results": 0
+   }
+  },
+  {
+   "source": "TW-MOPS-L",
+   "issuer": "景碩",
+   "published": "2026-12-12",
+   "title": "3189 11511 月營收",
+   "url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
+   "category": "monthly",
+   "period": "11511",
+   "metrics": {
+    "營業收入-當月營收": "5472054",
+    "營業收入-上月營收": "5367564",
+    "營業收入-去年當月營收": "3521383",
+    "營業收入-上月比較增減(%)": "1.9466931367748945",
+    "營業收入-去年同月增減(%)": "55.39502519322664",
+    "累計營業收入-當月累計營收": "48980578",
+    "累計營業收入-去年累計營收": "35662263",
+    "累計營業收入-前期比較增減(%)": "37.345681063481585",
+    "備註": "主係因客戶訂單需求增加所致"
+   },
+   "signals": {
+    "orders": 0,
+    "results": 0
+   }
+  },
+  {
+   "source": "TW-MOPS-L",
+   "issuer": "志聖",
+   "published": "2026-12-12",
+   "title": "2467 11511 月營收",
+   "url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
+   "category": "monthly",
+   "period": "11511",
+   "metrics": {
+    "營業收入-當月營收": "1147832",
+    "營業收入-上月營收": "1013344",
+    "營業收入-去年當月營收": "582375",
+    "營業收入-上月比較增減(%)": "13.271702403132599",
+    "營業收入-去年同月增減(%)": "97.09499892680833",
+    "累計營業收入-當月累計營收": "10183696",
+    "累計營業收入-去年累計營收": "5498489",
+    "累計營業收入-前期比較增減(%)": "85.20899105190536",
+    "備註": "係因客戶需求提升，以致115年11月單月營收成長率較去年同期增加97.09%；115年累計營收成長率較去年同期增加85.21%。"
+   },
+   "signals": {
+    "results": 0
+   }
+  },
+  {
+   "source": "TW-MOPS-L",
+   "issuer": "崇越",
+   "published": "2026-12-12",
+   "title": "5434 11511 月營收",
+   "url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
+   "category": "monthly",
+   "period": "11511",
+   "metrics": {
+    "營業收入-當月營收": "8617307",
+    "營業收入-上月營收": "8186464",
+    "營業收入-去年當月營收": "5740079",
+    "營業收入-上月比較增減(%)": "5.262870514058329",
+    "營業收入-去年同月增減(%)": "50.12523346804112",
+    "累計營業收入-當月累計營收": "79832643",
+    "累計營業收入-去年累計營收": "61103926",
+    "累計營業收入-前期比較增減(%)": "30.650595184342166",
+    "備註": "受惠半導體先進製程材料銷售成長及海外市場擴大， 11月營收較去年同期顯著成長。"
+   },
+   "signals": {
+    "results": 0
+   }
+  },
+  {
+   "source": "TW-MOPS-L",
+   "issuer": "尖點",
+   "published": "2026-12-12",
+   "title": "8021 11511 月營收",
+   "url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
+   "category": "monthly",
+   "period": "11511",
+   "metrics": {
+    "營業收入-當月營收": "865611",
+    "營業收入-上月營收": "846767",
+    "營業收入-去年當月營收": "437627",
+    "營業收入-上月比較增減(%)": "2.2254055720168595",
+    "營業收入-去年同月增減(%)": "97.79652535149796",
+    "累計營業收入-當月累計營收": "7208818",
+    "累計營業收入-去年累計營收": "3944025",
+    "累計營業收入-前期比較增減(%)": "82.77820247082612",
+    "備註": "本月增減百分比或本年增減百分比達50%以上：主要係市場需求增加所致。"
+   },
+   "signals": {
+    "results": 0
+   }
+  },
+  {
+   "source": "TW-MOPS-L",
+   "issuer": "奇鋐",
+   "published": "2026-12-12",
+   "title": "3017 11511 月營收",
+   "url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
+   "category": "monthly",
+   "period": "11511",
+   "metrics": {
+    "營業收入-當月營收": "24130820",
+    "營業收入-上月營收": "22102758",
+    "營業收入-去年當月營收": "17382240",
+    "營業收入-上月比較增減(%)": "9.175606048801692",
+    "營業收入-去年同月增減(%)": "38.824570366074795",
+    "累計營業收入-當月累計營收": "203481836",
+    "累計營業收入-去年累計營收": "125698089",
+    "累計營業收入-前期比較增減(%)": "61.881407759508576",
+    "備註": "因客戶需求增加,使營收成長"
+   },
+   "signals": {
+    "results": 0
+   }
+  },
+  {
+   "source": "TW-MOPS-L",
+   "issuer": "大量",
+   "published": "2026-12-12",
+   "title": "3167 11511 月營收",
+   "url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
+   "category": "monthly",
+   "period": "11511",
+   "metrics": {
+    "營業收入-當月營收": "1428007",
+    "營業收入-上月營收": "1370922",
+    "營業收入-去年當月營收": "490789",
+    "營業收入-上月比較增減(%)": "4.16398598899135",
+    "營業收入-去年同月增減(%)": "190.9614926169902",
+    "累計營業收入-當月累計營收": "11275667",
+    "累計營業收入-去年累計營收": "4518539",
+    "累計營業收入-前期比較增減(%)": "149.54231887784968",
+    "備註": "主係因客戶需求量增加所致"
+   },
+   "signals": {
+    "results": 0
+   }
+  },
+  {
+   "source": "TW-MOPS-L",
+   "issuer": "台虹",
+   "published": "2026-12-12",
+   "title": "8039 11511 月營收",
+   "url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
+   "category": "monthly",
+   "period": "11511",
+   "metrics": {
+    "營業收入-當月營收": "752734",
+    "營業收入-上月營收": "792507",
+    "營業收入-去年當月營收": "903373",
+    "營業收入-上月比較增減(%)": "-5.018630750264666",
+    "營業收入-去年同月增減(%)": "-16.675171828248132",
+    "累計營業收入-當月累計營收": "9150598",
+    "累計營業收入-去年累計營收": "9727336",
+    "累計營業收入-前期比較增減(%)": "-5.929043676500945",
+    "備註": "自結數尚未經會計師簽證，特此說明。"
+   },
+   "signals": {
+    "results": 0
+   }
+  },
+  {
+   "source": "TW-MOPS-L",
+   "issuer": "台光電",
+   "published": "2026-12-12",
+   "title": "2383 11511 月營收",
+   "url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
+   "category": "monthly",
+   "period": "11511",
+   "metrics": {
+    "營業收入-當月營收": "26512098",
+    "營業收入-上月營收": "24472758",
+    "營業收入-去年當月營收": "8129128",
+    "營業收入-上月比較增減(%)": "8.333102464381007",
+    "營業收入-去年同月增減(%)": "226.1370469255743",
+    "累計營業收入-當月累計營收": "192211817",
+    "累計營業收入-去年累計營收": "85537325",
+    "累計營業收入-前期比較增減(%)": "124.71104514900367",
+    "備註": "受惠於AI伺服器成長力道"
+   },
+   "signals": {
+    "results": 0
+   }
+  },
+  {
+   "source": "TW-MOPS-L",
+   "issuer": "南電",
+   "published": "2026-12-12",
+   "title": "8046 11511 月營收",
+   "url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
+   "category": "monthly",
+   "period": "11511",
+   "metrics": {
+    "營業收入-當月營收": "6687764",
+    "營業收入-上月營收": "6288839",
+    "營業收入-去年當月營收": "3534352",
+    "營業收入-上月比較增減(%)": "6.343380709857574",
+    "營業收入-去年同月增減(%)": "89.22178662453541",
+    "累計營業收入-當月累計營收": "54107586",
+    "累計營業收入-去年累計營收": "36249176",
+    "累計營業收入-前期比較增減(%)": "49.265699170651494",
+    "備註": "因受市場需求成長影響。"
+   },
+   "signals": {
+    "results": 0
+   }
+  },
+  {
+   "source": "TW-MOPS-L",
+   "issuer": "南亞",
+   "published": "2026-12-12",
+   "title": "1303 11511 月營收",
+   "url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
+   "category": "monthly",
+   "period": "11511",
+   "metrics": {
+    "營業收入-當月營收": "38133516",
+    "營業收入-上月營收": "34942477",
+    "營業收入-去年當月營收": "21130715",
+    "營業收入-上月比較增減(%)": "9.132263290893773",
+    "營業收入-去年同月增減(%)": "80.46486358838307",
+    "累計營業收入-當月累計營收": "320916279",
+    "累計營業收入-去年累計營收": "237805161",
+    "累計營業收入-前期比較增減(%)": "34.94924906192427",
+    "備註": "主要為電子材料產品的營運表現比去年大幅增長。"
+   },
+   "signals": {
+    "results": 0
+   }
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "南亚新材",
+   "published": "2026-12-12",
+   "title": "关于签署项目投资合同书暨对外投资进展的公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-12-12/1225719861.PDF",
+   "category": "filing",
+   "signals": {
+    "capacity": 1,
+    "orders": 2
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "华正新材",
+   "published": "2026-12-12",
+   "title": "浙江华正新材料股份有限公司第六届董事会第八次会议决议公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-12-12/1225720271.PDF",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "华正新材",
+   "published": "2026-12-12",
+   "title": "浙江华正新材料股份有限公司关于投资建设高端电子基材及IC载板材料智能制造基地的公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-12-12/1225720263.PDF",
+   "category": "filing",
+   "signals": {
+    "capacity": 2,
+    "orders": 2
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "华正新材",
+   "published": "2026-12-12",
+   "title": "浙江华正新材料股份有限公司关于向特定对象发行A股股票申请获得中国证券监督管理委员会同意注册批复的公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-12-12/1225720267.PDF",
+   "category": "filing",
+   "signals": {
+    "results": 1
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "华正新材",
+   "published": "2026-12-12",
+   "title": "浙江华正新材料股份有限公司关于召开2026年第一次临时股东会的通知",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-12-12/1225720237.PDF",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "华正新材",
+   "published": "2026-12-12",
+   "title": "浙江华正新材料股份有限公司2026年度向特定对象发行A股股票募集说明书（注册稿）",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-12-12/1225720236.PDF",
+   "category": "filing",
+   "signals": {
+    "capacity": 4,
+    "orders": 4,
+    "results": 4,
+    "price": 19,
+    "lead_time": 28
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "TW-MOPS-L",
+   "issuer": "健鼎",
+   "published": "2026-12-12",
+   "title": "3044 11511 月營收",
+   "url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
+   "category": "monthly",
+   "period": "11511",
+   "metrics": {
+    "營業收入-當月營收": "13903956",
+    "營業收入-上月營收": "10636863",
+    "營業收入-去年當月營收": "6380549",
+    "營業收入-上月比較增減(%)": "30.714816953080998",
+    "營業收入-去年同月增減(%)": "117.91159350081004",
+    "累計營業收入-當月累計營收": "101056668",
+    "累計營業收入-去年累計營收": "67046219",
+    "累計營業收入-前期比較增減(%)": "50.72687096642989",
+    "備註": "主係因客戶訂單需求及出貨增加所致"
+   },
+   "signals": {
+    "orders": 0,
+    "results": 0
+   }
+  },
+  {
+   "source": "TW-MOPS-L",
+   "issuer": "健策",
+   "published": "2026-12-12",
+   "title": "3653 11511 月營收",
+   "url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
+   "category": "monthly",
+   "period": "11511",
+   "metrics": {
+    "營業收入-當月營收": "3469682",
+    "營業收入-上月營收": "3073255",
+    "營業收入-去年當月營收": "1701437",
+    "營業收入-上月比較增減(%)": "12.899255024395957",
+    "營業收入-去年同月增減(%)": "103.92656325212158",
+    "累計營業收入-當月累計營收": "28615895",
+    "累計營業收入-去年累計營收": "18405545",
+    "累計營業收入-前期比較增減(%)": "55.47431494150268",
+    "備註": "因客戶端需求成長，致本月及本年較去年增加百分比達50%以上。"
+   },
+   "signals": {
+    "results": 0
+   }
+  },
+  {
+   "source": "TW-MOPS-L",
+   "issuer": "中砂",
+   "published": "2026-12-12",
+   "title": "1560 11511 月營收",
+   "url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
+   "category": "monthly",
+   "period": "11511",
+   "metrics": {
+    "營業收入-當月營收": "949910",
+    "營業收入-上月營收": "927486",
+    "營業收入-去年當月營收": "726848",
+    "營業收入-上月比較增減(%)": "2.4177184345639717",
+    "營業收入-去年同月增減(%)": "30.688947345249627",
+    "累計營業收入-當月累計營收": "9357191",
+    "累計營業收入-去年累計營收": "7413876",
+    "累計營業收入-前期比較增減(%)": "26.211862728753488",
+    "備註": "-"
+   },
+   "signals": {
+    "results": 0
+   }
+  },
+  {
+   "source": "TW-MOPS-L",
+   "issuer": "一詮",
+   "published": "2026-12-12",
+   "title": "2486 11511 月營收",
+   "url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
+   "category": "monthly",
+   "period": "11511",
+   "metrics": {
+    "營業收入-當月營收": "851906",
+    "營業收入-上月營收": "848321",
+    "營業收入-去年當月營收": "514597",
+    "營業收入-上月比較增減(%)": "0.4225994641179459",
+    "營業收入-去年同月增減(%)": "65.54818625059998",
+    "累計營業收入-當月累計營收": "7684049",
+    "累計營業收入-去年累計營收": "5520457",
+    "累計營業收入-前期比較增減(%)": "39.19226252464244",
+    "備註": "主要係散熱元件營收較去年同期增加245,679仟元，成長142%"
+   },
+   "signals": {
+    "results": 0
+   }
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "胜宏科技",
+   "published": "2026-12-11",
+   "title": "H股公告-翌日披露报表",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-12-11/1225722042.PDF",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "大族数控",
+   "published": "2026-12-11",
+   "title": "董事会薪酬与考核委员会关于2026年A股限制性股票激励计划首次授予激励对象名单的公示情况说明及核查意见",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-12-11/1225720119.PDF",
+   "category": "filing",
+   "signals": {
+    "results": 2
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "大族数控",
+   "published": "2026-12-11",
+   "title": "关于2026年A股限制性股票激励计划内幕信息知情人买卖公司股票情况的自查报告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-12-11/1225720120.PDF",
+   "category": "filing",
+   "signals": {
+    "results": 0
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "JP-TDnet",
+   "issuer": "ＡＧＣ",
+   "published": "2026-12-10",
+   "title": "執行役員の異動について",
+   "url": "https://www.release.tdnet.info/inbs/140120261209593789.pdf",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
+  {
+   "source": "JP-TDnet",
+   "issuer": "ＡＧＣ",
+   "published": "2026-12-10",
+   "title": "代表取締役の異動について",
+   "url": "https://www.release.tdnet.info/inbs/140120261209593786.pdf",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
+  {
+   "source": "JP-TDnet",
+   "issuer": "日東電",
+   "published": "2026-12-10",
+   "title": "自己株式取得状況に関するお知らせ",
+   "url": "https://www.release.tdnet.info/inbs/140120261210594206.pdf",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "南亚新材",
+   "published": "2026-12-10",
+   "title": "关于股份回购实施结果暨股份变动的公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-12-10/1225716905.PDF",
+   "category": "filing",
+   "signals": {
+    "results": 1
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "胜宏科技",
+   "published": "2026-12-09",
+   "title": "君合律师事务所上海分所关于胜宏科技（惠州）股份有限公司2026年第四次临时股东会之法律意见书",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-12-09/1225717424.PDF",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "胜宏科技",
+   "published": "2026-12-09",
+   "title": "关于公司高级管理人员辞任的公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-12-09/1225717425.PDF",
+   "category": "filing",
+   "signals": {
+    "results": 1
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "胜宏科技",
+   "published": "2026-12-09",
+   "title": "2026年第四次临时股东会决议公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-12-09/1225717423.PDF",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "东山精密",
+   "published": "2026-12-09",
+   "title": "关于与苏州市吴中区人民政府签订合作框架协议的公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-12-09/1225714945.PDF",
+   "category": "filing",
+   "signals": {
+    "capacity": 2,
+    "results": 3
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "JP-TDnet",
+   "issuer": "アドバンテス",
+   "published": "2026-12-08",
+   "title": "事後交付型譲渡制限付株式ユニット制度に基づく自己株式の処分に関するお知らせ",
+   "url": "https://www.release.tdnet.info/inbs/140120261208593371.pdf",
+   "category": "filing",
+   "signals": {
+    "orders": 0
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "胜宏科技",
+   "published": "2026-12-07",
+   "title": "H股公告-翌日披露报表",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-12-07/1225712002.PDF",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
+  {
+   "source": "JP-TDnet",
+   "issuer": "村田製",
+   "published": "2026-12-07",
+   "title": "自己株式の取得状況に関するお知らせ",
+   "url": "https://www.release.tdnet.info/inbs/140120261207592351.pdf",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "沪电股份",
+   "published": "2026-12-05",
+   "title": "关于吸收合并全资子公司的进展公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-12-05/1225707429.PDF",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "东山精密",
+   "published": "2026-12-05",
+   "title": "第七届董事会第八次会议决议公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-12-05/1225710030.PDF",
+   "category": "filing",
+   "signals": {
+    "results": 3
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "东山精密",
+   "published": "2026-12-05",
+   "title": "国泰海通证券股份有限公司关于苏州东山精密制造股份有限公司开展外汇套期保值业务的核查意见",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-12-05/1225710038.PDF",
+   "category": "filing",
+   "signals": {
+    "results": 3
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "东山精密",
+   "published": "2026-12-05",
+   "title": "国泰海通证券股份有限公司关于苏州东山精密制造股份有限公司开展商品期货套期保值业务的核查意见",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-12-05/1225710033.PDF",
+   "category": "filing",
+   "signals": {
+    "results": 3
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "东山精密",
+   "published": "2026-12-05",
+   "title": "国泰海通证券股份有限公司关于苏州东山精密制造股份有限公司2027年度日常关联交易额度预计的核查意见",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-12-05/1225710041.PDF",
+   "category": "filing",
+   "signals": {
+    "orders": 4
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "东山精密",
+   "published": "2026-12-05",
+   "title": "国泰海通证券股份有限公司关于苏州东山精密制造股份有限公司2027年度对外担保额度预计的核查意见",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-12-05/1225710036.PDF",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "东山精密",
+   "published": "2026-12-05",
+   "title": "关于统一采用中国企业会计准则编制财务报告的公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-12-05/1225710044.PDF",
+   "category": "filing",
+   "signals": {
+    "results": 0
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "东山精密",
+   "published": "2026-12-05",
+   "title": "关于开展外汇套期保值业务的可行性分析报告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-12-05/1225710039.PDF",
+   "category": "filing",
+   "signals": {
+    "results": 0
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "东山精密",
+   "published": "2026-12-05",
+   "title": "关于开展外汇套期保值业务的公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-12-05/1225710037.PDF",
+   "category": "filing",
+   "signals": {
+    "results": 3
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "东山精密",
+   "published": "2026-12-05",
+   "title": "关于开展商品期货套期保值业务的可行性分析报告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-12-05/1225710034.PDF",
+   "category": "filing",
+   "signals": {
+    "results": 0
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "东山精密",
+   "published": "2026-12-05",
+   "title": "关于开展商品期货套期保值业务的公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-12-05/1225710032.PDF",
+   "category": "filing",
+   "signals": {
+    "results": 2
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "东山精密",
+   "published": "2026-12-05",
+   "title": "关于对全资子公司增资的公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-12-05/1225710029.PDF",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "东山精密",
+   "published": "2026-12-05",
+   "title": "关于召开2026年度第四次临时股东会的通知",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-12-05/1225710031.PDF",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "东山精密",
+   "published": "2026-12-05",
+   "title": "关于变更注册资本并修订《公司章程》的公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-12-05/1225710042.PDF",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "东山精密",
+   "published": "2026-12-05",
+   "title": "关于2027年度日常关联交易额度预计的公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-12-05/1225710040.PDF",
+   "category": "filing",
+   "signals": {
+    "orders": 4
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "东山精密",
+   "published": "2026-12-05",
+   "title": "关于2027年度对外担保额度预计的公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-12-05/1225710035.PDF",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "东山精密",
+   "published": "2026-12-05",
+   "title": "公司章程（2026年12月修订）",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-12-05/1225710043.PDF",
+   "category": "filing",
+   "signals": {
+    "results": 7,
+    "orders": 50
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "JP-TDnet",
+   "issuer": "ＴＯＷＡ",
+   "published": "2026-12-04",
+   "title": "主要株主及び主要株主である筆頭株主の異動に関するお知らせ",
+   "url": "https://www.release.tdnet.info/inbs/140120261204591942.pdf",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
+  {
+   "source": "JP-TDnet",
+   "issuer": "ＳＭＣ",
+   "published": "2026-12-04",
+   "title": "自己株式の取得状況に関するお知らせ",
+   "url": "https://www.release.tdnet.info/inbs/140120261204591723.pdf",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "胜宏科技",
+   "published": "2026-12-04",
+   "title": "H股公告-证券变动月报表",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225709965.PDF",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "胜宏科技",
+   "published": "2026-12-04",
+   "title": "H股公告-翌日披露报表",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225709966.PDF",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "南亚新材",
+   "published": "2026-12-04",
+   "title": "第四届董事会第六次会议决议公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705449.PDF",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "南亚新材",
+   "published": "2026-12-04",
+   "title": "国浩律师（上海）事务所关于南亚新材料科技股份有限公司回购注销2025年员工持股计划未解锁股份的法律意见书",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705431.PDF",
+   "category": "filing",
+   "signals": {
+    "results": 4
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "南亚新材",
+   "published": "2026-12-04",
+   "title": "关于回购注销公司2025年员工持股计划未解锁股份并减少公司注册资本的提示性公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705462.PDF",
+   "category": "filing",
+   "signals": {
+    "results": 2
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "南亚新材",
+   "published": "2026-12-04",
+   "title": "关于召开2026年第五次临时股东会的通知",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705435.PDF",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "南亚新材",
+   "published": "2026-12-04",
+   "title": "关于变更公司注册资本、修订《公司章程》并办理工商变更登记的公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705437.PDF",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "南亚新材",
+   "published": "2026-12-04",
+   "title": "公司章程（2026年12月）",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705415.PDF",
+   "category": "filing",
+   "signals": {
+    "results": 9,
+    "orders": 44
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "南亚新材",
+   "published": "2026-12-04",
+   "title": "2026年第五次临时股东会会议资料",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705432.PDF",
+   "category": "filing",
+   "signals": {
+    "results": 3
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "JP-TDnet",
+   "issuer": "東ソー",
+   "published": "2026-12-03",
+   "title": "自己株式の取得状況に関するお知らせ",
+   "url": "https://www.release.tdnet.info/inbs/140120261202590816.pdf",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "大族数控",
+   "published": "2026-12-03",
+   "title": "H股公告-截至2026年11月30日止月份之股份发行人的证券变动月报表",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225706756.PDF",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "南亚新材",
+   "published": "2026-12-03",
+   "title": "关于以集中竞价交易方式首次回购公司股份暨回购进展的公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225703141.PDF",
+   "category": "filing",
+   "signals": {
+    "results": 1
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "JP-TDnet",
+   "issuer": "京セラ",
+   "published": "2026-12-03",
+   "title": "自己株式の取得状況に関するお知らせ",
+   "url": "https://www.release.tdnet.info/inbs/140120261201589745.pdf",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "东山精密",
+   "published": "2026-12-03",
+   "title": "关于回购公司股份的进展公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225704548.PDF",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "东山精密",
+   "published": "2026-12-03",
+   "title": "H股公告（证券变动月报表）",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225704549.PDF",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
+  {
+   "source": "JP-TDnet",
+   "issuer": "東レ",
+   "published": "2026-12-02",
+   "title": "自己株式の取得状況に関するお知らせ",
+   "url": "https://www.release.tdnet.info/inbs/140120261202590338.pdf",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
+  {
+   "source": "JP-TDnet",
+   "issuer": "日立",
+   "published": "2026-12-02",
+   "title": "自己株式の取得状況に関するお知らせ(会社法第459条第1項の規定による定款の定めに基づく自己株式の取得)",
+   "url": "https://www.release.tdnet.info/inbs/140120261202590676.pdf",
+   "category": "filing",
+   "signals": {
+    "results": 2
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "南亚新材",
+   "published": "2026-12-02",
+   "title": "关于以集中竞价交易方式回购股份的回购报告书",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-12-02/1225699489.PDF",
+   "category": "filing",
+   "signals": {
+    "results": 0
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "华正新材",
+   "published": "2026-12-02",
+   "title": "浙江华正新材料股份有限公司股票交易异常波动公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-12-02/1225699724.PDF",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "华正新材",
+   "published": "2026-12-02",
+   "title": "浙江华正新材料股份有限公司关于以集中竞价交易方式回购股份的进展公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-12-02/1225699698.PDF",
+   "category": "filing",
+   "signals": {
+    "results": 1
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "JP-TDnet",
+   "issuer": "信越化",
+   "published": "2026-12-02",
+   "title": "自己株式立会外買付取引（ToSTNeT-3）による自己株式の取得結果に関するお知らせ",
+   "url": "https://www.release.tdnet.info/inbs/140120261201590291.pdf",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "东山精密",
+   "published": "2026-12-02",
+   "title": "关于注销部分A股回购股份减少注册资本暨通知债权人的公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-12-02/1225701298.PDF",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "东山精密",
+   "published": "2026-12-02",
+   "title": "2026年度第三次临时股东会法律意见书",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-12-02/1225701297.PDF",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "东山精密",
+   "published": "2026-12-02",
+   "title": "2026年度第三次临时股东会决议公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-12-02/1225701296.PDF",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "胜宏科技",
+   "published": "2026-12-01",
+   "title": "关于回购公司股份的进展公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-12-01/1225701239.PDF",
+   "category": "filing",
+   "signals": {
+    "results": 1
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "生益科技",
+   "published": "2026-12-01",
+   "title": "生益科技董事、高级管理人员薪酬管理制度（2026年11月修订）",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-12-01/1225697757.PDF",
+   "category": "filing",
+   "signals": {
+    "results": 2
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "生益科技",
+   "published": "2026-12-01",
+   "title": "生益科技股票交易异常波动公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-12-01/1225697759.PDF",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "生益科技",
+   "published": "2026-12-01",
+   "title": "生益科技第十一届董事会第二十三次会议决议公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-12-01/1225697755.PDF",
+   "category": "filing",
+   "signals": {
+    "results": 2
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "生益科技",
+   "published": "2026-12-01",
+   "title": "生益科技关于预计2027年度日常关联交易的公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-12-01/1225697756.PDF",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "生益科技",
+   "published": "2026-12-01",
+   "title": "生益科技关于召开2026年第三次临时股东会的通知",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-12-01/1225697752.PDF",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "生益科技",
+   "published": "2026-12-01",
+   "title": "生益科技2026年第三次临时股东会会议资料",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-12-01/1225697758.PDF",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "沪电股份",
+   "published": "2026-12-01",
+   "title": "关于回购公司股份的进展公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-12-01/1225696183.PDF",
+   "category": "filing",
+   "signals": {
+    "results": 1
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "南亚新材",
+   "published": "2026-12-01",
+   "title": "国浩律师（上海）事务所关于南亚新材料科技股份有限公司2026年第四次临时股东会的法律意见书",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-12-01/1225696324.PDF",
+   "category": "filing",
+   "signals": {},
+   "scan": "no_text"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "南亚新材",
+   "published": "2026-12-01",
+   "title": "2026年第四次临时股东会决议公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-12-01/1225696291.PDF",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "大族数控",
+   "published": "2026-11-28",
+   "title": "北京市君合律师事务所关于深圳市大族数控科技股份有限公司2026年A股限制性股票激励计划（草案）的法律意见书",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-11-28/1225691776.PDF",
+   "category": "filing",
+   "signals": {
+    "results": 3
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "大族数控",
+   "published": "2026-11-28",
+   "title": "关于召开2026年第四次临时股东会的通知",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-11-28/1225691775.PDF",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "生益科技",
+   "published": "2026-11-26",
+   "title": "生益科技关于股份回购实施结果暨股份变动的公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-11-26/1225688782.PDF",
+   "category": "filing",
+   "signals": {
+    "results": 2
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "大族数控",
+   "published": "2026-11-26",
+   "title": "关于回购公司A股股份实施完成暨股份变动的公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-11-26/1225688407.PDF",
+   "category": "filing",
+   "signals": {
+    "results": 1
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "华正新材",
+   "published": "2026-11-26",
+   "title": "浙江华正新材料股份有限公司关于以集中竞价交易方式回购股份的进展公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-11-26/1225687642.PDF",
+   "category": "filing",
+   "signals": {
+    "results": 1
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "东山精密",
+   "published": "2026-11-26",
+   "title": "H股公告（翌日披露报表）",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-11-26/1225688384.PDF",
+   "category": "filing",
+   "signals": {
+    "price": 2
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "胜宏科技",
+   "published": "2026-11-25",
+   "title": "H股公告-翌日披露报表",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-11-25/1225688842.PDF",
+   "category": "filing",
+   "signals": {
+    "price": 1
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "大族数控",
+   "published": "2026-11-25",
+   "title": "H股公告-翌日披露报表",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-11-25/1225688475.PDF",
+   "category": "filing",
+   "signals": {
+    "price": 1
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "南亚新材",
+   "published": "2026-11-25",
+   "title": "关于回购股份事项前十大股东和前十大无限售条件股东持股情况的公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-11-25/1225686757.PDF",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "南亚新材",
+   "published": "2026-11-25",
+   "title": "关于全资子公司投资建设高端覆铜板生产项目的公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-11-25/1225686761.PDF",
+   "category": "filing",
+   "signals": {
+    "capacity": 2,
+    "orders": 4
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "华正新材",
+   "published": "2026-11-25",
+   "title": "浙江华正新材料股份有限公司关于为全资子公司提供担保的公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-11-25/1225685388.PDF",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "胜宏科技",
+   "published": "2026-11-24",
+   "title": "第五届董事会第二十一次会议决议公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-11-24/1225686773.PDF",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "胜宏科技",
+   "published": "2026-11-24",
+   "title": "关于首次回购公司股份的公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-11-24/1225686774.PDF",
+   "category": "filing",
+   "signals": {
+    "results": 1
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "胜宏科技",
+   "published": "2026-11-24",
+   "title": "关于2026年前三季度利润分配方案的公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-11-24/1225686772.PDF",
+   "category": "filing",
+   "signals": {
+    "results": 1
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "大族数控",
+   "published": "2026-11-24",
+   "title": "H股公告-翌日披露报表",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-11-24/1225685843.PDF",
+   "category": "filing",
+   "signals": {
+    "price": 1
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "华正新材",
+   "published": "2026-11-24",
+   "title": "浙江华正新材料股份有限公司关于向特定对象发行A股股票申请收到上海证券交易所审核意见的公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-11-24/1225683974.PDF",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "东山精密",
+   "published": "2026-11-24",
+   "title": "关于公司境外上市外资股（H股）调入港股通标的证券名单的公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-11-24/1225683208.PDF",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "大族数控",
+   "published": "2026-11-23",
+   "title": "H股公告-翌日披露报表",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-11-23/1225683889.PDF",
+   "category": "filing",
+   "signals": {
+    "price": 1
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "东山精密",
+   "published": "2026-11-23",
+   "title": "关于部分行使超额配售权、稳定价格行动及稳定价格期结束的公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-11-23/1225682713.PDF",
+   "category": "filing",
+   "signals": {
+    "price": 1,
+    "orders": 1
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "胜宏科技",
+   "published": "2026-11-21",
+   "title": "回购股份报告书",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-11-21/1225682491.PDF",
+   "category": "filing",
+   "signals": {
+    "results": 0
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "胜宏科技",
+   "published": "2026-11-21",
+   "title": "关于召开2026年第四次临时股东会的通知",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-11-21/1225682492.PDF",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "生益科技",
+   "published": "2026-11-21",
+   "title": "生益科技关于股份回购进展公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-11-21/1225681764.PDF",
+   "category": "filing",
+   "signals": {
+    "results": 2
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "深南电路",
+   "published": "2026-11-21",
+   "title": "股票交易异常波动公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-11-21/1225682195.PDF",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "深南电路",
+   "published": "2026-11-21",
+   "title": "关于参加2026年度深圳辖区上市公司投资者网上集体接待日的公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-11-21/1225682196.PDF",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "沪电股份",
+   "published": "2026-11-21",
+   "title": "关于以集中竞价交易方式首次回购公司股份的公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-11-21/1225682149.PDF",
+   "category": "filing",
+   "signals": {
+    "results": 1
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "华正新材",
+   "published": "2026-11-21",
+   "title": "浙江华正新材料股份有限公司关于新增回购专用证券账户的公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-11-21/1225680511.PDF",
+   "category": "filing",
+   "signals": {
+    "results": 1
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "沪电股份",
+   "published": "2026-11-20",
+   "title": "关于为控股子公司提供担保的进展公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-11-20/1225678964.PDF",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "大族数控",
+   "published": "2026-11-20",
+   "title": "第三届董事会第三次会议决议公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-11-20/1225681971.PDF",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "大族数控",
+   "published": "2026-11-20",
+   "title": "关于回购公司A股股份进展情况的自愿性信息披露公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-11-20/1225681972.PDF",
+   "category": "filing",
+   "signals": {
+    "results": 1
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "大族数控",
+   "published": "2026-11-20",
+   "title": "H股公告-翌日披露报表",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-11-20/1225681973.PDF",
+   "category": "filing",
+   "signals": {
+    "price": 1
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "大族数控",
+   "published": "2026-11-19",
+   "title": "关于首次回购公司A股股份的公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-11-19/1225678037.PDF",
+   "category": "filing",
+   "signals": {
+    "results": 1
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "大族数控",
+   "published": "2026-11-19",
+   "title": "H股公告-翌日披露报表",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-11-19/1225679777.PDF",
+   "category": "filing",
+   "signals": {
+    "price": 1
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "大族数控",
+   "published": "2026-11-19",
+   "title": "H股公告-翌日披露报表",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-11-19/1225678690.PDF",
+   "category": "filing",
+   "signals": {
+    "price": 1
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "南亚新材",
+   "published": "2026-11-19",
+   "title": "关于回购股份事项前十大股东和前十大无限售条件股东持股情况的公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-11-19/1225677198.PDF",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "胜宏科技",
+   "published": "2026-11-18",
+   "title": "关于回购事项前十大股东及前十大无限售股东持股情况的公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-11-18/1225678458.PDF",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "胜宏科技",
+   "published": "2026-11-18",
+   "title": "关于取得金融机构股票回购专项贷款承诺函的公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-11-18/1225678459.PDF",
+   "category": "filing",
+   "signals": {
+    "capacity": 1,
+    "orders": 1
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "生益科技",
+   "published": "2026-11-18",
+   "title": "生益科技股票交易异常波动公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-11-18/1225676582.PDF",
+   "category": "filing",
+   "signals": {
+    "orders": 1
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "生益科技",
+   "published": "2026-11-18",
+   "title": "生益科技2026年第二次临时股东会决议公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-11-18/1225676578.PDF",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "生益科技",
+   "published": "2026-11-18",
+   "title": "北京市康达（广州）律师事务所关于生益科技2026年第二次临时股东会的法律意见书",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-11-18/1225676576.PDF",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "生益科技",
+   "published": "2026-11-17",
+   "title": "生益科技关于湖南绿晟环保股份有限公司及其下属公司互相提供担保的进展公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-11-17/1225673675.PDF",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "华正新材",
+   "published": "2026-11-17",
+   "title": "浙江华正新材料股份有限公司关于调整回购股份资金来源暨收到回购专项贷款承诺函的公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-11-17/1225672646.PDF",
+   "category": "filing",
+   "signals": {
+    "results": 1
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "胜宏科技",
+   "published": "2026-11-16",
+   "title": "董事会薪酬与考核委员会关于2026年A股限制性股票激励计划调整及首次授予相关事项的核查意见",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-11-16/1225674438.PDF",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "胜宏科技",
+   "published": "2026-11-16",
+   "title": "第五届董事会第二十次会议决议公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-11-16/1225674435.PDF",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "胜宏科技",
+   "published": "2026-11-16",
+   "title": "君合律师事务所上海分所关于胜宏科技(惠州)股份有限公司2026年A股限制性股票激励计划调整首次授予激励对象名单、授予数量及首次授予事项的法律意见书",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-11-16/1225674439.PDF",
+   "category": "filing",
+   "signals": {
+    "results": 2
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "胜宏科技",
+   "published": "2026-11-16",
+   "title": "关于调整2026年A股限制性股票激励计划首次授予激励对象名单及授予数量的公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-11-16/1225674437.PDF",
+   "category": "filing",
+   "signals": {
+    "results": 2
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "胜宏科技",
+   "published": "2026-11-16",
+   "title": "关于回购公司股份方案的公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-11-16/1225674434.PDF",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "胜宏科技",
+   "published": "2026-11-16",
+   "title": "关于向三级全资子公司增资的公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-11-16/1225674433.PDF",
+   "category": "filing",
+   "signals": {
+    "capacity": 1,
+    "orders": 1,
+    "lead_time": 2
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "胜宏科技",
+   "published": "2026-11-16",
+   "title": "关于向2026年A股限制性股票激励计划激励对象首次授予限制性股票的公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-11-16/1225674440.PDF",
+   "category": "filing",
+   "signals": {
+    "results": 2
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "胜宏科技",
+   "published": "2026-11-16",
+   "title": "关于2027年度担保额度预计的公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-11-16/1225674436.PDF",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "大族数控",
+   "published": "2026-11-16",
+   "title": "关于取得金融机构股票回购专项贷款承诺函的公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-11-16/1225672616.PDF",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "沪电股份",
+   "published": "2026-11-14",
+   "title": "关于回购股份事项前十名股东和前十名无限售条件股东持股情况的公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-11-14/1225671034.PDF",
+   "category": "filing",
+   "signals": {
+    "results": 1
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "沪电股份",
+   "published": "2026-11-14",
+   "title": "关于取得金融机构股票回购专项贷款承诺函的公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-11-14/1225671033.PDF",
+   "category": "filing",
+   "signals": {
+    "results": 1
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "南亚新材",
+   "published": "2026-11-14",
+   "title": "董事会议事规则（2026年11月）",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-11-14/1225671581.PDF",
+   "category": "filing",
+   "signals": {
+    "results": 2
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "南亚新材",
+   "published": "2026-11-14",
+   "title": "第四届董事会第四次会议决议公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-11-14/1225671563.PDF",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "南亚新材",
+   "published": "2026-11-14",
+   "title": "关于召开2026年第四次临时股东会的通知",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-11-14/1225671573.PDF",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "南亚新材",
+   "published": "2026-11-14",
+   "title": "关于变更公司注册资本、修订《公司章程》及部分公司治理制度并办理工商变更登记的公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-11-14/1225671571.PDF",
+   "category": "filing",
+   "signals": {
+    "results": 1
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "南亚新材",
+   "published": "2026-11-14",
+   "title": "关于以集中竞价交易方式回购公司股份方案的公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-11-14/1225671561.PDF",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "南亚新材",
+   "published": "2026-11-14",
+   "title": "公司章程（2026年11月）",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-11-14/1225671582.PDF",
+   "category": "filing",
+   "signals": {
+    "results": 9,
+    "orders": 44
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "南亚新材",
+   "published": "2026-11-14",
+   "title": "2026年第四次临时股东会会议资料",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-11-14/1225671559.PDF",
+   "category": "filing",
+   "signals": {
+    "results": 3
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "生益科技",
+   "published": "2026-11-13",
+   "title": "生益科技关于股份回购进展公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-11-13/1225668785.PDF",
+   "category": "filing",
+   "signals": {
+    "results": 2
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "大族数控",
+   "published": "2026-11-13",
+   "title": "回购股份报告书",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-11-13/1225671668.PDF",
+   "category": "filing",
+   "signals": {
+    "results": 0
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "大族数控",
+   "published": "2026-11-13",
+   "title": "关于回购股份事项前十名股东和前十名无限售条件股东持股情况的公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-11-13/1225671669.PDF",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "东山精密",
+   "published": "2026-11-12",
+   "title": "关于召开2026年度第三次临时股东会的通知",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-11-12/1225667010.PDF",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "华正新材",
+   "published": "2026-11-11",
+   "title": "浙江华正新材料股份有限公司关于以集中竞价交易方式首次回购公司股份的公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-11-11/1225664737.PDF",
+   "category": "filing",
+   "signals": {
+    "results": 1
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "沪电股份",
+   "published": "2026-11-10",
+   "title": "第八届董事会第二十三次会议决议公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-11-10/1225664247.PDF",
+   "category": "filing",
+   "signals": {
+    "results": 2
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "沪电股份",
+   "published": "2026-11-10",
+   "title": "关于实际控制人增持股份计划的公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-11-10/1225664246.PDF",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "沪电股份",
+   "published": "2026-11-10",
+   "title": "关于以集中竞价交易方式回购公司股份方案暨回购报告书的公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-11-10/1225664245.PDF",
+   "category": "filing",
+   "signals": {
+    "results": 0
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "南亚新材",
+   "published": "2026-11-10",
+   "title": "关于公司董事长、实际控制人之一提议回购公司股份的提示性公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-11-10/1225664324.PDF",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "华正新材",
+   "published": "2026-11-10",
+   "title": "浙江华正新材料股份有限公司关于回购股份事项前十大股东和前十大无限售条件股东持股情况的公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-11-10/1225662875.PDF",
+   "category": "filing",
+   "signals": {
+    "results": 1
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "深南电路",
+   "published": "2026-11-09",
+   "title": "关于收到控股股东2026年度现金分红提议的公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-11-09/1225661968.PDF",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "深南电路",
+   "published": "2026-11-09",
+   "title": "关于2026年度向特定对象发行股票申请获得中国证券监督管理委员会同意注册批复的公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-11-09/1225662824.PDF",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "深南电路",
+   "published": "2026-11-09",
+   "title": "2026年度向特定对象发行股票募集说明书（注册稿）",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-11-09/1225662825.PDF",
+   "category": "filing",
+   "signals": {
+    "capacity": 5,
+    "results": 5,
+    "orders": 6,
+    "price": 39
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "大族数控",
+   "published": "2026-11-09",
+   "title": "第三届董事会第二次会议决议公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-11-09/1225663946.PDF",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "大族数控",
+   "published": "2026-11-09",
+   "title": "关于回购公司A股股份方案的公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-11-09/1225663945.PDF",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "沪电股份",
+   "published": "2026-11-07",
+   "title": "关于董事长提议回购公司股份的提示性公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-11-07/1225661967.PDF",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "南亚新材",
+   "published": "2026-11-07",
+   "title": "关于召开2026年第三季度现场业绩说明会暨投资者集体接待日活动的公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-11-07/1225661597.PDF",
+   "category": "filing",
+   "signals": {
+    "results": 0
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "南亚新材",
+   "published": "2026-11-07",
+   "title": "关于2025年限制性股票激励计划首次授予部分第一个归属期归属结果暨股份上市的公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-11-07/1225661593.PDF",
+   "category": "filing",
+   "signals": {
+    "results": 4
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "东山精密",
+   "published": "2026-11-07",
+   "title": "H股公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-11-07/1225662600.PDF",
+   "category": "filing",
+   "signals": {
+    "orders": 2,
+    "results": 2,
+    "capacity": 6
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "胜宏科技",
+   "published": "2026-11-06",
+   "title": "关于公司经营和回购情况的公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-11-06/1225660607.pdf",
+   "category": "filing",
+   "signals": {
+    "capacity": 1,
+    "orders": 1,
+    "results": 1
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "胜宏科技",
+   "published": "2026-11-06",
+   "title": "H股公告-证券变动月报表",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-11-06/1225661683.PDF",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "大族数控",
+   "published": "2026-11-06",
+   "title": "第三届董事会第一次会议决议公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-11-06/1225662097.PDF",
+   "category": "filing",
+   "signals": {
+    "capacity": 4,
+    "orders": 4
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "大族数控",
+   "published": "2026-11-06",
+   "title": "北京市君合律师事务所关于深圳市大族数控科技股份有限公司2026年第三次临时股东会的法律意见书",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-11-06/1225662099.PDF",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "大族数控",
+   "published": "2026-11-06",
+   "title": "关于董事会完成换届选举及聘任高级管理人员、内部审计部负责人、证券事务代表的公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-11-06/1225662096.PDF",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "大族数控",
+   "published": "2026-11-06",
+   "title": "H股公告-建议变更H股全球发售所得款项用途",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-11-06/1225662443.PDF",
+   "category": "filing",
+   "signals": {
+    "price": 1,
+    "capacity": 2,
+    "results": 4,
+    "orders": 5
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "大族数控",
+   "published": "2026-11-06",
+   "title": "2026年第三次临时股东会决议公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-11-06/1225662098.PDF",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "华正新材",
+   "published": "2026-11-06",
+   "title": "浙江华正新材料股份有限公司第六届董事会第六次会议决议公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-11-06/1225659098.PDF",
+   "category": "filing",
+   "signals": {
+    "results": 1
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "华正新材",
+   "published": "2026-11-06",
+   "title": "浙江华正新材料股份有限公司关于参与投资的新材料类投资基金完成工商变更登记的公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-11-06/1225659084.PDF",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "华正新材",
+   "published": "2026-11-06",
+   "title": "浙江华正新材料股份有限公司关于以集中竞价方式回购股份的方案暨回购报告书",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-11-06/1225659090.PDF",
+   "category": "filing",
+   "signals": {
+    "results": 0
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "东山精密",
+   "published": "2026-11-06",
+   "title": "第七届董事会第七次会议决议公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-11-06/1225660616.pdf",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "东山精密",
+   "published": "2026-11-06",
+   "title": "关于注销部分A股回购股份暨减少注册资本的公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-11-06/1225660614.pdf",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "东山精密",
+   "published": "2026-11-06",
+   "title": "关于公司股份回购事项的公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-11-06/1225660615.pdf",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "生益科技",
+   "published": "2026-11-04",
+   "title": "生益科技股票交易异常波动公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-11-04/1225656000.PDF",
+   "category": "filing",
+   "signals": {
+    "orders": 1,
+    "results": 1
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "大族数控",
+   "published": "2026-11-04",
+   "title": "H股公告-截至2026年10月31日止月份之股份发行人的证券变动月报表",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-11-04/1225657152.PDF",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "生益科技",
+   "published": "2026-11-03",
+   "title": "生益科技关于股份回购进展公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-11-03/1225652235.PDF",
+   "category": "filing",
+   "signals": {
+    "results": 2
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "胜宏科技",
+   "published": "2026-10-30",
+   "title": "第五届董事会第十九次会议决议公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225644767.PDF",
+   "category": "filing",
+   "signals": {
+    "results": 1
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "胜宏科技",
+   "published": "2026-10-30",
+   "title": "关于2026年第一期A股员工持股计划完成股票购买的公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225649590.PDF",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "胜宏科技",
+   "published": "2026-10-30",
+   "title": "2026年第一期A股员工持股计划第一次持有人会议决议公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225649591.PDF",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "胜宏科技",
+   "published": "2026-10-30",
+   "title": "2026年三季度报告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225644765.PDF",
+   "category": "filing",
+   "signals": {
+    "results": 0,
+    "capacity": 3
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "生益科技",
+   "published": "2026-10-30",
+   "title": "生益科技第十一届董事会第二十二次会议决议公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225644524.PDF",
+   "category": "filing",
+   "signals": {
+    "results": 1
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "生益科技",
+   "published": "2026-10-30",
+   "title": "生益科技关于股份回购进展公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225644517.PDF",
+   "category": "filing",
+   "signals": {
+    "results": 2
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "生益科技",
+   "published": "2026-10-30",
+   "title": "生益科技关于增加2026年度日常关联交易预计额度的公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225644491.PDF",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "生益科技",
+   "published": "2026-10-30",
+   "title": "生益科技关于召开2026年第二次临时股东会的通知",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225644513.PDF",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "生益科技",
+   "published": "2026-10-30",
+   "title": "生益科技关于召开2026年第三季度业绩说明会的公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225644487.PDF",
+   "category": "filing",
+   "signals": {
+    "results": 0
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "生益科技",
+   "published": "2026-10-30",
+   "title": "生益科技2026年第二次临时股东会会议资料",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225644506.PDF",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "生益科技",
+   "published": "2026-10-30",
+   "title": "生益科技2026年第三季度报告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225644504.PDF",
+   "category": "filing",
+   "signals": {
+    "results": 0,
+    "capacity": 3
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "生益科技",
+   "published": "2026-10-30",
+   "title": "生益科技2026年前三季度利润分配方案公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225644508.PDF",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "生益科技",
+   "published": "2026-10-30",
+   "title": "湖南绿晟环保股份有限公司境内期货套期保值管理制度（2026年10月修订）",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225644518.PDF",
+   "category": "filing",
+   "signals": {
+    "orders": 4,
+    "results": 4
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "沪电股份",
+   "published": "2026-10-30",
+   "title": "关于为子公司提供担保的进展公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225639273.PDF",
+   "category": "filing",
+   "signals": {
+    "orders": 2
+   },
+   "scan": "text_first60"
+  }
+ ]
+}
