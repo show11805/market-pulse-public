@@ -89,6 +89,42 @@ jobs:
           j=load('revenue_monthly/meta.json');check('營收歷史','revenue_monthly_history',j.get('target_month'),d.day==17 and 1700<=hm<2300,j.get('target_month')==prev and (d.day<17 or j.get('updated_at_taipei','')[:10]>=str(d.replace(day=17))) and j.get('complete') is True and fileok('revenue_monthly/months/'+prev+'.csv'),1517,'連續月份及目標月檔案')
           report=['# 台股研究｜排程健康中心','',f'台北 {now:%Y-%m-%d %H:%M}　·　到期未通過 {len(errors)} 項　·　要求補跑 {len(repairs)} 項','', '僅監測公開資料。私人研究與 Claude 網頁須在 Claude 確認。灰色請看實際日期，非交易日不代表失敗。','', '| 公開來源與執行紀錄 | 資料日期或產檔時間 | 狀態 | 驗證範圍 |','|---|---|---|---|',*rows,'','## 市場廣度　'+day,'','各欄依序為線上家數 / 線下家數 / 線上比例。合計按有效家數加權，等於均線歸線下。','','| 均線 | 上市 | 上櫃 | 合計 |','|---|---|---|---|',*table,'','[巡檢紀錄]('+base+'/actions/workflows/health.yml) · [外資台指期](https://show11805.github.io/market-pulse-public/)','']
           if not table: report.append('本次無可驗證廣度資料。')
+          # Repository size from GitHub in KiB, independent of market-data repairs.
+          def capacity_level(kib):
+              return sum(kib >= limit*1024 for limit in (500,1024,3072))
+          assert [capacity_level(n) for n in (0,511999,512000,1048575,1048576,3145727,3145728)] == [0,0,1,1,2,2,3]
+          capacity=['## GitHub 儲存庫容量','']
+          history=P('capacity_history.json')
+          try:
+              samples=json.loads(history.read_text()) if history.exists() else {}
+              if not isinstance(samples,dict) or not all(type(v)==int and v>=0 and dt.date.fromisoformat(k)<=d for k,v in samples.items()):
+                  raise ValueError('invalid history')
+              kib=None
+              for attempt in range(2):
+                  try:
+                      value=json.loads(subprocess.check_output(['gh','api','repos/'+repo,'--jq','.size'],text=True,timeout=15))
+                      if type(value) is int and value>=0:
+                          kib=value
+                          break
+                  except (ValueError,subprocess.SubprocessError,OSError):
+                      pass
+              if kib is None: raise RuntimeError('size unavailable')
+              samples={k:v for k,v in samples.items() if k>=str(d-dt.timedelta(days=89))}
+              samples[today]=kib
+              def delta(days):
+                  prev=samples.get(str(d-dt.timedelta(days=days)))
+                  return '缺比較日資料' if prev is None else f'{(kib-prev)/1024:+,.2f} MiB'
+              level=capacity_level(kib)
+              label=['🟢 正常','🟡 檢查成長速度','🟠 評估壓縮與分流','🔴 規劃歷史封存'][level]
+              history.write_text(json.dumps(samples,indent=2,sort_keys=True)+'\n')
+              capacity += [f'**容量狀態：{label}**　·　{(kib/1024):,.2f} MiB（{kib:,} KiB）', '',
+                           f'近 7 天淨變化：{delta(7)}　·　近 30 天淨變化：{delta(30)}','']
+              if level: print(f'::warning::容量巡檢 {label} {kib/1024:.2f} MiB')
+          except Exception as exc:
+              capacity += ['**容量狀態：⚪ 未能查證**　·　請檢查 GitHub 容量讀取與歷史檔。','']
+              print('::warning::容量未能查證 '+type(exc).__name__)
+          capacity += ['依 GitHub 回報的儲存庫大小，可能延遲。內部提醒門檻為 500 MiB、1 GiB、3 GiB。每天保留最新成功值，保存 90 天。','']
+          report[6:6]=capacity
           text='\n'.join(report);P('HEALTH.md').write_text(text);P(os.environ['GITHUB_STEP_SUMMARY']).write_text(text)
           if errors: print('::warning::待驗證 '+','.join(errors))
           PY
@@ -97,6 +133,7 @@ jobs:
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add -- HEALTH.md
+          if test -f capacity_history.json; then git add -- capacity_history.json; fi
           git diff --cached --quiet && exit 0
           git commit -m 'Refresh market data health'
           for i in 1 2 3; do
