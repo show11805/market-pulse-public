@@ -1,0 +1,155 @@
+name: Global industry news index
+on:
+  workflow_dispatch:
+  schedule:
+    # Taipei 01:17, 05:17, 09:17, 13:17, 17:17, 21:17
+    - cron: '17 1,5,9,13,17,21 * * *'
+permissions:
+  contents: write
+concurrency: global-news-index
+jobs:
+  collect:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - name: Collect public RSS metadata and test the index
+        shell: python
+        run: |
+          import concurrent.futures as cf
+          import datetime as dt
+          import email.utils, html, json, pathlib, re, time, unicodedata
+          import urllib.parse as url, urllib.request as web
+          import xml.etree.ElementTree as ET
+          from collections import Counter
+
+          now = dt.datetime.now(dt.timezone.utc).replace(microsecond=0)
+          path = pathlib.Path('global_news.json')
+          old = json.loads(path.read_text()) if path.exists() else {'items': []}
+          feeds = []
+
+          def search(region, lang, country, query):
+              args = dict(q='('+query+') when:8d', hl=lang, gl=country, ceid=country+':'+lang.split('-')[0])
+              if country == 'CN':
+                  args['ceid'] = 'CN:zh-Hans'
+              feeds.append((region, '', 'https://news.google.com/rss/search?'+url.urlencode(args)))
+
+          search('JP','ja','JP','イビデン OR 日東紡 OR 味の素ビルドアップフィルム OR レゾナック')
+          search('JP','ja','JP','半導体パッケージ OR ガラスクロス OR 光電融合 OR 液冷 OR 低軌道衛星')
+          search('KR','ko','KR','삼성전기 OR LG이노텍 OR SK하이닉스')
+          search('KR','ko','KR','FC-BGA OR HBM OR 유리기판 OR 액침냉각 OR 광통신')
+          search('CN','zh-CN','CN','深南电路 OR 沪电股份 OR 生益科技 OR 胜宏科技')
+          search('CN','zh-CN','CN','高速覆铜板 OR 光模块 OR 服务器液冷 OR 低轨卫星')
+          search('Global','en-US','US','site:trendforce.com OR site:semianalysis.com OR site:omdia.tech.informa.com OR site:techinsights.com OR site:yolegroup.com')
+          search('Global','en-US','US','site:lightcounting.com OR site:cignal.ai OR site:delloro.com OR site:spacenews.com')
+          search('Global','en-US','US','AI server OR co-packaged optics OR advanced packaging OR data center cooling')
+          feeds += [('Global','SpaceNews','https://spacenews.com/feed/'),
+                    ('Global','SemiAnalysis','https://semianalysis.com/feed/'),
+                    ('Global','TrendForce','https://www.trendforce.com/news/feed/'),
+                    ('KR','SK hynix Newsroom','https://news.skhynix.com/feed/'),
+                    ('Global','Cignal AI','https://cignal.ai/feed/')]
+
+          patterns = {'PCB':'PCB|CCL|ABF|BGA|基板|基판|기판|覆铜|载板|電路|电路|ガラスクロス|イビデン|日東紡|生益科技|胜宏|沪电|삼성전기',
+                      'Optics':r'CPO|光通|光模|光電|광통신|optical|optics|photonics',
+                      'Cooling':'散热|液冷|냉각|cooling|thermal',
+                      'Space':'衛星|卫星|위성|satellite|spacecraft|launch|spacex|starlink',
+                      'Chips':'chip|semiconductor|半導体|半导体|반도체|HBM|DRAM|封装|packaging|패키지|하이닉스|パッケージ',
+                      'AI/DC':r'\bAI\b|人工智能|生成AI|인공지능|GPU|server|data cent|服务器|データセンター|데이터센터'}
+
+          def parse_date(value):
+              try:
+                  d = email.utils.parsedate_to_datetime(value)
+              except ValueError:
+                  d = dt.datetime.fromisoformat(value.replace('Z','+00:00'))
+              if not d.tzinfo:
+                  raise ValueError('missing timezone')
+              return d.astimezone(dt.timezone.utc).replace(microsecond=0)
+
+          def collect(feed):
+              region, publisher, address = feed
+              for attempt in range(2):
+                  try:
+                      req = web.Request(address, headers={'User-Agent':'MarketPulsePublic/1.0 (RSS reader)'})
+                      with web.urlopen(req, timeout=15) as response:
+                          data = response.read(4000000)
+                      if b'<!ENTITY' in data.upper():
+                          raise ValueError('invalid feed')
+                      root = ET.fromstring(data)
+                      if root.tag != 'rss':
+                          raise ValueError('unexpected format')
+                      break
+                  except Exception as exc:
+                      if attempt:
+                          return type(exc).__name__, []
+                      time.sleep(2)
+              rows = []
+              for item in root.findall('./channel/item'):
+                  try:
+                      date = parse_date(item.findtext('pubDate') or '')
+                  except (TypeError,ValueError,OverflowError):
+                      continue
+                  if not dt.timedelta(0) <= now-date < dt.timedelta(days=8):
+                      continue
+                  src = publisher or item.findtext('source') or 'unknown'
+                  title = ' '.join(html.unescape(item.findtext('title') or '').split()).removesuffix(' - '+src)
+                  link = (item.findtext('link') or '').strip().split('#')[0]
+                  if not title or not link.startswith(('https://','http://')) or len(link)>1800:
+                      continue
+                  tags = [k for k,v in patterns.items() if re.search(v,title,re.I)] or ['Other']
+                  rows.append(dict(region=region, published=date.isoformat(), title=title[:320], source=src[:100],
+                                   tags=tags, url=link, kind='publisher' if publisher else 'redirect'))
+              return 'ok', sorted(rows, key=lambda x:x['published'], reverse=True)[:20]
+
+          with cf.ThreadPoolExecutor(3) as pool:
+              results = list(pool.map(collect, feeds))
+          status = []
+          fresh = []
+          for (region, publisher, address), (state, rows) in zip(feeds, results):
+              status.append(dict(region=region, feed=publisher or url.parse_qs(url.urlsplit(address).query)['q'][0], state=state, matched=len(rows)))
+              fresh.extend(rows)
+          print(json.dumps(status,ensure_ascii=False))
+          if not fresh:
+              raise SystemExit('No recent results. Keeping the last successful index.')
+
+          def dedup(rows):
+              links, titles = set(), set()
+              for row in sorted(rows, key=lambda x:(x['kind']=='publisher', x['published']), reverse=True):
+                  key = re.sub(r'[\W_]+','',unicodedata.normalize('NFKC',row['title']).casefold())
+                  link = re.sub(r'[?&]utm_.*','',row['url'])
+                  if not key or link in links or key in titles:
+                      continue
+                  titles.add(key)
+                  links.add(link)
+                  yield row
+
+          recent = list(dedup(fresh))
+          combined = list(dedup(recent + [r for r in old['items'] if now-parse_date(r['published']) < dt.timedelta(days=30)]))
+          items = sorted(combined,key=lambda x:x['published'], reverse=True)
+          assert len(list(dedup(items+items))) == len(items)
+          assert all(set(r)==set('region published title source tags url kind'.split()) for r in items)
+          counts = Counter(r['region'] for r in recent)
+          for region in ['JP','KR','CN','Global']:
+              if not counts[region]:
+                  print('::warning::No fresh retrieval for '+region)
+          report = dict(version=1, collected_utc=now.isoformat(), retrieved_by_region=counts,
+                        feed_status=status, duplicates_removed=len(fresh)-len(recent), retained=len(items))
+          print('Index:', report['collected_utc'], counts, 'duplicates:',report['duplicates_removed'],'retained:',len(items))
+          with path.open('w') as f:
+              f.write(json.dumps(report,ensure_ascii=False)[:-1]+',"items":[\n')
+              f.write(',\n'.join(json.dumps(r,ensure_ascii=False,separators=(',',':')) for r in items)+'\n]}\n')
+          assert json.loads(path.read_text())['items']==items
+      - name: Publish only the public index
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- global_news.json
+          git diff --cached --quiet && exit 0
+          git commit -m 'Refresh public global industry news index'
+          for n in 1 2 3; do
+            git push origin HEAD:main && exit 0
+            git pull --rebase origin main
+          done
+          exit 1
