@@ -1,0 +1,145 @@
+name: Taiwan market moving averages and institutional flows
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/tw_signals.yml']
+  workflow_run:
+    workflows: ['Taiwan Double Hundred Daily']
+    types: [completed]
+    branches: [main]
+  schedule:
+    - cron: '15 11 * * 1-5'
+    - cron: '35 12 * * 1-5'
+permissions:
+  contents: write
+concurrency:
+  group: tw-signals-main
+  cancel-in-progress: false
+jobs:
+  build:
+    if: github.ref == 'refs/heads/main' && (github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success')
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/cache/restore@v4
+        with:
+          path: .rank-quotes
+          key: rank-quotes-v1-read-${{ github.run_id }}
+          restore-keys: rank-quotes-v1-
+      - name: Verify both markets and build daily signals
+        run: |
+          python3 -u - <<'PY'
+          import json, sys, time, statistics, re
+          from pathlib import Path
+          from datetime import datetime
+          sys.path.insert(0, 'scripts')
+          from double100_fetch import quotes, fetch, TW, OTC
+
+          src = json.loads(Path('tw_double100.json').read_text())
+          dates = [datetime.strptime(x,'%y%m%d').date() for x in src['D'][-60:]]
+          assert len(dates)==60 and dates==sorted(set(dates)) and str(dates[-1])==src['date']
+          universe = {r['k']:r for r in src['universe']}
+          assert len(universe)==len(src['universe'])>=1500
+          path = Path('tw_signals.json')
+          old = json.loads(path.read_text()) if path.exists() else {}
+          assert old.get('date','')<=src['date']
+          hist = []
+          for d in reversed(dates):
+              q=quotes(d)
+              assert all(sum(x[0]==m for x in q.values())>500 for m in ['TWSE','TPEx']), d
+              hist.insert(0,q)
+          print('Validated quote sessions',dates[0],dates[-1],flush=True)
+
+          # Exclude foreign dealers. Signed quantities in shares, never impute missing records.
+          def flows(d,m):
+              tw=m=='市'
+              url=(f'{TW}fund/T86?response=json&date={d:%Y%m%d}&selectType=ALLBUT0999' if tw else
+                   f'{OTC}insti/dailyTrade?date={d:%Y%%2F%m%%2F%d}&type=Daily&sect=AL&response=json')
+              data=fetch(url,tries=2)
+              assert data['date']==d.strftime('%Y%m%d') and data['stat'].lower()=='ok'
+              t=data if tw else data['tables'][0]
+              fields=t['fields']
+              if tw:
+                  assert len(fields)==19 and '外陸資買賣超' in fields[4] and '投信買賣超' in fields[10] and '自營商買賣超' in fields[11]
+              else:
+                  assert len(fields)==24 and all('買賣超股數' in fields[i] for i in [4,13,22,23])
+                  assert t['date']==f'{d.year-1911}/{d:%m/%d}'
+              res={}
+              for r in t['data']:
+                  k=r[0].strip()
+                  if not re.fullmatch('[0-9]{4}',k):continue
+                  def val(i):return int(str(r[i]).replace(',','').strip())
+                  a,b,c,z=(4,10,11,18) if tw else (4,13,22,23)
+                  assert len(r)==len(fields) and k not in res
+                  f,p,s,total=map(val,[a,b,c,z])
+                  assert f==val(2)-val(3) and p==val(b-2)-val(b-1) and f+p+s==total
+                  res[k]=[f,p,s]
+              assert len(res)>500
+              return url,res
+
+          sources=[]
+          tables={}
+          for m in ('市','櫃'):
+              for d in dates[-3:]:
+                  for attempt in range(3):
+                      try:
+                          url,data=flows(d,m)
+                          print(d,m,len(data),flush=True)
+                          tables[m,d]=data
+                          sources.append([str(d),m,url,len(data)])
+                          break
+                      except Exception as exc:
+                          print('Retry',m,d,repr(exc),flush=True)
+                          if attempt==2: raise
+                          time.sleep(6*(attempt+1))
+
+          rows={}
+          counts={}
+          for m,board in [('市','TWSE'),('櫃','TPEx')]:
+              totals=dict(universe=0,ma20=0,ma60=0,above=0,flow3=0,buy3=0)
+              for k,u in universe.items():
+                  if u['m']!=m:continue
+                  totals['universe']+=1
+                  assert abs(hist[-1][k][5]-u['c'])<0.0001
+                  cs=[h[k][5] if k in h and h[k][0]==board else None for h in hist]
+                  def avg(n):
+                      x=cs[-n:]
+                      return statistics.mean(x) if all(v and v>0 for v in x) else None
+                  a,b=avg(20),avg(60)
+                  above=(cs[-1]>max(a,b)) if b else None
+                  totals['ma20']+=a is not None
+                  totals['ma60']+=b is not None
+                  totals['above']+=above is True
+                  v=[tables[m,d].get(k) for d in dates[-3:]]
+                  f,p,s=[[x[i] if x else None for x in v] for i in range(3)]
+                  buy=(min(f)>0 or min(p)>0) if all(v) else None
+                  totals['flow3']+=buy is not None
+                  totals['buy3']+=buy is True
+                  rows[k]=[m,cs[-1],round(a,6) if a else None,round(b,6) if b else None,above,f,p,s,buy]
+              print(m,totals,flush=True)
+              assert totals['ma60']>totals['universe']*.65 and totals['flow3']>totals['universe']*.5
+              counts[m]=totals
+          assert len(rows)==len(universe)
+          result=dict(schema=1,date=src['date'],sessions=list(map(str,dates)),flow_dates=list(map(str,dates[-3:])),
+              columns=['market','close','ma20','ma60','above_both','foreign','trust','dealer','buy3'],
+              unit='shares',source=sources,quotes='TWSE MI_INDEX + TPEx dailyQuotes via double100_fetch',counts=counts,rows=rows)
+          path.write_text(json.dumps(result,ensure_ascii=False,allow_nan=False,separators=(',',':'))+'\n')
+          PY
+      - name: Publish verified public data only
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- tw_signals.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'Update public moving averages and institutional net shares'
+          for i in 1 2 3; do
+            git pull --rebase origin main
+            python3 -c 'import json; assert json.load(open("tw_double100.json"))["date"]==json.load(open("tw_signals.json"))["date"]'
+            git push origin HEAD:main && exit 0
+            sleep 5
+          done
+          exit 1
