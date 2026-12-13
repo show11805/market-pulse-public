@@ -13,7 +13,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           fetch-depth: 1
       - name: Install parsers
@@ -41,7 +41,7 @@ jobs:
                       'results':r'決算|業績|실적|보고서|业绩|报告|營收|財務報告'}
 
           def fetch(link, data=None, **kw):
-              r = requests.request('GET' if data is None else 'POST',link,data=data,timeout=14,**kw)
+              r = requests.request('GET' if data is None else 'POST',link,data=data,timeout=(5,14),**kw)
               r.raise_for_status()
               return r
 
@@ -103,6 +103,9 @@ jobs:
               return len(records)
           for code,name in [('009150','삼성전기'),('011070','LG이노텍'),('000660','SK하이닉스'),('007660','이수페타시스'),('042700','한미반도체'),('222800','심텍')]:
               run('KR '+code,dart,code,name)
+              if status['KR '+code]['state']=='ConnectTimeout':
+                  print('::warning::DART connection timed out. Other DART issuers not checked. Use issuer releases separately.')
+                  break
               time.sleep(.5)
 
           def cn(name):
@@ -119,17 +122,64 @@ jobs:
               run('CN '+name,cn,name)
               time.sleep(.6)
 
+          industry_codes='1815 8358 2383 6213 8039 6274 1303 5475 8021 3167 2467 3131 3583 6187 3680 6223 6510 6438 1560 5443 5434 3535 6679 2367 4958 3037 8046 3189 2368 2313 3044 2486 3017 3324 3653'.split()
           def mops(board):
               link='https://openapi.twse.com.tw/v1/opendata/t187ap05_'+board
               data=fetch(link).json()
               for x in data:
-                  if x['公司代號'] not in '1815 8358 2383 6213 8039 6274 1303 5475 8021 3167 2467 3131 3583 6187 3680 6223 6510 6438 1560 5443 5434 3535 6679 2367 4958 3037 8046 3189 2368 2313 3044 2486 3017 3324 3653'.split(): continue
+                  if x['公司代號'] not in industry_codes: continue
                   date=re.sub(r'\D','',x['出表日期'])
                   d=dt.date(int(date[:-4])+1911,int(date[-4:-2]),int(date[-2:]))
                   fields={k:v for k,v in x.items() if '營業收入' in k or '備註' in k}
                   add('TW-MOPS-'+board,x['公司名稱'],d,x['公司代號']+' '+x['資料年月']+' 月營收',link,'monthly',period=x['資料年月'],metrics=fields)
               return len(data)
-          for board in ['L','O']: run('TW '+board,mops,board)
+          run('TW L',mops,'L')
+
+          def monthly_archive():
+              import csv
+              base=pathlib.Path('revenue_monthly')
+              meta=json.loads((base/'meta.json').read_text())
+              if not meta.get('complete'): return 0
+              month=meta['target_month']
+              fixture=base/'months'/(month+'.csv')
+              data=list(csv.DictReader(fixture.open(encoding='utf-8-sig')))
+              for x in data:
+                  if x['code'] not in industry_codes or any(r['title'].startswith(x['code']+' ') for r in rows): continue
+                  add('TW-MOPS-archive',x['name'],meta['updated_at'][:10],x['code']+' '+month+' 月營收（資料更新日）','https://raw.githubusercontent.com/show11805/market-pulse-public/main/'+str(fixture),'monthly',period=month,metrics={'revenue_k':x['revenue_k']})
+              return len(data)
+          run('TW backup',monthly_archive)
+
+          def newsroom(name,site):
+              soup=BS(fetch(site).content,'xml')
+              articles=soup.find_all('item')
+              for item in articles:
+                  stamp=parsedate_to_datetime(item.pubDate.text).astimezone(dt.timezone(dt.timedelta(hours=9))).date()
+                  href=item.link.get_text(strip=True)
+                  if U.urlsplit(href).hostname != U.urlsplit(site).hostname: continue
+                  add('KR-IR',name,stamp,item.title.get_text(strip=True),href,'company_release')
+              return len(articles)
+          for name,site in [('SK hynix','https://news.skhynix.com/feed/'),('Samsung','https://news.samsung.com/kr/feed')]:
+              run('KR IR '+name,newsroom,name,site)
+
+          def release(name,site):
+              soup=BS(fetch(site).content,'html.parser',from_encoding='utf-8')
+              seen=set()
+              for a in soup.select('a[href]'):
+                  href=U.urljoin(site,a['href'])
+                  if U.urlsplit(href).hostname!=U.urlsplit(site).hostname or href in seen: continue
+                  label=' '.join(a.stripped_strings)
+                  if len(label)<9: continue
+                  for block in [a,a.parent,a.parent.parent]:
+                      text=' '.join(block.stripped_strings)
+                      dates=re.findall(r'(20\d\d)[年./-]\s*(\d{1,2})[月./-]\s*(\d{1,2})',text)
+                      if len(dates)!=1 or len(text)>480: continue
+                      d=dt.date(*map(int,dates[0]))
+                      add('JP-IR',name,d,label,href,'company_release')
+                      seen.add(href)
+                      break
+              return len(seen)
+          for name,site in [('Resonac','https://www.resonac.com/jp/news/'),('日東紡','https://www.nittobo.co.jp/news/'),('信越化学','https://www.shinetsu.co.jp/jp/news/'),('三井化学','https://jp.mitsuichemicals.com/jp/release/'),('DISCO','https://www.disco.co.jp/jp/news/')]:
+              run('JP IR '+name,release,name,site)
 
           def inspect(row):
               hits={}
@@ -158,7 +208,7 @@ jobs:
           cache.update({ident(r):r for r in work})
           items=sorted(cache.values(),key=lambda r:(r['published'],r['issuer'],r['title']),reverse=True)
           assert len(set(map(ident,items)))==len(items)
-          for src in ['JP-TDnet','KR-DART','CN-CNINFO','TW-MOPS-L','TW-MOPS-O']:
+          for src in ['JP-TDnet','KR-DART','CN-CNINFO','TW-MOPS-L','TW-MOPS-archive','KR-IR','JP-IR']:
               group=[r for r in unique.values() if r['source']==src]
               print(src,len(group),[r['title'][:38] for r in group[:2]])
               if not group: print('::warning::No matches for '+src)
