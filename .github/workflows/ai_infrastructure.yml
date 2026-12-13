@@ -1,0 +1,208 @@
+name: AI infrastructure signals
+on:
+  workflow_dispatch:
+  schedule:
+    # Taipei 05:36, 17:36
+    - cron: '36 9,21 * * *'
+permissions:
+  contents: write
+concurrency: ai-infrastructure
+jobs:
+  collect:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 1
+      - name: Install parsers
+        run: |
+          python -m pip install -q requests beautifulsoup4 lxml
+          command -v pdftotext || (sudo apt-get update -qq && sudo apt-get install -y poppler-utils)
+      - name: Collect infrastructure evidence
+        shell: python
+        run: |
+          import datetime as dt, json, re, time, pathlib, urllib.parse as U, subprocess, collections
+          import requests
+          from bs4 import BeautifulSoup as BS
+          from email.utils import parsedate_to_datetime
+
+          now=dt.datetime.now(dt.timezone.utc).replace(microsecond=0)
+          today=str((now+dt.timedelta(hours=8)).date())
+          stamp=now.isoformat()
+          path=pathlib.Path('ai_infrastructure.json')
+          old=json.loads(path.read_text()) if path.exists() else {}
+          sources={}
+          session=requests.Session()
+          session.headers.update({'User-Agent':'MarketPulsePublic research https://github.com/show11805/market-pulse-public (show11805@users.noreply.github.com)'})
+
+          def get(url, **params):
+              for attempt in range(2):
+                  try:
+                      if 'sec.gov/' in url: time.sleep(.45)
+                      r=session.get(url,params=params,timeout=(7,28))
+                      r.raise_for_status()
+                      return r
+                  except requests.RequestException as exc:
+                      if attempt or getattr(exc.response,'status_code',0) in (403,404,429): raise
+                      time.sleep(2)
+
+          def collect(key,fn,*args):
+              prev=old.get('sources',{}).get(key,{})
+              try:
+                  data=fn(*args)
+                  if not data: raise ValueError('no records')
+                  sources[key]=dict(state='ok',checked_utc=stamp,last_ok_utc=stamp,data=data)
+                  print(key,'OK',len(data),flush=True)
+              except Exception as exc:
+                  error=type(exc).__name__+str(getattr(getattr(exc,'response',None),'status_code',''))
+                  sources[key]=dict(state='stale' if prev.get('data') else 'unavailable',error=error,checked_utc=stamp,last_ok_utc=prev.get('last_ok_utc'),data=prev.get('data'))
+                  print('::warning::'+key+' '+error,flush=True)
+
+          # Local permit stages, no geometry, parcel numbers, names or addresses.
+          portal='https://www.loudoun.gov/6439/Data-Center-Dashboard'
+          def county(link,fields):
+              meta=get(link,f='json').json()
+              page=get(link+'/query',where='1=1',outFields=fields,returnGeometry='false',f='json').json()
+              if page.get('exceededTransferLimit') or not page.get('features'): raise ValueError('incomplete layer')
+              records=[x['attributes'] for x in page['features']]
+              def group(k): return dict(sorted(collections.Counter(str(r[k] or 'unknown') for r in records).items()))
+              result=dict(source=portal,layer=link,rows=len(records),edited_epoch_ms=meta.get('editingInfo',{}).get('lastEditDate'))
+              if 'BUILT_STATUS' in fields:
+                  result.update(unit='building records',status=group('BUILT_STATUS'))
+                  for k in ['BP_ISSUE_DT','BP_FINAL_DT']:
+                      counts=collections.Counter()
+                      for r in records:
+                          v=r[k]
+                          if isinstance(v,(float,int)) and v>0:
+                              counts[dt.datetime.fromtimestamp(v/1000,dt.timezone.utc).strftime('%Y-%m')]+=1
+                      result[k+'_by_month']=dict(sorted(counts.items())[-24:])
+              else:
+                  result.update(unit='parcel layer rows, not buildings',status=group('Subcategory'),plan=group('PlanStatus'),category=group('Category'))
+              assert sum(result['status'].values())==len(records)
+              return result
+          collect('Loudoun_planning',county,'https://services1.arcgis.com/MxjRokvPm7bjslyR/arcgis/rest/services/DataCenterParcel_SpatialJoin/FeatureServer/0','Category,Subcategory,PlanStatus')
+          collect('Loudoun_buildings',county,'https://services1.arcgis.com/MxjRokvPm7bjslyR/arcgis/rest/services/Existing_DC_Buildings_Sept1_26/FeatureServer/0','BUILT_STATUS,BP_ISSUE_DT,BP_FINAL_DT')
+
+          def chicago():
+              link='https://data.cityofchicago.org/resource/ydr8-5enu.json'
+              start=str(now.date()-dt.timedelta(days=730))
+              where=f"issue_date >= '{start}T00:00:00' AND (upper(work_description) like '%DATA CENTER%' OR upper(work_description) like '%DATACENTER%')"
+              data=get(link,**{'$select':'issue_date,permit_type,id','$where':where,'$order':'issue_date DESC','$limit':5000}).json()
+              if not data or len(data)>=5000: raise ValueError('permit coverage')
+              return dict(source=link,unit='permits mentioning data centers, including alterations',count=len(data),latest=data[0]['issue_date'][:10],by_month=dict(collections.Counter(x['issue_date'][:7] for x in data)),by_type=dict(collections.Counter(x.get('permit_type','unknown') for x in data)))
+          collect('Chicago_permits',chicago)
+
+          def ercot():
+              home='https://www.ercot.com/committees/board'
+              soup=BS(get(home).content,'html.parser')
+              reports={}
+              for a in soup.select('a[href]'):
+                  url=U.urljoin(home,a['href'])
+                  m=re.search(r'Monthly Operational Overview\s+([A-Za-z]+ 20\d\d)', ' '.join(a.stripped_strings),re.I)
+                  if m and U.urlsplit(url).hostname=='www.ercot.com' and '.pdf' in url.lower():
+                      reports[dt.datetime.strptime(m[1],'%B %Y').strftime('%Y-%m')]=url
+              out=[]
+              for month,url in sorted(reports.items(),reverse=True)[:3]:
+                  pdf=get(url).content
+                  if not pdf.startswith(b'%PDF'): continue
+                  text=subprocess.run(['pdftotext','-layout','-','-'],input=pdf,capture_output=True,timeout=25,check=True).stdout.decode('utf8','replace')
+                  pages={}
+                  for i,page in enumerate(text.split('\f'),1):
+                      if not re.search(r'large load|data center|loads approved|energiz',page,re.I): continue
+                      print('ERCOT',month,i,' '.join(page.split())[:350])
+                      pages[str(i)]=[k for k in ['large load','data center','energiz','approved','request','withdrawn'] if k in page.lower()]
+                  if pages: out.append(dict(month=month,url=url,review_pages=pages,unit='system-wide large loads, not AI-only'))
+              return out
+          collect('ERCOT_grid',ercot)
+
+          # SEC filings and comparable raw facts. Do not sum overlapping YTD intervals.
+          segments={'cloud':'MSFT AMZN GOOGL META ORCL','power':'D DUK AEP VST','construction':'PWR EME FIX','equipment':'VRT ETN','servers':'DELL HPE SMCI NVDA AMD','operator':'EQIX DLR CRWV'}
+          watch={t:k for k,v in segments.items() for t in v.split()}
+          known={'MSFT':789019,'AMZN':1018724,'GOOGL':1652044,'META':1326801,'ORCL':1341439,'D':715957,'DUK':1326160,'AEP':4904,'VST':1692819,'PWR':1050915,'EME':105634,'FIX':1035983,'VRT':1674101,'ETN':1551182,'DELL':1571996,'HPE':1645590,'SMCI':1375365,'NVDA':1045810,'AMD':2488,'EQIX':1101239,'DLR':1297996,'CRWV':1769628}
+          concepts=['PaymentsToAcquirePropertyPlantAndEquipment','ConstructionInProgress','InventoryNet','RevenueRemainingPerformanceObligation','OperatingLeaseLiability','FinanceLeaseLiability','PropertyPlantAndEquipmentNet','ContractWithCustomerLiabilityCurrent']
+          def filings(ticker,cik):
+              url=f'https://data.sec.gov/submissions/CIK{cik:010d}.json'
+              company=get(url).json()
+              if ticker not in company['tickers']: raise ValueError('issuer mismatch')
+              recent=company['filings']['recent']
+              docs=[]
+              for i,form in enumerate(recent['form']):
+                  if form not in ['10-Q','10-K','10-K/A','10-Q/A','8-K'] or recent['filingDate'][i]<str(now.date()-dt.timedelta(days=400)): continue
+                  if form=='8-K' and '2.02' not in recent['items'][i] and '1.01' not in recent['items'][i]: continue
+                  accession=recent['accessionNumber'][i].replace('-','')
+                  link=f'https://www.sec.gov/Archives/edgar/data/{cik}/{accession}/'+recent['primaryDocument'][i]
+                  docs.append(dict(form=form,filed=recent['filingDate'][i],period=recent['reportDate'][i],url=link))
+              if not docs: raise ValueError('no recent reports')
+              return dict(segment=watch[ticker],name=company['name'],source=url,documents=docs[:15])
+
+          def facts(cik):
+              url=f'https://data.sec.gov/api/xbrl/companyfacts/CIK{cik:010d}.json'
+              data=get(url).json()
+              if int(data['cik'])!=cik: raise ValueError('wrong issuer')
+              gaap=data['facts']['us-gaap']
+              metrics={}
+              for key in concepts:
+                  chosen={}
+                  for x in gaap.get(key,{}).get('units',{}).get('USD',[]):
+                      if x['form'].split('/')[0] not in ('10-Q','10-K') or x['end']<str(now.date()-dt.timedelta(days=800)): continue
+                      pair=(x['end'],x.get('start',''))
+                      if pair in chosen and chosen[pair]['filed']>x['filed']: continue
+                      chosen[pair]={k:x[k] for k in ('start','end','val','filed','accn','form') if k in x}
+                  if chosen: metrics[key]=[chosen[p] for p in sorted(chosen,reverse=True)[:9]]
+              if not metrics: raise ValueError('empty facts')
+              return dict(source=url,unit='USD',metrics=metrics)
+          for t,cik in known.items():
+              collect('filings_'+t,filings,t,cik)
+              if sources['filings_'+t]['state']=='ok': collect('facts_'+t,facts,cik)
+              elif t=='MSFT' and sources['filings_'+t]['error'] in ('HTTPError403','HTTPError429'): break
+          for t in watch:
+              for prefix in ('filings_','facts_'):
+                  if prefix+t not in sources:
+                      prior=old.get('sources',{}).get(prefix+t,{})
+                      sources[prefix+t]=dict(state='stale' if prior.get('data') else 'unavailable',error='not_checked',last_ok_utc=prior.get('last_ok_utc'),data=prior.get('data'))
+
+          def announcements(name,link):
+              feed=BS(get(link).content,'xml')
+              out={}
+              for item in feed.find_all('item'):
+                  title=' '.join(item.title.get_text().split())
+                  if not re.search(r'data cent|datacent|region|availability zone|infrastructure|GPU|supercomputer|AI cluster|capacity',title,re.I): continue
+                  href=item.link.get_text(strip=True)
+                  if not href.startswith('https://'): continue
+                  dtpub=parsedate_to_datetime(item.pubDate.text).date().isoformat()
+                  out[href]=dict(published=dtpub,title=title[:240],url=href,stage='candidate_only')
+              if feed.find('channel') is None: raise ValueError('not RSS')
+              return dict(source=link,items=list(out.values())[:25],publisher=name)
+          for name,link in [('AWS','https://aws.amazon.com/about-aws/whats-new/recent/feed/'),('GoogleCloud','https://cloudblog.withgoogle.com/rss/'),('Microsoft','https://blogs.microsoft.com/feed/'),('NVIDIA','https://blogs.nvidia.com/feed/')]: collect('news_'+name,announcements,name,link)
+
+          success=[k for k,v in sources.items() if v['state']=='ok']
+          if not success: raise SystemExit('No valid data. Keep previous snapshot.')
+          summary={k:sum(s.startswith(k) for s in success) for k in ['Loudoun','Chicago','ERCOT','filings_','facts_','news_']}
+          history=old.get('history',{})
+          history[today]={k:v['data']['status'] for k,v in sources.items() if k.startswith('Loudoun') and v['state']=='ok'}
+          history={k:v for k,v in history.items() if k>=str(dt.date.fromisoformat(today)-dt.timedelta(days=89))}
+          notes=['規劃、核准、施工、完工、送電與正式營運分開判定。地塊、許可和建物計數不可相加。','電網大型負載為區域統計，不能對應單一客戶。財報為公司整體美元數，依起訖日期判別累計值，不代表純 AI 投資或伺服器庫存。','設備與上線公告僅供查證，不以關鍵字推定已交付。stale 為前次資料，unavailable 不代表零。']
+          report=dict(version=1,collected_utc=stamp,coverage=summary,notes=notes,segments=segments,sources=sources,history=history)
+          assert all(v['state']!='ok' or v['last_ok_utc']==stamp for v in sources.values())
+          assert len(history)<=90 and len(sources)==8+2*len(watch)
+          print('Coverage',summary)
+          path.write_text(json.dumps(report,ensure_ascii=False,indent=1)+'\n')
+          assert json.loads(path.read_text())==report
+          with open(__import__('os').environ['GITHUB_STEP_SUMMARY'],'w') as f:
+              print('## AI 資料中心建設巡檢',today,'\n',file=f)
+              print('成功來源',len(success),'/',len(sources),'\n\n待補查',', '.join(sorted(set(sources)-set(success))) or '無',file=f)
+
+      - name: Publish only the public index
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- ai_infrastructure.json
+          git diff --cached --quiet && exit 0
+          git commit -m 'Refresh public AI infrastructure signals'
+          for n in 1 2 3; do
+            git push origin HEAD:main && exit 0
+            git pull --rebase origin main
+          done
+          exit 1
