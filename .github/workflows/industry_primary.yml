@@ -41,7 +41,7 @@ jobs:
                       'results':r'決算|業績|실적|보고서|业绩|报告|營收|財務報告'}
 
           def fetch(link, data=None, **kw):
-              r = requests.request('GET' if data is None else 'POST',link,data=data,timeout=(5,14),**kw)
+              r = requests.request('GET' if data is None else 'POST',link,data=data,timeout=(9,14),**kw)
               r.raise_for_status()
               return r
 
@@ -88,8 +88,9 @@ jobs:
                   time.sleep(.4)
 
           def dart(code,name):
-              link='https://dart.fss.or.kr/api/companyRSS.do?crpCd='+code
+              link='https://dart.fss.or.kr/api/companyRSS.xml?crpCd='+code
               soup=BS(fetch(link).content,'xml')
+              if not soup.channel or name.lower() not in soup.channel.title.get_text().replace(' ','').lower(): raise ValueError('issuer mismatch')
               records=soup.find_all('item')
               for x in records:
                   title=x.title.get_text(strip=True)
@@ -97,11 +98,11 @@ jobs:
                   if not m: continue
                   d=dt.datetime.strptime(m[1][:8],'%Y%m%d').date()
                   if x.pubDate:
-                      try: d=parsedate_to_datetime(x.pubDate.text).date()
+                      try: d=parsedate_to_datetime(x.pubDate.text).astimezone(dt.timezone(dt.timedelta(hours=9))).date()
                       except ValueError: pass
                   add('KR-DART',name,d,title,'https://dart.fss.or.kr/dsaf001/main.do?rcpNo='+m[1])
               return len(records)
-          for code,name in [('009150','삼성전기'),('011070','LG이노텍'),('000660','SK하이닉스'),('007660','이수페타시스'),('042700','한미반도체'),('222800','심텍')]:
+          for code,name in [('00164779','SK하이닉스'),('00126371','삼성전기'),('00105961','LG이노텍'),('00107613','이수페타시스'),('00161383','한미반도체')]:
               run('KR '+code,dart,code,name)
               if status['KR '+code]['state']=='ConnectTimeout':
                   print('::warning::DART connection timed out. Other DART issuers not checked. Use issuer releases separately.')
@@ -145,7 +146,7 @@ jobs:
               data=list(csv.DictReader(fixture.open(encoding='utf-8-sig')))
               for x in data:
                   if x['code'] not in industry_codes or any(r['title'].startswith(x['code']+' ') for r in rows): continue
-                  add('TW-MOPS-archive',x['name'],meta['updated_at'][:10],x['code']+' '+month+' 月營收（資料更新日）','https://raw.githubusercontent.com/show11805/market-pulse-public/main/'+str(fixture),'monthly',period=month,metrics={'revenue_k':x['revenue_k']})
+                  add('TW-MOPS-archive',x['name'],meta['updated_at_taipei'][:10],x['code']+' '+month+' 月營收（資料更新日）','https://raw.githubusercontent.com/show11805/market-pulse-public/main/'+str(fixture),'monthly',period=month,metrics={'revenue_k':x['revenue_k']})
               return len(data)
           run('TW backup',monthly_archive)
 
@@ -178,7 +179,7 @@ jobs:
                       seen.add(href)
                       break
               return len(seen)
-          for name,site in [('Resonac','https://www.resonac.com/jp/news/'),('日東紡','https://www.nittobo.co.jp/news/'),('信越化学','https://www.shinetsu.co.jp/jp/news/'),('三井化学','https://jp.mitsuichemicals.com/jp/release/'),('DISCO','https://www.disco.co.jp/jp/news/')]:
+          for name,site in [('Resonac','https://www.resonac.com/jp/news'),('日東紡','https://www.nittobo.co.jp/news/'),('信越化学','https://www.shinetsu.co.jp/jp/news/'),('三井化学','https://jp.mitsuichemicals.com/jp/release/'),('DISCO','https://www.disco.co.jp/jp/news/')]:
               run('JP IR '+name,release,name,site)
 
           def inspect(row):
