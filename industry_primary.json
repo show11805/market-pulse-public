@@ -1,6 +1,6 @@
 {
  "version": 1,
- "collected_utc": "2026-12-13T13:29:24+00:00",
+ "collected_utc": "2026-12-13T13:31:52+00:00",
  "status": {
   "JP 2026-12-11": {
    "state": "ok",
@@ -42,35 +42,30 @@
    "observed": 158,
    "selected": 3
   },
-  "KR 009150": {
+  "KR 00164779": {
+   "state": "ok",
+   "observed": 4,
+   "selected": 4
+  },
+  "KR 00126371": {
+   "state": "ok",
+   "observed": 2,
+   "selected": 2
+  },
+  "KR 00105961": {
    "state": "empty_or_unparsed",
    "observed": 0,
    "selected": 0
   },
-  "KR 011070": {
+  "KR 00107613": {
    "state": "empty_or_unparsed",
    "observed": 0,
    "selected": 0
   },
-  "KR 000660": {
-   "state": "empty_or_unparsed",
-   "observed": 0,
-   "selected": 0
-  },
-  "KR 007660": {
-   "state": "empty_or_unparsed",
-   "observed": 0,
-   "selected": 0
-  },
-  "KR 042700": {
-   "state": "empty_or_unparsed",
-   "observed": 0,
-   "selected": 0
-  },
-  "KR 222800": {
-   "state": "empty_or_unparsed",
-   "observed": 0,
-   "selected": 0
+  "KR 00161383": {
+   "state": "ok",
+   "observed": 1,
+   "selected": 1
   },
   "CN 深南电路": {
    "state": "ok",
@@ -118,9 +113,9 @@
    "selected": 23
   },
   "TW backup": {
-   "state": "KeyError",
-   "observed": 0,
-   "selected": 0
+   "state": "ok",
+   "observed": 1977,
+   "selected": 12
   },
   "KR IR SK hynix": {
    "state": "ok",
@@ -158,8 +153,8 @@
    "selected": 3
   }
  },
- "current_matches": 291,
- "retained": 291,
+ "current_matches": 310,
+ "retained": 310,
  "items": [
   {
    "source": "KR-IR",
@@ -178,6 +173,51 @@
    "url": "https://news.skhynix.com/en/gsa-awards-2026-winner/",
    "category": "company_release",
    "signals": {}
+  },
+  {
+   "source": "TW-MOPS-archive",
+   "issuer": "雙鴻",
+   "published": "2026-12-12",
+   "title": "3324 2026-11 月營收（資料更新日）",
+   "url": "https://raw.githubusercontent.com/show11805/market-pulse-public/main/revenue_monthly/months/2026-11.csv",
+   "category": "monthly",
+   "period": "2026-11",
+   "metrics": {
+    "revenue_k": "4186386"
+   },
+   "signals": {
+    "results": 0
+   }
+  },
+  {
+   "source": "TW-MOPS-archive",
+   "issuer": "鈺太",
+   "published": "2026-12-12",
+   "title": "6679 2026-11 月營收（資料更新日）",
+   "url": "https://raw.githubusercontent.com/show11805/market-pulse-public/main/revenue_monthly/months/2026-11.csv",
+   "category": "monthly",
+   "period": "2026-11",
+   "metrics": {
+    "revenue_k": "101226"
+   },
+   "signals": {
+    "results": 0
+   }
+  },
+  {
+   "source": "TW-MOPS-archive",
+   "issuer": "金居",
+   "published": "2026-12-12",
+   "title": "8358 2026-11 月營收（資料更新日）",
+   "url": "https://raw.githubusercontent.com/show11805/market-pulse-public/main/revenue_monthly/months/2026-11.csv",
+   "category": "monthly",
+   "period": "2026-11",
+   "metrics": {
+    "revenue_k": "1109122"
+   },
+   "signals": {
+    "results": 0
+   }
   },
   {
    "source": "TW-MOPS-L",
@@ -243,6 +283,21 @@
     "累計營業收入-去年累計營收": "10391853",
     "累計營業收入-前期比較增減(%)": "9.536124115689473",
     "備註": "-"
+   },
+   "signals": {
+    "results": 0
+   }
+  },
+  {
+   "source": "TW-MOPS-archive",
+   "issuer": "萬潤",
+   "published": "2026-12-12",
+   "title": "6187 2026-11 月營收（資料更新日）",
+   "url": "https://raw.githubusercontent.com/show11805/market-pulse-public/main/revenue_monthly/months/2026-11.csv",
+   "category": "monthly",
+   "period": "2026-11",
+   "metrics": {
+    "revenue_k": "1018674"
    },
    "signals": {
     "results": 0
@@ -315,6 +370,21 @@
    },
    "signals": {
     "price": 0,
+    "results": 0
+   }
+  },
+  {
+   "source": "TW-MOPS-archive",
+   "issuer": "精測",
+   "published": "2026-12-12",
+   "title": "6510 2026-11 月營收（資料更新日）",
+   "url": "https://raw.githubusercontent.com/show11805/market-pulse-public/main/revenue_monthly/months/2026-11.csv",
+   "category": "monthly",
+   "period": "2026-11",
+   "metrics": {
+    "revenue_k": "801204"
+   },
+   "signals": {
     "results": 0
    }
   },
@@ -412,6 +482,21 @@
    }
   },
   {
+   "source": "TW-MOPS-archive",
+   "issuer": "旺矽",
+   "published": "2026-12-12",
+   "title": "6223 2026-11 月營收（資料更新日）",
+   "url": "https://raw.githubusercontent.com/show11805/market-pulse-public/main/revenue_monthly/months/2026-11.csv",
+   "category": "monthly",
+   "period": "2026-11",
+   "metrics": {
+    "revenue_k": "2313103"
+   },
+   "signals": {
+    "results": 0
+   }
+  },
+  {
    "source": "TW-MOPS-L",
    "issuer": "志聖",
    "published": "2026-12-12",
@@ -429,6 +514,36 @@
     "累計營業收入-去年累計營收": "5498489",
     "累計營業收入-前期比較增減(%)": "85.20899105190536",
     "備註": "係因客戶需求提升，以致115年11月單月營收成長率較去年同期增加97.09%；115年累計營收成長率較去年同期增加85.21%。"
+   },
+   "signals": {
+    "results": 0
+   }
+  },
+  {
+   "source": "TW-MOPS-archive",
+   "issuer": "德宏",
+   "published": "2026-12-12",
+   "title": "5475 2026-11 月營收（資料更新日）",
+   "url": "https://raw.githubusercontent.com/show11805/market-pulse-public/main/revenue_monthly/months/2026-11.csv",
+   "category": "monthly",
+   "period": "2026-11",
+   "metrics": {
+    "revenue_k": "405444"
+   },
+   "signals": {
+    "results": 0
+   }
+  },
+  {
+   "source": "TW-MOPS-archive",
+   "issuer": "弘塑",
+   "published": "2026-12-12",
+   "title": "3131 2026-11 月營收（資料更新日）",
+   "url": "https://raw.githubusercontent.com/show11805/market-pulse-public/main/revenue_monthly/months/2026-11.csv",
+   "category": "monthly",
+   "period": "2026-11",
+   "metrics": {
+    "revenue_k": "838583"
    },
    "signals": {
     "results": 0
@@ -481,6 +596,36 @@
    }
   },
   {
+   "source": "TW-MOPS-archive",
+   "issuer": "富喬",
+   "published": "2026-12-12",
+   "title": "1815 2026-11 月營收（資料更新日）",
+   "url": "https://raw.githubusercontent.com/show11805/market-pulse-public/main/revenue_monthly/months/2026-11.csv",
+   "category": "monthly",
+   "period": "2026-11",
+   "metrics": {
+    "revenue_k": "1082779"
+   },
+   "signals": {
+    "results": 0
+   }
+  },
+  {
+   "source": "TW-MOPS-archive",
+   "issuer": "家登",
+   "published": "2026-12-12",
+   "title": "3680 2026-11 月營收（資料更新日）",
+   "url": "https://raw.githubusercontent.com/show11805/market-pulse-public/main/revenue_monthly/months/2026-11.csv",
+   "category": "monthly",
+   "period": "2026-11",
+   "metrics": {
+    "revenue_k": "996062"
+   },
+   "signals": {
+    "results": 0
+   }
+  },
+  {
    "source": "TW-MOPS-L",
    "issuer": "奇鋐",
    "published": "2026-12-12",
@@ -527,6 +672,21 @@
    }
   },
   {
+   "source": "TW-MOPS-archive",
+   "issuer": "均豪",
+   "published": "2026-12-12",
+   "title": "5443 2026-11 月營收（資料更新日）",
+   "url": "https://raw.githubusercontent.com/show11805/market-pulse-public/main/revenue_monthly/months/2026-11.csv",
+   "category": "monthly",
+   "period": "2026-11",
+   "metrics": {
+    "revenue_k": "678044"
+   },
+   "signals": {
+    "results": 0
+   }
+  },
+  {
    "source": "TW-MOPS-L",
    "issuer": "台虹",
    "published": "2026-12-12",
@@ -544,6 +704,21 @@
     "累計營業收入-去年累計營收": "9727336",
     "累計營業收入-前期比較增減(%)": "-5.929043676500945",
     "備註": "自結數尚未經會計師簽證，特此說明。"
+   },
+   "signals": {
+    "results": 0
+   }
+  },
+  {
+   "source": "TW-MOPS-archive",
+   "issuer": "台燿",
+   "published": "2026-12-12",
+   "title": "6274 2026-11 月營收（資料更新日）",
+   "url": "https://raw.githubusercontent.com/show11805/market-pulse-public/main/revenue_monthly/months/2026-11.csv",
+   "category": "monthly",
+   "period": "2026-11",
+   "metrics": {
+    "revenue_k": "6410503"
    },
    "signals": {
     "results": 0
@@ -786,6 +961,17 @@
    }
   },
   {
+   "source": "KR-DART",
+   "issuer": "한미반도체",
+   "published": "2026-12-11",
+   "title": "(유가)한미반도체 - 주요사항보고서(자기주식취득신탁계약체결결정)",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000130",
+   "category": "filing",
+   "signals": {
+    "results": 0
+   }
+  },
+  {
    "source": "CN-CNINFO",
    "issuer": "胜宏科技",
    "published": "2026-12-11",
@@ -860,6 +1046,17 @@
     "results": 1
    },
    "scan": "text_first60"
+  },
+  {
+   "source": "KR-DART",
+   "issuer": "SK하이닉스",
+   "published": "2026-12-10",
+   "title": "(유가)SK하이닉스 - 주요사항보고서(자기주식처분결정)",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000762",
+   "category": "filing",
+   "signals": {
+    "results": 0
+   }
   },
   {
    "source": "KR-IR",
@@ -1024,6 +1221,28 @@
    "signals": {}
   },
   {
+   "source": "KR-DART",
+   "issuer": "SK하이닉스",
+   "published": "2026-12-09",
+   "title": "(유가)SK하이닉스 - 임원ㆍ주요주주특정증권등소유상황보고서",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000448",
+   "category": "filing",
+   "signals": {
+    "results": 0
+   }
+  },
+  {
+   "source": "KR-DART",
+   "issuer": "SK하이닉스",
+   "published": "2026-12-09",
+   "title": "(유가)SK하이닉스 - [기재정정]임원ㆍ주요주주특정증권등소유상황보고서",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000475",
+   "category": "filing",
+   "signals": {
+    "results": 0
+   }
+  },
+  {
    "source": "JP-IR",
    "issuer": "三井化学",
    "published": "2026-12-08",
@@ -1061,6 +1280,35 @@
    "url": "https://news.samsung.com/kr/%ec%82%bc%ec%84%b1-%ec%9b%94%eb%a0%9b-%ec%97%b0%ea%b0%84-%ea%b2%b0%ec%a0%9c-%ea%b8%88%ec%95%a1-100%ec%a1%b0-%ec%9b%90-%eb%8f%8c%ed%8c%8c",
    "category": "company_release",
    "signals": {}
+  },
+  {
+   "source": "KR-DART",
+   "issuer": "SK하이닉스",
+   "published": "2026-12-08",
+   "title": "(유가)SK하이닉스 - 조회공시요구(풍문또는보도)에대한답변(부인)",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208800566",
+   "category": "filing",
+   "signals": {}
+  },
+  {
+   "source": "KR-DART",
+   "issuer": "삼성전기",
+   "published": "2026-12-07",
+   "title": "(유가)삼성전기 - 최대주주등소유주식변동신고서",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800384",
+   "category": "filing",
+   "signals": {}
+  },
+  {
+   "source": "KR-DART",
+   "issuer": "삼성전기",
+   "published": "2026-12-07",
+   "title": "(유가)삼성전기 - 임원ㆍ주요주주특정증권등소유상황보고서",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000156",
+   "category": "filing",
+   "signals": {
+    "results": 0
+   }
   },
   {
    "source": "CN-CNINFO",
