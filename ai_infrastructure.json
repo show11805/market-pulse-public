@@ -1,18 +1,21 @@
 {
  "version": 1,
- "collected_utc": "2026-12-13T23:28:37+00:00",
+ "collected_utc": "2026-12-13T23:30:51+00:00",
  "coverage": {
   "Loudoun": 2,
   "Chicago": 1,
   "ERCOT": 1,
   "filings_": 0,
   "facts_": 0,
-  "news_": 4
+  "news_": 4,
+  "filings_backup": 22,
+  "facts_backup": 22
  },
  "notes": [
   "規劃、核准、施工、完工、送電與正式營運分開判定。地塊、許可和建物計數不可相加。",
   "電網大型負載為區域統計，不能對應單一客戶。財報為公司整體美元數，依起訖日期判別累計值，不代表純 AI 投資或伺服器庫存。",
-  "設備與上線公告僅供查證，不以關鍵字推定已交付。stale 為前次資料，unavailable 不代表零。"
+  "設備與上線公告僅供查證，不以關鍵字推定已交付。stale 為前次資料，unavailable 不代表零。",
+  "quarterly_backup 為 syncster-data 保留的 SEC 季度副本，非即時原站。請先看 latest_period 和 filed，qtrs=0 為期末餘額，1至4為涵蓋季數。"
  ],
  "segments": {
   "cloud": "MSFT AMZN GOOGL META ORCL",
@@ -25,8 +28,8 @@
  "sources": {
   "Loudoun_planning": {
    "state": "ok",
-   "checked_utc": "2026-12-13T23:28:37+00:00",
-   "last_ok_utc": "2026-12-13T23:28:37+00:00",
+   "checked_utc": "2026-12-13T23:30:51+00:00",
+   "last_ok_utc": "2026-12-13T23:30:51+00:00",
    "data": {
     "source": "https://www.loudoun.gov/6439/Data-Center-Dashboard",
     "layer": "https://services1.arcgis.com/MxjRokvPm7bjslyR/arcgis/rest/services/DataCenterParcel_SpatialJoin/FeatureServer/0",
@@ -59,8 +62,8 @@
   },
   "Loudoun_buildings": {
    "state": "ok",
-   "checked_utc": "2026-12-13T23:28:37+00:00",
-   "last_ok_utc": "2026-12-13T23:28:37+00:00",
+   "checked_utc": "2026-12-13T23:30:51+00:00",
+   "last_ok_utc": "2026-12-13T23:30:51+00:00",
    "data": {
     "source": "https://www.loudoun.gov/6439/Data-Center-Dashboard",
     "layer": "https://services1.arcgis.com/MxjRokvPm7bjslyR/arcgis/rest/services/Existing_DC_Buildings_Sept1_26/FeatureServer/0",
@@ -127,8 +130,8 @@
   },
   "Chicago_permits": {
    "state": "ok",
-   "checked_utc": "2026-12-13T23:28:37+00:00",
-   "last_ok_utc": "2026-12-13T23:28:37+00:00",
+   "checked_utc": "2026-12-13T23:30:51+00:00",
+   "last_ok_utc": "2026-12-13T23:30:51+00:00",
    "data": {
     "source": "https://data.cityofchicago.org/resource/ydr8-5enu.json",
     "unit": "permits mentioning data centers, including alterations",
@@ -155,8 +158,8 @@
   },
   "ERCOT_grid": {
    "state": "ok",
-   "checked_utc": "2026-12-13T23:28:37+00:00",
-   "last_ok_utc": "2026-12-13T23:28:37+00:00",
+   "checked_utc": "2026-12-13T23:30:51+00:00",
+   "last_ok_utc": "2026-12-13T23:30:51+00:00",
    "data": [
     {
      "month": "2026-10",
@@ -224,274 +227,3485 @@
    ]
   },
   "filings_MSFT": {
-   "state": "unavailable",
-   "error": "HTTPError403",
-   "checked_utc": "2026-12-13T23:28:37+00:00",
+   "state": "quarterly_backup",
+   "checked_utc": "2026-12-13T23:30:51+00:00",
    "last_ok_utc": null,
-   "data": null
+   "primary_error": "HTTPError403",
+   "data": {
+    "source": "https://huggingface.co/datasets/syncster-data/economic-data/tree/main/sec/financial_statements/",
+    "as_of_filing": "2026-07-29",
+    "latest_period": "2026-06-30",
+    "basis": "SEC quarterly mirror, not live. qtrs=0 instant, 1-4 duration, do not sum overlapping periods.",
+    "segment": "cloud",
+    "name": "MICROSOFT CORP",
+    "documents": [
+     {
+      "form": "10-K",
+      "filed": "2026-07-29",
+      "period": "2026-06-30",
+      "issuer": "MICROSOFT CORP",
+      "ticker": "MSFT",
+      "accession": "0001193125-26-323660",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/0001193125-26-323660-index.htm"
+     },
+     {
+      "form": "10-Q",
+      "filed": "2026-04-29",
+      "period": "2026-03-31",
+      "issuer": "MICROSOFT CORP",
+      "ticker": "MSFT",
+      "accession": "0001193125-26-191507",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526191507/0001193125-26-191507-index.htm"
+     },
+     {
+      "form": "10-Q",
+      "filed": "2026-01-28",
+      "period": "2025-12-31",
+      "issuer": "MICROSOFT CORP",
+      "ticker": "MSFT",
+      "accession": "0001193125-26-027207",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526027207/0001193125-26-027207-index.htm"
+     }
+    ]
+   }
   },
   "facts_MSFT": {
-   "state": "unavailable",
-   "error": "not_checked",
+   "state": "quarterly_backup",
+   "checked_utc": "2026-12-13T23:30:51+00:00",
    "last_ok_utc": null,
-   "data": null
+   "primary_error": "not_checked",
+   "data": {
+    "source": "https://huggingface.co/datasets/syncster-data/economic-data/tree/main/sec/financial_statements/",
+    "as_of_filing": "2026-07-29",
+    "latest_period": "2026-06-30",
+    "basis": "SEC quarterly mirror, not live. qtrs=0 instant, 1-4 duration, do not sum overlapping periods.",
+    "unit": "USD",
+    "metrics": {
+     "ContractWithCustomerLiabilityCurrent": [
+      {
+       "end": "2026-06-30",
+       "qtrs": 0,
+       "val": 72965000000.0,
+       "accn": "0001193125-26-323660",
+       "filed": "2026-07-29",
+       "form": "10-K"
+      },
+      {
+       "end": "2026-03-31",
+       "qtrs": 0,
+       "val": 50924000000.0,
+       "accn": "0001193125-26-191507",
+       "filed": "2026-04-29",
+       "form": "10-Q"
+      },
+      {
+       "end": "2025-12-31",
+       "qtrs": 0,
+       "val": 51376000000.0,
+       "accn": "0001193125-26-027207",
+       "filed": "2026-01-28",
+       "form": "10-Q"
+      }
+     ],
+     "InventoryNet": [
+      {
+       "end": "2026-06-30",
+       "qtrs": 0,
+       "val": 1397000000.0,
+       "accn": "0001193125-26-323660",
+       "filed": "2026-07-29",
+       "form": "10-K"
+      },
+      {
+       "end": "2026-03-31",
+       "qtrs": 0,
+       "val": 1219000000.0,
+       "accn": "0001193125-26-191507",
+       "filed": "2026-04-29",
+       "form": "10-Q"
+      },
+      {
+       "end": "2025-12-31",
+       "qtrs": 0,
+       "val": 1059000000.0,
+       "accn": "0001193125-26-027207",
+       "filed": "2026-01-28",
+       "form": "10-Q"
+      }
+     ],
+     "PaymentsToAcquirePropertyPlantAndEquipment": [
+      {
+       "end": "2026-06-30",
+       "qtrs": 4,
+       "val": 115948000000.0,
+       "accn": "0001193125-26-323660",
+       "filed": "2026-07-29",
+       "form": "10-K"
+      },
+      {
+       "end": "2026-03-31",
+       "qtrs": 1,
+       "val": 30876000000.0,
+       "accn": "0001193125-26-191507",
+       "filed": "2026-04-29",
+       "form": "10-Q"
+      },
+      {
+       "end": "2026-03-31",
+       "qtrs": 3,
+       "val": 80146000000.0,
+       "accn": "0001193125-26-191507",
+       "filed": "2026-04-29",
+       "form": "10-Q"
+      },
+      {
+       "end": "2025-12-31",
+       "qtrs": 2,
+       "val": 49270000000.0,
+       "accn": "0001193125-26-027207",
+       "filed": "2026-01-28",
+       "form": "10-Q"
+      },
+      {
+       "end": "2025-12-31",
+       "qtrs": 1,
+       "val": 29876000000.0,
+       "accn": "0001193125-26-027207",
+       "filed": "2026-01-28",
+       "form": "10-Q"
+      }
+     ],
+     "PropertyPlantAndEquipmentNet": [
+      {
+       "end": "2026-06-30",
+       "qtrs": 0,
+       "val": 313076000000.0,
+       "accn": "0001193125-26-323660",
+       "filed": "2026-07-29",
+       "form": "10-K"
+      },
+      {
+       "end": "2026-06-30",
+       "qtrs": 0,
+       "val": 67281000000.0,
+       "accn": "0001193125-26-323660",
+       "filed": "2026-07-29",
+       "form": "10-K"
+      },
+      {
+       "end": "2026-03-31",
+       "qtrs": 0,
+       "val": 283228000000.0,
+       "accn": "0001193125-26-191507",
+       "filed": "2026-04-29",
+       "form": "10-Q"
+      },
+      {
+       "end": "2026-03-31",
+       "qtrs": 0,
+       "val": 63717000000.0,
+       "accn": "0001193125-26-191507",
+       "filed": "2026-04-29",
+       "form": "10-Q"
+      },
+      {
+       "end": "2025-12-31",
+       "qtrs": 0,
+       "val": 60645000000.0,
+       "accn": "0001193125-26-027207",
+       "filed": "2026-01-28",
+       "form": "10-Q"
+      },
+      {
+       "end": "2025-12-31",
+       "qtrs": 0,
+       "val": 261126000000.0,
+       "accn": "0001193125-26-027207",
+       "filed": "2026-01-28",
+       "form": "10-Q"
+      }
+     ]
+    }
+   }
   },
   "filings_AMZN": {
-   "state": "unavailable",
-   "error": "not_checked",
+   "state": "quarterly_backup",
+   "checked_utc": "2026-12-13T23:30:51+00:00",
    "last_ok_utc": null,
-   "data": null
+   "primary_error": "not_checked",
+   "data": {
+    "source": "https://huggingface.co/datasets/syncster-data/economic-data/tree/main/sec/financial_statements/",
+    "as_of_filing": "2026-07-31",
+    "latest_period": "2026-06-30",
+    "basis": "SEC quarterly mirror, not live. qtrs=0 instant, 1-4 duration, do not sum overlapping periods.",
+    "segment": "cloud",
+    "name": "AMAZON COM INC",
+    "documents": [
+     {
+      "form": "10-Q",
+      "filed": "2026-07-31",
+      "period": "2026-06-30",
+      "issuer": "AMAZON COM INC",
+      "ticker": "AMZN",
+      "accession": "0001018724-26-000026",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000026/0001018724-26-000026-index.htm"
+     },
+     {
+      "form": "10-Q",
+      "filed": "2026-04-30",
+      "period": "2026-03-31",
+      "issuer": "AMAZON COM INC",
+      "ticker": "AMZN",
+      "accession": "0001018724-26-000014",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000014/0001018724-26-000014-index.htm"
+     },
+     {
+      "form": "10-K",
+      "filed": "2026-02-06",
+      "period": "2025-12-31",
+      "issuer": "AMAZON COM INC",
+      "ticker": "AMZN",
+      "accession": "0001018724-26-000004",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/0001018724-26-000004-index.htm"
+     }
+    ]
+   }
   },
   "facts_AMZN": {
-   "state": "unavailable",
-   "error": "not_checked",
+   "state": "quarterly_backup",
+   "checked_utc": "2026-12-13T23:30:51+00:00",
    "last_ok_utc": null,
-   "data": null
+   "primary_error": "not_checked",
+   "data": {
+    "source": "https://huggingface.co/datasets/syncster-data/economic-data/tree/main/sec/financial_statements/",
+    "as_of_filing": "2026-07-31",
+    "latest_period": "2026-06-30",
+    "basis": "SEC quarterly mirror, not live. qtrs=0 instant, 1-4 duration, do not sum overlapping periods.",
+    "unit": "USD",
+    "metrics": {
+     "ContractWithCustomerLiabilityCurrent": [
+      {
+       "end": "2026-06-30",
+       "qtrs": 0,
+       "val": 20428000000.0,
+       "accn": "0001018724-26-000026",
+       "filed": "2026-07-31",
+       "form": "10-Q"
+      },
+      {
+       "end": "2026-03-31",
+       "qtrs": 0,
+       "val": 20887000000.0,
+       "accn": "0001018724-26-000014",
+       "filed": "2026-04-30",
+       "form": "10-Q"
+      },
+      {
+       "end": "2025-12-31",
+       "qtrs": 0,
+       "val": 20576000000.0,
+       "accn": "0001018724-26-000004",
+       "filed": "2026-02-06",
+       "form": "10-K"
+      }
+     ],
+     "InventoryNet": [
+      {
+       "end": "2026-06-30",
+       "qtrs": 0,
+       "val": 38184000000.0,
+       "accn": "0001018724-26-000026",
+       "filed": "2026-07-31",
+       "form": "10-Q"
+      },
+      {
+       "end": "2026-03-31",
+       "qtrs": 0,
+       "val": 36534000000.0,
+       "accn": "0001018724-26-000014",
+       "filed": "2026-04-30",
+       "form": "10-Q"
+      },
+      {
+       "end": "2025-12-31",
+       "qtrs": 0,
+       "val": 38325000000.0,
+       "accn": "0001018724-26-000004",
+       "filed": "2026-02-06",
+       "form": "10-K"
+      }
+     ]
+    }
+   }
   },
   "filings_GOOGL": {
-   "state": "unavailable",
-   "error": "not_checked",
+   "state": "quarterly_backup",
+   "checked_utc": "2026-12-13T23:30:51+00:00",
    "last_ok_utc": null,
-   "data": null
+   "primary_error": "not_checked",
+   "data": {
+    "source": "https://huggingface.co/datasets/syncster-data/economic-data/tree/main/sec/financial_statements/",
+    "as_of_filing": "2026-07-23",
+    "latest_period": "2026-06-30",
+    "basis": "SEC quarterly mirror, not live. qtrs=0 instant, 1-4 duration, do not sum overlapping periods.",
+    "segment": "cloud",
+    "name": "ALPHABET INC.",
+    "documents": [
+     {
+      "form": "10-Q",
+      "filed": "2026-07-23",
+      "period": "2026-06-30",
+      "issuer": "ALPHABET INC.",
+      "ticker": "GOOGL",
+      "accession": "0001652044-26-000071",
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000071/0001652044-26-000071-index.htm"
+     },
+     {
+      "form": "10-Q",
+      "filed": "2026-04-30",
+      "period": "2026-03-31",
+      "issuer": "ALPHABET INC.",
+      "ticker": "GOOGL",
+      "accession": "0001652044-26-000048",
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000048/0001652044-26-000048-index.htm"
+     },
+     {
+      "form": "10-K",
+      "filed": "2026-02-05",
+      "period": "2025-12-31",
+      "issuer": "ALPHABET INC.",
+      "ticker": "GOOGL",
+      "accession": "0001652044-26-000018",
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/0001652044-26-000018-index.htm"
+     }
+    ]
+   }
   },
   "facts_GOOGL": {
-   "state": "unavailable",
-   "error": "not_checked",
+   "state": "quarterly_backup",
+   "checked_utc": "2026-12-13T23:30:51+00:00",
    "last_ok_utc": null,
-   "data": null
+   "primary_error": "not_checked",
+   "data": {
+    "source": "https://huggingface.co/datasets/syncster-data/economic-data/tree/main/sec/financial_statements/",
+    "as_of_filing": "2026-07-23",
+    "latest_period": "2026-06-30",
+    "basis": "SEC quarterly mirror, not live. qtrs=0 instant, 1-4 duration, do not sum overlapping periods.",
+    "unit": "USD",
+    "metrics": {
+     "ContractWithCustomerLiabilityCurrent": [
+      {
+       "end": "2026-06-30",
+       "qtrs": 0,
+       "val": 7154000000.0,
+       "accn": "0001652044-26-000071",
+       "filed": "2026-07-23",
+       "form": "10-Q"
+      },
+      {
+       "end": "2026-03-31",
+       "qtrs": 0,
+       "val": 7162000000.0,
+       "accn": "0001652044-26-000048",
+       "filed": "2026-04-30",
+       "form": "10-Q"
+      },
+      {
+       "end": "2025-12-31",
+       "qtrs": 0,
+       "val": 6578000000.0,
+       "accn": "0001652044-26-000018",
+       "filed": "2026-02-05",
+       "form": "10-K"
+      }
+     ],
+     "InventoryNet": [
+      {
+       "end": "2026-06-30",
+       "qtrs": 0,
+       "val": 9991000000.0,
+       "accn": "0001652044-26-000071",
+       "filed": "2026-07-23",
+       "form": "10-Q"
+      }
+     ],
+     "PaymentsToAcquirePropertyPlantAndEquipment": [
+      {
+       "end": "2026-06-30",
+       "qtrs": 2,
+       "val": 80598000000.0,
+       "accn": "0001652044-26-000071",
+       "filed": "2026-07-23",
+       "form": "10-Q"
+      },
+      {
+       "end": "2026-03-31",
+       "qtrs": 1,
+       "val": 35674000000.0,
+       "accn": "0001652044-26-000048",
+       "filed": "2026-04-30",
+       "form": "10-Q"
+      },
+      {
+       "end": "2025-12-31",
+       "qtrs": 4,
+       "val": 91447000000.0,
+       "accn": "0001652044-26-000018",
+       "filed": "2026-02-05",
+       "form": "10-K"
+      }
+     ]
+    }
+   }
   },
   "filings_META": {
-   "state": "unavailable",
-   "error": "not_checked",
+   "state": "quarterly_backup",
+   "checked_utc": "2026-12-13T23:30:51+00:00",
    "last_ok_utc": null,
-   "data": null
+   "primary_error": "not_checked",
+   "data": {
+    "source": "https://huggingface.co/datasets/syncster-data/economic-data/tree/main/sec/financial_statements/",
+    "as_of_filing": "2026-07-30",
+    "latest_period": "2026-06-30",
+    "basis": "SEC quarterly mirror, not live. qtrs=0 instant, 1-4 duration, do not sum overlapping periods.",
+    "segment": "cloud",
+    "name": "META PLATFORMS, INC.",
+    "documents": [
+     {
+      "form": "10-Q",
+      "filed": "2026-07-30",
+      "period": "2026-06-30",
+      "issuer": "META PLATFORMS, INC.",
+      "ticker": "META",
+      "accession": "0001628280-26-050705",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026050705/0001628280-26-050705-index.htm"
+     },
+     {
+      "form": "10-Q",
+      "filed": "2026-04-30",
+      "period": "2026-03-31",
+      "issuer": "META PLATFORMS, INC.",
+      "ticker": "META",
+      "accession": "0001628280-26-028526",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026028526/0001628280-26-028526-index.htm"
+     },
+     {
+      "form": "10-K",
+      "filed": "2026-01-29",
+      "period": "2025-12-31",
+      "issuer": "META PLATFORMS, INC.",
+      "ticker": "META",
+      "accession": "0001628280-26-003942",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/0001628280-26-003942-index.htm"
+     }
+    ]
+   }
   },
   "facts_META": {
-   "state": "unavailable",
-   "error": "not_checked",
+   "state": "quarterly_backup",
+   "checked_utc": "2026-12-13T23:30:51+00:00",
    "last_ok_utc": null,
-   "data": null
+   "primary_error": "not_checked",
+   "data": {
+    "source": "https://huggingface.co/datasets/syncster-data/economic-data/tree/main/sec/financial_statements/",
+    "as_of_filing": "2026-07-30",
+    "latest_period": "2026-06-30",
+    "basis": "SEC quarterly mirror, not live. qtrs=0 instant, 1-4 duration, do not sum overlapping periods.",
+    "unit": "USD",
+    "metrics": {
+     "PaymentsToAcquirePropertyPlantAndEquipment": [
+      {
+       "end": "2026-06-30",
+       "qtrs": 2,
+       "val": 49113000000.0,
+       "accn": "0001628280-26-050705",
+       "filed": "2026-07-30",
+       "form": "10-Q"
+      },
+      {
+       "end": "2026-03-31",
+       "qtrs": 1,
+       "val": 18997000000.0,
+       "accn": "0001628280-26-028526",
+       "filed": "2026-04-30",
+       "form": "10-Q"
+      },
+      {
+       "end": "2025-12-31",
+       "qtrs": 4,
+       "val": 69691000000.0,
+       "accn": "0001628280-26-003942",
+       "filed": "2026-01-29",
+       "form": "10-K"
+      }
+     ]
+    }
+   }
   },
   "filings_ORCL": {
-   "state": "unavailable",
-   "error": "not_checked",
+   "state": "quarterly_backup",
+   "checked_utc": "2026-12-13T23:30:51+00:00",
    "last_ok_utc": null,
-   "data": null
+   "primary_error": "not_checked",
+   "data": {
+    "source": "https://huggingface.co/datasets/syncster-data/economic-data/tree/main/sec/financial_statements/",
+    "as_of_filing": "2026-09-11",
+    "latest_period": "2026-08-31",
+    "basis": "SEC quarterly mirror, not live. qtrs=0 instant, 1-4 duration, do not sum overlapping periods.",
+    "segment": "cloud",
+    "name": "ORACLE CORP",
+    "documents": [
+     {
+      "form": "10-Q",
+      "filed": "2026-09-11",
+      "period": "2026-08-31",
+      "issuer": "ORACLE CORP",
+      "ticker": "ORCL",
+      "accession": "0001193125-26-389274",
+      "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526389274/0001193125-26-389274-index.htm"
+     },
+     {
+      "form": "10-K",
+      "filed": "2026-06-22",
+      "period": "2026-05-31",
+      "issuer": "ORACLE CORP",
+      "ticker": "ORCL",
+      "accession": "0001193125-26-277521",
+      "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/0001193125-26-277521-index.htm"
+     },
+     {
+      "form": "10-Q",
+      "filed": "2026-03-11",
+      "period": "2026-02-28",
+      "issuer": "ORACLE CORP",
+      "ticker": "ORCL",
+      "accession": "0001193125-26-101045",
+      "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526101045/0001193125-26-101045-index.htm"
+     }
+    ]
+   }
   },
   "facts_ORCL": {
-   "state": "unavailable",
-   "error": "not_checked",
+   "state": "quarterly_backup",
+   "checked_utc": "2026-12-13T23:30:51+00:00",
    "last_ok_utc": null,
-   "data": null
+   "primary_error": "not_checked",
+   "data": {
+    "source": "https://huggingface.co/datasets/syncster-data/economic-data/tree/main/sec/financial_statements/",
+    "as_of_filing": "2026-09-11",
+    "latest_period": "2026-08-31",
+    "basis": "SEC quarterly mirror, not live. qtrs=0 instant, 1-4 duration, do not sum overlapping periods.",
+    "unit": "USD",
+    "metrics": {
+     "ContractWithCustomerLiabilityCurrent": [
+      {
+       "end": "2026-08-31",
+       "qtrs": 0,
+       "val": 14686000000.0,
+       "accn": "0001193125-26-389274",
+       "filed": "2026-09-11",
+       "form": "10-Q"
+      },
+      {
+       "end": "2026-08-31",
+       "qtrs": 0,
+       "val": 6348000000.0,
+       "accn": "0001193125-26-389274",
+       "filed": "2026-09-11",
+       "form": "10-Q"
+      },
+      {
+       "end": "2026-08-31",
+       "qtrs": 0,
+       "val": 577000000.0,
+       "accn": "0001193125-26-389274",
+       "filed": "2026-09-11",
+       "form": "10-Q"
+      },
+      {
+       "end": "2026-08-31",
+       "qtrs": 0,
+       "val": 477000000.0,
+       "accn": "0001193125-26-389274",
+       "filed": "2026-09-11",
+       "form": "10-Q"
+      },
+      {
+       "end": "2026-08-31",
+       "qtrs": 0,
+       "val": 7284000000.0,
+       "accn": "0001193125-26-389274",
+       "filed": "2026-09-11",
+       "form": "10-Q"
+      },
+      {
+       "end": "2026-05-31",
+       "qtrs": 0,
+       "val": 9916000000.0,
+       "accn": "0001193125-26-277521",
+       "filed": "2026-06-22",
+       "form": "10-K"
+      },
+      {
+       "end": "2026-05-31",
+       "qtrs": 0,
+       "val": 3228000000.0,
+       "accn": "0001193125-26-277521",
+       "filed": "2026-06-22",
+       "form": "10-K"
+      },
+      {
+       "end": "2026-05-31",
+       "qtrs": 0,
+       "val": 521000000.0,
+       "accn": "0001193125-26-277521",
+       "filed": "2026-06-22",
+       "form": "10-K"
+      },
+      {
+       "end": "2026-05-31",
+       "qtrs": 0,
+       "val": 505000000.0,
+       "accn": "0001193125-26-277521",
+       "filed": "2026-06-22",
+       "form": "10-K"
+      },
+      {
+       "end": "2026-05-31",
+       "qtrs": 0,
+       "val": 5662000000.0,
+       "accn": "0001193125-26-277521",
+       "filed": "2026-06-22",
+       "form": "10-K"
+      },
+      {
+       "end": "2026-02-28",
+       "qtrs": 0,
+       "val": 9881000000.0,
+       "accn": "0001193125-26-101045",
+       "filed": "2026-03-11",
+       "form": "10-Q"
+      },
+      {
+       "end": "2026-02-28",
+       "qtrs": 0,
+       "val": 495000000.0,
+       "accn": "0001193125-26-101045",
+       "filed": "2026-03-11",
+       "form": "10-Q"
+      },
+      {
+       "end": "2026-02-28",
+       "qtrs": 0,
+       "val": 5480000000.0,
+       "accn": "0001193125-26-101045",
+       "filed": "2026-03-11",
+       "form": "10-Q"
+      },
+      {
+       "end": "2026-02-28",
+       "qtrs": 0,
+       "val": 3394000000.0,
+       "accn": "0001193125-26-101045",
+       "filed": "2026-03-11",
+       "form": "10-Q"
+      },
+      {
+       "end": "2026-02-28",
+       "qtrs": 0,
+       "val": 512000000.0,
+       "accn": "0001193125-26-101045",
+       "filed": "2026-03-11",
+       "form": "10-Q"
+      }
+     ],
+     "PaymentsToAcquirePropertyPlantAndEquipment": [
+      {
+       "end": "2026-08-31",
+       "qtrs": 1,
+       "val": 28499000000.0,
+       "accn": "0001193125-26-389274",
+       "filed": "2026-09-11",
+       "form": "10-Q"
+      },
+      {
+       "end": "2026-05-31",
+       "qtrs": 4,
+       "val": 55663000000.0,
+       "accn": "0001193125-26-277521",
+       "filed": "2026-06-22",
+       "form": "10-K"
+      },
+      {
+       "end": "2026-02-28",
+       "qtrs": 3,
+       "val": 39170000000.0,
+       "accn": "0001193125-26-101045",
+       "filed": "2026-03-11",
+       "form": "10-Q"
+      }
+     ],
+     "PropertyPlantAndEquipmentNet": [
+      {
+       "end": "2026-08-31",
+       "qtrs": 0,
+       "val": 127845000000.0,
+       "accn": "0001193125-26-389274",
+       "filed": "2026-09-11",
+       "form": "10-Q"
+      },
+      {
+       "end": "2026-05-31",
+       "qtrs": 0,
+       "val": 99957000000.0,
+       "accn": "0001193125-26-277521",
+       "filed": "2026-06-22",
+       "form": "10-K"
+      },
+      {
+       "end": "2026-02-28",
+       "qtrs": 0,
+       "val": 83617000000.0,
+       "accn": "0001193125-26-101045",
+       "filed": "2026-03-11",
+       "form": "10-Q"
+      }
+     ]
+    }
+   }
   },
   "filings_D": {
-   "state": "unavailable",
-   "error": "not_checked",
+   "state": "quarterly_backup",
+   "checked_utc": "2026-12-13T23:30:51+00:00",
    "last_ok_utc": null,
-   "data": null
+   "primary_error": "not_checked",
+   "data": {
+    "source": "https://huggingface.co/datasets/syncster-data/economic-data/tree/main/sec/financial_statements/",
+    "as_of_filing": "2026-07-31",
+    "latest_period": "2026-06-30",
+    "basis": "SEC quarterly mirror, not live. qtrs=0 instant, 1-4 duration, do not sum overlapping periods.",
+    "segment": "power",
+    "name": "DOMINION ENERGY, INC",
+    "documents": [
+     {
+      "form": "10-Q",
+      "filed": "2026-07-31",
+      "period": "2026-06-30",
+      "issuer": "DOMINION ENERGY, INC",
+      "ticker": "D",
+      "accession": "0001193125-26-327487",
+      "url": "https://www.sec.gov/Archives/edgar/data/715957/000119312526327487/0001193125-26-327487-index.htm"
+     },
+     {
+      "form": "10-Q",
+      "filed": "2026-05-01",
+      "period": "2026-03-31",
+      "issuer": "DOMINION ENERGY, INC",
+      "ticker": "D",
+      "accession": "0001193125-26-200275",
+      "url": "https://www.sec.gov/Archives/edgar/data/715957/000119312526200275/0001193125-26-200275-index.htm"
+     },
+     {
+      "form": "10-K",
+      "filed": "2026-02-23",
+      "period": "2025-12-31",
+      "issuer": "DOMINION ENERGY, INC",
+      "ticker": "D",
+      "accession": "0001193125-26-063120",
+      "url": "https://www.sec.gov/Archives/edgar/data/715957/000119312526063120/0001193125-26-063120-index.htm"
+     }
+    ]
+   }
   },
   "facts_D": {
-   "state": "unavailable",
-   "error": "not_checked",
+   "state": "quarterly_backup",
+   "checked_utc": "2026-12-13T23:30:51+00:00",
    "last_ok_utc": null,
-   "data": null
+   "primary_error": "not_checked",
+   "data": {
+    "source": "https://huggingface.co/datasets/syncster-data/economic-data/tree/main/sec/financial_statements/",
+    "as_of_filing": "2026-07-31",
+    "latest_period": "2026-06-30",
+    "basis": "SEC quarterly mirror, not live. qtrs=0 instant, 1-4 duration, do not sum overlapping periods.",
+    "unit": "USD",
+    "metrics": {
+     "InventoryNet": [
+      {
+       "end": "2026-06-30",
+       "qtrs": 0,
+       "val": 2007000000.0,
+       "accn": "0001193125-26-327487",
+       "filed": "2026-07-31",
+       "form": "10-Q"
+      },
+      {
+       "end": "2026-03-31",
+       "qtrs": 0,
+       "val": 1942000000.0,
+       "accn": "0001193125-26-200275",
+       "filed": "2026-05-01",
+       "form": "10-Q"
+      }
+     ],
+     "PaymentsToAcquirePropertyPlantAndEquipment": [
+      {
+       "end": "2026-06-30",
+       "qtrs": 1,
+       "val": 87000000.0,
+       "accn": "0001193125-26-327487",
+       "filed": "2026-07-31",
+       "form": "10-Q"
+      },
+      {
+       "end": "2026-06-30",
+       "qtrs": 2,
+       "val": 178000000.0,
+       "accn": "0001193125-26-327487",
+       "filed": "2026-07-31",
+       "form": "10-Q"
+      },
+      {
+       "end": "2026-03-31",
+       "qtrs": 1,
+       "val": 91000000.0,
+       "accn": "0001193125-26-200275",
+       "filed": "2026-05-01",
+       "form": "10-Q"
+      },
+      {
+       "end": "2025-12-31",
+       "qtrs": 4,
+       "val": 305000000.0,
+       "accn": "0001193125-26-063120",
+       "filed": "2026-02-23",
+       "form": "10-K"
+      }
+     ],
+     "PropertyPlantAndEquipmentNet": [
+      {
+       "end": "2026-06-30",
+       "qtrs": 0,
+       "val": 81738000000.0,
+       "accn": "0001193125-26-327487",
+       "filed": "2026-07-31",
+       "form": "10-Q"
+      },
+      {
+       "end": "2026-06-30",
+       "qtrs": 0,
+       "val": 9234000000.0,
+       "accn": "0001193125-26-327487",
+       "filed": "2026-07-31",
+       "form": "10-Q"
+      },
+      {
+       "end": "2026-03-31",
+       "qtrs": 0,
+       "val": 80208000000.0,
+       "accn": "0001193125-26-200275",
+       "filed": "2026-05-01",
+       "form": "10-Q"
+      },
+      {
+       "end": "2026-03-31",
+       "qtrs": 0,
+       "val": 8994000000.0,
+       "accn": "0001193125-26-200275",
+       "filed": "2026-05-01",
+       "form": "10-Q"
+      },
+      {
+       "end": "2025-12-31",
+       "qtrs": 0,
+       "val": 8799000000.0,
+       "accn": "0001193125-26-063120",
+       "filed": "2026-02-23",
+       "form": "10-K"
+      },
+      {
+       "end": "2025-12-31",
+       "qtrs": 0,
+       "val": 374000000.0,
+       "accn": "0001193125-26-063120",
+       "filed": "2026-02-23",
+       "form": "10-K"
+      },
+      {
+       "end": "2025-12-31",
+       "qtrs": 0,
+       "val": 78967000000.0,
+       "accn": "0001193125-26-063120",
+       "filed": "2026-02-23",
+       "form": "10-K"
+      }
+     ]
+    }
+   }
   },
   "filings_DUK": {
-   "state": "unavailable",
-   "error": "not_checked",
+   "state": "quarterly_backup",
+   "checked_utc": "2026-12-13T23:30:51+00:00",
    "last_ok_utc": null,
-   "data": null
+   "primary_error": "not_checked",
+   "data": {
+    "source": "https://huggingface.co/datasets/syncster-data/economic-data/tree/main/sec/financial_statements/",
+    "as_of_filing": "2026-08-04",
+    "latest_period": "2026-06-30",
+    "basis": "SEC quarterly mirror, not live. qtrs=0 instant, 1-4 duration, do not sum overlapping periods.",
+    "segment": "power",
+    "name": "DUKE ENERGY CORP",
+    "documents": [
+     {
+      "form": "10-Q",
+      "filed": "2026-08-04",
+      "period": "2026-06-30",
+      "issuer": "DUKE ENERGY CORP",
+      "ticker": "DUK",
+      "accession": "0001326160-26-000040",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326160/000132616026000040/0001326160-26-000040-index.htm"
+     },
+     {
+      "form": "10-Q",
+      "filed": "2026-05-05",
+      "period": "2026-03-31",
+      "issuer": "DUKE ENERGY CORP",
+      "ticker": "DUK",
+      "accession": "0001326160-26-000026",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326160/000132616026000026/0001326160-26-000026-index.htm"
+     },
+     {
+      "form": "10-K",
+      "filed": "2026-02-26",
+      "period": "2025-12-31",
+      "issuer": "DUKE ENERGY CORP",
+      "ticker": "DUK",
+      "accession": "0001326160-26-000014",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326160/000132616026000014/0001326160-26-000014-index.htm"
+     }
+    ]
+   }
   },
   "facts_DUK": {
-   "state": "unavailable",
-   "error": "not_checked",
+   "state": "quarterly_backup",
+   "checked_utc": "2026-12-13T23:30:51+00:00",
    "last_ok_utc": null,
-   "data": null
+   "primary_error": "not_checked",
+   "data": {
+    "source": "https://huggingface.co/datasets/syncster-data/economic-data/tree/main/sec/financial_statements/",
+    "as_of_filing": "2026-08-04",
+    "latest_period": "2026-06-30",
+    "basis": "SEC quarterly mirror, not live. qtrs=0 instant, 1-4 duration, do not sum overlapping periods.",
+    "unit": "USD",
+    "metrics": {
+     "PaymentsToAcquirePropertyPlantAndEquipment": [
+      {
+       "end": "2026-06-30",
+       "qtrs": 2,
+       "val": 8240000000.0,
+       "accn": "0001326160-26-000040",
+       "filed": "2026-08-04",
+       "form": "10-Q"
+      },
+      {
+       "end": "2026-03-31",
+       "qtrs": 1,
+       "val": 4088000000.0,
+       "accn": "0001326160-26-000026",
+       "filed": "2026-05-05",
+       "form": "10-Q"
+      },
+      {
+       "end": "2025-12-31",
+       "qtrs": 4,
+       "val": 14024000000.0,
+       "accn": "0001326160-26-000014",
+       "filed": "2026-02-26",
+       "form": "10-K"
+      }
+     ]
+    }
+   }
   },
   "filings_AEP": {
-   "state": "unavailable",
-   "error": "not_checked",
+   "state": "quarterly_backup",
+   "checked_utc": "2026-12-13T23:30:51+00:00",
    "last_ok_utc": null,
-   "data": null
+   "primary_error": "not_checked",
+   "data": {
+    "source": "https://huggingface.co/datasets/syncster-data/economic-data/tree/main/sec/financial_statements/",
+    "as_of_filing": "2026-07-30",
+    "latest_period": "2026-06-30",
+    "basis": "SEC quarterly mirror, not live. qtrs=0 instant, 1-4 duration, do not sum overlapping periods.",
+    "segment": "power",
+    "name": "AMERICAN ELECTRIC POWER CO INC",
+    "documents": [
+     {
+      "form": "10-Q",
+      "filed": "2026-07-30",
+      "period": "2026-06-30",
+      "issuer": "AMERICAN ELECTRIC POWER CO INC",
+      "ticker": "AEP",
+      "accession": "0000004904-26-000059",
+      "url": "https://www.sec.gov/Archives/edgar/data/4904/000000490426000059/0000004904-26-000059-index.htm"
+     },
+     {
+      "form": "10-Q",
+      "filed": "2026-05-05",
+      "period": "2026-03-31",
+      "issuer": "AMERICAN ELECTRIC POWER CO INC",
+      "ticker": "AEP",
+      "accession": "0000004904-26-000034",
+      "url": "https://www.sec.gov/Archives/edgar/data/4904/000000490426000034/0000004904-26-000034-index.htm"
+     },
+     {
+      "form": "10-K",
+      "filed": "2026-02-12",
+      "period": "2025-12-31",
+      "issuer": "AMERICAN ELECTRIC POWER CO INC",
+      "ticker": "AEP",
+      "accession": "0000004904-26-000013",
+      "url": "https://www.sec.gov/Archives/edgar/data/4904/000000490426000013/0000004904-26-000013-index.htm"
+     }
+    ]
+   }
   },
   "facts_AEP": {
-   "state": "unavailable",
-   "error": "not_checked",
+   "state": "quarterly_backup",
+   "checked_utc": "2026-12-13T23:30:51+00:00",
    "last_ok_utc": null,
-   "data": null
+   "primary_error": "not_checked",
+   "data": {
+    "source": "https://huggingface.co/datasets/syncster-data/economic-data/tree/main/sec/financial_statements/",
+    "as_of_filing": "2026-07-30",
+    "latest_period": "2026-06-30",
+    "basis": "SEC quarterly mirror, not live. qtrs=0 instant, 1-4 duration, do not sum overlapping periods.",
+    "unit": "USD",
+    "metrics": {
+     "ContractWithCustomerLiabilityCurrent": [
+      {
+       "end": "2026-06-30",
+       "qtrs": 0,
+       "val": 515000000.0,
+       "accn": "0000004904-26-000059",
+       "filed": "2026-07-30",
+       "form": "10-Q"
+      },
+      {
+       "end": "2026-03-31",
+       "qtrs": 0,
+       "val": 521000000.0,
+       "accn": "0000004904-26-000034",
+       "filed": "2026-05-05",
+       "form": "10-Q"
+      },
+      {
+       "end": "2025-12-31",
+       "qtrs": 0,
+       "val": 507000000.0,
+       "accn": "0000004904-26-000013",
+       "filed": "2026-02-12",
+       "form": "10-K"
+      }
+     ]
+    }
+   }
   },
   "filings_VST": {
-   "state": "unavailable",
-   "error": "not_checked",
+   "state": "quarterly_backup",
+   "checked_utc": "2026-12-13T23:30:51+00:00",
    "last_ok_utc": null,
-   "data": null
+   "primary_error": "not_checked",
+   "data": {
+    "source": "https://huggingface.co/datasets/syncster-data/economic-data/tree/main/sec/financial_statements/",
+    "as_of_filing": "2026-08-10",
+    "latest_period": "2026-06-30",
+    "basis": "SEC quarterly mirror, not live. qtrs=0 instant, 1-4 duration, do not sum overlapping periods.",
+    "segment": "power",
+    "name": "VISTRA CORP.",
+    "documents": [
+     {
+      "form": "10-Q",
+      "filed": "2026-08-10",
+      "period": "2026-06-30",
+      "issuer": "VISTRA CORP.",
+      "ticker": "VST",
+      "accession": "0001692819-26-000019",
+      "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281926000019/0001692819-26-000019-index.htm"
+     },
+     {
+      "form": "10-Q",
+      "filed": "2026-05-08",
+      "period": "2026-03-31",
+      "issuer": "VISTRA CORP.",
+      "ticker": "VST",
+      "accession": "0001692819-26-000014",
+      "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281926000014/0001692819-26-000014-index.htm"
+     },
+     {
+      "form": "10-K",
+      "filed": "2026-02-27",
+      "period": "2025-12-31",
+      "issuer": "VISTRA CORP.",
+      "ticker": "VST",
+      "accession": "0001692819-26-000006",
+      "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281926000006/0001692819-26-000006-index.htm"
+     }
+    ]
+   }
   },
   "facts_VST": {
-   "state": "unavailable",
-   "error": "not_checked",
+   "state": "quarterly_backup",
+   "checked_utc": "2026-12-13T23:30:51+00:00",
    "last_ok_utc": null,
-   "data": null
+   "primary_error": "not_checked",
+   "data": {
+    "source": "https://huggingface.co/datasets/syncster-data/economic-data/tree/main/sec/financial_statements/",
+    "as_of_filing": "2026-08-10",
+    "latest_period": "2026-06-30",
+    "basis": "SEC quarterly mirror, not live. qtrs=0 instant, 1-4 duration, do not sum overlapping periods.",
+    "unit": "USD",
+    "metrics": {
+     "InventoryNet": [
+      {
+       "end": "2026-06-30",
+       "qtrs": 0,
+       "val": 436000000.0,
+       "accn": "0001692819-26-000019",
+       "filed": "2026-08-10",
+       "form": "10-Q"
+      },
+      {
+       "end": "2026-06-30",
+       "qtrs": 0,
+       "val": 605000000.0,
+       "accn": "0001692819-26-000019",
+       "filed": "2026-08-10",
+       "form": "10-Q"
+      },
+      {
+       "end": "2026-03-31",
+       "qtrs": 0,
+       "val": 427000000.0,
+       "accn": "0001692819-26-000014",
+       "filed": "2026-05-08",
+       "form": "10-Q"
+      },
+      {
+       "end": "2026-03-31",
+       "qtrs": 0,
+       "val": 603000000.0,
+       "accn": "0001692819-26-000014",
+       "filed": "2026-05-08",
+       "form": "10-Q"
+      },
+      {
+       "end": "2025-12-31",
+       "qtrs": 0,
+       "val": 417000000.0,
+       "accn": "0001692819-26-000006",
+       "filed": "2026-02-27",
+       "form": "10-K"
+      },
+      {
+       "end": "2025-12-31",
+       "qtrs": 0,
+       "val": 599000000.0,
+       "accn": "0001692819-26-000006",
+       "filed": "2026-02-27",
+       "form": "10-K"
+      }
+     ],
+     "PaymentsToAcquirePropertyPlantAndEquipment": [
+      {
+       "end": "2026-06-30",
+       "qtrs": 2,
+       "val": 1572000000.0,
+       "accn": "0001692819-26-000019",
+       "filed": "2026-08-10",
+       "form": "10-Q"
+      },
+      {
+       "end": "2026-03-31",
+       "qtrs": 1,
+       "val": 883000000.0,
+       "accn": "0001692819-26-000014",
+       "filed": "2026-05-08",
+       "form": "10-Q"
+      },
+      {
+       "end": "2025-12-31",
+       "qtrs": 4,
+       "val": 2752000000.0,
+       "accn": "0001692819-26-000006",
+       "filed": "2026-02-27",
+       "form": "10-K"
+      }
+     ],
+     "PropertyPlantAndEquipmentNet": [
+      {
+       "end": "2026-06-30",
+       "qtrs": 0,
+       "val": 19944000000.0,
+       "accn": "0001692819-26-000019",
+       "filed": "2026-08-10",
+       "form": "10-Q"
+      },
+      {
+       "end": "2026-06-30",
+       "qtrs": 0,
+       "val": 311000000.0,
+       "accn": "0001692819-26-000019",
+       "filed": "2026-08-10",
+       "form": "10-Q"
+      },
+      {
+       "end": "2026-03-31",
+       "qtrs": 0,
+       "val": 19876000000.0,
+       "accn": "0001692819-26-000014",
+       "filed": "2026-05-08",
+       "form": "10-Q"
+      },
+      {
+       "end": "2026-03-31",
+       "qtrs": 0,
+       "val": 316000000.0,
+       "accn": "0001692819-26-000014",
+       "filed": "2026-05-08",
+       "form": "10-Q"
+      },
+      {
+       "end": "2025-12-31",
+       "qtrs": 0,
+       "val": 19846000000.0,
+       "accn": "0001692819-26-000006",
+       "filed": "2026-02-27",
+       "form": "10-K"
+      },
+      {
+       "end": "2025-12-31",
+       "qtrs": 0,
+       "val": 2000000.0,
+       "accn": "0001692819-26-000006",
+       "filed": "2026-02-27",
+       "form": "10-K"
+      },
+      {
+       "end": "2025-12-31",
+       "qtrs": 0,
+       "val": 320000000.0,
+       "accn": "0001692819-26-000006",
+       "filed": "2026-02-27",
+       "form": "10-K"
+      }
+     ]
+    }
+   }
   },
   "filings_PWR": {
-   "state": "unavailable",
-   "error": "not_checked",
+   "state": "quarterly_backup",
+   "checked_utc": "2026-12-13T23:30:51+00:00",
    "last_ok_utc": null,
-   "data": null
+   "primary_error": "not_checked",
+   "data": {
+    "source": "https://huggingface.co/datasets/syncster-data/economic-data/tree/main/sec/financial_statements/",
+    "as_of_filing": "2026-07-30",
+    "latest_period": "2026-06-30",
+    "basis": "SEC quarterly mirror, not live. qtrs=0 instant, 1-4 duration, do not sum overlapping periods.",
+    "segment": "construction",
+    "name": "QUANTA SERVICES, INC.",
+    "documents": [
+     {
+      "form": "10-Q",
+      "filed": "2026-07-30",
+      "period": "2026-06-30",
+      "issuer": "QUANTA SERVICES, INC.",
+      "ticker": "PWR",
+      "accession": "0001050915-26-000025",
+      "url": "https://www.sec.gov/Archives/edgar/data/1050915/000105091526000025/0001050915-26-000025-index.htm"
+     },
+     {
+      "form": "10-Q",
+      "filed": "2026-04-30",
+      "period": "2026-03-31",
+      "issuer": "QUANTA SERVICES, INC.",
+      "ticker": "PWR",
+      "accession": "0001050915-26-000016",
+      "url": "https://www.sec.gov/Archives/edgar/data/1050915/000105091526000016/0001050915-26-000016-index.htm"
+     },
+     {
+      "form": "10-K",
+      "filed": "2026-02-19",
+      "period": "2025-12-31",
+      "issuer": "QUANTA SERVICES, INC.",
+      "ticker": "PWR",
+      "accession": "0001050915-26-000006",
+      "url": "https://www.sec.gov/Archives/edgar/data/1050915/000105091526000006/0001050915-26-000006-index.htm"
+     }
+    ]
+   }
   },
   "facts_PWR": {
-   "state": "unavailable",
-   "error": "not_checked",
+   "state": "quarterly_backup",
+   "checked_utc": "2026-12-13T23:30:51+00:00",
    "last_ok_utc": null,
-   "data": null
+   "primary_error": "not_checked",
+   "data": {
+    "source": "https://huggingface.co/datasets/syncster-data/economic-data/tree/main/sec/financial_statements/",
+    "as_of_filing": "2026-07-30",
+    "latest_period": "2026-06-30",
+    "basis": "SEC quarterly mirror, not live. qtrs=0 instant, 1-4 duration, do not sum overlapping periods.",
+    "unit": "USD",
+    "metrics": {
+     "ContractWithCustomerLiabilityCurrent": [
+      {
+       "end": "2026-06-30",
+       "qtrs": 0,
+       "val": 4241933000.0,
+       "accn": "0001050915-26-000025",
+       "filed": "2026-07-30",
+       "form": "10-Q"
+      },
+      {
+       "end": "2026-03-31",
+       "qtrs": 0,
+       "val": 3840282000.0,
+       "accn": "0001050915-26-000016",
+       "filed": "2026-04-30",
+       "form": "10-Q"
+      },
+      {
+       "end": "2025-12-31",
+       "qtrs": 0,
+       "val": 3258465000.0,
+       "accn": "0001050915-26-000006",
+       "filed": "2026-02-19",
+       "form": "10-K"
+      }
+     ],
+     "InventoryNet": [
+      {
+       "end": "2026-06-30",
+       "qtrs": 0,
+       "val": 469865000.0,
+       "accn": "0001050915-26-000025",
+       "filed": "2026-07-30",
+       "form": "10-Q"
+      },
+      {
+       "end": "2026-03-31",
+       "qtrs": 0,
+       "val": 446891000.0,
+       "accn": "0001050915-26-000016",
+       "filed": "2026-04-30",
+       "form": "10-Q"
+      },
+      {
+       "end": "2025-12-31",
+       "qtrs": 0,
+       "val": 370372000.0,
+       "accn": "0001050915-26-000006",
+       "filed": "2026-02-19",
+       "form": "10-K"
+      }
+     ],
+     "PaymentsToAcquirePropertyPlantAndEquipment": [
+      {
+       "end": "2026-06-30",
+       "qtrs": 2,
+       "val": 451048000.0,
+       "accn": "0001050915-26-000025",
+       "filed": "2026-07-30",
+       "form": "10-Q"
+      },
+      {
+       "end": "2026-03-31",
+       "qtrs": 1,
+       "val": 220093000.0,
+       "accn": "0001050915-26-000016",
+       "filed": "2026-04-30",
+       "form": "10-Q"
+      },
+      {
+       "end": "2025-12-31",
+       "qtrs": 4,
+       "val": 609154000.0,
+       "accn": "0001050915-26-000006",
+       "filed": "2026-02-19",
+       "form": "10-K"
+      }
+     ]
+    }
+   }
   },
   "filings_EME": {
-   "state": "unavailable",
-   "error": "not_checked",
+   "state": "quarterly_backup",
+   "checked_utc": "2026-12-13T23:30:51+00:00",
    "last_ok_utc": null,
-   "data": null
+   "primary_error": "not_checked",
+   "data": {
+    "source": "https://huggingface.co/datasets/syncster-data/economic-data/tree/main/sec/financial_statements/",
+    "as_of_filing": "2026-07-30",
+    "latest_period": "2026-06-30",
+    "basis": "SEC quarterly mirror, not live. qtrs=0 instant, 1-4 duration, do not sum overlapping periods.",
+    "segment": "construction",
+    "name": "EMCOR GROUP, INC.",
+    "documents": [
+     {
+      "form": "10-Q",
+      "filed": "2026-07-30",
+      "period": "2026-06-30",
+      "issuer": "EMCOR GROUP, INC.",
+      "ticker": "EME",
+      "accession": "0000105634-26-000110",
+      "url": "https://www.sec.gov/Archives/edgar/data/105634/000010563426000110/0000105634-26-000110-index.htm"
+     },
+     {
+      "form": "10-Q",
+      "filed": "2026-04-29",
+      "period": "2026-03-31",
+      "issuer": "EMCOR GROUP, INC.",
+      "ticker": "EME",
+      "accession": "0000105634-26-000046",
+      "url": "https://www.sec.gov/Archives/edgar/data/105634/000010563426000046/0000105634-26-000046-index.htm"
+     },
+     {
+      "form": "10-K",
+      "filed": "2026-02-26",
+      "period": "2025-12-31",
+      "issuer": "EMCOR GROUP, INC.",
+      "ticker": "EME",
+      "accession": "0000105634-26-000025",
+      "url": "https://www.sec.gov/Archives/edgar/data/105634/000010563426000025/0000105634-26-000025-index.htm"
+     }
+    ]
+   }
   },
   "facts_EME": {
-   "state": "unavailable",
-   "error": "not_checked",
+   "state": "quarterly_backup",
+   "checked_utc": "2026-12-13T23:30:51+00:00",
    "last_ok_utc": null,
-   "data": null
+   "primary_error": "not_checked",
+   "data": {
+    "source": "https://huggingface.co/datasets/syncster-data/economic-data/tree/main/sec/financial_statements/",
+    "as_of_filing": "2026-07-30",
+    "latest_period": "2026-06-30",
+    "basis": "SEC quarterly mirror, not live. qtrs=0 instant, 1-4 duration, do not sum overlapping periods.",
+    "unit": "USD",
+    "metrics": {
+     "ContractWithCustomerLiabilityCurrent": [
+      {
+       "end": "2026-06-30",
+       "qtrs": 0,
+       "val": 2609243000.0,
+       "accn": "0000105634-26-000110",
+       "filed": "2026-07-30",
+       "form": "10-Q"
+      },
+      {
+       "end": "2026-03-31",
+       "qtrs": 0,
+       "val": 2417021000.0,
+       "accn": "0000105634-26-000046",
+       "filed": "2026-04-29",
+       "form": "10-Q"
+      },
+      {
+       "end": "2025-12-31",
+       "qtrs": 0,
+       "val": 2327360000.0,
+       "accn": "0000105634-26-000025",
+       "filed": "2026-02-26",
+       "form": "10-K"
+      }
+     ],
+     "PropertyPlantAndEquipmentNet": [
+      {
+       "end": "2026-06-30",
+       "qtrs": 0,
+       "val": 278617000.0,
+       "accn": "0000105634-26-000110",
+       "filed": "2026-07-30",
+       "form": "10-Q"
+      },
+      {
+       "end": "2026-03-31",
+       "qtrs": 0,
+       "val": 264696000.0,
+       "accn": "0000105634-26-000046",
+       "filed": "2026-04-29",
+       "form": "10-Q"
+      },
+      {
+       "end": "2025-12-31",
+       "qtrs": 0,
+       "val": 253277000.0,
+       "accn": "0000105634-26-000025",
+       "filed": "2026-02-26",
+       "form": "10-K"
+      }
+     ]
+    }
+   }
   },
   "filings_FIX": {
-   "state": "unavailable",
-   "error": "not_checked",
+   "state": "quarterly_backup",
+   "checked_utc": "2026-12-13T23:30:51+00:00",
    "last_ok_utc": null,
-   "data": null
+   "primary_error": "not_checked",
+   "data": {
+    "source": "https://huggingface.co/datasets/syncster-data/economic-data/tree/main/sec/financial_statements/",
+    "as_of_filing": "2026-07-23",
+    "latest_period": "2026-06-30",
+    "basis": "SEC quarterly mirror, not live. qtrs=0 instant, 1-4 duration, do not sum overlapping periods.",
+    "segment": "construction",
+    "name": "COMFORT SYSTEMS USA INC",
+    "documents": [
+     {
+      "form": "10-Q",
+      "filed": "2026-07-23",
+      "period": "2026-06-30",
+      "issuer": "COMFORT SYSTEMS USA INC",
+      "ticker": "FIX",
+      "accession": "0001104659-26-086258",
+      "url": "https://www.sec.gov/Archives/edgar/data/1035983/000110465926086258/0001104659-26-086258-index.htm"
+     },
+     {
+      "form": "10-Q",
+      "filed": "2026-04-23",
+      "period": "2026-03-31",
+      "issuer": "COMFORT SYSTEMS USA INC",
+      "ticker": "FIX",
+      "accession": "0001104659-26-047689",
+      "url": "https://www.sec.gov/Archives/edgar/data/1035983/000110465926047689/0001104659-26-047689-index.htm"
+     },
+     {
+      "form": "10-K",
+      "filed": "2026-02-19",
+      "period": "2025-12-31",
+      "issuer": "COMFORT SYSTEMS USA INC",
+      "ticker": "FIX",
+      "accession": "0001104659-26-017530",
+      "url": "https://www.sec.gov/Archives/edgar/data/1035983/000110465926017530/0001104659-26-017530-index.htm"
+     }
+    ]
+   }
   },
   "facts_FIX": {
-   "state": "unavailable",
-   "error": "not_checked",
+   "state": "quarterly_backup",
+   "checked_utc": "2026-12-13T23:30:51+00:00",
    "last_ok_utc": null,
-   "data": null
+   "primary_error": "not_checked",
+   "data": {
+    "source": "https://huggingface.co/datasets/syncster-data/economic-data/tree/main/sec/financial_statements/",
+    "as_of_filing": "2026-07-23",
+    "latest_period": "2026-06-30",
+    "basis": "SEC quarterly mirror, not live. qtrs=0 instant, 1-4 duration, do not sum overlapping periods.",
+    "unit": "USD",
+    "metrics": {
+     "ContractWithCustomerLiabilityCurrent": [
+      {
+       "end": "2026-06-30",
+       "qtrs": 0,
+       "val": 3231104000.0,
+       "accn": "0001104659-26-086258",
+       "filed": "2026-07-23",
+       "form": "10-Q"
+      },
+      {
+       "end": "2026-03-31",
+       "qtrs": 0,
+       "val": 2345279000.0,
+       "accn": "0001104659-26-047689",
+       "filed": "2026-04-23",
+       "form": "10-Q"
+      },
+      {
+       "end": "2025-12-31",
+       "qtrs": 0,
+       "val": 2120262000.0,
+       "accn": "0001104659-26-017530",
+       "filed": "2026-02-19",
+       "form": "10-K"
+      }
+     ],
+     "InventoryNet": [
+      {
+       "end": "2026-06-30",
+       "qtrs": 0,
+       "val": 104804000.0,
+       "accn": "0001104659-26-086258",
+       "filed": "2026-07-23",
+       "form": "10-Q"
+      },
+      {
+       "end": "2026-03-31",
+       "qtrs": 0,
+       "val": 93947000.0,
+       "accn": "0001104659-26-047689",
+       "filed": "2026-04-23",
+       "form": "10-Q"
+      },
+      {
+       "end": "2025-12-31",
+       "qtrs": 0,
+       "val": 84066000.0,
+       "accn": "0001104659-26-017530",
+       "filed": "2026-02-19",
+       "form": "10-K"
+      }
+     ],
+     "PaymentsToAcquirePropertyPlantAndEquipment": [
+      {
+       "end": "2026-06-30",
+       "qtrs": 2,
+       "val": 288837000.0,
+       "accn": "0001104659-26-086258",
+       "filed": "2026-07-23",
+       "form": "10-Q"
+      },
+      {
+       "end": "2026-03-31",
+       "qtrs": 1,
+       "val": 147473000.0,
+       "accn": "0001104659-26-047689",
+       "filed": "2026-04-23",
+       "form": "10-Q"
+      },
+      {
+       "end": "2025-12-31",
+       "qtrs": 4,
+       "val": 154903000.0,
+       "accn": "0001104659-26-017530",
+       "filed": "2026-02-19",
+       "form": "10-K"
+      }
+     ],
+     "PropertyPlantAndEquipmentNet": [
+      {
+       "end": "2026-06-30",
+       "qtrs": 0,
+       "val": 653873000.0,
+       "accn": "0001104659-26-086258",
+       "filed": "2026-07-23",
+       "form": "10-Q"
+      },
+      {
+       "end": "2026-03-31",
+       "qtrs": 0,
+       "val": 515796000.0,
+       "accn": "0001104659-26-047689",
+       "filed": "2026-04-23",
+       "form": "10-Q"
+      },
+      {
+       "end": "2025-12-31",
+       "qtrs": 0,
+       "val": 387952000.0,
+       "accn": "0001104659-26-017530",
+       "filed": "2026-02-19",
+       "form": "10-K"
+      }
+     ]
+    }
+   }
   },
   "filings_VRT": {
-   "state": "unavailable",
-   "error": "not_checked",
+   "state": "quarterly_backup",
+   "checked_utc": "2026-12-13T23:30:51+00:00",
    "last_ok_utc": null,
-   "data": null
+   "primary_error": "not_checked",
+   "data": {
+    "source": "https://huggingface.co/datasets/syncster-data/economic-data/tree/main/sec/financial_statements/",
+    "as_of_filing": "2026-07-29",
+    "latest_period": "2026-06-30",
+    "basis": "SEC quarterly mirror, not live. qtrs=0 instant, 1-4 duration, do not sum overlapping periods.",
+    "segment": "equipment",
+    "name": "VERTIV HOLDINGS CO",
+    "documents": [
+     {
+      "form": "10-Q",
+      "filed": "2026-07-29",
+      "period": "2026-06-30",
+      "issuer": "VERTIV HOLDINGS CO",
+      "ticker": "VRT",
+      "accession": "0001628280-26-050609",
+      "url": "https://www.sec.gov/Archives/edgar/data/1674101/000162828026050609/0001628280-26-050609-index.htm"
+     },
+     {
+      "form": "10-Q",
+      "filed": "2026-04-22",
+      "period": "2026-03-31",
+      "issuer": "VERTIV HOLDINGS CO",
+      "ticker": "VRT",
+      "accession": "0001628280-26-026556",
+      "url": "https://www.sec.gov/Archives/edgar/data/1674101/000162828026026556/0001628280-26-026556-index.htm"
+     },
+     {
+      "form": "10-K",
+      "filed": "2026-02-13",
+      "period": "2025-12-31",
+      "issuer": "VERTIV HOLDINGS CO",
+      "ticker": "VRT",
+      "accession": "0001674101-26-000008",
+      "url": "https://www.sec.gov/Archives/edgar/data/1674101/000167410126000008/0001674101-26-000008-index.htm"
+     }
+    ]
+   }
   },
   "facts_VRT": {
-   "state": "unavailable",
-   "error": "not_checked",
+   "state": "quarterly_backup",
+   "checked_utc": "2026-12-13T23:30:51+00:00",
    "last_ok_utc": null,
-   "data": null
+   "primary_error": "not_checked",
+   "data": {
+    "source": "https://huggingface.co/datasets/syncster-data/economic-data/tree/main/sec/financial_statements/",
+    "as_of_filing": "2026-07-29",
+    "latest_period": "2026-06-30",
+    "basis": "SEC quarterly mirror, not live. qtrs=0 instant, 1-4 duration, do not sum overlapping periods.",
+    "unit": "USD",
+    "metrics": {
+     "ContractWithCustomerLiabilityCurrent": [
+      {
+       "end": "2026-06-30",
+       "qtrs": 0,
+       "val": 3633700000.0,
+       "accn": "0001628280-26-050609",
+       "filed": "2026-07-29",
+       "form": "10-Q"
+      },
+      {
+       "end": "2026-03-31",
+       "qtrs": 0,
+       "val": 2461800000.0,
+       "accn": "0001628280-26-026556",
+       "filed": "2026-04-22",
+       "form": "10-Q"
+      },
+      {
+       "end": "2025-12-31",
+       "qtrs": 0,
+       "val": 1814700000.0,
+       "accn": "0001674101-26-000008",
+       "filed": "2026-02-13",
+       "form": "10-K"
+      }
+     ],
+     "InventoryNet": [
+      {
+       "end": "2026-06-30",
+       "qtrs": 0,
+       "val": 2522700000.0,
+       "accn": "0001628280-26-050609",
+       "filed": "2026-07-29",
+       "form": "10-Q"
+      },
+      {
+       "end": "2026-03-31",
+       "qtrs": 0,
+       "val": 1834600000.0,
+       "accn": "0001628280-26-026556",
+       "filed": "2026-04-22",
+       "form": "10-Q"
+      },
+      {
+       "end": "2025-12-31",
+       "qtrs": 0,
+       "val": 1456500000.0,
+       "accn": "0001674101-26-000008",
+       "filed": "2026-02-13",
+       "form": "10-K"
+      }
+     ],
+     "PaymentsToAcquirePropertyPlantAndEquipment": [
+      {
+       "end": "2026-06-30",
+       "qtrs": 2,
+       "val": 285900000.0,
+       "accn": "0001628280-26-050609",
+       "filed": "2026-07-29",
+       "form": "10-Q"
+      },
+      {
+       "end": "2026-03-31",
+       "qtrs": 1,
+       "val": 112600000.0,
+       "accn": "0001628280-26-026556",
+       "filed": "2026-04-22",
+       "form": "10-Q"
+      },
+      {
+       "end": "2026-03-31",
+       "qtrs": 1,
+       "val": 66800000.0,
+       "accn": "0001628280-26-026556",
+       "filed": "2026-04-22",
+       "form": "10-Q"
+      },
+      {
+       "end": "2026-03-31",
+       "qtrs": 1,
+       "val": 20700000.0,
+       "accn": "0001628280-26-026556",
+       "filed": "2026-04-22",
+       "form": "10-Q"
+      },
+      {
+       "end": "2026-03-31",
+       "qtrs": 1,
+       "val": 17600000.0,
+       "accn": "0001628280-26-026556",
+       "filed": "2026-04-22",
+       "form": "10-Q"
+      },
+      {
+       "end": "2026-03-31",
+       "qtrs": 1,
+       "val": 7500000.0,
+       "accn": "0001628280-26-026556",
+       "filed": "2026-04-22",
+       "form": "10-Q"
+      },
+      {
+       "end": "2025-12-31",
+       "qtrs": 4,
+       "val": 110900000.0,
+       "accn": "0001674101-26-000008",
+       "filed": "2026-02-13",
+       "form": "10-K"
+      },
+      {
+       "end": "2025-12-31",
+       "qtrs": 4,
+       "val": 14700000.0,
+       "accn": "0001674101-26-000008",
+       "filed": "2026-02-13",
+       "form": "10-K"
+      },
+      {
+       "end": "2025-12-31",
+       "qtrs": 4,
+       "val": 40200000.0,
+       "accn": "0001674101-26-000008",
+       "filed": "2026-02-13",
+       "form": "10-K"
+      },
+      {
+       "end": "2025-12-31",
+       "qtrs": 4,
+       "val": 54200000.0,
+       "accn": "0001674101-26-000008",
+       "filed": "2026-02-13",
+       "form": "10-K"
+      },
+      {
+       "end": "2025-12-31",
+       "qtrs": 4,
+       "val": 220000000.0,
+       "accn": "0001674101-26-000008",
+       "filed": "2026-02-13",
+       "form": "10-K"
+      }
+     ],
+     "PropertyPlantAndEquipmentNet": [
+      {
+       "end": "2026-06-30",
+       "qtrs": 0,
+       "val": 1184200000.0,
+       "accn": "0001628280-26-050609",
+       "filed": "2026-07-29",
+       "form": "10-Q"
+      },
+      {
+       "end": "2026-03-31",
+       "qtrs": 0,
+       "val": 997500000.0,
+       "accn": "0001628280-26-026556",
+       "filed": "2026-04-22",
+       "form": "10-Q"
+      },
+      {
+       "end": "2025-12-31",
+       "qtrs": 0,
+       "val": 921800000.0,
+       "accn": "0001674101-26-000008",
+       "filed": "2026-02-13",
+       "form": "10-K"
+      }
+     ]
+    }
+   }
   },
   "filings_ETN": {
-   "state": "unavailable",
-   "error": "not_checked",
+   "state": "quarterly_backup",
+   "checked_utc": "2026-12-13T23:30:51+00:00",
    "last_ok_utc": null,
-   "data": null
+   "primary_error": "not_checked",
+   "data": {
+    "source": "https://huggingface.co/datasets/syncster-data/economic-data/tree/main/sec/financial_statements/",
+    "as_of_filing": "2026-07-31",
+    "latest_period": "2026-06-30",
+    "basis": "SEC quarterly mirror, not live. qtrs=0 instant, 1-4 duration, do not sum overlapping periods.",
+    "segment": "equipment",
+    "name": "EATON CORP PLC",
+    "documents": [
+     {
+      "form": "10-Q",
+      "filed": "2026-07-31",
+      "period": "2026-06-30",
+      "issuer": "EATON CORP PLC",
+      "ticker": "ETN",
+      "accession": "0001551182-26-000030",
+      "url": "https://www.sec.gov/Archives/edgar/data/1551182/000155118226000030/0001551182-26-000030-index.htm"
+     },
+     {
+      "form": "10-Q",
+      "filed": "2026-05-05",
+      "period": "2026-03-31",
+      "issuer": "EATON CORP PLC",
+      "ticker": "ETN",
+      "accession": "0001551182-26-000013",
+      "url": "https://www.sec.gov/Archives/edgar/data/1551182/000155118226000013/0001551182-26-000013-index.htm"
+     },
+     {
+      "form": "10-K",
+      "filed": "2026-02-26",
+      "period": "2025-12-31",
+      "issuer": "EATON CORP PLC",
+      "ticker": "ETN",
+      "accession": "0001551182-26-000007",
+      "url": "https://www.sec.gov/Archives/edgar/data/1551182/000155118226000007/0001551182-26-000007-index.htm"
+     }
+    ]
+   }
   },
   "facts_ETN": {
-   "state": "unavailable",
-   "error": "not_checked",
+   "state": "quarterly_backup",
+   "checked_utc": "2026-12-13T23:30:51+00:00",
    "last_ok_utc": null,
-   "data": null
+   "primary_error": "not_checked",
+   "data": {
+    "source": "https://huggingface.co/datasets/syncster-data/economic-data/tree/main/sec/financial_statements/",
+    "as_of_filing": "2026-07-31",
+    "latest_period": "2026-06-30",
+    "basis": "SEC quarterly mirror, not live. qtrs=0 instant, 1-4 duration, do not sum overlapping periods.",
+    "unit": "USD",
+    "metrics": {
+     "InventoryNet": [
+      {
+       "end": "2026-06-30",
+       "qtrs": 0,
+       "val": 5417000000.0,
+       "accn": "0001551182-26-000030",
+       "filed": "2026-07-31",
+       "form": "10-Q"
+      },
+      {
+       "end": "2026-03-31",
+       "qtrs": 0,
+       "val": 5146000000.0,
+       "accn": "0001551182-26-000013",
+       "filed": "2026-05-05",
+       "form": "10-Q"
+      },
+      {
+       "end": "2025-12-31",
+       "qtrs": 0,
+       "val": 4721000000.0,
+       "accn": "0001551182-26-000007",
+       "filed": "2026-02-26",
+       "form": "10-K"
+      }
+     ],
+     "PaymentsToAcquirePropertyPlantAndEquipment": [
+      {
+       "end": "2026-06-30",
+       "qtrs": 2,
+       "val": 446000000.0,
+       "accn": "0001551182-26-000030",
+       "filed": "2026-07-31",
+       "form": "10-Q"
+      },
+      {
+       "end": "2026-03-31",
+       "qtrs": 1,
+       "val": 193000000.0,
+       "accn": "0001551182-26-000013",
+       "filed": "2026-05-05",
+       "form": "10-Q"
+      },
+      {
+       "end": "2025-12-31",
+       "qtrs": 4,
+       "val": 919000000.0,
+       "accn": "0001551182-26-000007",
+       "filed": "2026-02-26",
+       "form": "10-K"
+      }
+     ],
+     "PropertyPlantAndEquipmentNet": [
+      {
+       "end": "2026-06-30",
+       "qtrs": 0,
+       "val": 4702000000.0,
+       "accn": "0001551182-26-000030",
+       "filed": "2026-07-31",
+       "form": "10-Q"
+      },
+      {
+       "end": "2026-03-31",
+       "qtrs": 0,
+       "val": 4574000000.0,
+       "accn": "0001551182-26-000013",
+       "filed": "2026-05-05",
+       "form": "10-Q"
+      },
+      {
+       "end": "2025-12-31",
+       "qtrs": 0,
+       "val": 4316000000.0,
+       "accn": "0001551182-26-000007",
+       "filed": "2026-02-26",
+       "form": "10-K"
+      },
+      {
+       "end": "2025-12-31",
+       "qtrs": 0,
+       "val": 935000000.0,
+       "accn": "0001551182-26-000007",
+       "filed": "2026-02-26",
+       "form": "10-K"
+      },
+      {
+       "end": "2025-12-31",
+       "qtrs": 0,
+       "val": 524000000.0,
+       "accn": "0001551182-26-000007",
+       "filed": "2026-02-26",
+       "form": "10-K"
+      },
+      {
+       "end": "2025-12-31",
+       "qtrs": 0,
+       "val": 2344000000.0,
+       "accn": "0001551182-26-000007",
+       "filed": "2026-02-26",
+       "form": "10-K"
+      },
+      {
+       "end": "2025-12-31",
+       "qtrs": 0,
+       "val": 472000000.0,
+       "accn": "0001551182-26-000007",
+       "filed": "2026-02-26",
+       "form": "10-K"
+      },
+      {
+       "end": "2025-12-31",
+       "qtrs": 0,
+       "val": 42000000.0,
+       "accn": "0001551182-26-000007",
+       "filed": "2026-02-26",
+       "form": "10-K"
+      }
+     ]
+    }
+   }
   },
   "filings_DELL": {
-   "state": "unavailable",
-   "error": "not_checked",
+   "state": "quarterly_backup",
+   "checked_utc": "2026-12-13T23:30:51+00:00",
    "last_ok_utc": null,
-   "data": null
+   "primary_error": "not_checked",
+   "data": {
+    "source": "https://huggingface.co/datasets/syncster-data/economic-data/tree/main/sec/financial_statements/",
+    "as_of_filing": "2026-09-08",
+    "latest_period": "2026-07-31",
+    "basis": "SEC quarterly mirror, not live. qtrs=0 instant, 1-4 duration, do not sum overlapping periods.",
+    "segment": "servers",
+    "name": "DELL TECHNOLOGIES INC.",
+    "documents": [
+     {
+      "form": "10-Q",
+      "filed": "2026-09-08",
+      "period": "2026-07-31",
+      "issuer": "DELL TECHNOLOGIES INC.",
+      "ticker": "DELL",
+      "accession": "0001571996-26-000046",
+      "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000046/0001571996-26-000046-index.htm"
+     },
+     {
+      "form": "10-Q",
+      "filed": "2026-06-09",
+      "period": "2026-04-30",
+      "issuer": "DELL TECHNOLOGIES INC.",
+      "ticker": "DELL",
+      "accession": "0001571996-26-000030",
+      "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000030/0001571996-26-000030-index.htm"
+     },
+     {
+      "form": "10-K",
+      "filed": "2026-03-16",
+      "period": "2026-01-31",
+      "issuer": "DELL TECHNOLOGIES INC.",
+      "ticker": "DELL",
+      "accession": "0001571996-26-000008",
+      "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000008/0001571996-26-000008-index.htm"
+     }
+    ]
+   }
   },
   "facts_DELL": {
-   "state": "unavailable",
-   "error": "not_checked",
+   "state": "quarterly_backup",
+   "checked_utc": "2026-12-13T23:30:51+00:00",
    "last_ok_utc": null,
-   "data": null
+   "primary_error": "not_checked",
+   "data": {
+    "source": "https://huggingface.co/datasets/syncster-data/economic-data/tree/main/sec/financial_statements/",
+    "as_of_filing": "2026-09-08",
+    "latest_period": "2026-07-31",
+    "basis": "SEC quarterly mirror, not live. qtrs=0 instant, 1-4 duration, do not sum overlapping periods.",
+    "unit": "USD",
+    "metrics": {
+     "ContractWithCustomerLiabilityCurrent": [
+      {
+       "end": "2026-07-31",
+       "qtrs": 0,
+       "val": 14761000000.0,
+       "accn": "0001571996-26-000046",
+       "filed": "2026-09-08",
+       "form": "10-Q"
+      },
+      {
+       "end": "2026-04-30",
+       "qtrs": 0,
+       "val": 13193000000.0,
+       "accn": "0001571996-26-000030",
+       "filed": "2026-06-09",
+       "form": "10-Q"
+      },
+      {
+       "end": "2026-01-31",
+       "qtrs": 0,
+       "val": 13334000000.0,
+       "accn": "0001571996-26-000008",
+       "filed": "2026-03-16",
+       "form": "10-K"
+      }
+     ],
+     "InventoryNet": [
+      {
+       "end": "2026-07-31",
+       "qtrs": 0,
+       "val": 21290000000.0,
+       "accn": "0001571996-26-000046",
+       "filed": "2026-09-08",
+       "form": "10-Q"
+      },
+      {
+       "end": "2026-04-30",
+       "qtrs": 0,
+       "val": 15052000000.0,
+       "accn": "0001571996-26-000030",
+       "filed": "2026-06-09",
+       "form": "10-Q"
+      },
+      {
+       "end": "2026-01-31",
+       "qtrs": 0,
+       "val": 10437000000.0,
+       "accn": "0001571996-26-000008",
+       "filed": "2026-03-16",
+       "form": "10-K"
+      }
+     ],
+     "PaymentsToAcquirePropertyPlantAndEquipment": [
+      {
+       "end": "2026-07-31",
+       "qtrs": 2,
+       "val": 2202000000.0,
+       "accn": "0001571996-26-000046",
+       "filed": "2026-09-08",
+       "form": "10-Q"
+      },
+      {
+       "end": "2026-04-30",
+       "qtrs": 1,
+       "val": 963000000.0,
+       "accn": "0001571996-26-000030",
+       "filed": "2026-06-09",
+       "form": "10-Q"
+      },
+      {
+       "end": "2026-01-31",
+       "qtrs": 4,
+       "val": 2633000000.0,
+       "accn": "0001571996-26-000008",
+       "filed": "2026-03-16",
+       "form": "10-K"
+      }
+     ],
+     "PropertyPlantAndEquipmentNet": [
+      {
+       "end": "2026-07-31",
+       "qtrs": 0,
+       "val": 7417000000.0,
+       "accn": "0001571996-26-000046",
+       "filed": "2026-09-08",
+       "form": "10-Q"
+      },
+      {
+       "end": "2026-07-31",
+       "qtrs": 0,
+       "val": 1287000000.0,
+       "accn": "0001571996-26-000046",
+       "filed": "2026-09-08",
+       "form": "10-Q"
+      },
+      {
+       "end": "2026-04-30",
+       "qtrs": 0,
+       "val": 6945000000.0,
+       "accn": "0001571996-26-000030",
+       "filed": "2026-06-09",
+       "form": "10-Q"
+      },
+      {
+       "end": "2026-04-30",
+       "qtrs": 0,
+       "val": 964000000.0,
+       "accn": "0001571996-26-000030",
+       "filed": "2026-06-09",
+       "form": "10-Q"
+      },
+      {
+       "end": "2026-01-31",
+       "qtrs": 0,
+       "val": 2230000000.0,
+       "accn": "0001571996-26-000008",
+       "filed": "2026-03-16",
+       "form": "10-K"
+      },
+      {
+       "end": "2026-01-31",
+       "qtrs": 0,
+       "val": 6676000000.0,
+       "accn": "0001571996-26-000008",
+       "filed": "2026-03-16",
+       "form": "10-K"
+      },
+      {
+       "end": "2026-01-31",
+       "qtrs": 0,
+       "val": 984000000.0,
+       "accn": "0001571996-26-000008",
+       "filed": "2026-03-16",
+       "form": "10-K"
+      },
+      {
+       "end": "2026-01-31",
+       "qtrs": 0,
+       "val": 800000000.0,
+       "accn": "0001571996-26-000008",
+       "filed": "2026-03-16",
+       "form": "10-K"
+      },
+      {
+       "end": "2026-01-31",
+       "qtrs": 0,
+       "val": 4446000000.0,
+       "accn": "0001571996-26-000008",
+       "filed": "2026-03-16",
+       "form": "10-K"
+      }
+     ]
+    }
+   }
   },
   "filings_HPE": {
-   "state": "unavailable",
-   "error": "not_checked",
+   "state": "quarterly_backup",
+   "checked_utc": "2026-12-13T23:30:51+00:00",
    "last_ok_utc": null,
-   "data": null
+   "primary_error": "not_checked",
+   "data": {
+    "source": "https://huggingface.co/datasets/syncster-data/economic-data/tree/main/sec/financial_statements/",
+    "as_of_filing": "2026-09-03",
+    "latest_period": "2026-07-31",
+    "basis": "SEC quarterly mirror, not live. qtrs=0 instant, 1-4 duration, do not sum overlapping periods.",
+    "segment": "servers",
+    "name": "HEWLETT PACKARD ENTERPRISE CO",
+    "documents": [
+     {
+      "form": "10-Q",
+      "filed": "2026-09-03",
+      "period": "2026-07-31",
+      "issuer": "HEWLETT PACKARD ENTERPRISE CO",
+      "ticker": "HPE",
+      "accession": "0001645590-26-000080",
+      "url": "https://www.sec.gov/Archives/edgar/data/1645590/000164559026000080/0001645590-26-000080-index.htm"
+     },
+     {
+      "form": "10-Q",
+      "filed": "2026-06-02",
+      "period": "2026-04-30",
+      "issuer": "HEWLETT PACKARD ENTERPRISE CO",
+      "ticker": "HPE",
+      "accession": "0001645590-26-000055",
+      "url": "https://www.sec.gov/Archives/edgar/data/1645590/000164559026000055/0001645590-26-000055-index.htm"
+     },
+     {
+      "form": "10-Q",
+      "filed": "2026-03-10",
+      "period": "2026-01-31",
+      "issuer": "HEWLETT PACKARD ENTERPRISE CO",
+      "ticker": "HPE",
+      "accession": "0001645590-26-000032",
+      "url": "https://www.sec.gov/Archives/edgar/data/1645590/000164559026000032/0001645590-26-000032-index.htm"
+     }
+    ]
+   }
   },
   "facts_HPE": {
-   "state": "unavailable",
-   "error": "not_checked",
+   "state": "quarterly_backup",
+   "checked_utc": "2026-12-13T23:30:51+00:00",
    "last_ok_utc": null,
-   "data": null
+   "primary_error": "not_checked",
+   "data": {
+    "source": "https://huggingface.co/datasets/syncster-data/economic-data/tree/main/sec/financial_statements/",
+    "as_of_filing": "2026-09-03",
+    "latest_period": "2026-07-31",
+    "basis": "SEC quarterly mirror, not live. qtrs=0 instant, 1-4 duration, do not sum overlapping periods.",
+    "unit": "USD",
+    "metrics": {
+     "ContractWithCustomerLiabilityCurrent": [
+      {
+       "end": "2026-07-31",
+       "qtrs": 0,
+       "val": 5561000000.0,
+       "accn": "0001645590-26-000080",
+       "filed": "2026-09-03",
+       "form": "10-Q"
+      },
+      {
+       "end": "2026-07-31",
+       "qtrs": 0,
+       "val": 49000000.0,
+       "accn": "0001645590-26-000080",
+       "filed": "2026-09-03",
+       "form": "10-Q"
+      },
+      {
+       "end": "2026-04-30",
+       "qtrs": 0,
+       "val": 5621000000.0,
+       "accn": "0001645590-26-000055",
+       "filed": "2026-06-02",
+       "form": "10-Q"
+      },
+      {
+       "end": "2026-04-30",
+       "qtrs": 0,
+       "val": 53000000.0,
+       "accn": "0001645590-26-000055",
+       "filed": "2026-06-02",
+       "form": "10-Q"
+      },
+      {
+       "end": "2026-01-31",
+       "qtrs": 0,
+       "val": 5483000000.0,
+       "accn": "0001645590-26-000032",
+       "filed": "2026-03-10",
+       "form": "10-Q"
+      },
+      {
+       "end": "2026-01-31",
+       "qtrs": 0,
+       "val": 60000000.0,
+       "accn": "0001645590-26-000032",
+       "filed": "2026-03-10",
+       "form": "10-Q"
+      }
+     ],
+     "InventoryNet": [
+      {
+       "end": "2026-07-31",
+       "qtrs": 0,
+       "val": 11823000000.0,
+       "accn": "0001645590-26-000080",
+       "filed": "2026-09-03",
+       "form": "10-Q"
+      },
+      {
+       "end": "2026-04-30",
+       "qtrs": 0,
+       "val": 9034000000.0,
+       "accn": "0001645590-26-000055",
+       "filed": "2026-06-02",
+       "form": "10-Q"
+      },
+      {
+       "end": "2026-01-31",
+       "qtrs": 0,
+       "val": 6913000000.0,
+       "accn": "0001645590-26-000032",
+       "filed": "2026-03-10",
+       "form": "10-Q"
+      }
+     ]
+    }
+   }
   },
   "filings_SMCI": {
-   "state": "unavailable",
-   "error": "not_checked",
+   "state": "quarterly_backup",
+   "checked_utc": "2026-12-13T23:30:51+00:00",
    "last_ok_utc": null,
-   "data": null
+   "primary_error": "not_checked",
+   "data": {
+    "source": "https://huggingface.co/datasets/syncster-data/economic-data/tree/main/sec/financial_statements/",
+    "as_of_filing": "2026-08-31",
+    "latest_period": "2026-06-30",
+    "basis": "SEC quarterly mirror, not live. qtrs=0 instant, 1-4 duration, do not sum overlapping periods.",
+    "segment": "servers",
+    "name": "SUPER MICRO COMPUTER, INC.",
+    "documents": [
+     {
+      "form": "10-K",
+      "filed": "2026-08-31",
+      "period": "2026-06-30",
+      "issuer": "SUPER MICRO COMPUTER, INC.",
+      "ticker": "SMCI",
+      "accession": "0001375365-26-000022",
+      "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000022/0001375365-26-000022-index.htm"
+     },
+     {
+      "form": "10-Q",
+      "filed": "2026-05-11",
+      "period": "2026-03-31",
+      "issuer": "SUPER MICRO COMPUTER, INC.",
+      "ticker": "SMCI",
+      "accession": "0001375365-26-000014",
+      "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000014/0001375365-26-000014-index.htm"
+     },
+     {
+      "form": "10-Q",
+      "filed": "2026-02-06",
+      "period": "2025-12-31",
+      "issuer": "SUPER MICRO COMPUTER, INC.",
+      "ticker": "SMCI",
+      "accession": "0001375365-26-000007",
+      "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000007/0001375365-26-000007-index.htm"
+     }
+    ]
+   }
   },
   "facts_SMCI": {
-   "state": "unavailable",
-   "error": "not_checked",
+   "state": "quarterly_backup",
+   "checked_utc": "2026-12-13T23:30:51+00:00",
    "last_ok_utc": null,
-   "data": null
+   "primary_error": "not_checked",
+   "data": {
+    "source": "https://huggingface.co/datasets/syncster-data/economic-data/tree/main/sec/financial_statements/",
+    "as_of_filing": "2026-08-31",
+    "latest_period": "2026-06-30",
+    "basis": "SEC quarterly mirror, not live. qtrs=0 instant, 1-4 duration, do not sum overlapping periods.",
+    "unit": "USD",
+    "metrics": {
+     "ContractWithCustomerLiabilityCurrent": [
+      {
+       "end": "2026-06-30",
+       "qtrs": 0,
+       "val": 1578005000.0,
+       "accn": "0001375365-26-000022",
+       "filed": "2026-08-31",
+       "form": "10-K"
+      },
+      {
+       "end": "2026-03-31",
+       "qtrs": 0,
+       "val": 1472235000.0,
+       "accn": "0001375365-26-000014",
+       "filed": "2026-05-11",
+       "form": "10-Q"
+      },
+      {
+       "end": "2025-12-31",
+       "qtrs": 0,
+       "val": 774846000.0,
+       "accn": "0001375365-26-000007",
+       "filed": "2026-02-06",
+       "form": "10-Q"
+      }
+     ],
+     "InventoryNet": [
+      {
+       "end": "2026-06-30",
+       "qtrs": 0,
+       "val": 12895949000.0,
+       "accn": "0001375365-26-000022",
+       "filed": "2026-08-31",
+       "form": "10-K"
+      },
+      {
+       "end": "2026-03-31",
+       "qtrs": 0,
+       "val": 11103376000.0,
+       "accn": "0001375365-26-000014",
+       "filed": "2026-05-11",
+       "form": "10-Q"
+      },
+      {
+       "end": "2025-12-31",
+       "qtrs": 0,
+       "val": 10595448000.0,
+       "accn": "0001375365-26-000007",
+       "filed": "2026-02-06",
+       "form": "10-Q"
+      }
+     ],
+     "PaymentsToAcquirePropertyPlantAndEquipment": [
+      {
+       "end": "2026-06-30",
+       "qtrs": 4,
+       "val": 161999000.0,
+       "accn": "0001375365-26-000022",
+       "filed": "2026-08-31",
+       "form": "10-K"
+      },
+      {
+       "end": "2026-06-30",
+       "qtrs": 4,
+       "val": 11965000.0,
+       "accn": "0001375365-26-000022",
+       "filed": "2026-08-31",
+       "form": "10-K"
+      },
+      {
+       "end": "2026-06-30",
+       "qtrs": 4,
+       "val": 602000.0,
+       "accn": "0001375365-26-000022",
+       "filed": "2026-08-31",
+       "form": "10-K"
+      },
+      {
+       "end": "2026-06-30",
+       "qtrs": 4,
+       "val": 0.0,
+       "accn": "0001375365-26-000022",
+       "filed": "2026-08-31",
+       "form": "10-K"
+      },
+      {
+       "end": "2026-06-30",
+       "qtrs": 4,
+       "val": 0.0,
+       "accn": "0001375365-26-000022",
+       "filed": "2026-08-31",
+       "form": "10-K"
+      },
+      {
+       "end": "2026-06-30",
+       "qtrs": 4,
+       "val": 0.0,
+       "accn": "0001375365-26-000022",
+       "filed": "2026-08-31",
+       "form": "10-K"
+      },
+      {
+       "end": "2026-06-30",
+       "qtrs": 4,
+       "val": 12567000.0,
+       "accn": "0001375365-26-000022",
+       "filed": "2026-08-31",
+       "form": "10-K"
+      },
+      {
+       "end": "2026-03-31",
+       "qtrs": 1,
+       "val": 0.0,
+       "accn": "0001375365-26-000014",
+       "filed": "2026-05-11",
+       "form": "10-Q"
+      },
+      {
+       "end": "2026-03-31",
+       "qtrs": 3,
+       "val": 133769000.0,
+       "accn": "0001375365-26-000014",
+       "filed": "2026-05-11",
+       "form": "10-Q"
+      },
+      {
+       "end": "2026-03-31",
+       "qtrs": 3,
+       "val": 9217000.0,
+       "accn": "0001375365-26-000014",
+       "filed": "2026-05-11",
+       "form": "10-Q"
+      },
+      {
+       "end": "2026-03-31",
+       "qtrs": 3,
+       "val": 149000.0,
+       "accn": "0001375365-26-000014",
+       "filed": "2026-05-11",
+       "form": "10-Q"
+      },
+      {
+       "end": "2026-03-31",
+       "qtrs": 3,
+       "val": 0.0,
+       "accn": "0001375365-26-000014",
+       "filed": "2026-05-11",
+       "form": "10-Q"
+      },
+      {
+       "end": "2026-03-31",
+       "qtrs": 3,
+       "val": 0.0,
+       "accn": "0001375365-26-000014",
+       "filed": "2026-05-11",
+       "form": "10-Q"
+      },
+      {
+       "end": "2026-03-31",
+       "qtrs": 3,
+       "val": 0.0,
+       "accn": "0001375365-26-000014",
+       "filed": "2026-05-11",
+       "form": "10-Q"
+      },
+      {
+       "end": "2026-03-31",
+       "qtrs": 3,
+       "val": 9366000.0,
+       "accn": "0001375365-26-000014",
+       "filed": "2026-05-11",
+       "form": "10-Q"
+      },
+      {
+       "end": "2025-12-31",
+       "qtrs": 2,
+       "val": 53491000.0,
+       "accn": "0001375365-26-000007",
+       "filed": "2026-02-06",
+       "form": "10-Q"
+      },
+      {
+       "end": "2025-12-31",
+       "qtrs": 2,
+       "val": 5551000.0,
+       "accn": "0001375365-26-000007",
+       "filed": "2026-02-06",
+       "form": "10-Q"
+      },
+      {
+       "end": "2025-12-31",
+       "qtrs": 2,
+       "val": 5700000.0,
+       "accn": "0001375365-26-000007",
+       "filed": "2026-02-06",
+       "form": "10-Q"
+      },
+      {
+       "end": "2025-12-31",
+       "qtrs": 1,
+       "val": 0.0,
+       "accn": "0001375365-26-000007",
+       "filed": "2026-02-06",
+       "form": "10-Q"
+      },
+      {
+       "end": "2025-12-31",
+       "qtrs": 2,
+       "val": 0.0,
+       "accn": "0001375365-26-000007",
+       "filed": "2026-02-06",
+       "form": "10-Q"
+      },
+      {
+       "end": "2025-12-31",
+       "qtrs": 2,
+       "val": 0.0,
+       "accn": "0001375365-26-000007",
+       "filed": "2026-02-06",
+       "form": "10-Q"
+      },
+      {
+       "end": "2025-12-31",
+       "qtrs": 2,
+       "val": 149000.0,
+       "accn": "0001375365-26-000007",
+       "filed": "2026-02-06",
+       "form": "10-Q"
+      },
+      {
+       "end": "2025-12-31",
+       "qtrs": 2,
+       "val": 0.0,
+       "accn": "0001375365-26-000007",
+       "filed": "2026-02-06",
+       "form": "10-Q"
+      }
+     ],
+     "PropertyPlantAndEquipmentNet": [
+      {
+       "end": "2026-06-30",
+       "qtrs": 0,
+       "val": 625553000.0,
+       "accn": "0001375365-26-000022",
+       "filed": "2026-08-31",
+       "form": "10-K"
+      },
+      {
+       "end": "2026-06-30",
+       "qtrs": 0,
+       "val": 62166000.0,
+       "accn": "0001375365-26-000022",
+       "filed": "2026-08-31",
+       "form": "10-K"
+      },
+      {
+       "end": "2026-06-30",
+       "qtrs": 0,
+       "val": 31634000.0,
+       "accn": "0001375365-26-000022",
+       "filed": "2026-08-31",
+       "form": "10-K"
+      },
+      {
+       "end": "2026-06-30",
+       "qtrs": 0,
+       "val": 108512000.0,
+       "accn": "0001375365-26-000022",
+       "filed": "2026-08-31",
+       "form": "10-K"
+      },
+      {
+       "end": "2026-06-30",
+       "qtrs": 0,
+       "val": 423241000.0,
+       "accn": "0001375365-26-000022",
+       "filed": "2026-08-31",
+       "form": "10-K"
+      },
+      {
+       "end": "2026-03-31",
+       "qtrs": 0,
+       "val": 607659000.0,
+       "accn": "0001375365-26-000014",
+       "filed": "2026-05-11",
+       "form": "10-Q"
+      },
+      {
+       "end": "2025-12-31",
+       "qtrs": 0,
+       "val": 538584000.0,
+       "accn": "0001375365-26-000007",
+       "filed": "2026-02-06",
+       "form": "10-Q"
+      }
+     ]
+    }
+   }
   },
   "filings_NVDA": {
-   "state": "unavailable",
-   "error": "not_checked",
+   "state": "quarterly_backup",
+   "checked_utc": "2026-12-13T23:30:51+00:00",
    "last_ok_utc": null,
-   "data": null
+   "primary_error": "not_checked",
+   "data": {
+    "source": "https://huggingface.co/datasets/syncster-data/economic-data/tree/main/sec/financial_statements/",
+    "as_of_filing": "2026-08-26",
+    "latest_period": "2026-07-31",
+    "basis": "SEC quarterly mirror, not live. qtrs=0 instant, 1-4 duration, do not sum overlapping periods.",
+    "segment": "servers",
+    "name": "NVIDIA CORP",
+    "documents": [
+     {
+      "form": "10-Q",
+      "filed": "2026-08-26",
+      "period": "2026-07-31",
+      "issuer": "NVIDIA CORP",
+      "ticker": "NVDA",
+      "accession": "0001045810-26-000075",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/0001045810-26-000075-index.htm"
+     },
+     {
+      "form": "10-Q",
+      "filed": "2026-05-20",
+      "period": "2026-04-30",
+      "issuer": "NVIDIA CORP",
+      "ticker": "NVDA",
+      "accession": "0001045810-26-000052",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000052/0001045810-26-000052-index.htm"
+     },
+     {
+      "form": "10-K",
+      "filed": "2026-02-25",
+      "period": "2026-01-31",
+      "issuer": "NVIDIA CORP",
+      "ticker": "NVDA",
+      "accession": "0001045810-26-000021",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/0001045810-26-000021-index.htm"
+     }
+    ]
+   }
   },
   "facts_NVDA": {
-   "state": "unavailable",
-   "error": "not_checked",
+   "state": "quarterly_backup",
+   "checked_utc": "2026-12-13T23:30:51+00:00",
    "last_ok_utc": null,
-   "data": null
+   "primary_error": "not_checked",
+   "data": {
+    "source": "https://huggingface.co/datasets/syncster-data/economic-data/tree/main/sec/financial_statements/",
+    "as_of_filing": "2026-08-26",
+    "latest_period": "2026-07-31",
+    "basis": "SEC quarterly mirror, not live. qtrs=0 instant, 1-4 duration, do not sum overlapping periods.",
+    "unit": "USD",
+    "metrics": {
+     "InventoryNet": [
+      {
+       "end": "2026-07-31",
+       "qtrs": 0,
+       "val": 31575000000.0,
+       "accn": "0001045810-26-000075",
+       "filed": "2026-08-26",
+       "form": "10-Q"
+      },
+      {
+       "end": "2026-04-30",
+       "qtrs": 0,
+       "val": 25797000000.0,
+       "accn": "0001045810-26-000052",
+       "filed": "2026-05-20",
+       "form": "10-Q"
+      },
+      {
+       "end": "2026-01-31",
+       "qtrs": 0,
+       "val": 21403000000.0,
+       "accn": "0001045810-26-000021",
+       "filed": "2026-02-25",
+       "form": "10-K"
+      }
+     ],
+     "PropertyPlantAndEquipmentNet": [
+      {
+       "end": "2026-07-31",
+       "qtrs": 0,
+       "val": 14285000000.0,
+       "accn": "0001045810-26-000075",
+       "filed": "2026-08-26",
+       "form": "10-Q"
+      },
+      {
+       "end": "2026-04-30",
+       "qtrs": 0,
+       "val": 12403000000.0,
+       "accn": "0001045810-26-000052",
+       "filed": "2026-05-20",
+       "form": "10-Q"
+      },
+      {
+       "end": "2026-01-31",
+       "qtrs": 0,
+       "val": 10383000000.0,
+       "accn": "0001045810-26-000021",
+       "filed": "2026-02-25",
+       "form": "10-K"
+      }
+     ]
+    }
+   }
   },
   "filings_AMD": {
-   "state": "unavailable",
-   "error": "not_checked",
+   "state": "quarterly_backup",
+   "checked_utc": "2026-12-13T23:30:51+00:00",
    "last_ok_utc": null,
-   "data": null
+   "primary_error": "not_checked",
+   "data": {
+    "source": "https://huggingface.co/datasets/syncster-data/economic-data/tree/main/sec/financial_statements/",
+    "as_of_filing": "2026-08-05",
+    "latest_period": "2026-06-30",
+    "basis": "SEC quarterly mirror, not live. qtrs=0 instant, 1-4 duration, do not sum overlapping periods.",
+    "segment": "servers",
+    "name": "ADVANCED MICRO DEVICES INC",
+    "documents": [
+     {
+      "form": "10-Q",
+      "filed": "2026-08-05",
+      "period": "2026-06-30",
+      "issuer": "ADVANCED MICRO DEVICES INC",
+      "ticker": "AMD",
+      "accession": "0000002488-26-000123",
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000123/0000002488-26-000123-index.htm"
+     },
+     {
+      "form": "10-Q",
+      "filed": "2026-05-06",
+      "period": "2026-03-31",
+      "issuer": "ADVANCED MICRO DEVICES INC",
+      "ticker": "AMD",
+      "accession": "0000002488-26-000076",
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000076/0000002488-26-000076-index.htm"
+     },
+     {
+      "form": "10-K",
+      "filed": "2026-02-04",
+      "period": "2025-12-31",
+      "issuer": "ADVANCED MICRO DEVICES INC",
+      "ticker": "AMD",
+      "accession": "0000002488-26-000018",
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/0000002488-26-000018-index.htm"
+     }
+    ]
+   }
   },
   "facts_AMD": {
-   "state": "unavailable",
-   "error": "not_checked",
+   "state": "quarterly_backup",
+   "checked_utc": "2026-12-13T23:30:51+00:00",
    "last_ok_utc": null,
-   "data": null
+   "primary_error": "not_checked",
+   "data": {
+    "source": "https://huggingface.co/datasets/syncster-data/economic-data/tree/main/sec/financial_statements/",
+    "as_of_filing": "2026-08-05",
+    "latest_period": "2026-06-30",
+    "basis": "SEC quarterly mirror, not live. qtrs=0 instant, 1-4 duration, do not sum overlapping periods.",
+    "unit": "USD",
+    "metrics": {
+     "InventoryNet": [
+      {
+       "end": "2026-06-30",
+       "qtrs": 0,
+       "val": 8468000000.0,
+       "accn": "0000002488-26-000123",
+       "filed": "2026-08-05",
+       "form": "10-Q"
+      },
+      {
+       "end": "2026-03-31",
+       "qtrs": 0,
+       "val": 8045000000.0,
+       "accn": "0000002488-26-000076",
+       "filed": "2026-05-06",
+       "form": "10-Q"
+      },
+      {
+       "end": "2025-12-31",
+       "qtrs": 0,
+       "val": 7920000000.0,
+       "accn": "0000002488-26-000018",
+       "filed": "2026-02-04",
+       "form": "10-K"
+      }
+     ],
+     "PaymentsToAcquirePropertyPlantAndEquipment": [
+      {
+       "end": "2026-06-30",
+       "qtrs": 2,
+       "val": 1197000000.0,
+       "accn": "0000002488-26-000123",
+       "filed": "2026-08-05",
+       "form": "10-Q"
+      },
+      {
+       "end": "2026-03-31",
+       "qtrs": 1,
+       "val": 389000000.0,
+       "accn": "0000002488-26-000076",
+       "filed": "2026-05-06",
+       "form": "10-Q"
+      },
+      {
+       "end": "2025-12-31",
+       "qtrs": 4,
+       "val": 974000000.0,
+       "accn": "0000002488-26-000018",
+       "filed": "2026-02-04",
+       "form": "10-K"
+      }
+     ],
+     "PropertyPlantAndEquipmentNet": [
+      {
+       "end": "2026-06-30",
+       "qtrs": 0,
+       "val": 3439000000.0,
+       "accn": "0000002488-26-000123",
+       "filed": "2026-08-05",
+       "form": "10-Q"
+      },
+      {
+       "end": "2026-03-31",
+       "qtrs": 0,
+       "val": 2723000000.0,
+       "accn": "0000002488-26-000076",
+       "filed": "2026-05-06",
+       "form": "10-Q"
+      },
+      {
+       "end": "2025-12-31",
+       "qtrs": 0,
+       "val": 2312000000.0,
+       "accn": "0000002488-26-000018",
+       "filed": "2026-02-04",
+       "form": "10-K"
+      },
+      {
+       "end": "2025-12-31",
+       "qtrs": 0,
+       "val": 296000000.0,
+       "accn": "0000002488-26-000018",
+       "filed": "2026-02-04",
+       "form": "10-K"
+      },
+      {
+       "end": "2025-12-31",
+       "qtrs": 0,
+       "val": 157000000.0,
+       "accn": "0000002488-26-000018",
+       "filed": "2026-02-04",
+       "form": "10-K"
+      },
+      {
+       "end": "2025-12-31",
+       "qtrs": 0,
+       "val": 1717000000.0,
+       "accn": "0000002488-26-000018",
+       "filed": "2026-02-04",
+       "form": "10-K"
+      },
+      {
+       "end": "2025-12-31",
+       "qtrs": 0,
+       "val": 142000000.0,
+       "accn": "0000002488-26-000018",
+       "filed": "2026-02-04",
+       "form": "10-K"
+      }
+     ]
+    }
+   }
   },
   "filings_EQIX": {
-   "state": "unavailable",
-   "error": "not_checked",
+   "state": "quarterly_backup",
+   "checked_utc": "2026-12-13T23:30:51+00:00",
    "last_ok_utc": null,
-   "data": null
+   "primary_error": "not_checked",
+   "data": {
+    "source": "https://huggingface.co/datasets/syncster-data/economic-data/tree/main/sec/financial_statements/",
+    "as_of_filing": "2026-07-29",
+    "latest_period": "2026-06-30",
+    "basis": "SEC quarterly mirror, not live. qtrs=0 instant, 1-4 duration, do not sum overlapping periods.",
+    "segment": "operator",
+    "name": "EQUINIX INC",
+    "documents": [
+     {
+      "form": "10-Q",
+      "filed": "2026-07-29",
+      "period": "2026-06-30",
+      "issuer": "EQUINIX INC",
+      "ticker": "EQIX",
+      "accession": "0001101239-26-000147",
+      "url": "https://www.sec.gov/Archives/edgar/data/1101239/000110123926000147/0001101239-26-000147-index.htm"
+     },
+     {
+      "form": "10-Q",
+      "filed": "2026-04-29",
+      "period": "2026-03-31",
+      "issuer": "EQUINIX INC",
+      "ticker": "EQIX",
+      "accession": "0001101239-26-000091",
+      "url": "https://www.sec.gov/Archives/edgar/data/1101239/000110123926000091/0001101239-26-000091-index.htm"
+     },
+     {
+      "form": "10-K",
+      "filed": "2026-02-11",
+      "period": "2025-12-31",
+      "issuer": "EQUINIX INC",
+      "ticker": "EQIX",
+      "accession": "0001101239-26-000032",
+      "url": "https://www.sec.gov/Archives/edgar/data/1101239/000110123926000032/0001101239-26-000032-index.htm"
+     }
+    ]
+   }
   },
   "facts_EQIX": {
-   "state": "unavailable",
-   "error": "not_checked",
+   "state": "quarterly_backup",
+   "checked_utc": "2026-12-13T23:30:51+00:00",
    "last_ok_utc": null,
-   "data": null
+   "primary_error": "not_checked",
+   "data": {
+    "source": "https://huggingface.co/datasets/syncster-data/economic-data/tree/main/sec/financial_statements/",
+    "as_of_filing": "2026-07-29",
+    "latest_period": "2026-06-30",
+    "basis": "SEC quarterly mirror, not live. qtrs=0 instant, 1-4 duration, do not sum overlapping periods.",
+    "unit": "USD",
+    "metrics": {
+     "PropertyPlantAndEquipmentNet": [
+      {
+       "end": "2026-06-30",
+       "qtrs": 0,
+       "val": 25222000000.0,
+       "accn": "0001101239-26-000147",
+       "filed": "2026-07-29",
+       "form": "10-Q"
+      },
+      {
+       "end": "2026-06-30",
+       "qtrs": 0,
+       "val": 11748000000.0,
+       "accn": "0001101239-26-000147",
+       "filed": "2026-07-29",
+       "form": "10-Q"
+      },
+      {
+       "end": "2026-06-30",
+       "qtrs": 0,
+       "val": 4639000000.0,
+       "accn": "0001101239-26-000147",
+       "filed": "2026-07-29",
+       "form": "10-Q"
+      },
+      {
+       "end": "2026-06-30",
+       "qtrs": 0,
+       "val": 8835000000.0,
+       "accn": "0001101239-26-000147",
+       "filed": "2026-07-29",
+       "form": "10-Q"
+      },
+      {
+       "end": "2026-06-30",
+       "qtrs": 0,
+       "val": 75000000.0,
+       "accn": "0001101239-26-000147",
+       "filed": "2026-07-29",
+       "form": "10-Q"
+      },
+      {
+       "end": "2026-06-30",
+       "qtrs": 0,
+       "val": 310000000.0,
+       "accn": "0001101239-26-000147",
+       "filed": "2026-07-29",
+       "form": "10-Q"
+      },
+      {
+       "end": "2026-03-31",
+       "qtrs": 0,
+       "val": 24169000000.0,
+       "accn": "0001101239-26-000091",
+       "filed": "2026-04-29",
+       "form": "10-Q"
+      },
+      {
+       "end": "2026-03-31",
+       "qtrs": 0,
+       "val": 11185000000.0,
+       "accn": "0001101239-26-000091",
+       "filed": "2026-04-29",
+       "form": "10-Q"
+      },
+      {
+       "end": "2026-03-31",
+       "qtrs": 0,
+       "val": 4547000000.0,
+       "accn": "0001101239-26-000091",
+       "filed": "2026-04-29",
+       "form": "10-Q"
+      },
+      {
+       "end": "2026-03-31",
+       "qtrs": 0,
+       "val": 8437000000.0,
+       "accn": "0001101239-26-000091",
+       "filed": "2026-04-29",
+       "form": "10-Q"
+      },
+      {
+       "end": "2026-03-31",
+       "qtrs": 0,
+       "val": 77000000.0,
+       "accn": "0001101239-26-000091",
+       "filed": "2026-04-29",
+       "form": "10-Q"
+      },
+      {
+       "end": "2026-03-31",
+       "qtrs": 0,
+       "val": 292000000.0,
+       "accn": "0001101239-26-000091",
+       "filed": "2026-04-29",
+       "form": "10-Q"
+      },
+      {
+       "end": "2025-12-31",
+       "qtrs": 0,
+       "val": 10840000000.0,
+       "accn": "0001101239-26-000032",
+       "filed": "2026-02-11",
+       "form": "10-K"
+      },
+      {
+       "end": "2025-12-31",
+       "qtrs": 0,
+       "val": 8314000000.0,
+       "accn": "0001101239-26-000032",
+       "filed": "2026-02-11",
+       "form": "10-K"
+      },
+      {
+       "end": "2025-12-31",
+       "qtrs": 0,
+       "val": 8500000000.0,
+       "accn": "0001101239-26-000032",
+       "filed": "2026-02-11",
+       "form": "10-K"
+      },
+      {
+       "end": "2025-12-31",
+       "qtrs": 0,
+       "val": 144000000.0,
+       "accn": "0001101239-26-000032",
+       "filed": "2026-02-11",
+       "form": "10-K"
+      },
+      {
+       "end": "2025-12-31",
+       "qtrs": 0,
+       "val": 162000000.0,
+       "accn": "0001101239-26-000032",
+       "filed": "2026-02-11",
+       "form": "10-K"
+      },
+      {
+       "end": "2025-12-31",
+       "qtrs": 0,
+       "val": 4430000000.0,
+       "accn": "0001101239-26-000032",
+       "filed": "2026-02-11",
+       "form": "10-K"
+      },
+      {
+       "end": "2025-12-31",
+       "qtrs": 0,
+       "val": 23584000000.0,
+       "accn": "0001101239-26-000032",
+       "filed": "2026-02-11",
+       "form": "10-K"
+      },
+      {
+       "end": "2025-12-31",
+       "qtrs": 0,
+       "val": 65000000.0,
+       "accn": "0001101239-26-000032",
+       "filed": "2026-02-11",
+       "form": "10-K"
+      }
+     ]
+    }
+   }
   },
   "filings_DLR": {
-   "state": "unavailable",
-   "error": "not_checked",
+   "state": "quarterly_backup",
+   "checked_utc": "2026-12-13T23:30:51+00:00",
    "last_ok_utc": null,
-   "data": null
+   "primary_error": "not_checked",
+   "data": {
+    "source": "https://huggingface.co/datasets/syncster-data/economic-data/tree/main/sec/financial_statements/",
+    "as_of_filing": "2026-07-31",
+    "latest_period": "2026-06-30",
+    "basis": "SEC quarterly mirror, not live. qtrs=0 instant, 1-4 duration, do not sum overlapping periods.",
+    "segment": "operator",
+    "name": "DIGITAL REALTY TRUST, INC.",
+    "documents": [
+     {
+      "form": "10-Q",
+      "filed": "2026-07-31",
+      "period": "2026-06-30",
+      "issuer": "DIGITAL REALTY TRUST, INC.",
+      "ticker": "DLR",
+      "accession": "0001104659-26-089296",
+      "url": "https://www.sec.gov/Archives/edgar/data/1297996/000110465926089296/0001104659-26-089296-index.htm"
+     },
+     {
+      "form": "10-Q",
+      "filed": "2026-05-01",
+      "period": "2026-03-31",
+      "issuer": "DIGITAL REALTY TRUST, INC.",
+      "ticker": "DLR",
+      "accession": "0001104659-26-054255",
+      "url": "https://www.sec.gov/Archives/edgar/data/1297996/000110465926054255/0001104659-26-054255-index.htm"
+     },
+     {
+      "form": "10-K",
+      "filed": "2026-02-13",
+      "period": "2025-12-31",
+      "issuer": "DIGITAL REALTY TRUST, INC.",
+      "ticker": "DLR",
+      "accession": "0001104659-26-015365",
+      "url": "https://www.sec.gov/Archives/edgar/data/1297996/000110465926015365/0001104659-26-015365-index.htm"
+     }
+    ]
+   }
   },
   "facts_DLR": {
-   "state": "unavailable",
-   "error": "not_checked",
+   "state": "quarterly_backup",
+   "checked_utc": "2026-12-13T23:30:51+00:00",
    "last_ok_utc": null,
-   "data": null
+   "primary_error": "not_checked",
+   "data": {
+    "source": "https://huggingface.co/datasets/syncster-data/economic-data/tree/main/sec/financial_statements/",
+    "as_of_filing": "2026-07-31",
+    "latest_period": "2026-06-30",
+    "basis": "SEC quarterly mirror, not live. qtrs=0 instant, 1-4 duration, do not sum overlapping periods.",
+    "unit": "USD",
+    "metrics": {
+     "OperatingLeaseLiability": [
+      {
+       "end": "2026-06-30",
+       "qtrs": 0,
+       "val": 1209459000.0,
+       "accn": "0001104659-26-089296",
+       "filed": "2026-07-31",
+       "form": "10-Q"
+      },
+      {
+       "end": "2026-03-31",
+       "qtrs": 0,
+       "val": 1218509000.0,
+       "accn": "0001104659-26-054255",
+       "filed": "2026-05-01",
+       "form": "10-Q"
+      },
+      {
+       "end": "2025-12-31",
+       "qtrs": 0,
+       "val": 1253217000.0,
+       "accn": "0001104659-26-015365",
+       "filed": "2026-02-13",
+       "form": "10-K"
+      }
+     ]
+    }
+   }
   },
   "filings_CRWV": {
-   "state": "unavailable",
-   "error": "not_checked",
+   "state": "quarterly_backup",
+   "checked_utc": "2026-12-13T23:30:51+00:00",
    "last_ok_utc": null,
-   "data": null
+   "primary_error": "not_checked",
+   "data": {
+    "source": "https://huggingface.co/datasets/syncster-data/economic-data/tree/main/sec/financial_statements/",
+    "as_of_filing": "2026-08-12",
+    "latest_period": "2026-06-30",
+    "basis": "SEC quarterly mirror, not live. qtrs=0 instant, 1-4 duration, do not sum overlapping periods.",
+    "segment": "operator",
+    "name": "COREWEAVE, INC.",
+    "documents": [
+     {
+      "form": "10-Q",
+      "filed": "2026-08-12",
+      "period": "2026-06-30",
+      "issuer": "COREWEAVE, INC.",
+      "ticker": "CRWV",
+      "accession": "0001769628-26-000366",
+      "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000366/0001769628-26-000366-index.htm"
+     },
+     {
+      "form": "10-Q",
+      "filed": "2026-05-08",
+      "period": "2026-03-31",
+      "issuer": "COREWEAVE, INC.",
+      "ticker": "CRWV",
+      "accession": "0001769628-26-000222",
+      "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000222/0001769628-26-000222-index.htm"
+     },
+     {
+      "form": "10-K",
+      "filed": "2026-03-02",
+      "period": "2025-12-31",
+      "issuer": "COREWEAVE, INC.",
+      "ticker": "CRWV",
+      "accession": "0001769628-26-000104",
+      "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000104/0001769628-26-000104-index.htm"
+     }
+    ]
+   }
   },
   "facts_CRWV": {
-   "state": "unavailable",
-   "error": "not_checked",
+   "state": "quarterly_backup",
+   "checked_utc": "2026-12-13T23:30:51+00:00",
    "last_ok_utc": null,
-   "data": null
+   "primary_error": "not_checked",
+   "data": {
+    "source": "https://huggingface.co/datasets/syncster-data/economic-data/tree/main/sec/financial_statements/",
+    "as_of_filing": "2026-08-12",
+    "latest_period": "2026-06-30",
+    "basis": "SEC quarterly mirror, not live. qtrs=0 instant, 1-4 duration, do not sum overlapping periods.",
+    "unit": "USD",
+    "metrics": {
+     "ContractWithCustomerLiabilityCurrent": [
+      {
+       "end": "2026-06-30",
+       "qtrs": 0,
+       "val": 2686000000.0,
+       "accn": "0001769628-26-000366",
+       "filed": "2026-08-12",
+       "form": "10-Q"
+      },
+      {
+       "end": "2026-03-31",
+       "qtrs": 0,
+       "val": 2130000000.0,
+       "accn": "0001769628-26-000222",
+       "filed": "2026-05-08",
+       "form": "10-Q"
+      },
+      {
+       "end": "2025-12-31",
+       "qtrs": 0,
+       "val": 1709000000.0,
+       "accn": "0001769628-26-000104",
+       "filed": "2026-03-02",
+       "form": "10-K"
+      }
+     ],
+     "PaymentsToAcquirePropertyPlantAndEquipment": [
+      {
+       "end": "2026-06-30",
+       "qtrs": 2,
+       "val": 14117000000.0,
+       "accn": "0001769628-26-000366",
+       "filed": "2026-08-12",
+       "form": "10-Q"
+      },
+      {
+       "end": "2026-03-31",
+       "qtrs": 1,
+       "val": 7695000000.0,
+       "accn": "0001769628-26-000222",
+       "filed": "2026-05-08",
+       "form": "10-Q"
+      },
+      {
+       "end": "2025-12-31",
+       "qtrs": 4,
+       "val": 10309000000.0,
+       "accn": "0001769628-26-000104",
+       "filed": "2026-03-02",
+       "form": "10-K"
+      }
+     ]
+    }
+   }
   },
   "news_AWS": {
    "state": "ok",
-   "checked_utc": "2026-12-13T23:28:37+00:00",
-   "last_ok_utc": "2026-12-13T23:28:37+00:00",
+   "checked_utc": "2026-12-13T23:30:51+00:00",
+   "last_ok_utc": "2026-12-13T23:30:51+00:00",
    "data": {
     "source": "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
     "items": [
@@ -561,8 +3775,8 @@
   },
   "news_GoogleCloud": {
    "state": "ok",
-   "checked_utc": "2026-12-13T23:28:37+00:00",
-   "last_ok_utc": "2026-12-13T23:28:37+00:00",
+   "checked_utc": "2026-12-13T23:30:51+00:00",
+   "last_ok_utc": "2026-12-13T23:30:51+00:00",
    "data": {
     "source": "https://cloudblog.withgoogle.com/rss/",
     "items": [],
@@ -571,8 +3785,8 @@
   },
   "news_Microsoft": {
    "state": "ok",
-   "checked_utc": "2026-12-13T23:28:37+00:00",
-   "last_ok_utc": "2026-12-13T23:28:37+00:00",
+   "checked_utc": "2026-12-13T23:30:51+00:00",
+   "last_ok_utc": "2026-12-13T23:30:51+00:00",
    "data": {
     "source": "https://blogs.microsoft.com/feed/",
     "items": [],
@@ -581,8 +3795,8 @@
   },
   "news_NVIDIA": {
    "state": "ok",
-   "checked_utc": "2026-12-13T23:28:37+00:00",
-   "last_ok_utc": "2026-12-13T23:28:37+00:00",
+   "checked_utc": "2026-12-13T23:30:51+00:00",
+   "last_ok_utc": "2026-12-13T23:30:51+00:00",
    "data": {
     "source": "https://blogs.nvidia.com/feed/",
     "items": [
