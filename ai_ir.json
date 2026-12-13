@@ -1,0 +1,1182 @@
+{
+ "version": 1,
+ "checked_utc": "2026-12-13T23:42:37+00:00",
+ "financial_snapshot_utc": "2026-12-13T23:32:11+00:00",
+ "issuers": {
+  "MSFT": {
+   "index": "https://www.microsoft.com/en-us/investor/default",
+   "index_candidates": 3,
+   "errors": [
+    "item:ValueError"
+   ],
+   "latest_known": {
+    "title": "FY27 Q1 - Press Releases - Investor Relations - Microsoft Press Release & Webcast Your Privacy Choices Opt-Out Icon Your Privacy Choices Opt-Out Icon",
+    "url": "https://www.microsoft.com/en-us/investor/earnings/fy-2027-q1/press-release-webcast/",
+    "published": "2026-10-28",
+    "period_month": "2026-09",
+    "kind": "results",
+    "period_basis": "reviewed_reference",
+    "documents": [],
+    "checked_utc": "2026-12-13T23:42:37+00:00"
+   },
+   "latest_filing_month": "2026-06",
+   "latest_metric_month": "2026-06",
+   "metric_months": {
+    "ContractWithCustomerLiabilityCurrent": "2026-06",
+    "InventoryNet": "2026-06",
+    "PaymentsToAcquirePropertyPlantAndEquipment": "2026-06",
+    "PropertyPlantAndEquipmentNet": "2026-06"
+   },
+   "lagging_metrics": [
+    "ContractWithCustomerLiabilityCurrent",
+    "InventoryNet",
+    "PaymentsToAcquirePropertyPlantAndEquipment",
+    "PropertyPlantAndEquipmentNet"
+   ],
+   "filing_source": "quarterly_backup",
+   "fact_source": "quarterly_backup",
+   "status": "behind",
+   "needs_review": true,
+   "items": [
+    {
+     "title": "FY27 Q1 - Press Releases - Investor Relations - Microsoft Press Release & Webcast Your Privacy Choices Opt-Out Icon Your Privacy Choices Opt-Out Icon",
+     "url": "https://www.microsoft.com/en-us/investor/earnings/fy-2027-q1/press-release-webcast/",
+     "published": "2026-10-28",
+     "period_month": "2026-09",
+     "kind": "results",
+     "period_basis": "reviewed_reference",
+     "documents": [],
+     "checked_utc": "2026-12-13T23:42:37+00:00"
+    },
+    {
+     "title": "Microsoft Fiscal Year 2027 First Quarter Earnings Conference Call Your Privacy Choices Opt-Out Icon Your Privacy Choices Opt-Out Icon",
+     "url": "https://www.microsoft.com/en-us/investor/events/fy-2027/earnings-fy-2027-q1",
+     "published": "2026-10-28",
+     "period_month": null,
+     "kind": "results",
+     "period_basis": null,
+     "documents": [],
+     "checked_utc": "2026-12-13T23:42:37+00:00"
+    }
+   ]
+  },
+  "AMZN": {
+   "index": "https://ir.aboutamazon.com/quarterly-results/default.aspx",
+   "index_candidates": 0,
+   "errors": [],
+   "latest_known": {
+    "title": "AMAZON.COM ANNOUNCES THIRD QUARTER RESULTS Operating income was $28.1 billion and operating margin was 13.9%—Amazon’s highest operating margin ever AW",
+    "url": "https://ir.aboutamazon.com/files/doc_earnings/2026/q3/earnings-result/AMZN-Q3-2026-Earnings-Release.pdf",
+    "published": "2026-10-29",
+    "period_month": "2026-09",
+    "kind": "results",
+    "period_basis": "reviewed_reference",
+    "documents": [],
+    "checked_utc": "2026-12-13T23:42:37+00:00"
+   },
+   "latest_filing_month": "2026-06",
+   "latest_metric_month": "2026-06",
+   "metric_months": {
+    "ContractWithCustomerLiabilityCurrent": "2026-06",
+    "InventoryNet": "2026-06",
+    "PaymentsToAcquireProductiveAssets": "2026-06"
+   },
+   "lagging_metrics": [
+    "ContractWithCustomerLiabilityCurrent",
+    "InventoryNet",
+    "PaymentsToAcquireProductiveAssets"
+   ],
+   "filing_source": "quarterly_backup",
+   "fact_source": "quarterly_backup",
+   "status": "behind",
+   "needs_review": true,
+   "items": [
+    {
+     "title": "AMAZON.COM ANNOUNCES THIRD QUARTER RESULTS Operating income was $28.1 billion and operating margin was 13.9%—Amazon’s highest operating margin ever AW",
+     "url": "https://ir.aboutamazon.com/files/doc_earnings/2026/q3/earnings-result/AMZN-Q3-2026-Earnings-Release.pdf",
+     "published": "2026-10-29",
+     "period_month": "2026-09",
+     "kind": "results",
+     "period_basis": "reviewed_reference",
+     "documents": [],
+     "checked_utc": "2026-12-13T23:42:37+00:00"
+    }
+   ]
+  },
+  "GOOGL": {
+   "index": "https://abc.xyz/investor/news/",
+   "index_candidates": 1,
+   "errors": [
+    "item:ValueError"
+   ],
+   "latest_known": {
+    "title": "Alphabet Investor Relations - Alphabet Announces Third Quarter 2026 Results",
+    "url": "https://abc.xyz/investor/news/news-details/2026/Alphabet-Announces-Third-Quarter-2026-Results-2026-FCcqxfIfmh/default.aspx",
+    "published": "2026-10-28",
+    "period_month": "2026-09",
+    "kind": "results",
+    "period_basis": "reviewed_reference",
+    "documents": [
+     "https://s206.q4cdn.com/479360582/files/doc_news/2026/Oct/28/attachments/2026q3-alphabet-earnings-release.pdf"
+    ],
+    "checked_utc": "2026-12-13T23:42:37+00:00"
+   },
+   "latest_filing_month": "2026-06",
+   "latest_metric_month": "2026-06",
+   "metric_months": {
+    "ContractWithCustomerLiabilityCurrent": "2026-06",
+    "InventoryNet": "2026-06",
+    "PaymentsToAcquirePropertyPlantAndEquipment": "2026-06"
+   },
+   "lagging_metrics": [
+    "ContractWithCustomerLiabilityCurrent",
+    "InventoryNet",
+    "PaymentsToAcquirePropertyPlantAndEquipment"
+   ],
+   "filing_source": "quarterly_backup",
+   "fact_source": "quarterly_backup",
+   "status": "behind",
+   "needs_review": true,
+   "items": [
+    {
+     "title": "Alphabet Investor Relations - Alphabet Announces Third Quarter 2026 Results",
+     "url": "https://abc.xyz/investor/news/news-details/2026/Alphabet-Announces-Third-Quarter-2026-Results-2026-FCcqxfIfmh/default.aspx",
+     "published": "2026-10-28",
+     "period_month": "2026-09",
+     "kind": "results",
+     "period_basis": "reviewed_reference",
+     "documents": [
+      "https://s206.q4cdn.com/479360582/files/doc_news/2026/Oct/28/attachments/2026q3-alphabet-earnings-release.pdf"
+     ],
+     "checked_utc": "2026-12-13T23:42:37+00:00"
+    }
+   ]
+  },
+  "META": {
+   "index": "https://investor.atmeta.com/financials/",
+   "index_candidates": 0,
+   "errors": [],
+   "latest_known": {
+    "title": "Meta - Meta Reports Third Quarter 2026 Results Learn More",
+    "url": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/default.aspx",
+    "published": "2026-10-21",
+    "period_month": "2026-09",
+    "kind": "results",
+    "period_basis": "reviewed_reference",
+    "documents": [
+     "https://s21.q4cdn.com/399680738/files/doc_news/Meta-Reports-Third-Quarter-2026-Results-2026.pdf"
+    ],
+    "checked_utc": "2026-12-13T23:42:37+00:00"
+   },
+   "latest_filing_month": "2026-06",
+   "latest_metric_month": "2026-06",
+   "metric_months": {
+    "PaymentsToAcquirePropertyPlantAndEquipment": "2026-06"
+   },
+   "lagging_metrics": [
+    "PaymentsToAcquirePropertyPlantAndEquipment"
+   ],
+   "filing_source": "quarterly_backup",
+   "fact_source": "quarterly_backup",
+   "status": "behind",
+   "needs_review": true,
+   "items": [
+    {
+     "title": "Meta - Meta Reports Third Quarter 2026 Results Learn More",
+     "url": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/default.aspx",
+     "published": "2026-10-21",
+     "period_month": "2026-09",
+     "kind": "results",
+     "period_basis": "reviewed_reference",
+     "documents": [
+      "https://s21.q4cdn.com/399680738/files/doc_news/Meta-Reports-Third-Quarter-2026-Results-2026.pdf"
+     ],
+     "checked_utc": "2026-12-13T23:42:37+00:00"
+    }
+   ]
+  },
+  "ORCL": {
+   "index": "https://investor.oracle.com/investor-news/",
+   "index_candidates": 0,
+   "errors": [],
+   "latest_known": {
+    "title": "Oracle Announces Q1 Results Driven by Triple Digit Growth in Cloud Infrastructure Revenues Oracle Announces Q1 Results Driven by Triple Digit Growth in Cloud Infrastructure Revenues",
+    "url": "https://www.oracle.com/news/announcement/q1fy27-earnings-release-2026-09-10/",
+    "published": "2026-09-10",
+    "period_month": "2026-08",
+    "kind": "results",
+    "period_basis": "reviewed_reference",
+    "documents": [],
+    "checked_utc": "2026-12-13T23:42:37+00:00"
+   },
+   "latest_filing_month": "2026-08",
+   "latest_metric_month": "2026-08",
+   "metric_months": {
+    "ContractWithCustomerLiabilityCurrent": "2026-08",
+    "PaymentsToAcquirePropertyPlantAndEquipment": "2026-08",
+    "PropertyPlantAndEquipmentNet": "2026-08"
+   },
+   "lagging_metrics": [],
+   "filing_source": "quarterly_backup",
+   "fact_source": "quarterly_backup",
+   "status": "unverified",
+   "needs_review": true,
+   "items": [
+    {
+     "title": "Oracle Announces Q1 Results Driven by Triple Digit Growth in Cloud Infrastructure Revenues Oracle Announces Q1 Results Driven by Triple Digit Growth in Cloud Infrastructure Revenues",
+     "url": "https://www.oracle.com/news/announcement/q1fy27-earnings-release-2026-09-10/",
+     "published": "2026-09-10",
+     "period_month": "2026-08",
+     "kind": "results",
+     "period_basis": "reviewed_reference",
+     "documents": [],
+     "checked_utc": "2026-12-13T23:42:37+00:00"
+    }
+   ]
+  },
+  "D": {
+   "index": "https://news.dominionenergy.com/press-releases/",
+   "index_candidates": 0,
+   "errors": [
+    "index:ValueError"
+   ],
+   "latest_known": {
+    "title": "Dominion Energy Newsroom - Dominion Energy Announces Third-Quarter 2026 Results Press Releases",
+    "url": "https://news.dominionenergy.com/press-releases/press-releases/2026/Dominion-Energy-Announces-Third-Quarter-2026-Results/default.aspx",
+    "published": "2026-10-30",
+    "period_month": "2026-09",
+    "kind": "results",
+    "period_basis": "reviewed_reference",
+    "documents": [
+     "https://s205.q4cdn.com/611413639/files/doc_news/Dominion-Energy-Announces-Third-Quarter-2026-Results-2026.pdf"
+    ],
+    "checked_utc": "2026-12-13T23:42:37+00:00"
+   },
+   "latest_filing_month": "2026-06",
+   "latest_metric_month": "2026-06",
+   "metric_months": {
+    "InventoryNet": "2026-06",
+    "PropertyPlantAndEquipmentNet": "2026-06"
+   },
+   "lagging_metrics": [
+    "InventoryNet",
+    "PropertyPlantAndEquipmentNet"
+   ],
+   "filing_source": "quarterly_backup",
+   "fact_source": "quarterly_backup",
+   "status": "behind",
+   "needs_review": true,
+   "items": [
+    {
+     "title": "Dominion Energy Newsroom - Dominion Energy Announces Third-Quarter 2026 Results Press Releases",
+     "url": "https://news.dominionenergy.com/press-releases/press-releases/2026/Dominion-Energy-Announces-Third-Quarter-2026-Results/default.aspx",
+     "published": "2026-10-30",
+     "period_month": "2026-09",
+     "kind": "results",
+     "period_basis": "reviewed_reference",
+     "documents": [
+      "https://s205.q4cdn.com/611413639/files/doc_news/Dominion-Energy-Announces-Third-Quarter-2026-Results-2026.pdf"
+     ],
+     "checked_utc": "2026-12-13T23:42:37+00:00"
+    }
+   ]
+  },
+  "DUK": {
+   "index": "https://news.duke-energy.com/releases",
+   "index_candidates": 0,
+   "errors": [],
+   "latest_known": {
+    "title": "Duke Energy reports third-quarter 2026 financial results | Duke Energy | News Center Duke Energy reports third-quarter 2026 financial results",
+    "url": "https://news.duke-energy.com/releases/duke-energy-reports-third-quarter-2026-financial-results",
+    "published": "2026-11-05",
+    "period_month": "2026-09",
+    "kind": "results",
+    "period_basis": "reviewed_reference",
+    "documents": [],
+    "checked_utc": "2026-12-13T23:42:37+00:00"
+   },
+   "latest_filing_month": "2026-06",
+   "latest_metric_month": "2026-06",
+   "metric_months": {
+    "PaymentsToAcquirePropertyPlantAndEquipment": "2026-06"
+   },
+   "lagging_metrics": [
+    "PaymentsToAcquirePropertyPlantAndEquipment"
+   ],
+   "filing_source": "quarterly_backup",
+   "fact_source": "quarterly_backup",
+   "status": "behind",
+   "needs_review": true,
+   "items": [
+    {
+     "title": "Duke Energy reports third-quarter 2026 financial results | Duke Energy | News Center Duke Energy reports third-quarter 2026 financial results",
+     "url": "https://news.duke-energy.com/releases/duke-energy-reports-third-quarter-2026-financial-results",
+     "published": "2026-11-05",
+     "period_month": "2026-09",
+     "kind": "results",
+     "period_basis": "reviewed_reference",
+     "documents": [],
+     "checked_utc": "2026-12-13T23:42:37+00:00"
+    }
+   ]
+  },
+  "AEP": {
+   "index": "https://www.aep.com/news/stories/",
+   "index_candidates": 0,
+   "errors": [],
+   "latest_known": {
+    "title": "AEP Reports Third-Quarter 2026 Earnings, Expands Capital Plan and Increases Growth Outlook AEP Reports Third-Quarter 2026 Earnings, Expands Capital Plan and Increases Growth Outlook",
+    "url": "https://www.aep.com/news/stories/view/12347/",
+    "published": "2026-10-28",
+    "period_month": "2026-09",
+    "kind": "results",
+    "period_basis": "reviewed_reference",
+    "documents": [],
+    "checked_utc": "2026-12-13T23:42:37+00:00"
+   },
+   "latest_filing_month": "2026-06",
+   "latest_metric_month": "2026-06",
+   "metric_months": {
+    "ContractWithCustomerLiabilityCurrent": "2026-06",
+    "PaymentsToAcquireProductiveAssets": "2026-06"
+   },
+   "lagging_metrics": [
+    "ContractWithCustomerLiabilityCurrent",
+    "PaymentsToAcquireProductiveAssets"
+   ],
+   "filing_source": "quarterly_backup",
+   "fact_source": "quarterly_backup",
+   "status": "behind",
+   "needs_review": true,
+   "items": [
+    {
+     "title": "AEP Reports Third-Quarter 2026 Earnings, Expands Capital Plan and Increases Growth Outlook AEP Reports Third-Quarter 2026 Earnings, Expands Capital Plan and Increases Growth Outlook",
+     "url": "https://www.aep.com/news/stories/view/12347/",
+     "published": "2026-10-28",
+     "period_month": "2026-09",
+     "kind": "results",
+     "period_basis": "reviewed_reference",
+     "documents": [],
+     "checked_utc": "2026-12-13T23:42:37+00:00"
+    }
+   ]
+  },
+  "VST": {
+   "index": "https://investor.vistracorp.com/news",
+   "index_candidates": 2,
+   "errors": [],
+   "latest_known": {
+    "title": "Vistra Reports Third Quarter 2026 Results - Nov 6, 2026",
+    "url": "https://investor.vistracorp.com/2026-11-06-Vistra-Reports-Third-Quarter-2026-Results",
+    "published": "2026-11-06",
+    "period_month": "2026-09",
+    "kind": "results",
+    "period_basis": "reviewed_reference",
+    "documents": [],
+    "checked_utc": "2026-12-13T23:42:37+00:00"
+   },
+   "latest_filing_month": "2026-06",
+   "latest_metric_month": "2026-06",
+   "metric_months": {
+    "PaymentsToAcquirePropertyPlantAndEquipment": "2026-06",
+    "PropertyPlantAndEquipmentNet": "2026-06"
+   },
+   "lagging_metrics": [
+    "PaymentsToAcquirePropertyPlantAndEquipment",
+    "PropertyPlantAndEquipmentNet"
+   ],
+   "filing_source": "quarterly_backup",
+   "fact_source": "quarterly_backup",
+   "status": "behind",
+   "needs_review": true,
+   "items": [
+    {
+     "title": "Vistra, Diamondback Energy, and Helix Digital Infrastructure Announce Partnership and Multi-Technology Power Agreement for a Data Center Campus in West Texas - Dec 2, 2026",
+     "url": "https://investor.vistracorp.com/2026-12-02-Vistra,-Diamondback-Energy,-and-Helix-Digital-Infrastructure-Announce-Partnership-and-Multi-Technology-Power-Agreement-for-a-Data-Center-Campus-in-West-Texas",
+     "published": "2026-12-02",
+     "period_month": null,
+     "kind": "news",
+     "period_basis": null,
+     "documents": [],
+     "checked_utc": "2026-12-13T23:42:37+00:00"
+    },
+    {
+     "title": "Vistra Reports Third Quarter 2026 Results - Nov 6, 2026",
+     "url": "https://investor.vistracorp.com/2026-11-06-Vistra-Reports-Third-Quarter-2026-Results",
+     "published": "2026-11-06",
+     "period_month": "2026-09",
+     "kind": "results",
+     "period_basis": "reviewed_reference",
+     "documents": [],
+     "checked_utc": "2026-12-13T23:42:37+00:00"
+    }
+   ]
+  },
+  "PWR": {
+   "index": "https://investors.quantaservices.com/news-events/press-releases",
+   "index_candidates": 4,
+   "errors": [],
+   "latest_known": {
+    "title": "QUANTA SERVICES REPORTS THIRD QUARTER 2026 RESULTS :: Quanta Services, Inc. (PWR) QUANTA SERVICES REPORTS THIRD QUARTER 2026 RESULTS",
+    "url": "https://investors.quantaservices.com/news-events/press-releases/detail/407/quanta-services-reports-third-quarter-2026-results",
+    "published": "2026-10-29",
+    "period_month": "2026-09",
+    "kind": "results",
+    "period_basis": "reviewed_reference",
+    "documents": [
+     "https://investors.quantaservices.com/_assets/_a4093b5b349d5cacca0beaafd65da172/quantaservices/db/917/10556/operational_and_financial_commentary/PWR_09-30-2026_ER_Operational_and_Financial_Summary.pdf"
+    ],
+    "checked_utc": "2026-12-13T23:42:37+00:00"
+   },
+   "latest_filing_month": "2026-06",
+   "latest_metric_month": "2026-06",
+   "metric_months": {
+    "ContractWithCustomerLiabilityCurrent": "2026-06",
+    "InventoryNet": "2026-06",
+    "PaymentsToAcquirePropertyPlantAndEquipment": "2026-06"
+   },
+   "lagging_metrics": [
+    "ContractWithCustomerLiabilityCurrent",
+    "InventoryNet",
+    "PaymentsToAcquirePropertyPlantAndEquipment"
+   ],
+   "filing_source": "quarterly_backup",
+   "fact_source": "quarterly_backup",
+   "status": "behind",
+   "needs_review": true,
+   "items": [
+    {
+     "title": "Quanta Services Announces Quarterly Cash Dividend :: Quanta Services, Inc. (PWR) Quanta Services Announces Quarterly Cash Dividend",
+     "url": "https://investors.quantaservices.com/news-events/press-releases/detail/409/quanta-services-announces-quarterly-cash-dividend",
+     "published": "2026-11-17",
+     "period_month": null,
+     "kind": "news",
+     "period_basis": null,
+     "documents": [],
+     "checked_utc": "2026-12-13T23:42:37+00:00"
+    },
+    {
+     "title": "QUANTA SERVICES REPORTS THIRD QUARTER 2026 RESULTS :: Quanta Services, Inc. (PWR) QUANTA SERVICES REPORTS THIRD QUARTER 2026 RESULTS",
+     "url": "https://investors.quantaservices.com/news-events/press-releases/detail/407/quanta-services-reports-third-quarter-2026-results",
+     "published": "2026-10-29",
+     "period_month": "2026-09",
+     "kind": "results",
+     "period_basis": "reviewed_reference",
+     "documents": [
+      "https://investors.quantaservices.com/_assets/_a4093b5b349d5cacca0beaafd65da172/quantaservices/db/917/10556/operational_and_financial_commentary/PWR_09-30-2026_ER_Operational_and_Financial_Summary.pdf"
+     ],
+     "checked_utc": "2026-12-13T23:42:37+00:00"
+    },
+    {
+     "title": "Quanta Services Announces Quarterly Cash Dividend :: Quanta Services, Inc. (PWR) Quanta Services Announces Quarterly Cash Dividend",
+     "url": "https://investors.quantaservices.com/news-events/press-releases/detail/404/quanta-services-announces-quarterly-cash-dividend",
+     "published": "2026-09-02",
+     "period_month": null,
+     "kind": "news",
+     "period_basis": null,
+     "documents": [],
+     "checked_utc": "2026-12-13T23:42:37+00:00"
+    },
+    {
+     "title": "QUANTA SERVICES REPORTS SECOND QUARTER 2026 RESULTS :: Quanta Services, Inc. (PWR) QUANTA SERVICES REPORTS SECOND QUARTER 2026 RESULTS",
+     "url": "https://investors.quantaservices.com/news-events/press-releases/detail/402/quanta-services-reports-second-quarter-2026-results",
+     "published": "2026-07-30",
+     "period_month": "2026-06",
+     "kind": "results",
+     "period_basis": "issuer_text",
+     "documents": [
+      "https://investors.quantaservices.com/_assets/_a4093b5b349d5cacca0beaafd65da172/quantaservices/db/917/10536/operational_and_financial_commentary/PWR+06-30-2026+ER+Operational+and+Financial+Summary+vF.pdf"
+     ],
+     "checked_utc": "2026-12-13T23:42:37+00:00"
+    }
+   ]
+  },
+  "EME": {
+   "index": "https://emcorgroup.com/investor-relations/press-releases",
+   "index_candidates": 36,
+   "errors": [
+    "item:ValueError",
+    "item:ValueError"
+   ],
+   "latest_known": {
+    "title": "EXHIBIT 99.1 FOR: EMCOR GROUP, INC. News Release CONTACT: Lucas Sullivan Director Financial Planning & Analysis (203) 849-7938 FTI Consulting, Inc. In",
+    "url": "https://emcorgroup.com/application/files/4217/9321/1316/Final_Press_Release_-_09.30.26.pdf",
+    "published": "2026-10-29",
+    "period_month": "2026-09",
+    "kind": "results",
+    "period_basis": "reviewed_reference",
+    "documents": [],
+    "checked_utc": "2026-12-13T23:42:37+00:00"
+   },
+   "latest_filing_month": "2026-06",
+   "latest_metric_month": "2026-06",
+   "metric_months": {
+    "ContractWithCustomerLiabilityCurrent": "2026-06",
+    "PaymentsToAcquireProductiveAssets": "2026-06",
+    "PropertyPlantAndEquipmentNet": "2026-06"
+   },
+   "lagging_metrics": [
+    "ContractWithCustomerLiabilityCurrent",
+    "PaymentsToAcquireProductiveAssets",
+    "PropertyPlantAndEquipmentNet"
+   ],
+   "filing_source": "quarterly_backup",
+   "fact_source": "quarterly_backup",
+   "status": "behind",
+   "needs_review": true,
+   "items": [
+    {
+     "title": "EXHIBIT 99.1 FOR: EMCOR GROUP, INC. News Release CONTACT: Lucas Sullivan Director Financial Planning & Analysis (203) 849-7938 FTI Consulting, Inc. In",
+     "url": "https://emcorgroup.com/application/files/4217/9321/1316/Final_Press_Release_-_09.30.26.pdf",
+     "published": "2026-10-29",
+     "period_month": "2026-09",
+     "kind": "results",
+     "period_basis": "reviewed_reference",
+     "documents": [],
+     "checked_utc": "2026-12-13T23:42:37+00:00"
+    },
+    {
+     "title": "EMCOR Group, Inc. Sets Third Quarter 2026 Earnings Release Date And Webcast :: EMCOR Group, Inc. EMCOR Group, Inc. Sets Third Quarter 2026 Earnings Release Date And Webcast",
+     "url": "https://emcorgroup.com/investor-relations/press-releases/2026-news/emcor-group-inc-sets-third-quarter-2026-earnings-release-date-and-webcast",
+     "published": "2026-10-15",
+     "period_month": null,
+     "kind": "news",
+     "period_basis": null,
+     "documents": [],
+     "checked_utc": "2026-12-13T23:42:37+00:00"
+    },
+    {
+     "title": "EMCOR Group, Inc. Declares Regular Quarterly Dividend :: EMCOR Group, Inc. EMCOR Group, Inc. Declares Regular Quarterly Dividend",
+     "url": "https://emcorgroup.com/investor-relations/press-releases/2026-news/emcor-group-inc-declares-regular-quarterly-dividend-4",
+     "published": "2026-10-02",
+     "period_month": null,
+     "kind": "news",
+     "period_basis": null,
+     "documents": [],
+     "checked_utc": "2026-12-13T23:42:37+00:00"
+    },
+    {
+     "title": "EMCOR Group, Inc. Sets Second Quarter 2026 Earnings Release Date And Webcast :: EMCOR Group, Inc. EMCOR Group, Inc. Sets Second Quarter 2026 Earnings Release Date And Webcast",
+     "url": "https://emcorgroup.com/investor-relations/press-releases/2026-news/emcor-group-inc-sets-second-quarter-2026-earnings-release-date-and-webcast",
+     "published": "2026-07-16",
+     "period_month": null,
+     "kind": "news",
+     "period_basis": null,
+     "documents": [],
+     "checked_utc": "2026-12-13T23:42:37+00:00"
+    }
+   ]
+  },
+  "FIX": {
+   "index": "https://investors.comfortsystemsusa.com/news-releases",
+   "index_candidates": 0,
+   "errors": [
+    "index:HTTPError",
+    "reference:HTTPError403"
+   ],
+   "latest_known": {
+    "period_month": "2026-09",
+    "published": "2026-10-22",
+    "url": "https://investors.comfortsystemsusa.com/news-releases/news-release-details/comfort-systems-usa-reports-third-quarter-2026-results",
+    "period_basis": "reference_only"
+   },
+   "latest_filing_month": "2026-06",
+   "latest_metric_month": "2026-06",
+   "metric_months": {
+    "ContractWithCustomerLiabilityCurrent": "2026-06",
+    "InventoryNet": "2026-06",
+    "PaymentsToAcquirePropertyPlantAndEquipment": "2026-06",
+    "PropertyPlantAndEquipmentNet": "2026-06"
+   },
+   "lagging_metrics": [
+    "ContractWithCustomerLiabilityCurrent",
+    "InventoryNet",
+    "PaymentsToAcquirePropertyPlantAndEquipment",
+    "PropertyPlantAndEquipmentNet"
+   ],
+   "filing_source": "quarterly_backup",
+   "fact_source": "quarterly_backup",
+   "status": "behind",
+   "needs_review": true,
+   "items": []
+  },
+  "VRT": {
+   "index": "https://investors.vertiv.com/financials/quarterly-results/default.aspx",
+   "index_candidates": 0,
+   "errors": [],
+   "latest_known": {
+    "title": "Vertiv Holdings Co. - Vertiv Reports Strong Third Quarter 2026 with Net Sales Growth of 61%, Organic Orders Growth over 100% and Diluted EPS Growth of 91% (Adjusted Diluted EPS Growth of 78%); Raises Full Year 2026 Guida",
+    "url": "https://investors.vertiv.com/news/news-details/2026/Vertiv-Reports-Strong-Third-Quarter-2026-with-Net-Sales-Growth-of-61-Organic-Orders-Growth-over-100-and-Diluted-EPS-Growth-of-91-Adjusted-Diluted-EPS-Growth-of-78-Raises-Full-Year-2026-Guidance-Across-All-Key-Metrics/",
+    "published": "2026-10-28",
+    "period_month": "2026-09",
+    "kind": "results",
+    "period_basis": "reviewed_reference",
+    "documents": [
+     "https://s205.q4cdn.com/554782763/files/content_files/Vertiv-Third-Quarter-2026-Earnings-Release.pdf"
+    ],
+    "checked_utc": "2026-12-13T23:42:37+00:00"
+   },
+   "latest_filing_month": "2026-06",
+   "latest_metric_month": "2026-06",
+   "metric_months": {
+    "ContractWithCustomerLiabilityCurrent": "2026-06",
+    "InventoryNet": "2026-06",
+    "PaymentsToAcquirePropertyPlantAndEquipment": "2026-06",
+    "PropertyPlantAndEquipmentNet": "2026-06"
+   },
+   "lagging_metrics": [
+    "ContractWithCustomerLiabilityCurrent",
+    "InventoryNet",
+    "PaymentsToAcquirePropertyPlantAndEquipment",
+    "PropertyPlantAndEquipmentNet"
+   ],
+   "filing_source": "quarterly_backup",
+   "fact_source": "quarterly_backup",
+   "status": "behind",
+   "needs_review": true,
+   "items": [
+    {
+     "title": "Vertiv Holdings Co. - Vertiv Reports Strong Third Quarter 2026 with Net Sales Growth of 61%, Organic Orders Growth over 100% and Diluted EPS Growth of 91% (Adjusted Diluted EPS Growth of 78%); Raises Full Year 2026 Guida",
+     "url": "https://investors.vertiv.com/news/news-details/2026/Vertiv-Reports-Strong-Third-Quarter-2026-with-Net-Sales-Growth-of-61-Organic-Orders-Growth-over-100-and-Diluted-EPS-Growth-of-91-Adjusted-Diluted-EPS-Growth-of-78-Raises-Full-Year-2026-Guidance-Across-All-Key-Metrics/",
+     "published": "2026-10-28",
+     "period_month": "2026-09",
+     "kind": "results",
+     "period_basis": "reviewed_reference",
+     "documents": [
+      "https://s205.q4cdn.com/554782763/files/content_files/Vertiv-Third-Quarter-2026-Earnings-Release.pdf"
+     ],
+     "checked_utc": "2026-12-13T23:42:37+00:00"
+    }
+   ]
+  },
+  "ETN": {
+   "index": "https://www.eaton.com/us/en-us/company/investor-relations.html",
+   "index_candidates": 0,
+   "errors": [
+    "index:HTTPError",
+    "reference:HTTPError403"
+   ],
+   "latest_known": {
+    "period_month": "2026-09",
+    "published": "2026-11-03",
+    "url": "https://www.eaton.com/us/en-us/company/news-insights/news-releases/2026/eaton-reports-record-third-quarter-2026-results.html",
+    "period_basis": "reference_only"
+   },
+   "latest_filing_month": "2026-06",
+   "latest_metric_month": "2026-06",
+   "metric_months": {
+    "InventoryNet": "2026-06",
+    "PaymentsToAcquirePropertyPlantAndEquipment": "2026-06",
+    "PropertyPlantAndEquipmentNet": "2026-06"
+   },
+   "lagging_metrics": [
+    "InventoryNet",
+    "PaymentsToAcquirePropertyPlantAndEquipment",
+    "PropertyPlantAndEquipmentNet"
+   ],
+   "filing_source": "quarterly_backup",
+   "fact_source": "quarterly_backup",
+   "status": "behind",
+   "needs_review": true,
+   "items": []
+  },
+  "DELL": {
+   "index": "https://investors.delltechnologies.com/financial-information/financial-results",
+   "index_candidates": 70,
+   "errors": [
+    "reference:HTTPError403"
+   ],
+   "latest_known": {
+    "title": "Dell Technologies Delivers Third Quarter Fiscal 2027 Financial Results :: Dell Technologies, Inc. (DELL) Dell Technologies Delivers Third Quarter Fiscal 2027 Financial Results",
+    "url": "https://investors.delltechnologies.com/news-events/press-releases/detail/1665/dell-technologies-delivers-third-quarter-fiscal-2027-financial-results",
+    "published": "2026-11-24",
+    "period_month": "2026-10",
+    "kind": "results",
+    "period_basis": "issuer_text",
+    "documents": [
+     "https://investors.delltechnologies.com/_assets/_af6f8a5cf295ce4a3902adc34e941958/delltechnologies/db/3595/34778/webcast_transcript/Q3_FY27_Transcript.pdf",
+     "https://investors.delltechnologies.com/_assets/_af6f8a5cf295ce4a3902adc34e941958/delltechnologies/db/3595/34778/financial_tables/Q3_FY27_Financial_Tables.pdf"
+    ],
+    "checked_utc": "2026-12-13T23:42:37+00:00"
+   },
+   "latest_filing_month": "2026-07",
+   "latest_metric_month": "2026-07",
+   "metric_months": {
+    "ContractWithCustomerLiabilityCurrent": "2026-07",
+    "InventoryNet": "2026-07",
+    "PaymentsToAcquirePropertyPlantAndEquipment": "2026-07",
+    "PropertyPlantAndEquipmentNet": "2026-07"
+   },
+   "lagging_metrics": [
+    "ContractWithCustomerLiabilityCurrent",
+    "InventoryNet",
+    "PaymentsToAcquirePropertyPlantAndEquipment",
+    "PropertyPlantAndEquipmentNet"
+   ],
+   "filing_source": "quarterly_backup",
+   "fact_source": "quarterly_backup",
+   "status": "behind",
+   "needs_review": true,
+   "items": [
+    {
+     "title": "Dell Technologies Delivers Third Quarter Fiscal 2027 Financial Results :: Dell Technologies, Inc. (DELL) Dell Technologies Delivers Third Quarter Fiscal 2027 Financial Results",
+     "url": "https://investors.delltechnologies.com/news-events/press-releases/detail/1665/dell-technologies-delivers-third-quarter-fiscal-2027-financial-results",
+     "published": "2026-11-24",
+     "period_month": "2026-10",
+     "kind": "results",
+     "period_basis": "issuer_text",
+     "documents": [
+      "https://investors.delltechnologies.com/_assets/_af6f8a5cf295ce4a3902adc34e941958/delltechnologies/db/3595/34778/webcast_transcript/Q3_FY27_Transcript.pdf",
+      "https://investors.delltechnologies.com/_assets/_af6f8a5cf295ce4a3902adc34e941958/delltechnologies/db/3595/34778/financial_tables/Q3_FY27_Financial_Tables.pdf"
+     ],
+     "checked_utc": "2026-12-13T23:42:37+00:00"
+    },
+    {
+     "title": "Earnings Webcast Q3 2027 Transcript PDF Transcript",
+     "url": "https://investors.delltechnologies.com/_assets/_af6f8a5cf295ce4a3902adc34e941958/delltechnologies/db/3595/34778/webcast_transcript/Q3_FY27_Transcript.pdf",
+     "published": "2026-11-24",
+     "period_month": null,
+     "kind": "results",
+     "period_basis": null,
+     "documents": [],
+     "checked_utc": "2026-12-13T23:42:37+00:00"
+    },
+    {
+     "title": "Dell Technologies Delivers Second Quarter Fiscal 2027 Financial Results :: Dell Technologies, Inc. (DELL) Dell Technologies Delivers Second Quarter Fiscal 2027 Financial Results",
+     "url": "https://investors.delltechnologies.com/news-events/press-releases/detail/1653/dell-technologies-delivers-second-quarter-fiscal-2027-financial-results",
+     "published": "2026-09-01",
+     "period_month": "2026-07",
+     "kind": "results",
+     "period_basis": "issuer_text",
+     "documents": [
+      "https://investors.delltechnologies.com/_assets/_af6f8a5cf295ce4a3902adc34e941958/delltechnologies/db/3595/34748/webcast_transcript/Q2_FY27_Transcript.pdf",
+      "https://investors.delltechnologies.com/_assets/_af6f8a5cf295ce4a3902adc34e941958/delltechnologies/db/3595/34748/financial_tables/Q2_FY27_Financial_Tables.pdf"
+     ],
+     "checked_utc": "2026-12-13T23:42:37+00:00"
+    },
+    {
+     "title": "Earnings Webcast Q2 2027 Transcript PDF Transcript",
+     "url": "https://investors.delltechnologies.com/_assets/_af6f8a5cf295ce4a3902adc34e941958/delltechnologies/db/3595/34748/webcast_transcript/Q2_FY27_Transcript.pdf",
+     "published": "2026-09-01",
+     "period_month": null,
+     "kind": "results",
+     "period_basis": null,
+     "documents": [],
+     "checked_utc": "2026-12-13T23:42:37+00:00"
+    },
+    {
+     "title": "Dell Technologies Delivers First Quarter Fiscal 2027 Financial Results :: Dell Technologies, Inc. (DELL) Dell Technologies Delivers First Quarter Fiscal 2027 Financial Results",
+     "url": "https://investors.delltechnologies.com/news-events/press-releases/detail/428/dell-technologies-delivers-first-quarter-fiscal-2027-financial-results",
+     "published": "2026-05-28",
+     "period_month": "2026-05",
+     "kind": "results",
+     "period_basis": "issuer_text",
+     "documents": [
+      "https://investors.delltechnologies.com/_assets/_af6f8a5cf295ce4a3902adc34e941958/delltechnologies/db/3595/34521/webcast_transcript/Q1_FY27_Transcript.pdf",
+      "https://investors.delltechnologies.com/_assets/_af6f8a5cf295ce4a3902adc34e941958/delltechnologies/db/3595/34521/financial_tables/Q1_FY27_Financial_Tables.pdf"
+     ],
+     "checked_utc": "2026-12-13T23:42:37+00:00"
+    }
+   ]
+  },
+  "HPE": {
+   "index": "https://investors.hpe.com/financial",
+   "index_candidates": 208,
+   "errors": [
+    "reference:ReadTimeout"
+   ],
+   "latest_known": {
+    "title": "Quarterly results",
+    "url": "https://investors.hpe.com/~/media/Files/H/HP-Enterprise-IR/documents/q4-2026/q4-2026-quarterly-results.pdf",
+    "published": "2026-10-31",
+    "period_month": "2026-10",
+    "kind": "results",
+    "period_basis": "issuer_text",
+    "documents": [],
+    "checked_utc": "2026-12-13T23:42:37+00:00"
+   },
+   "latest_filing_month": "2026-07",
+   "latest_metric_month": "2026-07",
+   "metric_months": {
+    "ContractWithCustomerLiabilityCurrent": "2026-07",
+    "InventoryNet": "2026-07",
+    "PaymentsToAcquireProductiveAssets": "2026-07"
+   },
+   "lagging_metrics": [
+    "ContractWithCustomerLiabilityCurrent",
+    "InventoryNet",
+    "PaymentsToAcquireProductiveAssets"
+   ],
+   "filing_source": "quarterly_backup",
+   "fact_source": "quarterly_backup",
+   "status": "behind",
+   "needs_review": true,
+   "items": [
+    {
+     "title": "Quarterly results",
+     "url": "https://investors.hpe.com/~/media/Files/H/HP-Enterprise-IR/documents/q4-2026/q4-2026-quarterly-results.pdf",
+     "published": "2026-10-31",
+     "period_month": "2026-10",
+     "kind": "results",
+     "period_basis": "issuer_text",
+     "documents": [],
+     "checked_utc": "2026-12-13T23:42:37+00:00"
+    },
+    {
+     "title": "Quarterly results",
+     "url": "https://investors.hpe.com/~/media/Files/H/HP-Enterprise-IR/documents/q3-2026/q3-2026-quarterly-results.pdf",
+     "published": "2026-07-31",
+     "period_month": "2026-07",
+     "kind": "results",
+     "period_basis": "issuer_text",
+     "documents": [],
+     "checked_utc": "2026-12-13T23:42:37+00:00"
+    },
+    {
+     "title": "Quarterly results",
+     "url": "https://investors.hpe.com/~/media/Files/H/HP-Enterprise-IR/documents/q2-2026/q2-2026-quarterly-results.pdf",
+     "published": "2026-04-30",
+     "period_month": "2026-04",
+     "kind": "results",
+     "period_basis": "issuer_text",
+     "documents": [],
+     "checked_utc": "2026-12-13T23:42:37+00:00"
+    },
+    {
+     "title": "Press releases",
+     "url": "https://investors.hpe.com/~/media/Files/H/HP-Enterprise-IR/documents/q1-2026/q1-2026-earnings-press-release.pdf",
+     "published": "2026-03-09",
+     "period_month": null,
+     "kind": "news",
+     "period_basis": null,
+     "documents": [],
+     "checked_utc": "2026-12-13T23:42:37+00:00"
+    },
+    {
+     "title": "Quarterly results",
+     "url": "https://investors.hpe.com/~/media/Files/H/HP-Enterprise-IR/documents/q1-2026/q1-2026-quarterly-results.pdf",
+     "published": "2026-01-31",
+     "period_month": "2026-01",
+     "kind": "results",
+     "period_basis": "issuer_text",
+     "documents": [],
+     "checked_utc": "2026-12-13T23:42:37+00:00"
+    }
+   ]
+  },
+  "SMCI": {
+   "index": "https://ir.supermicro.com/financials/quarterly-results/default.aspx",
+   "index_candidates": 0,
+   "errors": [],
+   "latest_known": {
+    "title": "Super Micro Computer, Inc. - Supermicro Announces First Quarter of Fiscal Year 2027 Financial Results News Details",
+    "url": "https://ir.supermicro.com/news/news-details/2026/Supermicro-Announces-First-Quarter-of-Fiscal-Year-2027-Financial-Results/",
+    "published": "2026-11-03",
+    "period_month": "2026-09",
+    "kind": "results",
+    "period_basis": "reviewed_reference",
+    "documents": [],
+    "checked_utc": "2026-12-13T23:42:37+00:00"
+   },
+   "latest_filing_month": "2026-06",
+   "latest_metric_month": "2026-06",
+   "metric_months": {
+    "ContractWithCustomerLiabilityCurrent": "2026-06",
+    "InventoryNet": "2026-06",
+    "PaymentsToAcquirePropertyPlantAndEquipment": "2026-06",
+    "PropertyPlantAndEquipmentNet": "2026-06"
+   },
+   "lagging_metrics": [
+    "ContractWithCustomerLiabilityCurrent",
+    "InventoryNet",
+    "PaymentsToAcquirePropertyPlantAndEquipment",
+    "PropertyPlantAndEquipmentNet"
+   ],
+   "filing_source": "quarterly_backup",
+   "fact_source": "quarterly_backup",
+   "status": "behind",
+   "needs_review": true,
+   "items": [
+    {
+     "title": "Super Micro Computer, Inc. - Supermicro Announces First Quarter of Fiscal Year 2027 Financial Results News Details",
+     "url": "https://ir.supermicro.com/news/news-details/2026/Supermicro-Announces-First-Quarter-of-Fiscal-Year-2027-Financial-Results/",
+     "published": "2026-11-03",
+     "period_month": "2026-09",
+     "kind": "results",
+     "period_basis": "reviewed_reference",
+     "documents": [],
+     "checked_utc": "2026-12-13T23:42:37+00:00"
+    }
+   ]
+  },
+  "NVDA": {
+   "index": "https://investor.nvidia.com/financial-info/financial-reports/",
+   "index_candidates": 0,
+   "errors": [],
+   "latest_known": {
+    "title": "NVIDIA Corporation - NVIDIA Announces Financial Results for Third Quarter Fiscal 2027 Press Release Details NVIDIA",
+    "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx",
+    "published": "2026-11-17",
+    "period_month": "2026-10",
+    "kind": "results",
+    "period_basis": "reviewed_reference",
+    "documents": [],
+    "checked_utc": "2026-12-13T23:42:37+00:00"
+   },
+   "latest_filing_month": "2026-07",
+   "latest_metric_month": "2026-07",
+   "metric_months": {
+    "InventoryNet": "2026-07",
+    "PaymentsToAcquireProductiveAssets": "2026-07",
+    "PropertyPlantAndEquipmentNet": "2026-07"
+   },
+   "lagging_metrics": [
+    "InventoryNet",
+    "PaymentsToAcquireProductiveAssets",
+    "PropertyPlantAndEquipmentNet"
+   ],
+   "filing_source": "quarterly_backup",
+   "fact_source": "quarterly_backup",
+   "status": "behind",
+   "needs_review": true,
+   "items": [
+    {
+     "title": "NVIDIA Corporation - NVIDIA Announces Financial Results for Third Quarter Fiscal 2027 Press Release Details NVIDIA",
+     "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx",
+     "published": "2026-11-17",
+     "period_month": "2026-10",
+     "kind": "results",
+     "period_basis": "reviewed_reference",
+     "documents": [],
+     "checked_utc": "2026-12-13T23:42:37+00:00"
+    }
+   ]
+  },
+  "AMD": {
+   "index": "https://ir.amd.com/news-events/press-releases",
+   "index_candidates": 7,
+   "errors": [],
+   "latest_known": {
+    "title": "AMD Reports Third Quarter 2026 Financial Results :: Advanced Micro Devices, Inc. (AMD) AMD Reports Third Quarter 2026 Financial Results",
+    "url": "https://ir.amd.com/news-events/press-releases/detail/1303/amd-reports-third-quarter-2026-financial-results",
+    "published": "2026-11-03",
+    "period_month": "2026-09",
+    "kind": "results",
+    "period_basis": "reviewed_reference",
+    "documents": [
+     "https://ir.amd.com/financial-information/sec-filings/content/0000002488-26-000191/0000002488-26-000191.pdf"
+    ],
+    "checked_utc": "2026-12-13T23:42:37+00:00"
+   },
+   "latest_filing_month": "2026-06",
+   "latest_metric_month": "2026-06",
+   "metric_months": {
+    "InventoryNet": "2026-06",
+    "PaymentsToAcquirePropertyPlantAndEquipment": "2026-06",
+    "PropertyPlantAndEquipmentNet": "2026-06"
+   },
+   "lagging_metrics": [
+    "InventoryNet",
+    "PaymentsToAcquirePropertyPlantAndEquipment",
+    "PropertyPlantAndEquipmentNet"
+   ],
+   "filing_source": "quarterly_backup",
+   "fact_source": "quarterly_backup",
+   "status": "behind",
+   "needs_review": true,
+   "items": [
+    {
+     "title": "AMD and HPE Accelerate AI Deployment and Enterprise Modernization for Customers :: Advanced Micro Devices, Inc. (AMD) AMD and HPE Accelerate AI Deployment and Enterprise Modernization for Customers",
+     "url": "https://ir.amd.com/news-events/press-releases/detail/1308/amd-and-hpe-accelerate-ai-deployment-and-enterprise-modernization-for-customers",
+     "published": "2026-12-02",
+     "period_month": null,
+     "kind": "news",
+     "period_basis": null,
+     "documents": [],
+     "checked_utc": "2026-12-13T23:42:37+00:00"
+    },
+    {
+     "title": "AMD-Powered Lux Supercomputer Opens to Scientific Users at Oak Ridge, Becoming First AI Factory for DOE’s Genesis Mission :: Advanced Micro Devices, Inc. (AMD) AMD-Powered Lux Supercomputer Opens to Scientific Users at O",
+     "url": "https://ir.amd.com/news-events/press-releases/detail/1307/amd-powered-lux-supercomputer-opens-to-scientific-users-at-oak-ridge-becoming-first-ai-factory-for-does-genesis-mission",
+     "published": "2026-11-16",
+     "period_month": null,
+     "kind": "news",
+     "period_basis": null,
+     "documents": [],
+     "checked_utc": "2026-12-13T23:42:37+00:00"
+    },
+    {
+     "title": "AMD Showcases 6th Gen AMD EPYC Processors to Lead Next Era of AI and Enterprise Computing :: Advanced Micro Devices, Inc. (AMD) AMD Showcases 6th Gen AMD EPYC Processors to Lead Next Era of AI and Enterprise Computing",
+     "url": "https://ir.amd.com/news-events/press-releases/detail/1305/amd-showcases-6th-gen-amd-epyc-processors-to-lead-next-era-of-ai-and-enterprise-computing",
+     "published": "2026-11-10",
+     "period_month": null,
+     "kind": "news",
+     "period_basis": null,
+     "documents": [],
+     "checked_utc": "2026-12-13T23:42:37+00:00"
+    },
+    {
+     "title": "AMD EPYC Expands Its Leadership at the Foundation of AI :: Advanced Micro Devices, Inc. (AMD) AMD EPYC Expands Its Leadership at the Foundation of AI",
+     "url": "https://ir.amd.com/news-events/press-releases/detail/1304/amd-epyc-expands-its-leadership-at-the-foundation-of-ai",
+     "published": "2026-11-09",
+     "period_month": null,
+     "kind": "news",
+     "period_basis": null,
+     "documents": [],
+     "checked_utc": "2026-12-13T23:42:37+00:00"
+    },
+    {
+     "title": "AMD Reports Third Quarter 2026 Financial Results :: Advanced Micro Devices, Inc. (AMD) AMD Reports Third Quarter 2026 Financial Results",
+     "url": "https://ir.amd.com/news-events/press-releases/detail/1303/amd-reports-third-quarter-2026-financial-results",
+     "published": "2026-11-03",
+     "period_month": "2026-09",
+     "kind": "results",
+     "period_basis": "reviewed_reference",
+     "documents": [
+      "https://ir.amd.com/financial-information/sec-filings/content/0000002488-26-000191/0000002488-26-000191.pdf"
+     ],
+     "checked_utc": "2026-12-13T23:42:37+00:00"
+    },
+    {
+     "title": "AMD and Meta Advance Strategic Partnership to Power Meta’s Superintelligence Infrastructure :: Advanced Micro Devices, Inc. (AMD) AMD and Meta Advance Strategic Partnership to Power Meta’s Superintelligence Infrastructur",
+     "url": "https://ir.amd.com/news-events/press-releases/detail/1302/amd-and-meta-advance-strategic-partnership-to-power-metas-superintelligence-infrastructure",
+     "published": "2026-10-27",
+     "period_month": null,
+     "kind": "news",
+     "period_basis": null,
+     "documents": [],
+     "checked_utc": "2026-12-13T23:42:37+00:00"
+    },
+    {
+     "title": "Introducing AMD Helion, Agentic AI Compute at Rack Scale :: Advanced Micro Devices, Inc. (AMD) Introducing AMD Helion, Agentic AI Compute at Rack Scale",
+     "url": "https://ir.amd.com/news-events/press-releases/detail/1301/introducing-amd-helion-agentic-ai-compute-at-rack-scale",
+     "published": "2026-10-12",
+     "period_month": null,
+     "kind": "news",
+     "period_basis": null,
+     "documents": [],
+     "checked_utc": "2026-12-13T23:42:37+00:00"
+    }
+   ]
+  },
+  "EQIX": {
+   "index": "https://investor.equinix.com/financial-information",
+   "index_candidates": 1,
+   "errors": [],
+   "latest_known": {
+    "title": "Document",
+    "url": "https://investor.equinix.com/sec-filings/all-sec-filings/content/0001101239-26-000178/a991eqix-q326xpr.htm",
+    "published": "2026-10-28",
+    "period_month": "2026-09",
+    "kind": "results",
+    "period_basis": "reviewed_reference",
+    "documents": [],
+    "checked_utc": "2026-12-13T23:42:37+00:00"
+   },
+   "latest_filing_month": "2026-06",
+   "latest_metric_month": "2026-06",
+   "metric_months": {
+    "PaymentsToAcquireOtherPropertyPlantAndEquipment": "2026-06",
+    "PropertyPlantAndEquipmentNet": "2026-06"
+   },
+   "lagging_metrics": [
+    "PaymentsToAcquireOtherPropertyPlantAndEquipment",
+    "PropertyPlantAndEquipmentNet"
+   ],
+   "filing_source": "quarterly_backup",
+   "fact_source": "quarterly_backup",
+   "status": "behind",
+   "needs_review": true,
+   "items": [
+    {
+     "title": "Document",
+     "url": "https://investor.equinix.com/sec-filings/all-sec-filings/content/0001101239-26-000178/a991eqix-q326xpr.htm",
+     "published": "2026-10-28",
+     "period_month": "2026-09",
+     "kind": "results",
+     "period_basis": "reviewed_reference",
+     "documents": [],
+     "checked_utc": "2026-12-13T23:42:37+00:00"
+    },
+    {
+     "title": "Equinix Reports Third-Quarter Results and Raises 2026 Guidance :: Equinix, Inc. (EQIX) Press Releases Equinix Reports Third-Quarter Results and Raises 2026 Guidance Follow us on LinkedIn Follow us on Twitter Subscribe ou",
+     "url": "https://investor.equinix.com/news-events/press-releases/detail/1128/equinix-reports-third-quarter-results-and-raises-2026",
+     "published": "2026-10-28",
+     "period_month": "2026-09",
+     "kind": "results",
+     "period_basis": "issuer_text",
+     "documents": [],
+     "checked_utc": "2026-12-13T23:42:37+00:00"
+    }
+   ]
+  },
+  "DLR": {
+   "index": "https://investor.digitalrealty.com/financials/quarterly-results",
+   "index_candidates": 0,
+   "errors": [
+    "index:HTTPError",
+    "reference:HTTPError403"
+   ],
+   "latest_known": {
+    "period_month": "2026-09",
+    "published": "2026-10-29",
+    "url": "https://investor.digitalrealty.com/news-releases/news-release-details/digital-realty-reports-third-quarter-2026-results",
+    "period_basis": "reference_only"
+   },
+   "latest_filing_month": "2026-06",
+   "latest_metric_month": "2026-06",
+   "metric_months": {
+    "OperatingLeaseLiability": "2026-06"
+   },
+   "lagging_metrics": [
+    "OperatingLeaseLiability"
+   ],
+   "filing_source": "quarterly_backup",
+   "fact_source": "quarterly_backup",
+   "status": "behind",
+   "needs_review": true,
+   "items": []
+  },
+  "CRWV": {
+   "index": "https://investors.coreweave.com/financials/quarterly-results/",
+   "index_candidates": 0,
+   "errors": [],
+   "latest_known": {
+    "title": "CoreWeave - CoreWeave Reports Strong Third Quarter 2026 Results News Details",
+    "url": "https://investors.coreweave.com/news/news-details/2026/CoreWeave-Reports-Strong-Third-Quarter-2026-Results/",
+    "published": "2026-11-10",
+    "period_month": "2026-09",
+    "kind": "results",
+    "period_basis": "reviewed_reference",
+    "documents": [],
+    "checked_utc": "2026-12-13T23:42:37+00:00"
+   },
+   "latest_filing_month": "2026-06",
+   "latest_metric_month": "2026-06",
+   "metric_months": {
+    "ContractWithCustomerLiabilityCurrent": "2026-06",
+    "PaymentsToAcquirePropertyPlantAndEquipment": "2026-06"
+   },
+   "lagging_metrics": [
+    "ContractWithCustomerLiabilityCurrent",
+    "PaymentsToAcquirePropertyPlantAndEquipment"
+   ],
+   "filing_source": "quarterly_backup",
+   "fact_source": "quarterly_backup",
+   "status": "behind",
+   "needs_review": true,
+   "items": [
+    {
+     "title": "CoreWeave - CoreWeave Reports Strong Third Quarter 2026 Results News Details",
+     "url": "https://investors.coreweave.com/news/news-details/2026/CoreWeave-Reports-Strong-Third-Quarter-2026-Results/",
+     "published": "2026-11-10",
+     "period_month": "2026-09",
+     "kind": "results",
+     "period_basis": "reviewed_reference",
+     "documents": [],
+     "checked_utc": "2026-12-13T23:42:37+00:00"
+    }
+   ]
+  }
+ }
+}
