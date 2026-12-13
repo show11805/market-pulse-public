@@ -1,0 +1,180 @@
+name: Industry primary disclosures
+on:
+  workflow_dispatch:
+  schedule:
+    # Taipei 04:43, 10:43, 16:43, 20:43
+    - cron: '43 2,8,12,20 * * *'
+permissions:
+  contents: write
+concurrency: industry-primary
+jobs:
+  collect:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - name: Install parsers
+        run: |
+          python -m pip install -q requests beautifulsoup4 lxml
+          command -v pdftotext || (sudo apt-get update -qq && sudo apt-get install -y poppler-utils)
+      - name: Collect primary disclosures
+        shell: python
+        run: |
+          import datetime as dt, json, re, time, pathlib, urllib.parse as U, shutil, subprocess
+          import requests
+          from bs4 import BeautifulSoup as BS
+          from email.utils import parsedate_to_datetime
+          from concurrent.futures import ThreadPoolExecutor
+
+          now = dt.datetime.now(dt.timezone.utc).replace(microsecond=0)
+          today = (now + dt.timedelta(hours=8)).date()
+          path = pathlib.Path('industry_primary.json')
+          old = json.loads(path.read_text()) if path.exists() else {'items':[]}
+          status, rows = {}, []
+          patterns = {'price':r'価格改定|値上げ|価格転嫁|販売価格|単価|판가|판매가격|가격 인상|调价|涨价|售价|销售价格|報價|售價|漲價|調價|price increase|price revision',
+                      'lead_time':r'納期|リードタイム|납기|리드타임|交期|交货期|交付周期|交貨期|lead time',
+                      'capacity':r'増産|設備投資|新工場|生産能力|증설|시설투자|扩产|产能|投产|擴產|產能|設備|機器',
+                      'orders':r'受注|出荷|수주|공급계약|订单|交付|出货|訂單|出貨',
+                      'results':r'決算|業績|실적|보고서|业绩|报告|營收|財務報告'}
+
+          def fetch(link, data=None, **kw):
+              r = requests.request('GET' if data is None else 'POST',link,data=data,timeout=14,**kw)
+              r.raise_for_status()
+              return r
+
+          def add(source,issuer,date,title,link,category='filing',**extra):
+              date = str(date)[:10]
+              if not (today-dt.timedelta(days=90) <= dt.date.fromisoformat(date) <= today+dt.timedelta(days=1)):
+                  return
+              if not link.startswith('https://') or not title.strip():
+                  return
+              rows.append(dict(source=source,issuer=issuer,published=date,title=' '.join(title.split())[:260],url=link,category=category,**extra))
+
+          def run(key,fn,*args):
+              before = len(rows)
+              try:
+                  observed = fn(*args)
+                  state = 'ok' if observed else 'empty_or_unparsed'
+              except Exception as e:
+                  observed,state = 0,type(e).__name__ + str(getattr(getattr(e,'response',None),'status_code',''))
+              status[key] = dict(state=state,observed=observed,selected=len(rows)-before)
+              print(key,status[key],flush=True)
+
+          jp = set('4062 2802 3110 4004 6988 4183 4203 4063 6976 6971 6981 8035 6146 7735 6857 6920 6254 6264 6728 6967 5801 5802 5803 6501 6752 3436 4186 6361 6273 6590 7729 6890 6856 4042 3402 3407 5805 7911 7912 5214 5201 4980 5706 5713 5711 5707 5809 6871 6315 6323'.split())
+          def tdnet(day):
+              total=0
+              for page in range(1,21):
+                  link=f'https://www.release.tdnet.info/inbs/I_list_{page:03}_{day:%Y%m%d}.html'
+                  soup=BS(fetch(link).content,'html.parser',from_encoding='utf-8')
+                  data=soup.select('td.kjCode')
+                  total+=len(data)
+                  for code in data:
+                      if code.get_text(strip=True)[:4] not in jp: continue
+                      tr=code.find_parent('tr')
+                      a=tr.select_one('td.kjTitle a[href]')
+                      if a:
+                          add('JP-TDnet',tr.select_one('td.kjName').get_text(strip=True),day,a.get_text(strip=True),U.urljoin(link,a['href']))
+                  if len(data)<100 or not soup.find(string=re.compile('次へ')): break
+                  time.sleep(.4)
+              return total
+
+          for n in range(12):
+              day=today-dt.timedelta(days=n)
+              if day.weekday()<5:
+                  run('JP '+str(day),tdnet,day)
+                  time.sleep(.4)
+
+          def dart(code,name):
+              link='https://dart.fss.or.kr/api/companyRSS.do?crpCd='+code
+              soup=BS(fetch(link).content,'xml')
+              records=soup.find_all('item')
+              for x in records:
+                  title=x.title.get_text(strip=True)
+                  m=re.search(r'rcpNo=(\d{14})',x.link.get_text())
+                  if not m: continue
+                  d=dt.datetime.strptime(m[1][:8],'%Y%m%d').date()
+                  if x.pubDate:
+                      try: d=parsedate_to_datetime(x.pubDate.text).date()
+                      except ValueError: pass
+                  add('KR-DART',name,d,title,'https://dart.fss.or.kr/dsaf001/main.do?rcpNo='+m[1])
+              return len(records)
+          for code,name in [('009150','삼성전기'),('011070','LG이노텍'),('000660','SK하이닉스'),('007660','이수페타시스'),('042700','한미반도체'),('222800','심텍')]:
+              run('KR '+code,dart,code,name)
+              time.sleep(.5)
+
+          def cn(name):
+              link='https://www.cninfo.com.cn/new/hisAnnouncement/query'
+              form=dict(pageNum=1,pageSize=40,column='szse',tabName='fulltext',plate='',stock='',searchkey=name,secid='',category='',trade='',seDate=str(today-dt.timedelta(days=45))+'~'+str(today),sortName='time',sortType='desc',isHLtitle='true')
+              data=fetch(link,form,headers={'Referer':'https://www.cninfo.com.cn/'}).json()['announcements'] or []
+              for x in data:
+                  issuer=BS(x['secName'],'html.parser').get_text(strip=True)
+                  if name not in issuer or not x.get('adjunctUrl','').startswith('finalpage/'): continue
+                  date=dt.datetime.fromtimestamp(x['announcementTime']/1000,dt.timezone(dt.timedelta(hours=8))).date()
+                  add('CN-CNINFO',issuer,date,BS(x['announcementTitle'],'html.parser').get_text(),'https://static.cninfo.com.cn/'+x['adjunctUrl'])
+              return len(data)
+          for name in ['深南电路','沪电股份','胜宏科技','生益科技','大族数控','东山精密','南亚新材','华正新材']:
+              run('CN '+name,cn,name)
+              time.sleep(.6)
+
+          def mops(board):
+              link='https://openapi.twse.com.tw/v1/opendata/t187ap05_'+board
+              data=fetch(link).json()
+              for x in data:
+                  if x['公司代號'] not in '1815 8358 2383 6213 8039 6274 1303 5475 8021 3167 2467 3131 3583 6187 3680 6223 6510 6438 1560 5443 5434 3535 6679 2367 4958 3037 8046 3189 2368 2313 3044 2486 3017 3324 3653'.split(): continue
+                  date=re.sub(r'\D','',x['出表日期'])
+                  d=dt.date(int(date[:-4])+1911,int(date[-4:-2]),int(date[-2:]))
+                  fields={k:v for k,v in x.items() if '營業收入' in k or '備註' in k}
+                  add('TW-MOPS-'+board,x['公司名稱'],d,x['公司代號']+' '+x['資料年月']+' 月營收',link,'monthly',period=x['資料年月'],metrics=fields)
+              return len(data)
+          for board in ['L','O']: run('TW '+board,mops,board)
+
+          def inspect(row):
+              hits={}
+              def scan(text,page):
+                  for key,pattern in patterns.items():
+                      if re.search(pattern,text,re.I): hits.setdefault(key,page)
+              scan(row['title']+' '+str(row.get('metrics',{})),0)
+              row['signals']=hits
+              if not row['url'].lower().endswith('.pdf') or U.urlsplit(row['url']).hostname not in ('www.release.tdnet.info','static.cninfo.com.cn'): return
+              try:
+                  with fetch(row['url'],stream=True) as r:
+                      data=r.raw.read(12000000)
+                  if not data.startswith(b'%PDF'): raise ValueError()
+                  result=subprocess.run(['pdftotext','-l','60','-','-'],input=data,capture_output=True,timeout=14,check=True)
+                  text=result.stdout.decode('utf8','replace')
+                  row['scan']='text_first60' if text.strip() else 'no_text'
+                  for i,page in enumerate(text.split('\f'),1): scan(re.sub(r'[ \t]+',' ',page),i)
+              except Exception: row['scan']='unavailable'
+
+          def ident(r): return (r['url'],r['issuer'],r.get('period',''))
+          cache={ident(r):r for r in old['items'] if r['published']>=str(today-dt.timedelta(days=90))}
+          if not rows: raise SystemExit('No results, retaining last good file')
+          unique={ident(r):r for r in rows}
+          work=[r for k,r in unique.items() if k not in cache or r['category']=='monthly' or cache[k].get('scan')=='unavailable']
+          with ThreadPoolExecutor(3) as pool: list(pool.map(inspect,work))
+          cache.update({ident(r):r for r in work})
+          items=sorted(cache.values(),key=lambda r:(r['published'],r['issuer'],r['title']),reverse=True)
+          assert len(set(map(ident,items)))==len(items)
+          for src in ['JP-TDnet','KR-DART','CN-CNINFO','TW-MOPS-L','TW-MOPS-O']:
+              group=[r for r in unique.values() if r['source']==src]
+              print(src,len(group),[r['title'][:38] for r in group[:2]])
+              if not group: print('::warning::No matches for '+src)
+          print('Total',len(items),'PDF text',sum(r.get('scan')=='text_first60' for r in items),'price/lead candidates',sum(bool({'price','lead_time'} & r['signals'].keys()) for r in items))
+          report=dict(version=1,collected_utc=now.isoformat(),status=status,current_matches=len(unique),retained=len(items),items=items)
+          path.write_text(json.dumps(report,ensure_ascii=False,indent=1)+'\n')
+          assert json.loads(path.read_text())==report
+      - name: Publish only the public index
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- industry_primary.json
+          git diff --cached --quiet && exit 0
+          git commit -m 'Refresh industry primary disclosures'
+          for n in 1 2 3; do
+            git push origin HEAD:main && exit 0
+            git pull --rebase origin main
+          done
+          exit 1
