@@ -124,7 +124,7 @@ jobs:
           segments={'cloud':'MSFT AMZN GOOGL META ORCL','power':'D DUK AEP VST','construction':'PWR EME FIX','equipment':'VRT ETN','servers':'DELL HPE SMCI NVDA AMD','operator':'EQIX DLR CRWV'}
           watch={t:k for k,v in segments.items() for t in v.split()}
           known={'MSFT':789019,'AMZN':1018724,'GOOGL':1652044,'META':1326801,'ORCL':1341439,'D':715957,'DUK':1326160,'AEP':4904,'VST':1692819,'PWR':1050915,'EME':105634,'FIX':1035983,'VRT':1674101,'ETN':1551182,'DELL':1571996,'HPE':1645590,'SMCI':1375365,'NVDA':1045810,'AMD':2488,'EQIX':1101239,'DLR':1297996,'CRWV':1769628}
-          concepts=['PaymentsToAcquirePropertyPlantAndEquipment','ConstructionInProgress','InventoryNet','RevenueRemainingPerformanceObligation','OperatingLeaseLiability','FinanceLeaseLiability','PropertyPlantAndEquipmentNet','ContractWithCustomerLiabilityCurrent']
+          concepts=['PaymentsForProceedsFromRealEstateDevelopmentsAndInvestments','PaymentsToAcquireProductiveAssets','PaymentsToAcquireOtherPropertyPlantAndEquipment','PaymentsToAcquirePropertyPlantAndEquipmentAndIntangibleAssets','PaymentsToAcquirePropertyPlantAndEquipment','ConstructionInProgress','InventoryNet','RevenueRemainingPerformanceObligation','OperatingLeaseLiability','FinanceLeaseLiability','PropertyPlantAndEquipmentNet','ContractWithCustomerLiabilityCurrent']
           def filings(ticker,cik,record=None):
               url=f'https://data.sec.gov/submissions/CIK{cik:010d}.json'
               company=record if record is not None else get(url).json()
@@ -228,9 +228,14 @@ jobs:
                               if fdate>today or ymd(period)>fdate: continue
                               docs[acc]=dict(form=form,filed=fdate,period=ymd(period),issuer=name,ticker=ids[cik],accession=acc,url=f'https://www.sec.gov/Archives/edgar/data/{cik}/'+acc.replace('-','')+'/'+acc+'-index.htm')
                           if not docs: raise ValueError('no issuers')
-                          vals=conn.execute("""select adsh,tag,ddate,try_cast(qtrs as int),try_cast(value as double) from read_parquet(?) where adsh in (select unnest(?)) and tag in (select unnest(?)) and uom='USD' and coalesce(coreg,'')='' and version like 'us-gaap%' and try_cast(qtrs as int) in (0,1,2,3,4) and isfinite(try_cast(value as double))""",[table('num'),list(docs),concepts]).fetchall()
+                          num=table('num')
+                          cols=[x[0] for x in conn.execute('describe select * from read_parquet(?)',[num]).fetchall()]
+                          print('Columns',cols)
+                          dims=" and coalesce(segments,'')=''" if 'segments' in cols else ''
+                          vals=conn.execute("""select adsh,tag,ddate,try_cast(qtrs as int),min(try_cast(value as double)) from read_parquet(?) where adsh in (select unnest(?)) and tag in (select unnest(?)) and uom='USD' and coalesce(coreg,'')='' and version like 'us-gaap%' and try_cast(qtrs as int) in (0,1,2,3,4) and isfinite(try_cast(value as double))"""+dims+" group by 1,2,3,4 having count(distinct try_cast(value as double))=1 order by 1,2,3,4",[num,list(docs),concepts]).fetchall()
                           print('Quarter',q,'documents',len(docs),'observations',len(vals),flush=True)
                           if not vals: raise ValueError('no valid facts')
+                          assert len(vals)==len({r[:4] for r in vals})
                           for acc,tag,end,span,v in vals:
                               doc=docs[acc]
                               if ymd(end)!=doc['period']: continue
@@ -244,7 +249,7 @@ jobs:
                   if len(packs)==len(watch) and all(len(p['documents'])>=3 for p in packs.values()): break
               for t,pack in packs.items():
                   docs=sorted(pack['documents'].values(),key=lambda v:v['filed'],reverse=True)
-                  common=dict(source=root+'/tree/main/'+prefix,as_of_filing=docs[0]['filed'],latest_period=max(x['period'] for x in docs),basis='SEC quarterly mirror, not live. qtrs=0 instant, 1-4 duration, do not sum overlapping periods.')
+                  common=dict(source=root+'/tree/main/'+prefix,as_of_filing=docs[0]['filed'],latest_period=max(x['period'] for x in docs),basis='SEC quarterly mirror, not live. SEC quarterly dataset period ends may be month-normalized. qtrs=0 instant, 1-4 duration. Do not sum overlapping periods or different concepts.')
                   for part,values in [('filings_',dict(segment=watch[t],name=docs[0]['issuer'],documents=docs)),('facts_',dict(unit='USD',metrics=pack['metrics']))]:
                       key=part+t
                       prev=sources[key]
@@ -288,7 +293,8 @@ jobs:
           assert json.loads(path.read_text())==report
           with open(__import__('os').environ['GITHUB_STEP_SUMMARY'],'w') as f:
               print('## AI 資料中心建設巡檢',today,'\n',file=f)
-              print('成功來源',len(success),'/',len(sources),'\n\n待補查',', '.join(sorted(set(sources)-set(success))) or '無',file=f)
+              print('直接取得',len(success),'/',len(sources),'，季度副本',sum(v['state']=='quarterly_backup' for v in sources.values()),'\n\n待補查',', '.join(k for k,v in sources.items() if v['state'] not in ('ok','quarterly_backup')) or '無',file=f)
+              print('\n季度副本僅供歷史比較，請按公司核對申報日和期別。',file=f)
 
       - name: Publish only the public index
         run: |
