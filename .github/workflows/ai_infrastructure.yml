@@ -1,5 +1,8 @@
 name: AI infrastructure signals
 on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/ai_infrastructure.yml']
   workflow_dispatch:
   schedule:
     # Taipei 05:36, 17:36
@@ -11,7 +14,7 @@ jobs:
   collect:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v5
         with:
@@ -122,9 +125,9 @@ jobs:
           watch={t:k for k,v in segments.items() for t in v.split()}
           known={'MSFT':789019,'AMZN':1018724,'GOOGL':1652044,'META':1326801,'ORCL':1341439,'D':715957,'DUK':1326160,'AEP':4904,'VST':1692819,'PWR':1050915,'EME':105634,'FIX':1035983,'VRT':1674101,'ETN':1551182,'DELL':1571996,'HPE':1645590,'SMCI':1375365,'NVDA':1045810,'AMD':2488,'EQIX':1101239,'DLR':1297996,'CRWV':1769628}
           concepts=['PaymentsToAcquirePropertyPlantAndEquipment','ConstructionInProgress','InventoryNet','RevenueRemainingPerformanceObligation','OperatingLeaseLiability','FinanceLeaseLiability','PropertyPlantAndEquipmentNet','ContractWithCustomerLiabilityCurrent']
-          def filings(ticker,cik):
+          def filings(ticker,cik,record=None):
               url=f'https://data.sec.gov/submissions/CIK{cik:010d}.json'
-              company=get(url).json()
+              company=record if record is not None else get(url).json()
               if ticker not in company['tickers']: raise ValueError('issuer mismatch')
               recent=company['filings']['recent']
               docs=[]
@@ -137,9 +140,9 @@ jobs:
               if not docs: raise ValueError('no recent reports')
               return dict(segment=watch[ticker],name=company['name'],source=url,documents=docs[:15])
 
-          def facts(cik):
+          def facts(cik,record=None):
               url=f'https://data.sec.gov/api/xbrl/companyfacts/CIK{cik:010d}.json'
-              data=get(url).json()
+              data=record if record is not None else get(url).json()
               if int(data['cik'])!=cik: raise ValueError('wrong issuer')
               gaap=data['facts']['us-gaap']
               metrics={}
@@ -163,6 +166,38 @@ jobs:
                       prior=old.get('sources',{}).get(prefix+t,{})
                       sources[prefix+t]=dict(state='stale' if prior.get('data') else 'unavailable',error='not_checked',last_ok_utc=prior.get('last_ok_utc'),data=prior.get('data'))
 
+          import zipfile,tempfile
+          def sec_bulk():
+              for part,endpoint,parser in [('filings_','bulkdata/submissions.zip',filings),('facts_','xbrl/companyfacts.zip',facts)]:
+                  need=[t for t in watch if sources[part+t]['state']!='ok' and (part=='filings_' or sources['filings_'+t]['state']=='ok')]
+                  if not need: continue
+                  link='https://www.sec.gov/Archives/edgar/daily-index/'+endpoint
+                  print('SEC nightly archive',part,len(need),flush=True)
+                  try:
+                      with tempfile.TemporaryFile() as tmp:
+                          with session.get(link,stream=True,timeout=(10,65)) as response:
+                              response.raise_for_status()
+                              for chunk in response.iter_content(1024*1024):
+                                  tmp.write(chunk)
+                                  if tmp.tell()>5*1024**3: raise ValueError('large archive')
+                          with zipfile.ZipFile(tmp) as z:
+                              for t in need:
+                                  cik=known[t]
+                                  key=part+t
+                                  try:
+                                      info=z.getinfo(f'CIK{cik:010d}.json')
+                                      if info.file_size>100000000: raise ValueError('oversize member')
+                                      obj=json.loads(z.read(info))
+                                      data=parser(t,cik,obj) if part=='filings_' else parser(cik,obj)
+                                      data['archive']=link
+                                      sources[key]=dict(state='ok',checked_utc=stamp,last_ok_utc=stamp,data=data)
+                                  except Exception as exc:
+                                      print('::warning::',key,type(exc).__name__)
+                  except Exception as exc:
+                      status=getattr(getattr(exc,'response',None),'status_code',0)
+                      print('::warning::SEC bulk',part,type(exc).__name__,status)
+                      if status in (403,429): break
+          sec_bulk()
           def announcements(name,link):
               feed=BS(get(link).content,'xml')
               out={}
@@ -206,3 +241,14 @@ jobs:
             git pull --rebase origin main
           done
           exit 1
+      - name: Validate SEC coverage after publishing available data
+        shell: python
+        run: |
+          import json
+          report=json.load(open('ai_infrastructure.json'))
+          stats=report['coverage']
+          print('SEC coverage:',stats)
+          if not stats['filings_'] or not stats['facts_']:
+              raise SystemExit('SEC coverage missing, partial snapshot only')
+          if min(stats['filings_'],stats['facts_'])<22:
+              print('::warning::Incomplete SEC coverage. See summary for missing issuers.')
