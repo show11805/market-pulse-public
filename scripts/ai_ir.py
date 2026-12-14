@@ -200,6 +200,34 @@ def read(url,hosts):
             return bytes(b)
     raise ValueError('redirect')
 def soup(b): return BeautifulSoup(b,'html.parser')
+ALTERNATES={
+ 'FIX':['https://investors.comfortsystemsusa.com/node/18736/pdf','https://investors.comfortsystemsusa.com/static-files/f07e16c4-c593-4a69-bc0e-4b6e68bd05d9'],
+ 'ETN':['https://www.eaton.com/content/dam/eaton/company/investor-relations/quarterly-earnings/filings/2026/q3/q3-2026-earnings-complete.pdf'],
+ 'DLR':['https://www.digitalrealty.com/about/newsroom/press-releases/3391849/digital-realty-reports-third-quarter-2026-results','https://investor.digitalrealty.com/node/30866/pdf']
+}
+
+def supplemental(base,hosts):
+    import xml.etree.ElementTree as ET
+    out={}
+    for path in ['/sitemap.xml','/rss/PressRelease.aspx?LanguageId=1']:
+        try:
+            root=ET.fromstring(read(urljoin(base,path),hosts))
+            rows=[(e.text or '', '') for e in root.findall('.//{*}loc')]
+            rows.extend((e.findtext('link') or '',e.findtext('title') or '') for e in root.iter('item'))
+            for u,title in rows:
+                label=clean(title or unquote(urlsplit(u).path).replace('-',' '))
+                if not allowed(u,hosts) or not result_title(label) or not re.search(r'20(?:2[6-9]|3[0-9])',u+title): continue
+                if not re.search('quarter|results|earnings',label,re.I): continue
+                out[permalink(u)]=(u,label[:260])
+            if out: break
+        except Exception: continue
+    def rank(pair):
+        s=' '.join(pair).lower()
+        year=max(re.findall(r'20[23][0-9]',s),default='0000')
+        q=max([n for n,w in enumerate(('first','second','third','fourth'),1) if w in s or 'q'+str(n) in s] or [0])
+        return year,q
+    return dict(sorted(out.items(),key=lambda kv:rank(kv[1]),reverse=True)[:4])
+
 def discover(base,hosts):
     page=soup(read(base,hosts))
     out={}
@@ -265,6 +293,8 @@ def compare(period,filing,fact,checked,unknown=False):
 def process(row):
     t,base,seed,when,month=row
     hosts={urlsplit(u).hostname for u in (base,seed)}
+    alternates=ALTERNATES.get(t,[])
+    hosts.update(urlsplit(u).hostname for u in alternates)
     old=prior.get(t,{})
     records={permalink(x['url']):x for x in old.get('items',[]) if allowed(x['url'],hosts)}
     errors=[]
@@ -272,6 +302,11 @@ def process(row):
     except Exception as e:
         candidates={}
         errors.append('index:'+type(e).__name__)
+    if not any(result_title(u+' '+h) for u,h in candidates.values()):
+        candidates={**supplemental(base,hosts),**candidates}
+    if t=='DLR':
+        try: candidates.update(discover('https://www.digitalrealty.com/about/newsroom/press-releases',hosts))
+        except Exception: pass
     live=len(candidates)
     key=permalink(seed)
     recent=[(u,h) for k,(u,h) in candidates.items() if k!=key and not re.search(r'/20(?:0\d|1\d|2[0-4])/',u)]
@@ -286,9 +321,17 @@ def process(row):
             records[k]=entry
         except Exception as e:
             errors.append(('reference' if k==key else 'item')+':'+type(e).__name__+str(getattr(getattr(e,'response',None),'status_code','')))
+    if not records.get(key,{}).get('checked_utc')==STAMP:
+        for u in alternates:
+            try:
+                alt=release(u,hosts,'',(when,month))
+                alt['period_basis']='issuer_backup'
+                records[permalink(u)]=alt
+                break
+            except Exception as e: errors.append('backup:'+type(e).__name__)
     items=sorted(records.values(),key=lambda r:r['published'],reverse=True)
     results=[x for x in items if x['kind']=='results' and x.get('period_month')]
-    best=max(results,key=lambda x:(x['period_month'],x['published']),default=None)
+    best=max(results,key=lambda x:(x['period_month'],x['published'],x.get('checked_utc','')),default=None)
     if not best or best['period_month']<month:
         best=dict(period_month=month,published=when,url=seed,period_basis='reference_only')
     filing=infra['sources']['filings_'+t]
@@ -301,7 +344,9 @@ def process(row):
     period=best['period_month']
     uncertain=any(x['kind']=='results' and not x.get('period_month') and x['published']>=best['published'] for x in items)
     checked=bool(live and best['period_basis']!='reference_only' and not errors and (TODAY-dt.date.fromisoformat(best['published'])).days<115 and filing['state']=='ok' and fact['state']=='ok')
+    if best['period_basis']=='reference_only': checked=False
     status=compare(period,fd,md,checked,uncertain or any(v<period for v in per.values()))
+    if best['period_basis']=='reference_only': status='unverified'
     return dict(index=base,index_candidates=live,errors=errors,latest_known=best,latest_filing_month=fd,latest_metric_month=md,metric_months=per,lagging_metrics=[k for k,v in per.items() if v<period],filing_source=filing['state'],fact_source=fact['state'],status=status,needs_review=uncertain or not checked,items=items[:25])
 
 def main():
@@ -318,12 +363,13 @@ def main():
     assert published_period('quarter ended September 30, 2026',dt.date(2026,10,25))=='2026-09'
     with cf.ThreadPoolExecutor(5) as pool: data=dict(zip(symbols,pool.map(process,COMPANIES)))
     terms={'behind':'已公告未完整入庫','missing':'缺申報或財務資料','unverified':'待核實','matched_observed':'已觀測期別一致'}
-    lines=['# AI 資料中心｜企業財報新鮮度','',f'檢查時間（UTC）{STAMP}　｜　財務快照（UTC）{infra["collected_utc"]}','','以公司公告的報表截止月份比對申報和財務指標。僅比較現有資料，單一指標已到期不代表全部已到期。','歷史基準連結供核對，無法即時讀取時不視為本次下載成功。','','| 公司 | 已知公告日 | 財報年月 | 申報年月 | 數值年月 | 比對結果 | 官網取得 |','|---|---|---|---|---|---|---|']
+    lines=['# AI 資料中心｜企業財報新鮮度','',f'檢查時間（台灣）{NOW.astimezone(dt.timezone(dt.timedelta(hours=8))):%Y-%m-%d %H:%M}　｜　財務快照（UTC）{infra["collected_utc"]}','','以公司公告的報表截止月份比對申報和財務指標。僅比較現有資料，單一指標已到期不代表全部已到期。','歷史基準連結供核對，無法即時讀取時不視為本次下載成功。','','| 公司 | 已知公告日 | 財報年月 | 申報年月 | 數值年月 | 比對結果 | 官網取得 |','|---|---|---|---|---|---|---|']
     for t,v in data.items():
         a=v['latest_known']
         read=sum(x['checked_utc']==STAMP for x in v['items'])
+        origin='僅歷史基準' if a['period_basis']=='reference_only' else '上次紀錄' if a.get('checked_utc')!=STAMP else '官網備援' if a['period_basis']=='issuer_backup' else '官網原文'
         print(t,v['status'],v['index_candidates'],read,v['errors'],flush=True)
-        lines.append(f"| [{t}]({v['index']}) | [原文 {a['published']}]({a['url']}) | {a['period_month']} | {v['latest_filing_month'] or '缺'} | {v['latest_metric_month'] or '缺'} | {terms[v['status']]} | {read} 筆 · {'需補查' if v['needs_review'] else '已掃描'} |")
+        lines.append(f"| [{t}]({v['index']}) | [原文 {a['published']}]({a['url']}) | {a['period_month']} | {v['latest_filing_month'] or '缺'} | {v['latest_metric_month'] or '缺'} | {terms[v['status']]} | {origin} · {read} 筆 · {'需補查' if v['needs_review'] else '已掃描'} |")
     out=dict(version=1,checked_utc=STAMP,financial_snapshot_utc=infra['collected_utc'],issuers=data)
     assert all(len({permalink(x['url']) for x in v['items']})==len(v['items']) for v in data.values())
     if not any(x['checked_utc']==STAMP for v in data.values() for x in v['items']): raise SystemExit('No IR data read, keep prior file')
