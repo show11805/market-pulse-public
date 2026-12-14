@@ -1,6 +1,10 @@
 {
- "date": "2026-12-12",
- "state": "weekend",
- "message": "週末不出刊",
- "generated_at_taipei": "2026-12-12T22:01:10+08:00"
+ "date": "2026-12-14",
+ "state": "ok",
+ "message": "資料完整",
+ "generated_at_taipei": "2026-12-14T18:39:16+08:00",
+ "twse": 1081,
+ "tpex": 869,
+ "news_fail": 0,
+ "high_full_history": 196
 }
