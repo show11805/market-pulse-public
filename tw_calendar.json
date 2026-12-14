@@ -1,10 +1,12 @@
 {
   "date": "2026-12-14",
-  "checked_at": "2026-12-14T12:30:21.813180+08:00",
-  "holiday": "unknown",
+  "checked_at": "2026-12-14T12:33:18.645411+08:00",
+  "holiday": "regular",
   "taipei": "no_suspension_reported",
   "sources": [
+    "https://www.twse.com.tw/rwd/zh/holidaySchedule/holidaySchedule?response=json&date=20260101",
     "https://www.dgpa.gov.tw/typh/daily/nds.html"
   ],
+  "calendar_row": "",
   "taipei_row": ""
 }
