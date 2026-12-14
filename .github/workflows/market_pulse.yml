@@ -1,7 +1,11 @@
 name: Market Pulse Snapshot
 
 on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/market_pulse.yml']
   schedule:
+    - cron: "15 10 * * 1-5"
     # 台北時間 週一～五 05:12 (UTC 週日～四 21:12) - 早報與週三產業日報前預取
     - cron: "12 21 * * 0-4"
     # 台北時間 週一～五 16:42 (UTC 週一～五 08:42) - 台股廣度與晚報前預取
@@ -43,6 +47,8 @@ on:
 permissions:
   contents: write
 
+concurrency: market-pulse-snapshot
+
 jobs:
   fetch-and-commit:
     env:
@@ -75,6 +81,113 @@ jobs:
           fi
           echo "Taipei DayOfWeek=$DOW, mode=$MODE, output=$SNAPSHOT_FILE"
           python3 market_pulse.py --mode "$MODE" $EXTRA_ARGS --refresh --out "$SNAPSHOT_FILE"
+
+      - name: Check individual dates and retry data sources
+        shell: python
+        run: |
+          import os,sys,json,time,datetime as dt,re,pathlib
+          from zoneinfo import ZoneInfo
+          sys.path.insert(0,os.getcwd())
+          import market_pulse as mp
+          path=pathlib.Path(os.environ['SNAPSHOT_FILE'])
+          d=json.loads(path.read_text())
+          now=dt.datetime.now(ZoneInfo('Asia/Taipei'))
+          today=now.date()
+          cal=json.loads(pathlib.Path('tw_calendar.json').read_text()) if pathlib.Path('tw_calendar.json').exists() else {}
+          closed=cal.get('date')==str(today) and (cal.get('holiday')!='regular' or cal.get('taipei')=='suspended')
+          def weekday(day):
+              while day.weekday()>4: day-=dt.timedelta(days=1)
+              return day
+          tw=weekday(today-dt.timedelta(days=int(now.hour<16 or closed)))
+          ny=now.astimezone(ZoneInfo('America/New_York'))
+          us=weekday(ny.date()-dt.timedelta(days=int(ny.hour<16)))
+          def date(v):
+              s=re.sub(r'\D','',str(v or '').split(' ')[0])
+              if len(s)==7: s=str(int(s[:3])+1911)+s[3:]
+              try: return dt.datetime.strptime(s,'%Y%m%d').date()
+              except ValueError: return None
+          checks=d['field_checks']={}
+          def check(k,day,expected=None,retry=False):
+              status='unverified' if not day else 'dated' if not expected else 'older' if day<expected else 'future' if day>today else 'ok'
+              checks[k]=dict(as_of=str(day) if day else None,expected=str(expected) if expected else None,status=status,retried=retry)
+              if status in ('older','unverified','future'): print(f'::warning::{k} {status} {day} / {expected}')
+          def stamp(rows):
+              if isinstance(rows,dict): rows=[rows]
+              dates={date(r.get('date') or r.get('Date')) for r in rows or []}
+              return next(iter(dates)) if len(dates)==1 else None
+          get=mp.http_get
+          def fresh(url,*a,**kw):
+              return get(url+('&' if '?' in url else '?')+'_='+str(time.time_ns()),timeout=12,retries=1)
+          t=d.get('taifex',{})
+          if 'taifex' in d:
+              keys=['tx_regular','tx_night','tx_institutional_oi','tx_large_traders','fx_official_latest']
+              need=[k for k in keys if stamp(t.get(k))!=tw]
+              mp.http_get=fresh
+              new=mp.fetch_taifex_snapshot() if need else {}
+              mp.http_get=get
+              for k in keys:
+                  a,b=stamp(t.get(k)),stamp(new.get(k))
+                  if b and b<=today and (not a or b>a) and (k!='tx_institutional_oi' or len(new[k])>=3):
+                      t[k]=new[k]
+                  check(k,stamp(t.get(k)),tw,k in need)
+          alerts=d.get('tw_alerts_mops')
+          if alerts:
+              raw={}
+              def capture(url):
+                  try: rows=json.loads(fresh(url))
+                  except Exception: rows=None
+                  if not isinstance(rows,list) and 'tpex_trading_warning' in url:
+                      spec=json.loads(get('https://www.tpex.org.tw/openapi/swagger.json'))
+                      for key,item in spec['paths'].items():
+                          title=item.get('get',{}).get('summary','')
+                          if '注意' in title:
+                              print(key,title)
+                              if '累計' not in title and '上櫃' in title and re.fullmatch(r'/[a-zA-Z0-9_]+',key):
+                                  rows=json.loads(fresh('https://www.tpex.org.tw/openapi/v1'+key))
+                                  break
+                  if not isinstance(rows,list): raise ValueError('invalid exchange data')
+                  if rows: print(url.split('/')[-1],list(rows[0])[:14])
+                  market='tpex' if 'tpex.org' in url else 'twse'
+                  kind='mops_watchlist' if '187ap04' in url else 'punish' if 'disposal' in url or 'punish' in url else 'notice'
+                  for r in rows:
+                      r.setdefault('SecuritiesCompanyCode',r.get('Code') or r.get('SecuritiesCode') or r.get('公司代號') or r.get('CompanyCode'))
+                      r.setdefault('Date',r.get('AnnouncementDate') or r.get('公布日期'))
+                  raw[kind,market]=rows
+                  return json.dumps(rows)
+              mp.http_get=capture
+              alt=mp.fetch_tw_alerts_and_mops()
+              mp.http_get=get
+              for kind in ['notice','punish','mops_watchlist']:
+                  complete=True
+                  for market in ['twse','tpex']:
+                      rows=raw.get((kind,market))
+                      if rows is None: complete=False
+                      elif kind=='mops_watchlist': alerts[kind][market]=alt[kind][market]
+                      dates=[date(r.get('發言日期') or r.get('DateOfSpeech') or r.get('StatementDate') or r.get('Date')) for r in rows or []]
+                      check(kind+'.'+market,max(filter(None,dates),default=None),None,True)
+                      checks[kind+'.'+market]['fetch']='failed' if rows is None else 'empty' if not rows else 'ok'
+                  if complete and kind!='mops_watchlist':
+                      alerts[kind]=alt[kind]
+                      alerts['all_'+kind+'_items']=alt['all_'+kind+'_items']
+          for group,rows in d.get('yahoo',{}).items():
+              for i,row in enumerate(rows):
+                  expected=tw if group=='asia_indices' else us
+                  day=date(row.get('date'))
+                  retry=not day or day<expected
+                  if retry and row.get('symbol'):
+                      try:
+                          x=mp.fetch_yahoo_symbol(row['symbol'],row.get('name',''))
+                          b=date(x.get('date'))
+                          if b and b<=today and (not day or b>day) and x.get('close') is not None:
+                              rows[i],day=x,b
+                      except Exception: pass
+                  check(group+'.'+str(row.get('symbol',i)),day,expected,retry)
+          for k,row in d.get('fred',{}).items(): check(k,date(row.get('date')))
+          d['date_policy']='各欄以原始日期為準。older 僅供歷史對照，假日或延遲公布需另核實。dated 為事件、公告或低頻觀察日，不代表今日。unverified 不得推論為零。'
+          with open(os.environ['GITHUB_STEP_SUMMARY'],'a') as f:
+              print('## 逐欄日期檢查\n欄位 | 資料日 | 參考日 | 狀態 | 重抓\n---|---|---|---|---',file=f)
+              for k,v in checks.items(): print(k,v['as_of'],v['expected'],v['status'],v['retried'],sep=' | ',file=f)
+          path.write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n')
 
       - name: Commit and push snapshot
         run: |
