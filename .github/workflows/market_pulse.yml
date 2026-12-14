@@ -125,6 +125,52 @@ jobs:
               mp.http_get=fresh
               new=mp.fetch_taifex_snapshot() if need else {}
               mp.http_get=get
+              import csv,io,urllib.request,urllib.parse
+              def download(endpoint,params):
+                  with urllib.request.urlopen(endpoint+'?'+urllib.parse.urlencode(params),timeout=20) as f:
+                      buf=f.read()
+                  try: return buf.decode('utf-8-sig')
+                  except UnicodeDecodeError: return buf.decode('cp950')
+              if stamp(t.get('tx_institutional_oi'))!=tw:
+                  try:
+                      content=download('https://www.taifex.com.tw/cht/3/futContractsDateDown',dict(queryStartDate=tw.strftime('%Y/%m/%d'),queryEndDate=tw.strftime('%Y/%m/%d'),commodityId='TXF'))
+                      found={}
+                      for row in csv.reader(io.StringIO(content)):
+                          if len(row)<15 or row[1].strip() not in ('臺股期貨','台股期貨') or date(row[0])!=tw: continue
+                          item=row[2].strip()
+                          if item=='外資': item='外資及陸資'
+                          if item not in ['自營商','投信','外資及陸資']: continue
+                          trade,long,short,net=[int(row[i].strip().replace(',','')) for i in (-8,-6,-4,-2)]
+                          if long-short!=net or item in found: raise ValueError('inconsistent')
+                          found[item]=dict(date=tw.strftime('%Y%m%d'),item=item,trading_net=trade,oi_long=long,oi_short=short,oi_net=net)
+                      if len(found)==3 and (stamp(t.get('tx_institutional_oi')) or dt.date.min)<tw:
+                          new['tx_institutional_oi']=list(found.values())
+                          t['oi_source']='TAIFEX futContractsDateDown'
+                  except Exception as e: print('TAIFEX CSV',type(e).__name__)
+              if stamp(t.get('fx_official_latest'))!=tw:
+                  try:
+                      html=download('https://www.cbc.gov.tw/tw/lp-645-1.html',dict(t=time.time_ns()))
+                      for tr in re.findall(r'<tr\b[^>]*>(.*?)</tr>',html,re.I|re.S):
+                          cols=[re.sub('<[^>]+>','',c).strip() for c in re.findall(r'<td\b[^>]*>(.*?)</td>',tr,re.I|re.S)]
+                          if len(cols)>=2 and date(cols[0])==tw and re.fullmatch(r'\d{2}\.\d{2,4}',cols[1]):
+                              new['fx_official_latest']={'Date':tw.strftime('%Y%m%d'),'USD/NTD':cols[1],'source':'CBC'}
+                              break
+                  except Exception as e: print('CBC',type(e).__name__)
+              if stamp(t.get('tx_regular'))!=tw:
+                  try:
+                      content=download('https://www.taifex.com.tw/cht/3/futDailyMarketReportDown',dict(queryStartDate=tw.strftime('%Y/%m/%d'),queryEndDate=tw.strftime('%Y/%m/%d'),commodity_id='TX',marketCode='0'))
+                      contracts=[]
+                      for row in csv.reader(io.StringIO(content)):
+                          if len(row)<18 or date(row[0])!=tw or row[1].strip()!='TX' or '一般' not in row[17]: continue
+                          month=row[2].strip()
+                          if not re.fullmatch(r'\d{6}',month): continue
+                          o,h,l,c,chg,vol,settle,oi=[mp._to_float(row[i].strip().replace(',','').replace('▲','').replace('▼','-')) for i in (3,4,5,6,7,9,10,11)]
+                          if None in (o,h,l,c,vol) or not (0<l<=min(o,c)<=max(o,c)<=h and vol>0): continue
+                          contracts.append(dict(date=tw.strftime('%Y%m%d'),month=month,open=o,high=h,low=l,last=c,change=chg,pct=row[8].strip(),volume=vol,settlement=settle,oi=oi))
+                      if len(contracts)>=2:
+                          new['tx_regular']=sorted(contracts,key=lambda x:x['month'])[:2]
+                          t['regular_source']='TAIFEX futDailyMarketReportDown'
+                  except Exception as e: print('TAIFEX daily',type(e).__name__)
               for k in keys:
                   a,b=stamp(t.get(k)),stamp(new.get(k))
                   if b and b<=today and (not a or b>a) and (k!='tx_institutional_oi' or len(new[k])>=3):
@@ -146,7 +192,7 @@ jobs:
                                   rows=json.loads(fresh('https://www.tpex.org.tw/openapi/v1'+key))
                                   break
                   if not isinstance(rows,list): raise ValueError('invalid exchange data')
-                  if rows: print(url.split('/')[-1],list(rows[0])[:14])
+                  if rows and url.endswith('/notice'): print('TWSE date',str(rows[0].get('Date'))[:20])
                   market='tpex' if 'tpex.org' in url else 'twse'
                   kind='mops_watchlist' if '187ap04' in url else 'punish' if 'disposal' in url or 'punish' in url else 'notice'
                   for r in rows:
