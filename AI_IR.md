@@ -1,6 +1,6 @@
 # AI 資料中心｜企業財報新鮮度
 
-檢查時間（台灣）2026-12-14 19:31　｜　財務快照（UTC）2026-12-14T11:30:41+00:00
+檢查時間（台灣）2026-12-15 06:49　｜　財務快照（UTC）2026-12-14T22:47:35+00:00
 
 以公司公告的報表截止月份比對申報和財務指標。僅比較現有資料，單一指標已到期不代表全部已到期。
 歷史基準連結供核對，無法即時讀取時不視為本次下載成功。
@@ -11,7 +11,7 @@
 | [AMZN](https://ir.aboutamazon.com/quarterly-results/default.aspx) | [原文 2026-10-29](https://ir.aboutamazon.com/files/doc_earnings/2026/q3/earnings-result/AMZN-Q3-2026-Earnings-Release.pdf) | 2026-09 | 2026-06 | 2026-06 | 已公告未完整入庫 | 官網原文 · 1 筆 · 需補查 |
 | [GOOGL](https://abc.xyz/investor/news/) | [原文 2026-10-28](https://abc.xyz/investor/news/news-details/2026/Alphabet-Announces-Third-Quarter-2026-Results-2026-FCcqxfIfmh/default.aspx) | 2026-09 | 2026-06 | 2026-06 | 已公告未完整入庫 | 官網原文 · 1 筆 · 需補查 |
 | [META](https://investor.atmeta.com/financials/) | [原文 2026-10-21](https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/default.aspx) | 2026-09 | 2026-06 | 2026-06 | 已公告未完整入庫 | 官網原文 · 1 筆 · 需補查 |
-| [ORCL](https://investor.oracle.com/investor-news/) | [原文 2026-09-10](https://www.oracle.com/news/announcement/q1fy27-earnings-release-2026-09-10/) | 2026-08 | 2026-08 | 2026-08 | 待核實 | 官網原文 · 1 筆 · 需補查 |
+| [ORCL](https://investor.oracle.com/investor-news/) | [原文 2026-12-14](https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/default.aspx) | 2026-11 | 2026-08 | 2026-08 | 已公告未完整入庫 | 官網原文 · 2 筆 · 需補查 |
 | [D](https://news.dominionenergy.com/press-releases/) | [原文 2026-10-30](https://news.dominionenergy.com/press-releases/press-releases/2026/Dominion-Energy-Announces-Third-Quarter-2026-Results/default.aspx) | 2026-09 | 2026-06 | 2026-06 | 已公告未完整入庫 | 官網原文 · 1 筆 · 需補查 |
 | [DUK](https://news.duke-energy.com/releases) | [原文 2026-11-05](https://news.duke-energy.com/releases/duke-energy-reports-third-quarter-2026-financial-results) | 2026-09 | 2026-06 | 2026-06 | 已公告未完整入庫 | 官網原文 · 1 筆 · 需補查 |
 | [AEP](https://www.aep.com/news/stories/) | [原文 2026-10-28](https://www.aep.com/news/stories/view/12347/) | 2026-09 | 2026-06 | 2026-06 | 已公告未完整入庫 | 官網原文 · 1 筆 · 需補查 |
@@ -27,5 +27,5 @@
 | [NVDA](https://investor.nvidia.com/financial-info/financial-reports/) | [原文 2026-11-17](https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx) | 2026-10 | 2026-07 | 2026-07 | 已公告未完整入庫 | 官網原文 · 1 筆 · 需補查 |
 | [AMD](https://ir.amd.com/news-events/press-releases) | [原文 2026-11-03](https://ir.amd.com/news-events/press-releases/detail/1303/amd-reports-third-quarter-2026-financial-results) | 2026-09 | 2026-06 | 2026-06 | 已公告未完整入庫 | 官網原文 · 1 筆 · 需補查 |
 | [EQIX](https://investor.equinix.com/financial-information) | [原文 2026-10-28](https://investor.equinix.com/sec-filings/all-sec-filings/content/0001101239-26-000178/a991eqix-q326xpr.htm) | 2026-09 | 2026-06 | 2026-06 | 已公告未完整入庫 | 官網原文 · 1 筆 · 需補查 |
-| [DLR](https://investor.digitalrealty.com/financials/quarterly-results) | [原文 2026-10-29](https://www.digitalrealty.com/about/newsroom/press-releases/3391849/digital-realty-reports-third-quarter-2026-results) | 2026-09 | 2026-06 | 2026-06 | 已公告未完整入庫 | 官網備援 · 1 筆 · 需補查 |
+| [DLR](https://investor.digitalrealty.com/financials/quarterly-results) | [原文 2026-10-29](https://www.digitalrealty.com/about/newsroom/press-releases/3391849/digital-realty-reports-third-quarter-2026-results) | 2026-09 | 2026-06 | 2026-06 | 已公告未完整入庫 | 官網備援 · 2 筆 · 需補查 |
 | [CRWV](https://investors.coreweave.com/financials/quarterly-results/) | [原文 2026-11-10](https://investors.coreweave.com/news/news-details/2026/CoreWeave-Reports-Strong-Third-Quarter-2026-Results/) | 2026-09 | 2026-06 | 2026-06 | 已公告未完整入庫 | 官網原文 · 1 筆 · 需補查 |
