@@ -1,0 +1,76 @@
+name: Taiwan premarket calendar
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 21 * * 0-4'
+  push:
+    branches: [main]
+    paths: ['.github/workflows/tw_calendar.yml']
+permissions:
+  contents: write
+concurrency: tw-calendar
+jobs:
+  calendar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - run: python -m pip install -q requests beautifulsoup4
+      - name: Check Taiwan calendar and Taipei suspension
+        shell: python
+        run: |
+          import datetime as dt,re,requests,json,pathlib
+          from bs4 import BeautifulSoup
+          now=dt.datetime.now(dt.timezone(dt.timedelta(hours=8)))
+          day=now.date()
+          yr=day.year-1911
+          def get(url):
+              r=requests.get(url,timeout=18)
+              r.raise_for_status()
+              return r
+          out=dict(date=str(day),checked_at=now.isoformat(),holiday='unknown',taipei='unknown',sources=[])
+          for url in ['https://www.twse.com.tw/rwd/zh/holidaySchedule/holidaySchedule?response=json','https://openapi.twse.com.tw/v1/holidaySchedule/holidaySchedule']:
+              try:
+                  j=get(url).json()
+                  rows=j if isinstance(j,list) else j['data']
+                  dates={}
+                  for r in rows:
+                      a=list(r.values()) if isinstance(r,dict) else r
+                      for field in a:
+                          m=re.fullmatch(r'(\d{3,4})[年/-]?(\d{1,2})[月/-]?(\d{1,2})日?',str(field).strip())
+                          if m and int(m[1]) in (yr,day.year):
+                              dates[dt.date(day.year,int(m[2]),int(m[3]))]=' '.join(map(str,a))[:220]
+                  print('calendar',len(dates),str(rows[:1])[:150])
+                  if len(dates)<6: continue
+                  hit=dates.get(day,'')
+                  out.update(holiday='closed' if day.weekday()>=5 or hit and not re.search('開始交易|最後交易|恢復交易|開市日',hit) else 'regular',calendar_row=hit)
+                  out['sources'].append(url)
+                  break
+              except Exception as e: print(type(e).__name__)
+          url='https://www.dgpa.gov.tw/typh/daily/nds.html'
+          try:
+              page=BeautifulSoup(get(url).content,'html.parser',from_encoding='utf-8')
+              txt=re.sub(r'\s+','',page.get_text())
+              if re.search(fr'{yr}年0?{day.month}月0?{day.day}日',txt):
+                  row=next((x.get_text(strip=True) for x in page.select('tr') if re.match('[台臺]北市',x.get_text(strip=True))), '')
+                  if '無停班停課訊息' in txt or re.search('照常上班|未列入警戒區|尚未達停止上班',row): out['taipei']='no_suspension_reported'
+                  elif re.search('今天(?:全天|上午)?停止上班|今日(?:全天|上午)?停止上班',row) and '明天' not in row: out['taipei']='suspended'
+                  out.update(taipei_row=row[:220])
+                  out['sources'].append(url)
+              print('DGPA',txt[:105])
+          except Exception as e: print(type(e).__name__)
+          print(out)
+          if 'unknown' in (out['holiday'],out['taipei']): print('::warning::休市或停班資料不完整')
+          pathlib.Path('tw_calendar.json').write_text(json.dumps(out,ensure_ascii=False,indent=2)+'\n')
+      - name: Publish calendar only
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh auth setup-git
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- tw_calendar.json
+          git commit -m 'Update Taiwan premarket calendar'
+          git push || (git pull --rebase origin main && git push)
