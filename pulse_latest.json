@@ -1,5 +1,5 @@
 {
-  "generated_at_taipei": "2026-12-14T20:12:41+08:00",
+  "generated_at_taipei": "2026-12-14T20:15:31+08:00",
   "mode": "all",
   "yahoo": {
     "us_indices": [
@@ -130,7 +130,7 @@
         "date": "2026-12-14",
         "close": 105.81,
         "prev_close": 105.51,
-        "chg_1d_pct": 0.28,
+        "chg_1d_pct": 0.29,
         "chg_5d_pct": 1.12,
         "ma20": 104.47,
         "dev_20ma_pct": 1.29,
@@ -143,10 +143,10 @@
         "date": "2026-12-14",
         "close": 33.06,
         "prev_close": 33.04,
-        "chg_1d_pct": 0.06,
-        "chg_5d_pct": 0.05,
+        "chg_1d_pct": 0.07,
+        "chg_5d_pct": 0.06,
         "ma20": 32.97,
-        "dev_20ma_pct": 0.27,
+        "dev_20ma_pct": 0.28,
         "market_state": null,
         "source": "yahoo"
       }
@@ -552,12 +552,12 @@
         "symbol": "BZ=F",
         "name": "布蘭特原油",
         "date": "2026-12-14",
-        "close": 85.75,
+        "close": 85.58,
         "prev_close": 84.77,
-        "chg_1d_pct": 1.16,
-        "chg_5d_pct": -4.61,
+        "chg_1d_pct": 0.96,
+        "chg_5d_pct": -4.79,
         "ma20": 91.71,
-        "dev_20ma_pct": -6.5,
+        "dev_20ma_pct": -6.68,
         "market_state": null,
         "source": "yahoo"
       },
@@ -565,12 +565,12 @@
         "symbol": "CL=F",
         "name": "WTI原油",
         "date": "2026-12-14",
-        "close": 78.07,
+        "close": 77.95,
         "prev_close": 77.2,
-        "chg_1d_pct": 1.13,
-        "chg_5d_pct": -4.31,
-        "ma20": 82.88,
-        "dev_20ma_pct": -5.8,
+        "chg_1d_pct": 0.97,
+        "chg_5d_pct": -4.46,
+        "ma20": 82.87,
+        "dev_20ma_pct": -5.94,
         "market_state": null,
         "source": "yahoo"
       },
@@ -578,12 +578,12 @@
         "symbol": "NG=F",
         "name": "美國天然氣",
         "date": "2026-12-14",
-        "close": 3.89,
+        "close": 3.876,
         "prev_close": 3.971,
-        "chg_1d_pct": -2.04,
-        "chg_5d_pct": 11.88,
+        "chg_1d_pct": -2.39,
+        "chg_5d_pct": 11.48,
         "ma20": 3.49,
-        "dev_20ma_pct": 11.34,
+        "dev_20ma_pct": 10.96,
         "market_state": null,
         "source": "yahoo"
       },
@@ -591,12 +591,12 @@
         "symbol": "HG=F",
         "name": "COMEX銅",
         "date": "2026-12-14",
-        "close": 5.373,
+        "close": 5.376,
         "prev_close": 5.389,
-        "chg_1d_pct": -0.3,
-        "chg_5d_pct": -1.76,
+        "chg_1d_pct": -0.24,
+        "chg_5d_pct": -1.7,
         "ma20": 5.56,
-        "dev_20ma_pct": -3.29,
+        "dev_20ma_pct": -3.24,
         "market_state": null,
         "source": "yahoo"
       },
@@ -604,12 +604,12 @@
         "symbol": "GC=F",
         "name": "黃金",
         "date": "2026-12-14",
-        "close": 3709.3,
+        "close": 3711.4,
         "prev_close": 3743.7,
-        "chg_1d_pct": -0.92,
-        "chg_5d_pct": -1.99,
-        "ma20": 3707.92,
-        "dev_20ma_pct": 0.04,
+        "chg_1d_pct": -0.86,
+        "chg_5d_pct": -1.94,
+        "ma20": 3708.03,
+        "dev_20ma_pct": 0.09,
         "market_state": null,
         "source": "yahoo"
       },
@@ -617,12 +617,12 @@
         "symbol": "SI=F",
         "name": "白銀",
         "date": "2026-12-14",
-        "close": 42.8,
+        "close": 42.88,
         "prev_close": 43.29,
-        "chg_1d_pct": -1.15,
-        "chg_5d_pct": -4.12,
+        "chg_1d_pct": -0.94,
+        "chg_5d_pct": -3.92,
         "ma20": 43.91,
-        "dev_20ma_pct": -2.53,
+        "dev_20ma_pct": -2.34,
         "market_state": null,
         "source": "yahoo"
       },
@@ -643,12 +643,12 @@
         "symbol": "ZS=F",
         "name": "黃豆",
         "date": "2026-12-14",
-        "close": 1259.0,
+        "close": 1258.75,
         "prev_close": 1264.25,
-        "chg_1d_pct": -0.42,
-        "chg_5d_pct": 0.34,
-        "ma20": 1249.09,
-        "dev_20ma_pct": 0.79,
+        "chg_1d_pct": -0.44,
+        "chg_5d_pct": 0.32,
+        "ma20": 1249.08,
+        "dev_20ma_pct": 0.77,
         "market_state": null,
         "source": "yahoo"
       },
@@ -669,12 +669,12 @@
         "symbol": "ZW=F",
         "name": "小麥",
         "date": "2026-12-14",
-        "close": 560.25,
+        "close": 560.0,
         "prev_close": 534.75,
-        "chg_1d_pct": 4.77,
-        "chg_5d_pct": 1.36,
-        "ma20": 563.67,
-        "dev_20ma_pct": -0.61,
+        "chg_1d_pct": 4.72,
+        "chg_5d_pct": 1.31,
+        "ma20": 563.66,
+        "dev_20ma_pct": -0.65,
         "market_state": null,
         "source": "yahoo"
       }
@@ -769,28 +769,28 @@
     ],
     "tx_institutional_oi": [
       {
-        "date": "20261211",
+        "date": "20261214",
         "item": "自營商",
-        "trading_net": 2613.0,
-        "oi_long": 4045.0,
-        "oi_short": 3649.0,
-        "oi_net": 396.0
+        "trading_net": -2608,
+        "oi_long": 2269,
+        "oi_short": 4504,
+        "oi_net": -2235
       },
       {
-        "date": "20261211",
+        "date": "20261214",
         "item": "投信",
-        "trading_net": -4446.0,
-        "oi_long": 98674.0,
-        "oi_short": 3939.0,
-        "oi_net": 94735.0
+        "trading_net": 2340,
+        "oi_long": 100965,
+        "oi_short": 3890,
+        "oi_net": 97075
       },
       {
-        "date": "20261211",
+        "date": "20261214",
         "item": "外資及陸資",
-        "trading_net": 3386.0,
-        "oi_long": 11818.0,
-        "oi_short": 108471.0,
-        "oi_net": -96653.0
+        "trading_net": 3451,
+        "oi_long": 13603,
+        "oi_short": 105535,
+        "oi_net": -91932
       }
     ],
     "tx_large_traders": [
@@ -868,18 +868,11 @@
       }
     ],
     "fx_official_latest": {
-      "Date": "20261211",
-      "USD/NTD": "33.096",
-      "RMB/NTD": "4.953247",
-      "EUR/USD": "1.082",
-      "USD/JPY": "161.19",
-      "GBP/USD": "1.29455",
-      "AUD/USD": "0.6515",
-      "USD/HKD": "7.8304",
-      "USD/RMB": "6.6817",
-      "USD/ZAR": "17.5606",
-      "NZD/USD": "0.5384"
-    }
+      "Date": "20261214",
+      "USD/NTD": "33.040",
+      "source": "CBC"
+    },
+    "oi_source": "TAIFEX futContractsDateDown"
   },
   "tw_alerts_mops": {
     "notice": {
@@ -1250,9 +1243,9 @@
       "retried": true
     },
     "tx_institutional_oi": {
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-14",
       "expected": "2026-12-14",
-      "status": "older",
+      "status": "ok",
       "retried": true
     },
     "tx_large_traders": {
@@ -1262,9 +1255,9 @@
       "retried": true
     },
     "fx_official_latest": {
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-14",
       "expected": "2026-12-14",
-      "status": "older",
+      "status": "ok",
       "retried": true
     },
     "notice.twse": {
