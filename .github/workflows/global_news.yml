@@ -1,5 +1,8 @@
 name: Global industry news index
 on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/global_news.yml']
   workflow_dispatch:
   schedule:
     # Taipei 01:17, 05:17, 09:17, 13:17, 17:17, 21:17
@@ -16,7 +19,8 @@ jobs:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 1
-      - name: Collect public RSS metadata and test the index
+      - run: python -m pip install -q beautifulsoup4 requests
+      - name: Collect public summaries and evidence
         shell: python
         run: |
           import concurrent.futures as cf
@@ -51,6 +55,60 @@ jobs:
                     ('Global','TrendForce','https://www.trendforce.com/news/feed/'),
                     ('KR','SK hynix Newsroom','https://news.skhynix.com/feed/'),
                     ('Global','Cignal AI','https://cignal.ai/feed/')]
+
+          feeds += [('JP','ITmedia','https://rss.itmedia.co.jp/rss/2.0/eetimes.xml'),
+                    ('JP','Panasonic Newsroom','https://news.panasonic.com/jp/rss.xml'),
+                    ('KR','Samsung Newsroom Korea','https://news.samsung.com/kr/feed'),
+                    ('KR','The Elec','https://www.thelec.kr/rss/allArticle.xml'),
+                    ('CN','IT之家','https://www.ithome.com/rss/'),
+                    ('Global','NVIDIA Blog','https://blogs.nvidia.com/feed/'),
+                    ('Global','AWS News','https://aws.amazon.com/blogs/aws/feed/'),
+                    ('Global','Tom’s Hardware','https://www.tomshardware.com/feeds/all'),
+                    ('Global','Microsoft Azure','https://azure.microsoft.com/en-us/blog/feed/')]
+          from bs4 import BeautifulSoup
+          import requests, hashlib
+          from urllib.robotparser import RobotFileParser
+          agent='MarketPulsePublic/1.0 (+https://github.com/show11805/market-pulse-public)'
+          def plain(raw):
+              soup=BeautifulSoup(raw or '', 'html.parser')
+              for e in soup.select('script,style,nav,form,aside,footer,iframe'): e.decompose()
+              return ' '.join(soup.stripped_strings)
+          def short(text):
+              text=' '.join(text.split())
+              return ' '.join(text.split()[:22])[:125]+('…' if len(text)>125 or len(text.split())>22 else '')
+          def evidence(body,method):
+              sentences=[x.strip() for x in re.split(r'(?<=[。！？])|(?<=[.!?])\s+',body) if len(x.strip())>=32 and not re.search('subscribe|cookie|click here|appeared first|read more|javascript|sign in',x,re.I)]
+              if not sentences: return {}
+              best=max(sentences[:10],key=lambda x:sum(bool(re.search(v,x,re.I)) for v in patterns.values())+bool(re.search(r'\d[.%億万兆]|\d+ (?:million|billion|MW|GW)',x)))
+              return dict(summary=short(best),evidence_type=method,checked_utc=now.isoformat(),content_sha256=hashlib.sha256(body.encode()).hexdigest(),summary_method='extractive')
+          def origin(address):
+              u=url.urlsplit(address)
+              return u.hostname if u.scheme=='https' and not u.username and not u.port else None
+          def enrich(group):
+              host,rows=group
+              try:
+                  robots=RobotFileParser()
+                  rr=requests.get('https://'+host+'/robots.txt',timeout=5,headers={'User-Agent':agent},allow_redirects=False)
+                  if rr.status_code not in (200,404): return
+                  robots.parse(rr.text.splitlines() if rr.ok else [])
+                  delay=max(1,robots.crawl_delay(agent) or 0)
+                  if delay>6: return
+                  for row in rows[:6]:
+                      link=row['url']
+                      if not robots.can_fetch(agent,link): continue
+                      time.sleep(delay)
+                      try:
+                          with requests.get(link,timeout=(4,8),headers={'User-Agent':agent},allow_redirects=False,stream=True) as resp:
+                              if resp.status_code in (429,403): break
+                              if resp.status_code!=200 or 'html' not in resp.headers.get('Content-Type',''): continue
+                              doc=BeautifulSoup(resp.raw.read(2000000,decode_content=True),'html.parser',from_encoding='utf-8')
+                          if doc.select_one('[itemprop="isAccessibleForFree"][content="false"]'): continue
+                          for el in doc.select('aside,footer,nav,form,script,style,.related,.comments,.sharedaddy,header'): el.decompose()
+                          nodes=doc.select('article p, .entry-content p, .post-content p, #article-view-content-div p, #cmsBody p, #paragraph p, .post_body p, [itemprop=articleBody] p')
+                          body=' '.join(x.get_text(' ',strip=True) for x in nodes)
+                          if len(body)>250: row.update(evidence(body,'article_excerpt'))
+                      except Exception: continue
+              except Exception: return
 
           patterns = {'PCB':'PCB|CCL|ABF|BGA|基板|基판|기판|覆铜|载板|電路|电路|ガラスクロス|イビデン|日東紡|生益科技|胜宏|沪电|삼성전기',
                       'Optics':r'CPO|光通|光模|光電|광통신|optical|optics|photonics',
@@ -99,7 +157,16 @@ jobs:
                   if not title or not link.startswith(('https://','http://')) or len(link)>1800:
                       continue
                   tags = [k for k,v in patterns.items() if re.search(v,title,re.I)] or ['Other']
-                  rows.append(dict(region=region, published=date.isoformat(), title=title[:320], source=src[:100],
+                  ev={}
+                  if publisher:
+                      raw=item.findtext('{http://purl.org/rss/1.0/modules/content/}encoded') or ''
+                      body=plain(raw)
+                      if len(body)>250: ev=evidence(body,'publisher_feed_content')
+                      if not ev:
+                          desc=plain(item.findtext('description'))
+                          if desc and title not in desc and desc not in title: ev=evidence(desc,'publisher_abstract')
+                      if len(feeds)>14 and feed in feeds[14:] and tags==['Other']: continue
+                  rows.append(dict(**ev,region=region, published=date.isoformat(), title=title[:320], source=src[:100],
                                    tags=tags, url=link, kind='publisher' if publisher else 'redirect'))
               return 'ok', sorted(rows, key=lambda x:x['published'], reverse=True)[:20]
 
@@ -129,13 +196,29 @@ jobs:
           combined = list(dedup(recent + [r for r in old['items'] if now-parse_date(r['published']) < dt.timedelta(days=30)]))
           items = sorted(combined,key=lambda x:x['published'], reverse=True)
           assert len(list(dedup(items+items))) == len(items)
-          assert all(set(r)==set('region published title source tags url kind'.split()) for r in items)
+          assert all(set('region published title source tags url kind'.split()) <= set(r) for r in items)
+          prior={(r['url'],r['title']):r for r in old['items']}
+          allowed={origin(address) for _,publisher,address in feeds if publisher}
+          groups={}
+          for row in items:
+              before=prior.get((row['url'],row['title']),{})
+              if before.get('evidence_type')=='article_excerpt' or not row.get('summary') and before.get('summary'):
+                  row.update({k:before[k] for k in ('evidence_type','summary','checked_utc','content_sha256','summary_method') if k in before})
+              if row['kind']=='publisher' and row.get('evidence_type') not in ('article_excerpt','publisher_feed_content'):
+                  host=origin(row['url'])
+                  if host and host in allowed: groups.setdefault(host,[]).append(row)
+              row.setdefault('evidence_type','headline_only')
+          with cf.ThreadPoolExecutor(5) as pool: list(pool.map(enrich,groups.items()))
+          coverage=Counter(r['evidence_type'] for r in items)
+          assert all((r['evidence_type']=='headline_only') == (not r.get('summary')) for r in items)
+          print('Evidence',coverage)
+          if not any(r.get('summary') for r in items): print('::warning::無可用來源摘要')
           counts = Counter(r['region'] for r in recent)
           for region in ['JP','KR','CN','Global']:
               if not counts[region]:
                   print('::warning::No fresh retrieval for '+region)
           report = dict(version=1, collected_utc=now.isoformat(), retrieved_by_region=counts,
-                        feed_status=status, duplicates_removed=len(fresh)-len(recent), retained=len(items))
+                        evidence_counts=coverage, feed_status=status, duplicates_removed=len(fresh)-len(recent), retained=len(items))
           print('Index:', report['collected_utc'], counts, 'duplicates:',report['duplicates_removed'],'retained:',len(items))
           with path.open('w') as f:
               f.write(json.dumps(report,ensure_ascii=False)[:-1]+',"items":[\n')
