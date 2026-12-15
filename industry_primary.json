@@ -1,11 +1,11 @@
 {
  "version": 1,
- "collected_utc": "2026-12-15T04:17:39+00:00",
+ "collected_utc": "2026-12-15T10:25:09+00:00",
  "status": {
   "JP 2026-12-15": {
    "state": "ok",
-   "observed": 42,
-   "selected": 0
+   "observed": 394,
+   "selected": 3
   },
   "JP 2026-12-14": {
    "state": "ok",
@@ -43,9 +43,29 @@
    "selected": 2
   },
   "KR 00164779": {
-   "state": "ConnectTimeout",
+   "state": "ok",
+   "observed": 4,
+   "selected": 4
+  },
+  "KR 00126371": {
+   "state": "empty_or_unparsed",
    "observed": 0,
    "selected": 0
+  },
+  "KR 00105961": {
+   "state": "ok",
+   "observed": 2,
+   "selected": 2
+  },
+  "KR 00107613": {
+   "state": "empty_or_unparsed",
+   "observed": 0,
+   "selected": 0
+  },
+  "KR 00161383": {
+   "state": "ok",
+   "observed": 2,
+   "selected": 2
   },
   "CN 深南电路": {
    "state": "ok",
@@ -103,14 +123,14 @@
    "selected": 10
   },
   "KR IR Samsung": {
-   "state": "HTTPError403",
-   "observed": 0,
-   "selected": 0
+   "state": "ok",
+   "observed": 20,
+   "selected": 20
   },
   "JP IR Resonac": {
-   "state": "HTTPError404",
-   "observed": 0,
-   "selected": 0
+   "state": "ok",
+   "observed": 92,
+   "selected": 25
   },
   "JP IR 日東紡": {
    "state": "ok",
@@ -133,9 +153,43 @@
    "selected": 3
   }
  },
- "current_matches": 268,
- "retained": 315,
+ "current_matches": 324,
+ "retained": 356,
  "items": [
+  {
+   "source": "JP-TDnet",
+   "issuer": "ＴＯＰＰＡＮ　ＨＤ",
+   "published": "2026-12-15",
+   "title": "artience株式会社による自己株式の公開買付けへの応募結果に関するお知らせ",
+   "url": "https://www.release.tdnet.info/inbs/140120261215596796.pdf",
+   "category": "filing",
+   "signals": {
+    "results": 1
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "KR-DART",
+   "issuer": "한미반도체",
+   "published": "2026-12-15",
+   "title": "(유가)한미반도체 - 주주명부폐쇄기간또는기준일설정",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215800156",
+   "category": "filing",
+   "signals": {}
+  },
+  {
+   "source": "JP-TDnet",
+   "issuer": "野村マイクロ",
+   "published": "2026-12-15",
+   "title": "資金の借入返済期日変更に関するお知らせ",
+   "url": "https://www.release.tdnet.info/inbs/140120261215596725.pdf",
+   "category": "filing",
+   "signals": {
+    "orders": 1,
+    "results": 1
+   },
+   "scan": "text_first60"
+  },
   {
    "source": "CN-CNINFO",
    "issuer": "深南电路",
@@ -149,6 +203,146 @@
     "results": 1
    },
    "scan": "text_first60"
+  },
+  {
+   "source": "JP-TDnet",
+   "issuer": "三菱マ",
+   "published": "2026-12-15",
+   "title": "（開示事項の変更）会社分割（簡易吸収分割）による銅精鉱の購入および電気銅等の販売に係る事業の統合に関する最終契約書の締結について",
+   "url": "https://www.release.tdnet.info/inbs/140120261215596824.pdf",
+   "category": "filing",
+   "signals": {
+    "results": 2
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "KR-IR",
+   "issuer": "Samsung",
+   "published": "2026-12-15",
+   "title": "음성 안내부터 수어 확대·오디오 자막까지… 삼성 TV가 바꾼 시청 경험, 접근성 개선 인정받아 ‘가디 어워즈’ 수상",
+   "url": "https://news.samsung.com/kr/%ec%9d%8c%ec%84%b1-%ec%95%88%eb%82%b4%eb%b6%80%ed%84%b0-%ec%88%98%ec%96%b4-%ed%99%95%eb%8c%80%c2%b7%ec%98%a4%eb%94%94%ec%98%a4-%ec%9e%90%eb%a7%89%ea%b9%8c%ec%a7%80-%ec%82%bc%ec%84%b1-tv",
+   "category": "company_release",
+   "signals": {}
+  },
+  {
+   "source": "KR-IR",
+   "issuer": "Samsung",
+   "published": "2026-12-15",
+   "title": "[CES 2027 혁신상 수상작] UFS 5.0: 업계 최초 온디바이스 AI에 최적화된 차세대 스토리지 솔루션",
+   "url": "https://news.samsung.com/kr/ces-2027-%ed%98%81%ec%8b%a0%ec%83%81-%ec%88%98%ec%83%81%ec%9e%91-ufs-5-0-%ec%97%85%ea%b3%84-%ec%b5%9c%ec%b4%88-%ec%98%a8%eb%94%94%eb%b0%94%ec%9d%b4%ec%8a%a4-ai%ec%97%90-%ec%b5%9c%ec%a0%81%ed%99%94",
+   "category": "company_release",
+   "signals": {}
+  },
+  {
+   "source": "KR-DART",
+   "issuer": "SK하이닉스",
+   "published": "2026-12-15",
+   "title": "(유가)SK하이닉스 - 주주명부폐쇄기간또는기준일설정",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801205",
+   "category": "filing",
+   "signals": {}
+  },
+  {
+   "source": "KR-IR",
+   "issuer": "SK hynix",
+   "published": "2026-12-15",
+   "title": "‘Memory performance is AI performance’: SK hynix presents vision for integrated AI memory platform in IEDM 2026 plenary keynote",
+   "url": "https://news.skhynix.com/en/keynote-speech-in-iedm-2026-06/",
+   "category": "company_release",
+   "signals": {}
+  },
+  {
+   "source": "KR-IR",
+   "issuer": "SK hynix",
+   "published": "2026-12-15",
+   "title": "‘Memory performance is AI performance’: SK hynix presents vision for integrated AI memory platform in IEDM 2026 plenary keynote",
+   "url": "https://news.skhynix.com/en/keynote-speech-in-iedm-2026-05/",
+   "category": "company_release",
+   "signals": {}
+  },
+  {
+   "source": "KR-IR",
+   "issuer": "SK hynix",
+   "published": "2026-12-15",
+   "title": "‘Memory performance is AI performance’: SK hynix presents vision for integrated AI memory platform in IEDM 2026 plenary keynote",
+   "url": "https://news.skhynix.com/en/keynote-speech-in-iedm-2026-04/",
+   "category": "company_release",
+   "signals": {}
+  },
+  {
+   "source": "KR-IR",
+   "issuer": "SK hynix",
+   "published": "2026-12-15",
+   "title": "‘Memory performance is AI performance’: SK hynix presents vision for integrated AI memory platform in IEDM 2026 plenary keynote",
+   "url": "https://news.skhynix.com/en/keynote-speech-in-iedm-2026-03/",
+   "category": "company_release",
+   "signals": {}
+  },
+  {
+   "source": "KR-IR",
+   "issuer": "SK hynix",
+   "published": "2026-12-15",
+   "title": "‘Memory performance is AI performance’: SK hynix presents vision for integrated AI memory platform in IEDM 2026 plenary keynote",
+   "url": "https://news.skhynix.com/en/keynote-speech-in-iedm-2026-02/",
+   "category": "company_release",
+   "signals": {}
+  },
+  {
+   "source": "KR-IR",
+   "issuer": "SK hynix",
+   "published": "2026-12-15",
+   "title": "‘Memory performance is AI performance’: SK hynix presents vision for integrated AI memory platform in IEDM 2026 plenary keynote",
+   "url": "https://news.skhynix.com/en/keynote-speech-in-iedm-2026-01/",
+   "category": "company_release",
+   "signals": {}
+  },
+  {
+   "source": "KR-IR",
+   "issuer": "SK hynix",
+   "published": "2026-12-15",
+   "title": "‘Memory performance is AI performance’: SK hynix presents vision for integrated AI memory platform in IEDM 2026 plenary keynote",
+   "url": "https://news.skhynix.com/en/keynote-speech-in-iedm-2026/",
+   "category": "company_release",
+   "signals": {}
+  },
+  {
+   "source": "JP-IR",
+   "issuer": "Resonac",
+   "published": "2026-12-15",
+   "title": "当社卓球部、日本卓球リーグプレーオフJTTLファイナル4で優勝 ～2015年以来11年ぶり、通算5回目の年間総合優勝。「レゾナック」として初の栄冠～",
+   "url": "https://www.resonac.com/jp/news/2026/12/15/4143.html",
+   "category": "company_release",
+   "signals": {}
+  },
+  {
+   "source": "JP-IR",
+   "issuer": "Resonac",
+   "published": "2026-12-15",
+   "title": "「2026 TSMC Excellent Performance Award」を受賞 ~ 高品質な先端半導体材料における技術貢献が評価 ~",
+   "url": "https://www.resonac.com/jp/news/2026/12/15/4141.html",
+   "category": "company_release",
+   "signals": {}
+  },
+  {
+   "source": "KR-DART",
+   "issuer": "LG이노텍",
+   "published": "2026-12-15",
+   "title": "(유가)LG이노텍 - 유형자산취득결정(종속회사의주요경영사항)",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801538",
+   "category": "filing",
+   "signals": {}
+  },
+  {
+   "source": "KR-DART",
+   "issuer": "LG이노텍",
+   "published": "2026-12-15",
+   "title": "(유가)LG이노텍 - 신규시설투자등",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801504",
+   "category": "filing",
+   "signals": {
+    "capacity": 0
+   }
   },
   {
    "source": "TW-MOPS-L",
@@ -1399,6 +1593,15 @@
   },
   {
    "source": "JP-IR",
+   "issuer": "Resonac",
+   "published": "2026-12-07",
+   "title": "高密度化・大型化に対応する先端半導体パッケージの一体開発・評価を実現しました －高まるニーズに対応できる国内企業の競争力強化に貢献－",
+   "url": "https://www.resonac.com/jp/news/2026/12/07/4133.html",
+   "category": "company_release",
+   "signals": {}
+  },
+  {
+   "source": "JP-IR",
    "issuer": "DISCO",
    "published": "2026-12-07",
    "title": "環境負荷を低減した純水リサイクル装置「DWR1723」 定温水供給装置「DTU1555」を開発",
@@ -2138,6 +2341,15 @@
    "signals": {}
   },
   {
+   "source": "JP-IR",
+   "issuer": "Resonac",
+   "published": "2026-11-30",
+   "title": "主要株主である筆頭株主の異動に関するお知らせ",
+   "url": "https://www.resonac.com/system/files/2026-11/20261130_Resonac_news_j.pdf",
+   "category": "company_release",
+   "signals": {}
+  },
+  {
    "source": "CN-CNINFO",
    "issuer": "大族数控",
    "published": "2026-11-28",
@@ -2328,6 +2540,15 @@
    "signals": {}
   },
   {
+   "source": "JP-IR",
+   "issuer": "Resonac",
+   "published": "2026-11-25",
+   "title": "レゾナック、パネルレベルパッケージ向け感光性絶縁フィルム「RR-X」を開発 ～ アルカリ水溶液現像に対応し、次世代の高密度半導体パッケージを支える絶縁材料 ～",
+   "url": "https://www.resonac.com/jp/news/2026/11/25/4122.html",
+   "category": "company_release",
+   "signals": {}
+  },
+  {
    "source": "CN-CNINFO",
    "issuer": "胜宏科技",
    "published": "2026-11-24",
@@ -2399,6 +2620,33 @@
    "published": "2026-11-24",
    "title": "삼성전자 2027년 정기 임원 인사",
    "url": "https://news.samsung.com/kr/%ec%82%bc%ec%84%b1%ec%a0%84%ec%9e%90-2027%eb%85%84-%ec%a0%95%ea%b8%b0-%ec%9e%84%ec%9b%90-%ec%9d%b8%ec%82%ac",
+   "category": "company_release",
+   "signals": {}
+  },
+  {
+   "source": "JP-IR",
+   "issuer": "Resonac",
+   "published": "2026-11-24",
+   "title": "社外取締役候補者選任のお知らせ",
+   "url": "https://www.resonac.com/jp/news/2026/11/24/4118.html",
+   "category": "company_release",
+   "signals": {}
+  },
+  {
+   "source": "JP-IR",
+   "issuer": "Resonac",
+   "published": "2026-11-24",
+   "title": "監査等委員会設置会社への移行に関するお知らせ",
+   "url": "https://www.resonac.com/system/files/2026-11/20261124_Resonac_news_j_1.pdf",
+   "category": "company_release",
+   "signals": {}
+  },
+  {
+   "source": "JP-IR",
+   "issuer": "Resonac",
+   "published": "2026-11-24",
+   "title": "取締役候補者について",
+   "url": "https://www.resonac.com/system/files/2026-11/20261124_Resonac_news_2_j.pdf",
    "category": "company_release",
    "signals": {}
   },
@@ -3006,6 +3254,24 @@
   },
   {
    "source": "JP-IR",
+   "issuer": "Resonac",
+   "published": "2026-11-12",
+   "title": "連結子会社の一部事業撤退方針決定に関するお知らせ",
+   "url": "https://www.resonac.com/jp/news/2026/11/12/4112.html",
+   "category": "company_release",
+   "signals": {}
+  },
+  {
+   "source": "JP-IR",
+   "issuer": "Resonac",
+   "published": "2026-11-12",
+   "title": "連結子会社における会社分割（吸収分割）、事業譲渡及び株式譲渡による 日本、米州及び欧州における黒鉛電極事業の譲渡に関するお知らせ",
+   "url": "https://www.resonac.com/system/files/2026-11/20261112_Resonac_news_j_1.pdf",
+   "category": "company_release",
+   "signals": {}
+  },
+  {
+   "source": "JP-IR",
    "issuer": "日東紡",
    "published": "2026-11-11",
    "title": "2026年11月11日 お知らせ 【重要】物流委託先における個人情報漏えいの可能性に関するお詫びとお知らせ（870KB）",
@@ -3053,6 +3319,39 @@
    "published": "2026-11-11",
    "title": "2026.11.11 IR 2026年度第2四半期（中間期）決算の概要及び2026年度業績予想の概要(PDF : 1.4MB)",
    "url": "https://jp.mitsuichemicals.com/content/dam/mitsuichemicals/sites/mci/documents/release/2026/event_261111.pdf",
+   "category": "company_release",
+   "signals": {
+    "results": 0
+   }
+  },
+  {
+   "source": "JP-IR",
+   "issuer": "Resonac",
+   "published": "2026-11-11",
+   "title": "通期連結業績予想の修正に関するお知らせ",
+   "url": "https://www.resonac.com/system/files/2026-11/diffrence2026q3.pdf",
+   "category": "company_release",
+   "signals": {
+    "results": 0
+   }
+  },
+  {
+   "source": "JP-IR",
+   "issuer": "Resonac",
+   "published": "2026-11-11",
+   "title": "2026年12月期第3四半期決算説明資料",
+   "url": "https://www.resonac.com/system/files/2026-11/shiryo2026q3.pdf",
+   "category": "company_release",
+   "signals": {
+    "results": 0
+   }
+  },
+  {
+   "source": "JP-IR",
+   "issuer": "Resonac",
+   "published": "2026-11-11",
+   "title": "2026年12月期 第３四半期決算要約 (IFRS)",
+   "url": "https://www.resonac.com/system/files/2026-11/tanshin2026q3_1.pdf",
    "category": "company_release",
    "signals": {
     "results": 0
@@ -3669,10 +3968,28 @@
   },
   {
    "source": "JP-IR",
+   "issuer": "Resonac",
+   "published": "2026-10-27",
+   "title": "主要株主である筆頭株主の異動に関するお知らせ",
+   "url": "https://www.resonac.com/system/files/2026-10/20261027_resonac_news_j.pdf",
+   "category": "company_release",
+   "signals": {}
+  },
+  {
+   "source": "JP-IR",
    "issuer": "三井化学",
    "published": "2026-10-26",
    "title": "2026.10.26 経営・事業 子育てサポート企業として「くるみん認定」を取得",
    "url": "https://jp.mitsuichemicals.com/jp/release/2026/2026_1026/index.htm",
+   "category": "company_release",
+   "signals": {}
+  },
+  {
+   "source": "JP-IR",
+   "issuer": "Resonac",
+   "published": "2026-10-26",
+   "title": "レゾナック、ZenmuTechとの共創により秘密計算を活用したMI基盤を構築 ～機密データを開示せずに企業間での材料開発データ活用を可能に～",
+   "url": "https://www.resonac.com/jp/news/2026/10/26/4096.html",
    "category": "company_release",
    "signals": {}
   },
@@ -3691,6 +4008,15 @@
    "published": "2026-10-21",
    "title": "2026年10月21日 お知らせ グローバルな電子材料・実装技術のコンソーシアム、HDP（High Density Packaging）に入会 （835KB）",
    "url": "https://www.nittobo.co.jp/news/pdf/20261021_newsrelease.pdf",
+   "category": "company_release",
+   "signals": {}
+  },
+  {
+   "source": "JP-IR",
+   "issuer": "Resonac",
+   "published": "2026-10-21",
+   "title": "株式会社レゾナック（日本）及び連結子会社（中華圏）における接着剤事業の譲渡に関するお知らせ",
+   "url": "https://www.resonac.com/jp/news/2026/10/21/4084.html",
    "category": "company_release",
    "signals": {}
   },
@@ -3750,6 +4076,15 @@
   },
   {
    "source": "JP-IR",
+   "issuer": "Resonac",
+   "published": "2026-10-06",
+   "title": "2028年満期ユーロ円建転換社債型新株予約権付社債の転換価額の調整に関するお知らせ （調整後転換価額の開示）",
+   "url": "https://www.resonac.com/system/files/2026-10/20261006_Resonac_news_j.pdf",
+   "category": "company_release",
+   "signals": {}
+  },
+  {
+   "source": "JP-IR",
    "issuer": "日東紡",
    "published": "2026-10-05",
    "title": "2026年10月05日 お知らせ 「FAKUMA 2026」（国際プラスチック加工見本市）に初出展 ―異形断面グラスファイバー「フラットファイバー®」や環境配慮型ソリューションを提案―（850KB）",
@@ -3768,10 +4103,46 @@
   },
   {
    "source": "JP-IR",
+   "issuer": "Resonac",
+   "published": "2026-10-02",
+   "title": "レゾナック、福島県におけるグリーンアンモニア実証プロジェクトにおいて供給事業者として協力 ～再生可能エネルギー由来アンモニアを県内需要家へ供給、「地産地消」で地域の脱炭素化に貢献～",
+   "url": "https://www.resonac.com/jp/news/2026/10/02/4066.html",
+   "category": "company_release",
+   "signals": {}
+  },
+  {
+   "source": "JP-IR",
+   "issuer": "Resonac",
+   "published": "2026-10-01",
+   "title": "クラサスケミカル（石油化学事業）のパーシャル・スピンオフの実行完了に関するお知らせ",
+   "url": "https://www.resonac.com/system/files/2026-10/20261001_Resonac_news_j.pdf",
+   "category": "company_release",
+   "signals": {}
+  },
+  {
+   "source": "JP-IR",
    "issuer": "三井化学",
    "published": "2026-09-30",
    "title": "2026.09.30 IR 「三井化学レポート2026」の公開",
    "url": "https://jp.mitsuichemicals.com/jp/release/2026/2026_0930/index.htm",
+   "category": "company_release",
+   "signals": {}
+  },
+  {
+   "source": "JP-IR",
+   "issuer": "Resonac",
+   "published": "2026-09-29",
+   "title": "クラサスケミカル株式会社の東京証券取引所スタンダード市場への新規上場に関するお知らせ",
+   "url": "https://www.resonac.com/system/files/2026-09/20260929_Resonac_news_j_0.pdf",
+   "category": "company_release",
+   "signals": {}
+  },
+  {
+   "source": "JP-IR",
+   "issuer": "Resonac",
+   "published": "2026-09-28",
+   "title": "クラサスケミカル（石油化学事業）のパーシャル・スピンオフに係る分配資産割合（確定見込値）のお知らせ",
+   "url": "https://www.resonac.com/system/files/2026-09/20260928_Resonac_news_j.pdf",
    "category": "company_release",
    "signals": {}
   },
@@ -3786,6 +4157,24 @@
   },
   {
    "source": "JP-IR",
+   "issuer": "Resonac",
+   "published": "2026-09-18",
+   "title": "米国ハードテック領域特化ベンチャーキャピタル「Matter Venture Partners Fund II」に出資 ～Matter VPとの連携を通じて最先端のトレンドを把握し、研究開発・新規事業機会創出に生かす～",
+   "url": "https://www.resonac.com/jp/news/2026/09/18/4047.html",
+   "category": "company_release",
+   "signals": {}
+  },
+  {
+   "source": "JP-IR",
+   "issuer": "Resonac",
+   "published": "2026-09-18",
+   "title": "クラサスケミカル株式の上場に係る流通参考値段決定のお知らせ",
+   "url": "https://www.resonac.com/system/files/2026-09/20260918_Resonac_news_j.pdf",
+   "category": "company_release",
+   "signals": {}
+  },
+  {
+   "source": "JP-IR",
    "issuer": "三井化学",
    "published": "2026-09-17",
    "title": "2026.09.17 経営・事業 アンモニア燃料によるナフサ分解炉運転で世界最高水準の混焼率85％を達成しました",
@@ -3795,10 +4184,28 @@
   },
   {
    "source": "JP-IR",
+   "issuer": "Resonac",
+   "published": "2026-09-17",
+   "title": "クラサスケミカル（石油化学事業）のパーシャル・スピンオフに係る 分配資産割合（見込値）のお知らせ",
+   "url": "https://www.resonac.com/system/files/2026-09/20260917_Resonac_news_j.pdf",
+   "category": "company_release",
+   "signals": {}
+  },
+  {
+   "source": "JP-IR",
    "issuer": "三井化学",
    "published": "2026-09-16",
    "title": "2026.09.16 経営・事業 第6回 サステナブル マテリアル展 - SUSMA - 出展について",
    "url": "https://jp.mitsuichemicals.com/jp/release/2026/2026_0916/index.htm",
+   "category": "company_release",
+   "signals": {}
+  },
+  {
+   "source": "JP-IR",
+   "issuer": "Resonac",
+   "published": "2026-09-16",
+   "title": "レゾナック、Matlantisとの共創により実験化学者向け新機能「Matlantis Case Studio」を実証 ～ 実験と計算科学の\"両利き\"を支援する「Matlantis Case Studio」をα版として公開予定 ～",
+   "url": "https://www.resonac.com/jp/news/2026/09/16/4043.html",
    "category": "company_release",
    "signals": {}
   }
