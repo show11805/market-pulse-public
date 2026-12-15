@@ -1,11 +1,11 @@
 {
  "version": 1,
- "collected_utc": "2026-12-15T10:25:09+00:00",
+ "collected_utc": "2026-12-15T14:35:51+00:00",
  "status": {
   "JP 2026-12-15": {
    "state": "ok",
-   "observed": 394,
-   "selected": 3
+   "observed": 399,
+   "selected": 4
   },
   "JP 2026-12-14": {
    "state": "ok",
@@ -43,29 +43,9 @@
    "selected": 2
   },
   "KR 00164779": {
-   "state": "ok",
-   "observed": 4,
-   "selected": 4
-  },
-  "KR 00126371": {
-   "state": "empty_or_unparsed",
+   "state": "ConnectTimeout",
    "observed": 0,
    "selected": 0
-  },
-  "KR 00105961": {
-   "state": "ok",
-   "observed": 2,
-   "selected": 2
-  },
-  "KR 00107613": {
-   "state": "empty_or_unparsed",
-   "observed": 0,
-   "selected": 0
-  },
-  "KR 00161383": {
-   "state": "ok",
-   "observed": 2,
-   "selected": 2
   },
   "CN 深南电路": {
    "state": "ok",
@@ -79,8 +59,8 @@
   },
   "CN 胜宏科技": {
    "state": "ok",
-   "observed": 27,
-   "selected": 27
+   "observed": 29,
+   "selected": 29
   },
   "CN 生益科技": {
    "state": "ok",
@@ -153,9 +133,18 @@
    "selected": 3
   }
  },
- "current_matches": 324,
- "retained": 356,
+ "current_matches": 319,
+ "retained": 360,
  "items": [
+  {
+   "source": "KR-IR",
+   "issuer": "Samsung",
+   "published": "2026-12-16",
+   "title": "삼성전자 ‘글로벌 골즈’, 앱 기부를 넘어 전 세계 청년 리더의 실행력으로",
+   "url": "https://news.samsung.com/kr/%ec%82%bc%ec%84%b1%ec%a0%84%ec%9e%90-%ea%b8%80%eb%a1%9c%eb%b2%8c-%ea%b3%a8%ec%a6%88-%ec%95%b1-%ea%b8%b0%eb%b6%80%eb%a5%bc-%eb%84%98%ec%96%b4-%ec%a0%84-%ec%84%b8%ea%b3%84-%ec%b2%ad",
+   "category": "company_release",
+   "signals": {}
+  },
   {
    "source": "JP-TDnet",
    "issuer": "ＴＯＰＰＡＮ　ＨＤ",
@@ -192,6 +181,26 @@
   },
   {
    "source": "CN-CNINFO",
+   "issuer": "胜宏科技",
+   "published": "2026-12-15",
+   "title": "H股公告-股息或分派",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-12-15/1225728661.PDF",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "胜宏科技",
+   "published": "2026-12-15",
+   "title": "H股公告-翌日披露报表",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-12-15/1225728660.PDF",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
    "issuer": "深南电路",
    "published": "2026-12-15",
    "title": "投资者活动关系记录表",
@@ -201,6 +210,18 @@
     "capacity": 1,
     "orders": 1,
     "results": 1
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "JP-TDnet",
+   "issuer": "大日印",
+   "published": "2026-12-15",
+   "title": "連結子会社（株式会社インテリジェント ウェイブ）株式に対する公開買付けに係る契約締結及び特別利益の計上（見込み）について",
+   "url": "https://www.release.tdnet.info/inbs/140120261211595163.pdf",
+   "category": "filing",
+   "signals": {
+    "results": 3
    },
    "scan": "text_first60"
   },
