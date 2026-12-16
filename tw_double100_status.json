@@ -1,10 +1,10 @@
 {
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "state": "ok",
  "message": "資料完整",
- "generated_at_taipei": "2026-12-15T18:26:52+08:00",
- "twse": 1076,
- "tpex": 868,
+ "generated_at_taipei": "2026-12-16T17:19:11+08:00",
+ "twse": 1085,
+ "tpex": 874,
  "news_fail": 0,
  "high_full_history": 196
 }
