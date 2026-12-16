@@ -1,10 +1,10 @@
 {
  "version": 1,
- "collected_utc": "2026-12-16T03:24:15+00:00",
+ "collected_utc": "2026-12-16T09:36:39+00:00",
  "status": {
   "JP 2026-12-16": {
    "state": "ok",
-   "observed": 25,
+   "observed": 150,
    "selected": 0
   },
   "JP 2026-12-15": {
@@ -54,8 +54,8 @@
   },
   "KR 00105961": {
    "state": "ok",
-   "observed": 2,
-   "selected": 2
+   "observed": 4,
+   "selected": 4
   },
   "KR 00107613": {
    "state": "empty_or_unparsed",
@@ -148,13 +148,13 @@
    "selected": 33
   },
   "JP IR DISCO": {
-   "state": "ConnectTimeout",
-   "observed": 0,
-   "selected": 0
+   "state": "ok",
+   "observed": 147,
+   "selected": 3
   }
  },
- "current_matches": 326,
- "retained": 368,
+ "current_matches": 331,
+ "retained": 370,
  "items": [
   {
    "source": "KR-DART",
@@ -269,6 +269,24 @@
    "title": "삼성전자 ‘글로벌 골즈’, 앱 기부를 넘어 전 세계 청년 리더의 실행력으로",
    "url": "https://news.samsung.com/kr/%ec%82%bc%ec%84%b1%ec%a0%84%ec%9e%90-%ea%b8%80%eb%a1%9c%eb%b2%8c-%ea%b3%a8%ec%a6%88-%ec%95%b1-%ea%b8%b0%eb%b6%80%eb%a5%bc-%eb%84%98%ec%96%b4-%ec%a0%84-%ec%84%b8%ea%b3%84-%ec%b2%ad",
    "category": "company_release",
+   "signals": {}
+  },
+  {
+   "source": "KR-DART",
+   "issuer": "LG이노텍",
+   "published": "2026-12-16",
+   "title": "(유가)LG이노텍 - 주주명부폐쇄기간또는기준일설정",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801370",
+   "category": "filing",
+   "signals": {}
+  },
+  {
+   "source": "KR-DART",
+   "issuer": "LG이노텍",
+   "published": "2026-12-16",
+   "title": "(유가)LG이노텍 - 기타경영사항(자율공시) (배당기준일 변경 안내)",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801501",
+   "category": "filing",
    "signals": {}
   },
   {
