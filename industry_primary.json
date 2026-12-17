@@ -1,11 +1,11 @@
 {
  "version": 1,
- "collected_utc": "2026-12-17T03:23:02+00:00",
+ "collected_utc": "2026-12-17T09:29:56+00:00",
  "status": {
   "JP 2026-12-17": {
    "state": "ok",
-   "observed": 36,
-   "selected": 0
+   "observed": 185,
+   "selected": 1
   },
   "JP 2026-12-16": {
    "state": "ok",
@@ -48,29 +48,14 @@
    "selected": 1
   },
   "KR 00164779": {
-   "state": "ok",
-   "observed": 1,
-   "selected": 1
-  },
-  "KR 00126371": {
-   "state": "ok",
-   "observed": 1,
-   "selected": 1
-  },
-  "KR 00105961": {
-   "state": "ok",
-   "observed": 4,
-   "selected": 4
-  },
-  "KR 00107613": {
-   "state": "empty_or_unparsed",
+   "state": "ConnectionError",
    "observed": 0,
    "selected": 0
   },
-  "KR 00161383": {
-   "state": "ok",
-   "observed": 2,
-   "selected": 2
+  "KR 00126371": {
+   "state": "ConnectTimeout",
+   "observed": 0,
+   "selected": 0
   },
   "CN 深南电路": {
    "state": "ok",
@@ -119,7 +104,7 @@
   },
   "TW backup": {
    "state": "ok",
-   "observed": 1977,
+   "observed": 1990,
    "selected": 12
   },
   "KR IR SK hynix": {
@@ -158,9 +143,84 @@
    "selected": 3
   }
  },
- "current_matches": 336,
- "retained": 383,
+ "current_matches": 329,
+ "retained": 385,
  "items": [
+  {
+   "source": "TW-MOPS-archive",
+   "issuer": "雙鴻",
+   "published": "2026-12-17",
+   "title": "3324 2026-11 月營收（資料更新日）",
+   "url": "https://raw.githubusercontent.com/show11805/market-pulse-public/main/revenue_monthly/months/2026-11.csv",
+   "category": "monthly",
+   "period": "2026-11",
+   "metrics": {
+    "revenue_k": "4186386"
+   },
+   "signals": {
+    "results": 0
+   }
+  },
+  {
+   "source": "TW-MOPS-archive",
+   "issuer": "鈺太",
+   "published": "2026-12-17",
+   "title": "6679 2026-11 月營收（資料更新日）",
+   "url": "https://raw.githubusercontent.com/show11805/market-pulse-public/main/revenue_monthly/months/2026-11.csv",
+   "category": "monthly",
+   "period": "2026-11",
+   "metrics": {
+    "revenue_k": "101226"
+   },
+   "signals": {
+    "results": 0
+   }
+  },
+  {
+   "source": "TW-MOPS-archive",
+   "issuer": "金居",
+   "published": "2026-12-17",
+   "title": "8358 2026-11 月營收（資料更新日）",
+   "url": "https://raw.githubusercontent.com/show11805/market-pulse-public/main/revenue_monthly/months/2026-11.csv",
+   "category": "monthly",
+   "period": "2026-11",
+   "metrics": {
+    "revenue_k": "1109122"
+   },
+   "signals": {
+    "results": 0
+   }
+  },
+  {
+   "source": "TW-MOPS-archive",
+   "issuer": "萬潤",
+   "published": "2026-12-17",
+   "title": "6187 2026-11 月營收（資料更新日）",
+   "url": "https://raw.githubusercontent.com/show11805/market-pulse-public/main/revenue_monthly/months/2026-11.csv",
+   "category": "monthly",
+   "period": "2026-11",
+   "metrics": {
+    "revenue_k": "1018674"
+   },
+   "signals": {
+    "results": 0
+   }
+  },
+  {
+   "source": "TW-MOPS-archive",
+   "issuer": "精測",
+   "published": "2026-12-17",
+   "title": "6510 2026-11 月營收（資料更新日）",
+   "url": "https://raw.githubusercontent.com/show11805/market-pulse-public/main/revenue_monthly/months/2026-11.csv",
+   "category": "monthly",
+   "period": "2026-11",
+   "metrics": {
+    "revenue_k": "801204"
+   },
+   "signals": {
+    "results": 0
+   }
+  },
   {
    "source": "CN-CNINFO",
    "issuer": "生益科技",
@@ -196,11 +256,138 @@
    "scan": "text_first60"
   },
   {
+   "source": "TW-MOPS-archive",
+   "issuer": "旺矽",
+   "published": "2026-12-17",
+   "title": "6223 2026-11 月營收（資料更新日）",
+   "url": "https://raw.githubusercontent.com/show11805/market-pulse-public/main/revenue_monthly/months/2026-11.csv",
+   "category": "monthly",
+   "period": "2026-11",
+   "metrics": {
+    "revenue_k": "2313103"
+   },
+   "signals": {
+    "results": 0
+   }
+  },
+  {
+   "source": "TW-MOPS-archive",
+   "issuer": "德宏",
+   "published": "2026-12-17",
+   "title": "5475 2026-11 月營收（資料更新日）",
+   "url": "https://raw.githubusercontent.com/show11805/market-pulse-public/main/revenue_monthly/months/2026-11.csv",
+   "category": "monthly",
+   "period": "2026-11",
+   "metrics": {
+    "revenue_k": "405444"
+   },
+   "signals": {
+    "results": 0
+   }
+  },
+  {
+   "source": "TW-MOPS-archive",
+   "issuer": "弘塑",
+   "published": "2026-12-17",
+   "title": "3131 2026-11 月營收（資料更新日）",
+   "url": "https://raw.githubusercontent.com/show11805/market-pulse-public/main/revenue_monthly/months/2026-11.csv",
+   "category": "monthly",
+   "period": "2026-11",
+   "metrics": {
+    "revenue_k": "838583"
+   },
+   "signals": {
+    "results": 0
+   }
+  },
+  {
+   "source": "TW-MOPS-archive",
+   "issuer": "富喬",
+   "published": "2026-12-17",
+   "title": "1815 2026-11 月營收（資料更新日）",
+   "url": "https://raw.githubusercontent.com/show11805/market-pulse-public/main/revenue_monthly/months/2026-11.csv",
+   "category": "monthly",
+   "period": "2026-11",
+   "metrics": {
+    "revenue_k": "1082779"
+   },
+   "signals": {
+    "results": 0
+   }
+  },
+  {
+   "source": "TW-MOPS-archive",
+   "issuer": "家登",
+   "published": "2026-12-17",
+   "title": "3680 2026-11 月營收（資料更新日）",
+   "url": "https://raw.githubusercontent.com/show11805/market-pulse-public/main/revenue_monthly/months/2026-11.csv",
+   "category": "monthly",
+   "period": "2026-11",
+   "metrics": {
+    "revenue_k": "996062"
+   },
+   "signals": {
+    "results": 0
+   }
+  },
+  {
+   "source": "TW-MOPS-archive",
+   "issuer": "均豪",
+   "published": "2026-12-17",
+   "title": "5443 2026-11 月營收（資料更新日）",
+   "url": "https://raw.githubusercontent.com/show11805/market-pulse-public/main/revenue_monthly/months/2026-11.csv",
+   "category": "monthly",
+   "period": "2026-11",
+   "metrics": {
+    "revenue_k": "678044"
+   },
+   "signals": {
+    "results": 0
+   }
+  },
+  {
+   "source": "TW-MOPS-archive",
+   "issuer": "台燿",
+   "published": "2026-12-17",
+   "title": "6274 2026-11 月營收（資料更新日）",
+   "url": "https://raw.githubusercontent.com/show11805/market-pulse-public/main/revenue_monthly/months/2026-11.csv",
+   "category": "monthly",
+   "period": "2026-11",
+   "metrics": {
+    "revenue_k": "6410503"
+   },
+   "signals": {
+    "results": 0
+   }
+  },
+  {
+   "source": "JP-TDnet",
+   "issuer": "フジクラ",
+   "published": "2026-12-17",
+   "title": "当社グループにおける組織再編（当社と連結子会社との間の簡易吸収分割）に関するお知らせ",
+   "url": "https://www.release.tdnet.info/inbs/140120261217598177.pdf",
+   "category": "filing",
+   "signals": {
+    "capacity": 1,
+    "results": 2
+   },
+   "scan": "text_first60"
+  },
+  {
    "source": "KR-IR",
    "issuer": "Samsung",
    "published": "2026-12-17",
    "title": "삼성전자, CES 2027서 북미 특화 주방가전 선보여",
    "url": "https://news.samsung.com/kr/%ec%82%bc%ec%84%b1%ec%a0%84%ec%9e%90-ces-2027%ec%84%9c-%eb%b6%81%eb%af%b8-%ed%8a%b9%ed%99%94-%ec%a3%bc%eb%b0%a9%ea%b0%80%ec%a0%84-%ec%84%a0%eb%b3%b4%ec%97%ac",
+   "category": "company_release",
+   "signals": {}
+  },
+  {
+   "source": "KR-IR",
+   "issuer": "SK hynix",
+   "published": "2026-12-17",
+   "title": "Different AI services require different ‘optimal memory’ solutions: SK hynix unveils next-generation HBM STCO platform linking devices to AI systems at IEDM 2026",
+   "url": "https://news.skhynix.com/en/hbm-stco-in-iedm-2026/",
    "category": "company_release",
    "signals": {}
   },
@@ -1279,186 +1466,6 @@
    "url": "https://news.skhynix.com/en/gsa-awards-2026-winner/",
    "category": "company_release",
    "signals": {}
-  },
-  {
-   "source": "TW-MOPS-archive",
-   "issuer": "雙鴻",
-   "published": "2026-12-12",
-   "title": "3324 2026-11 月營收（資料更新日）",
-   "url": "https://raw.githubusercontent.com/show11805/market-pulse-public/main/revenue_monthly/months/2026-11.csv",
-   "category": "monthly",
-   "period": "2026-11",
-   "metrics": {
-    "revenue_k": "4186386"
-   },
-   "signals": {
-    "results": 0
-   }
-  },
-  {
-   "source": "TW-MOPS-archive",
-   "issuer": "鈺太",
-   "published": "2026-12-12",
-   "title": "6679 2026-11 月營收（資料更新日）",
-   "url": "https://raw.githubusercontent.com/show11805/market-pulse-public/main/revenue_monthly/months/2026-11.csv",
-   "category": "monthly",
-   "period": "2026-11",
-   "metrics": {
-    "revenue_k": "101226"
-   },
-   "signals": {
-    "results": 0
-   }
-  },
-  {
-   "source": "TW-MOPS-archive",
-   "issuer": "金居",
-   "published": "2026-12-12",
-   "title": "8358 2026-11 月營收（資料更新日）",
-   "url": "https://raw.githubusercontent.com/show11805/market-pulse-public/main/revenue_monthly/months/2026-11.csv",
-   "category": "monthly",
-   "period": "2026-11",
-   "metrics": {
-    "revenue_k": "1109122"
-   },
-   "signals": {
-    "results": 0
-   }
-  },
-  {
-   "source": "TW-MOPS-archive",
-   "issuer": "萬潤",
-   "published": "2026-12-12",
-   "title": "6187 2026-11 月營收（資料更新日）",
-   "url": "https://raw.githubusercontent.com/show11805/market-pulse-public/main/revenue_monthly/months/2026-11.csv",
-   "category": "monthly",
-   "period": "2026-11",
-   "metrics": {
-    "revenue_k": "1018674"
-   },
-   "signals": {
-    "results": 0
-   }
-  },
-  {
-   "source": "TW-MOPS-archive",
-   "issuer": "精測",
-   "published": "2026-12-12",
-   "title": "6510 2026-11 月營收（資料更新日）",
-   "url": "https://raw.githubusercontent.com/show11805/market-pulse-public/main/revenue_monthly/months/2026-11.csv",
-   "category": "monthly",
-   "period": "2026-11",
-   "metrics": {
-    "revenue_k": "801204"
-   },
-   "signals": {
-    "results": 0
-   }
-  },
-  {
-   "source": "TW-MOPS-archive",
-   "issuer": "旺矽",
-   "published": "2026-12-12",
-   "title": "6223 2026-11 月營收（資料更新日）",
-   "url": "https://raw.githubusercontent.com/show11805/market-pulse-public/main/revenue_monthly/months/2026-11.csv",
-   "category": "monthly",
-   "period": "2026-11",
-   "metrics": {
-    "revenue_k": "2313103"
-   },
-   "signals": {
-    "results": 0
-   }
-  },
-  {
-   "source": "TW-MOPS-archive",
-   "issuer": "德宏",
-   "published": "2026-12-12",
-   "title": "5475 2026-11 月營收（資料更新日）",
-   "url": "https://raw.githubusercontent.com/show11805/market-pulse-public/main/revenue_monthly/months/2026-11.csv",
-   "category": "monthly",
-   "period": "2026-11",
-   "metrics": {
-    "revenue_k": "405444"
-   },
-   "signals": {
-    "results": 0
-   }
-  },
-  {
-   "source": "TW-MOPS-archive",
-   "issuer": "弘塑",
-   "published": "2026-12-12",
-   "title": "3131 2026-11 月營收（資料更新日）",
-   "url": "https://raw.githubusercontent.com/show11805/market-pulse-public/main/revenue_monthly/months/2026-11.csv",
-   "category": "monthly",
-   "period": "2026-11",
-   "metrics": {
-    "revenue_k": "838583"
-   },
-   "signals": {
-    "results": 0
-   }
-  },
-  {
-   "source": "TW-MOPS-archive",
-   "issuer": "富喬",
-   "published": "2026-12-12",
-   "title": "1815 2026-11 月營收（資料更新日）",
-   "url": "https://raw.githubusercontent.com/show11805/market-pulse-public/main/revenue_monthly/months/2026-11.csv",
-   "category": "monthly",
-   "period": "2026-11",
-   "metrics": {
-    "revenue_k": "1082779"
-   },
-   "signals": {
-    "results": 0
-   }
-  },
-  {
-   "source": "TW-MOPS-archive",
-   "issuer": "家登",
-   "published": "2026-12-12",
-   "title": "3680 2026-11 月營收（資料更新日）",
-   "url": "https://raw.githubusercontent.com/show11805/market-pulse-public/main/revenue_monthly/months/2026-11.csv",
-   "category": "monthly",
-   "period": "2026-11",
-   "metrics": {
-    "revenue_k": "996062"
-   },
-   "signals": {
-    "results": 0
-   }
-  },
-  {
-   "source": "TW-MOPS-archive",
-   "issuer": "均豪",
-   "published": "2026-12-12",
-   "title": "5443 2026-11 月營收（資料更新日）",
-   "url": "https://raw.githubusercontent.com/show11805/market-pulse-public/main/revenue_monthly/months/2026-11.csv",
-   "category": "monthly",
-   "period": "2026-11",
-   "metrics": {
-    "revenue_k": "678044"
-   },
-   "signals": {
-    "results": 0
-   }
-  },
-  {
-   "source": "TW-MOPS-archive",
-   "issuer": "台燿",
-   "published": "2026-12-12",
-   "title": "6274 2026-11 月營收（資料更新日）",
-   "url": "https://raw.githubusercontent.com/show11805/market-pulse-public/main/revenue_monthly/months/2026-11.csv",
-   "category": "monthly",
-   "period": "2026-11",
-   "metrics": {
-    "revenue_k": "6410503"
-   },
-   "signals": {
-    "results": 0
-   }
   },
   {
    "source": "CN-CNINFO",
