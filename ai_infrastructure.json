@@ -1,6 +1,6 @@
 {
  "version": 1,
- "collected_utc": "2026-12-17T22:03:46+00:00",
+ "collected_utc": "2026-12-18T10:15:12+00:00",
  "coverage": {
   "Loudoun": 2,
   "Chicago": 1,
@@ -28,8 +28,8 @@
  "sources": {
   "Loudoun_planning": {
    "state": "ok",
-   "checked_utc": "2026-12-17T22:03:46+00:00",
-   "last_ok_utc": "2026-12-17T22:03:46+00:00",
+   "checked_utc": "2026-12-18T10:15:12+00:00",
+   "last_ok_utc": "2026-12-18T10:15:12+00:00",
    "data": {
     "source": "https://www.loudoun.gov/6439/Data-Center-Dashboard",
     "layer": "https://services1.arcgis.com/MxjRokvPm7bjslyR/arcgis/rest/services/DataCenterParcel_SpatialJoin/FeatureServer/0",
@@ -62,8 +62,8 @@
   },
   "Loudoun_buildings": {
    "state": "ok",
-   "checked_utc": "2026-12-17T22:03:46+00:00",
-   "last_ok_utc": "2026-12-17T22:03:46+00:00",
+   "checked_utc": "2026-12-18T10:15:12+00:00",
+   "last_ok_utc": "2026-12-18T10:15:12+00:00",
    "data": {
     "source": "https://www.loudoun.gov/6439/Data-Center-Dashboard",
     "layer": "https://services1.arcgis.com/MxjRokvPm7bjslyR/arcgis/rest/services/Existing_DC_Buildings_Sept1_26/FeatureServer/0",
@@ -130,8 +130,8 @@
   },
   "Chicago_permits": {
    "state": "ok",
-   "checked_utc": "2026-12-17T22:03:46+00:00",
-   "last_ok_utc": "2026-12-17T22:03:46+00:00",
+   "checked_utc": "2026-12-18T10:15:12+00:00",
+   "last_ok_utc": "2026-12-18T10:15:12+00:00",
    "data": {
     "source": "https://data.cityofchicago.org/resource/ydr8-5enu.json",
     "unit": "permits mentioning data centers, including alterations",
@@ -158,9 +158,30 @@
   },
   "ERCOT_grid": {
    "state": "ok",
-   "checked_utc": "2026-12-17T22:03:46+00:00",
-   "last_ok_utc": "2026-12-17T22:03:46+00:00",
+   "checked_utc": "2026-12-18T10:15:12+00:00",
+   "last_ok_utc": "2026-12-18T10:15:12+00:00",
    "data": [
+    {
+     "month": "2026-11",
+     "url": "https://www.ercot.com/files/docs/2026/12/17/ERCOT-Monthly-Operational-Overview-November-2026.pdf",
+     "review_pages": {
+      "6": [
+       "energiz",
+       "request"
+      ],
+      "9": [
+       "energiz",
+       "approved"
+      ],
+      "13": [
+       "large load"
+      ],
+      "14": [
+       "large load"
+      ]
+     },
+     "unit": "system-wide large loads, not AI-only"
+    },
     {
      "month": "2026-10",
      "url": "https://www.ercot.com/files/docs/2026/11/17/ERCOT-Monthly-Operational-Overview-October-2026.pdf",
@@ -202,33 +223,12 @@
       ]
      },
      "unit": "system-wide large loads, not AI-only"
-    },
-    {
-     "month": "2026-08",
-     "url": "https://www.ercot.com/files/docs/2026/09/16/ERCOT-Monthly-Operational-Overview-August-2026.pdf",
-     "review_pages": {
-      "6": [
-       "energiz",
-       "request"
-      ],
-      "9": [
-       "energiz",
-       "approved"
-      ],
-      "13": [
-       "large load"
-      ],
-      "14": [
-       "large load"
-      ]
-     },
-     "unit": "system-wide large loads, not AI-only"
     }
    ]
   },
   "filings_MSFT": {
    "state": "quarterly_backup",
-   "checked_utc": "2026-12-17T22:03:46+00:00",
+   "checked_utc": "2026-12-18T10:15:12+00:00",
    "last_ok_utc": null,
    "primary_error": "HTTPError403",
    "data": {
@@ -271,7 +271,7 @@
   },
   "facts_MSFT": {
    "state": "quarterly_backup",
-   "checked_utc": "2026-12-17T22:03:46+00:00",
+   "checked_utc": "2026-12-18T10:15:12+00:00",
    "last_ok_utc": null,
    "primary_error": "not_checked",
    "data": {
@@ -406,7 +406,7 @@
   },
   "filings_AMZN": {
    "state": "quarterly_backup",
-   "checked_utc": "2026-12-17T22:03:46+00:00",
+   "checked_utc": "2026-12-18T10:15:12+00:00",
    "last_ok_utc": null,
    "primary_error": "not_checked",
    "data": {
@@ -449,7 +449,7 @@
   },
   "facts_AMZN": {
    "state": "quarterly_backup",
-   "checked_utc": "2026-12-17T22:03:46+00:00",
+   "checked_utc": "2026-12-18T10:15:12+00:00",
    "last_ok_utc": null,
    "primary_error": "not_checked",
    "data": {
@@ -566,7 +566,7 @@
   },
   "filings_GOOGL": {
    "state": "quarterly_backup",
-   "checked_utc": "2026-12-17T22:03:46+00:00",
+   "checked_utc": "2026-12-18T10:15:12+00:00",
    "last_ok_utc": null,
    "primary_error": "not_checked",
    "data": {
@@ -609,7 +609,7 @@
   },
   "facts_GOOGL": {
    "state": "quarterly_backup",
-   "checked_utc": "2026-12-17T22:03:46+00:00",
+   "checked_utc": "2026-12-18T10:15:12+00:00",
    "last_ok_utc": null,
    "primary_error": "not_checked",
    "data": {
@@ -686,7 +686,7 @@
   },
   "filings_META": {
    "state": "quarterly_backup",
-   "checked_utc": "2026-12-17T22:03:46+00:00",
+   "checked_utc": "2026-12-18T10:15:12+00:00",
    "last_ok_utc": null,
    "primary_error": "not_checked",
    "data": {
@@ -729,7 +729,7 @@
   },
   "facts_META": {
    "state": "quarterly_backup",
-   "checked_utc": "2026-12-17T22:03:46+00:00",
+   "checked_utc": "2026-12-18T10:15:12+00:00",
    "last_ok_utc": null,
    "primary_error": "not_checked",
    "data": {
@@ -770,7 +770,7 @@
   },
   "filings_ORCL": {
    "state": "quarterly_backup",
-   "checked_utc": "2026-12-17T22:03:46+00:00",
+   "checked_utc": "2026-12-18T10:15:12+00:00",
    "last_ok_utc": null,
    "primary_error": "not_checked",
    "data": {
@@ -813,7 +813,7 @@
   },
   "facts_ORCL": {
    "state": "quarterly_backup",
-   "checked_utc": "2026-12-17T22:03:46+00:00",
+   "checked_utc": "2026-12-18T10:15:12+00:00",
    "last_ok_utc": null,
    "primary_error": "not_checked",
    "data": {
@@ -906,7 +906,7 @@
   },
   "filings_D": {
    "state": "quarterly_backup",
-   "checked_utc": "2026-12-17T22:03:46+00:00",
+   "checked_utc": "2026-12-18T10:15:12+00:00",
    "last_ok_utc": null,
    "primary_error": "not_checked",
    "data": {
@@ -949,7 +949,7 @@
   },
   "facts_D": {
    "state": "quarterly_backup",
-   "checked_utc": "2026-12-17T22:03:46+00:00",
+   "checked_utc": "2026-12-18T10:15:12+00:00",
    "last_ok_utc": null,
    "primary_error": "not_checked",
    "data": {
@@ -1008,7 +1008,7 @@
   },
   "filings_DUK": {
    "state": "quarterly_backup",
-   "checked_utc": "2026-12-17T22:03:46+00:00",
+   "checked_utc": "2026-12-18T10:15:12+00:00",
    "last_ok_utc": null,
    "primary_error": "not_checked",
    "data": {
@@ -1051,7 +1051,7 @@
   },
   "facts_DUK": {
    "state": "quarterly_backup",
-   "checked_utc": "2026-12-17T22:03:46+00:00",
+   "checked_utc": "2026-12-18T10:15:12+00:00",
    "last_ok_utc": null,
    "primary_error": "not_checked",
    "data": {
@@ -1092,7 +1092,7 @@
   },
   "filings_AEP": {
    "state": "quarterly_backup",
-   "checked_utc": "2026-12-17T22:03:46+00:00",
+   "checked_utc": "2026-12-18T10:15:12+00:00",
    "last_ok_utc": null,
    "primary_error": "not_checked",
    "data": {
@@ -1135,7 +1135,7 @@
   },
   "facts_AEP": {
    "state": "quarterly_backup",
-   "checked_utc": "2026-12-17T22:03:46+00:00",
+   "checked_utc": "2026-12-18T10:15:12+00:00",
    "last_ok_utc": null,
    "primary_error": "not_checked",
    "data": {
@@ -1202,7 +1202,7 @@
   },
   "filings_VST": {
    "state": "quarterly_backup",
-   "checked_utc": "2026-12-17T22:03:46+00:00",
+   "checked_utc": "2026-12-18T10:15:12+00:00",
    "last_ok_utc": null,
    "primary_error": "not_checked",
    "data": {
@@ -1245,7 +1245,7 @@
   },
   "facts_VST": {
    "state": "quarterly_backup",
-   "checked_utc": "2026-12-17T22:03:46+00:00",
+   "checked_utc": "2026-12-18T10:15:12+00:00",
    "last_ok_utc": null,
    "primary_error": "not_checked",
    "data": {
@@ -1312,7 +1312,7 @@
   },
   "filings_PWR": {
    "state": "quarterly_backup",
-   "checked_utc": "2026-12-17T22:03:46+00:00",
+   "checked_utc": "2026-12-18T10:15:12+00:00",
    "last_ok_utc": null,
    "primary_error": "not_checked",
    "data": {
@@ -1355,7 +1355,7 @@
   },
   "facts_PWR": {
    "state": "quarterly_backup",
-   "checked_utc": "2026-12-17T22:03:46+00:00",
+   "checked_utc": "2026-12-18T10:15:12+00:00",
    "last_ok_utc": null,
    "primary_error": "not_checked",
    "data": {
@@ -1448,7 +1448,7 @@
   },
   "filings_EME": {
    "state": "quarterly_backup",
-   "checked_utc": "2026-12-17T22:03:46+00:00",
+   "checked_utc": "2026-12-18T10:15:12+00:00",
    "last_ok_utc": null,
    "primary_error": "not_checked",
    "data": {
@@ -1491,7 +1491,7 @@
   },
   "facts_EME": {
    "state": "quarterly_backup",
-   "checked_utc": "2026-12-17T22:03:46+00:00",
+   "checked_utc": "2026-12-18T10:15:12+00:00",
    "last_ok_utc": null,
    "primary_error": "not_checked",
    "data": {
@@ -1584,7 +1584,7 @@
   },
   "filings_FIX": {
    "state": "quarterly_backup",
-   "checked_utc": "2026-12-17T22:03:46+00:00",
+   "checked_utc": "2026-12-18T10:15:12+00:00",
    "last_ok_utc": null,
    "primary_error": "not_checked",
    "data": {
@@ -1627,7 +1627,7 @@
   },
   "facts_FIX": {
    "state": "quarterly_backup",
-   "checked_utc": "2026-12-17T22:03:46+00:00",
+   "checked_utc": "2026-12-18T10:15:12+00:00",
    "last_ok_utc": null,
    "primary_error": "not_checked",
    "data": {
@@ -1746,7 +1746,7 @@
   },
   "filings_VRT": {
    "state": "quarterly_backup",
-   "checked_utc": "2026-12-17T22:03:46+00:00",
+   "checked_utc": "2026-12-18T10:15:12+00:00",
    "last_ok_utc": null,
    "primary_error": "not_checked",
    "data": {
@@ -1789,7 +1789,7 @@
   },
   "facts_VRT": {
    "state": "quarterly_backup",
-   "checked_utc": "2026-12-17T22:03:46+00:00",
+   "checked_utc": "2026-12-18T10:15:12+00:00",
    "last_ok_utc": null,
    "primary_error": "not_checked",
    "data": {
@@ -1908,7 +1908,7 @@
   },
   "filings_ETN": {
    "state": "quarterly_backup",
-   "checked_utc": "2026-12-17T22:03:46+00:00",
+   "checked_utc": "2026-12-18T10:15:12+00:00",
    "last_ok_utc": null,
    "primary_error": "not_checked",
    "data": {
@@ -1951,7 +1951,7 @@
   },
   "facts_ETN": {
    "state": "quarterly_backup",
-   "checked_utc": "2026-12-17T22:03:46+00:00",
+   "checked_utc": "2026-12-18T10:15:12+00:00",
    "last_ok_utc": null,
    "primary_error": "not_checked",
    "data": {
@@ -2044,7 +2044,7 @@
   },
   "filings_DELL": {
    "state": "quarterly_backup",
-   "checked_utc": "2026-12-17T22:03:46+00:00",
+   "checked_utc": "2026-12-18T10:15:12+00:00",
    "last_ok_utc": null,
    "primary_error": "not_checked",
    "data": {
@@ -2087,7 +2087,7 @@
   },
   "facts_DELL": {
    "state": "quarterly_backup",
-   "checked_utc": "2026-12-17T22:03:46+00:00",
+   "checked_utc": "2026-12-18T10:15:12+00:00",
    "last_ok_utc": null,
    "primary_error": "not_checked",
    "data": {
@@ -2206,7 +2206,7 @@
   },
   "filings_HPE": {
    "state": "quarterly_backup",
-   "checked_utc": "2026-12-17T22:03:46+00:00",
+   "checked_utc": "2026-12-18T10:15:12+00:00",
    "last_ok_utc": null,
    "primary_error": "not_checked",
    "data": {
@@ -2249,7 +2249,7 @@
   },
   "facts_HPE": {
    "state": "quarterly_backup",
-   "checked_utc": "2026-12-17T22:03:46+00:00",
+   "checked_utc": "2026-12-18T10:15:12+00:00",
    "last_ok_utc": null,
    "primary_error": "not_checked",
    "data": {
@@ -2342,7 +2342,7 @@
   },
   "filings_SMCI": {
    "state": "quarterly_backup",
-   "checked_utc": "2026-12-17T22:03:46+00:00",
+   "checked_utc": "2026-12-18T10:15:12+00:00",
    "last_ok_utc": null,
    "primary_error": "not_checked",
    "data": {
@@ -2385,7 +2385,7 @@
   },
   "facts_SMCI": {
    "state": "quarterly_backup",
-   "checked_utc": "2026-12-17T22:03:46+00:00",
+   "checked_utc": "2026-12-18T10:15:12+00:00",
    "last_ok_utc": null,
    "primary_error": "not_checked",
    "data": {
@@ -2504,7 +2504,7 @@
   },
   "filings_NVDA": {
    "state": "quarterly_backup",
-   "checked_utc": "2026-12-17T22:03:46+00:00",
+   "checked_utc": "2026-12-18T10:15:12+00:00",
    "last_ok_utc": null,
    "primary_error": "not_checked",
    "data": {
@@ -2547,7 +2547,7 @@
   },
   "facts_NVDA": {
    "state": "quarterly_backup",
-   "checked_utc": "2026-12-17T22:03:46+00:00",
+   "checked_utc": "2026-12-18T10:15:12+00:00",
    "last_ok_utc": null,
    "primary_error": "not_checked",
    "data": {
@@ -2640,7 +2640,7 @@
   },
   "filings_AMD": {
    "state": "quarterly_backup",
-   "checked_utc": "2026-12-17T22:03:46+00:00",
+   "checked_utc": "2026-12-18T10:15:12+00:00",
    "last_ok_utc": null,
    "primary_error": "not_checked",
    "data": {
@@ -2683,7 +2683,7 @@
   },
   "facts_AMD": {
    "state": "quarterly_backup",
-   "checked_utc": "2026-12-17T22:03:46+00:00",
+   "checked_utc": "2026-12-18T10:15:12+00:00",
    "last_ok_utc": null,
    "primary_error": "not_checked",
    "data": {
@@ -2776,7 +2776,7 @@
   },
   "filings_EQIX": {
    "state": "quarterly_backup",
-   "checked_utc": "2026-12-17T22:03:46+00:00",
+   "checked_utc": "2026-12-18T10:15:12+00:00",
    "last_ok_utc": null,
    "primary_error": "not_checked",
    "data": {
@@ -2819,7 +2819,7 @@
   },
   "facts_EQIX": {
    "state": "quarterly_backup",
-   "checked_utc": "2026-12-17T22:03:46+00:00",
+   "checked_utc": "2026-12-18T10:15:12+00:00",
    "last_ok_utc": null,
    "primary_error": "not_checked",
    "data": {
@@ -2886,7 +2886,7 @@
   },
   "filings_DLR": {
    "state": "quarterly_backup",
-   "checked_utc": "2026-12-17T22:03:46+00:00",
+   "checked_utc": "2026-12-18T10:15:12+00:00",
    "last_ok_utc": null,
    "primary_error": "not_checked",
    "data": {
@@ -2929,7 +2929,7 @@
   },
   "facts_DLR": {
    "state": "quarterly_backup",
-   "checked_utc": "2026-12-17T22:03:46+00:00",
+   "checked_utc": "2026-12-18T10:15:12+00:00",
    "last_ok_utc": null,
    "primary_error": "not_checked",
    "data": {
@@ -2970,7 +2970,7 @@
   },
   "filings_CRWV": {
    "state": "quarterly_backup",
-   "checked_utc": "2026-12-17T22:03:46+00:00",
+   "checked_utc": "2026-12-18T10:15:12+00:00",
    "last_ok_utc": null,
    "primary_error": "not_checked",
    "data": {
@@ -3013,7 +3013,7 @@
   },
   "facts_CRWV": {
    "state": "quarterly_backup",
-   "checked_utc": "2026-12-17T22:03:46+00:00",
+   "checked_utc": "2026-12-18T10:15:12+00:00",
    "last_ok_utc": null,
    "primary_error": "not_checked",
    "data": {
@@ -3080,8 +3080,8 @@
   },
   "news_AWS": {
    "state": "ok",
-   "checked_utc": "2026-12-17T22:03:46+00:00",
-   "last_ok_utc": "2026-12-17T22:03:46+00:00",
+   "checked_utc": "2026-12-18T10:15:12+00:00",
+   "last_ok_utc": "2026-12-18T10:15:12+00:00",
    "data": {
     "source": "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
     "items": [
@@ -3089,6 +3089,18 @@
       "published": "2026-12-17",
       "title": "AWS User Experience Customization is now available in the AWS GovCloud (US) Regions",
       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-uxc-aws-regions-aws-govcloud-us",
+      "stage": "candidate_only"
+     },
+     {
+      "published": "2026-12-17",
+      "title": "Amazon EC2 C9g, C9gd, M9g, and M9gd instances are now available in AWS Asia Pacific (Mumbai) region",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-c9g-m9g-instances-aws-asia-pacific-mumbai/",
+      "stage": "candidate_only"
+     },
+     {
+      "published": "2026-12-17",
+      "title": "Amazon SageMaker Flexible Training Plans now support training and inference on same capacity",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-training-plans-fungibility/",
       "stage": "candidate_only"
      },
      {
@@ -3107,6 +3119,12 @@
       "published": "2026-12-16",
       "title": "Amazon EC2 M8a instances now available in the Europe (Stockholm) Region",
       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-stockholm/",
+      "stage": "candidate_only"
+     },
+     {
+      "published": "2026-12-16",
+      "title": "Amazon MSK Replicator is now available in AWS European Sovereign Cloud (Germany) region",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-msk-replicator-additional-aws-region-european-sovereign-cloud",
       "stage": "candidate_only"
      },
      {
@@ -3192,12 +3210,6 @@
       "title": "AWS Quick is now available in the Europe (Paris) Region",
       "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-available-europe-paris-region/",
       "stage": "candidate_only"
-     },
-     {
-      "published": "2026-12-09",
-      "title": "AWS Workload Credentials Provider now supports Region failover for AWS Secrets Manager",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-workload-credentials-provider-failover/",
-      "stage": "candidate_only"
      }
     ],
     "publisher": "AWS"
@@ -3205,8 +3217,8 @@
   },
   "news_GoogleCloud": {
    "state": "ok",
-   "checked_utc": "2026-12-17T22:03:46+00:00",
-   "last_ok_utc": "2026-12-17T22:03:46+00:00",
+   "checked_utc": "2026-12-18T10:15:12+00:00",
+   "last_ok_utc": "2026-12-18T10:15:12+00:00",
    "data": {
     "source": "https://cloudblog.withgoogle.com/rss/",
     "items": [],
@@ -3215,8 +3227,8 @@
   },
   "news_Microsoft": {
    "state": "ok",
-   "checked_utc": "2026-12-17T22:03:46+00:00",
-   "last_ok_utc": "2026-12-17T22:03:46+00:00",
+   "checked_utc": "2026-12-18T10:15:12+00:00",
+   "last_ok_utc": "2026-12-18T10:15:12+00:00",
    "data": {
     "source": "https://blogs.microsoft.com/feed/",
     "items": [],
@@ -3225,8 +3237,8 @@
   },
   "news_NVIDIA": {
    "state": "ok",
-   "checked_utc": "2026-12-17T22:03:46+00:00",
-   "last_ok_utc": "2026-12-17T22:03:46+00:00",
+   "checked_utc": "2026-12-18T10:15:12+00:00",
+   "last_ok_utc": "2026-12-18T10:15:12+00:00",
    "data": {
     "source": "https://blogs.nvidia.com/feed/",
     "items": [
