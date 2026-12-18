@@ -23,6 +23,10 @@ URL_TWSE_CACHE = "https://raw.githubusercontent.com/show11805/tw-stock-breadth/m
 URL_TPEX_CACHE = "https://raw.githubusercontent.com/show11805/tw-stock-breadth/main/data/tpex_cache.json.gz"
 URL_INDEX_OHLC = "https://raw.githubusercontent.com/show11805/tw-stock-breadth/main/data/index_ohlc.json"
 URL_PULSE_PUBLIC = "https://raw.githubusercontent.com/show11805/market-pulse-public/main/pulse_latest.json"
+URL_GLOBAL_NEWS = "https://raw.githubusercontent.com/show11805/market-pulse-public/main/global_news.json"
+URL_INDUSTRY_PRIMARY = "https://raw.githubusercontent.com/show11805/market-pulse-public/main/industry_primary.json"
+URL_CORP_RADAR = "https://raw.githubusercontent.com/show11805/tw-corp-radar/main/data/radar_latest.json"
+URL_AI_IR = "https://raw.githubusercontent.com/show11805/market-pulse-public/main/ai_ir.json"
 
 PAT_CODE = re.compile(r"(?<![0-9A-Za-z])([1-9]\d{3})(?![0-9A-Za-z])")
 TAIPEI_TZ = dt.timezone(dt.timedelta(hours=8), name="Asia/Taipei")
@@ -549,6 +553,136 @@ def render_pool_table(rows: list[dict[str, Any]]) -> str:
     return "".join(parts)
 
 
+def build_news_digest(out_dir: str, hours: int = 40, max_news: int = 40) -> dict[str, Any]:
+    """從公開 GitHub 快照前置篩選高訊號消息，產出精簡 news_digest.json（容錯不阻斷主流程）。"""
+    now_utc = dt.datetime.now(dt.timezone.utc)
+    cutoff = now_utc - dt.timedelta(hours=hours)
+    result: dict[str, Any] = {
+        "generated_taipei": dt.datetime.now(TAIPEI_TZ).strftime("%Y-%m-%d %H:%M"),
+        "window_hours": hours,
+        "global_news": {"collected_utc": None, "selected": 0, "items": []},
+        "industry_primary": {"collected_utc": None, "selected": 0, "items": []},
+        "corp_radar": {"news_date": None, "insider_date": None, "summary": {}},
+        "ai_ir": {"checked_utc": None, "status_counts": {}},
+        "errors": [],
+    }
+
+    def _parse_iso(val: Any) -> dt.datetime | None:
+        if not val or not isinstance(val, str):
+            return None
+        try:
+            d = dt.datetime.fromisoformat(val.replace("Z", "+00:00"))
+            return d if d.tzinfo else d.replace(tzinfo=dt.timezone.utc)
+        except ValueError:
+            return None
+
+    # 1. global_news.json（優先保留有 summary 摘錄的新聞）
+    try:
+        gn = fetch_json_opt(URL_GLOBAL_NEWS, timeout=20)
+        if isinstance(gn, dict):
+            result["global_news"]["collected_utc"] = gn.get("collected_utc")
+            fresh: list[dict[str, Any]] = []
+            for it in (gn.get("items") or []):
+                pub = _parse_iso(it.get("published"))
+                if not pub or pub < cutoff or pub > now_utc + dt.timedelta(hours=2):
+                    continue
+                fresh.append(it)
+            fresh.sort(
+                key=lambda x: (
+                    bool(x.get("summary")),
+                    x.get("kind") == "publisher",
+                    x.get("published") or "",
+                ),
+                reverse=True,
+            )
+            picked = [
+                {
+                    "region": x.get("region"),
+                    "published": x.get("published"),
+                    "source": x.get("source"),
+                    "tags": x.get("tags"),
+                    "title": x.get("title"),
+                    "summary": x.get("summary"),
+                    "evidence_type": x.get("evidence_type"),
+                    "url": x.get("url"),
+                }
+                for x in fresh[:max_news]
+            ]
+            result["global_news"]["selected"] = len(picked)
+            result["global_news"]["items"] = picked
+            result["global_news"]["window_total"] = len(fresh)
+    except Exception as exc:
+        result["errors"].append(f"global_news:{type(exc).__name__}")
+
+    # 2. industry_primary.json
+    try:
+        ip = fetch_json_opt(URL_INDUSTRY_PRIMARY, timeout=20)
+        if isinstance(ip, dict):
+            result["industry_primary"]["collected_utc"] = ip.get("collected_utc")
+            ip_items = []
+            for it in (ip.get("items") or []):
+                d_str = str(it.get("published") or it.get("date") or "")[:10]
+                if not d_str:
+                    continue
+                ip_items.append({
+                    "source": it.get("source"),
+                    "region": it.get("region"),
+                    "company": it.get("company") or it.get("name"),
+                    "date": d_str,
+                    "title": it.get("title"),
+                    "signals": it.get("signals"),
+                    "url": it.get("url"),
+                })
+            ip_items.sort(key=lambda x: x.get("date") or "", reverse=True)
+            result["industry_primary"]["selected"] = min(25, len(ip_items))
+            result["industry_primary"]["items"] = ip_items[:25]
+    except Exception as exc:
+        result["errors"].append(f"industry_primary:{type(exc).__name__}")
+
+    # 3. tw-corp-radar radar_latest.json
+    try:
+        cr = fetch_json_opt(URL_CORP_RADAR, timeout=20)
+        if isinstance(cr, dict):
+            result["corp_radar"]["news_date"] = cr.get("news_date")
+            result["corp_radar"]["insider_date"] = cr.get("insider_date")
+            for k in ("total_news", "high_signal_count", "self_eps_count", "risk_alert_count", "insider_count", "insider_a_count"):
+                if k in cr:
+                    result["corp_radar"]["summary"][k] = cr.get(k)
+            if isinstance(cr.get("stats"), dict):
+                result["corp_radar"]["summary"].update(cr["stats"])
+    except Exception as exc:
+        result["errors"].append(f"corp_radar:{type(exc).__name__}")
+
+    # 4. ai_ir.json 狀態統計
+    try:
+        ir = fetch_json_opt(URL_AI_IR, timeout=20)
+        if isinstance(ir, dict):
+            result["ai_ir"]["checked_utc"] = ir.get("checked_utc")
+            counts: dict[str, int] = {}
+            for iss in (ir.get("issuers") or {}).values():
+                if isinstance(iss, dict):
+                    st = str(iss.get("status") or "unknown")
+                    counts[st] = counts.get(st, 0) + 1
+            result["ai_ir"]["status_counts"] = counts
+    except Exception as exc:
+        result["errors"].append(f"ai_ir:{type(exc).__name__}")
+
+    out_path = os.path.join(out_dir, "news_digest.json")
+    with open(out_path, "w", encoding="utf-8") as f:
+        json.dump(result, f, ensure_ascii=False, indent=1)
+    return result
+
+
+def is_alert_stock(row: dict[str, Any]) -> bool:
+    """異動／有消息才列：單日漲跌逾 ±4%、土洋對作、外資賣投信接、注意或處置。"""
+    d1 = row.get("d1")
+    if d1 is not None and abs(d1) >= 4.0:
+        return True
+    tags = set(row.get("tags") or [])
+    alert_tags = {"注意", "處置", "外資賣・投信接", "土洋對作"}
+    return bool(tags & alert_tags)
+
+
 def main() -> None:
     ap = argparse.ArgumentParser(description="每日財經晚報前置摘要與盤後快取計算工具")
     ap.add_argument("--out-dir", default="ev_work")
@@ -659,6 +793,13 @@ def main() -> None:
     otc_now = otc_items[-1][1][3] if otc_items else None
     otc_prev = otc_items[-2][1][3] if len(otc_items) >= 2 else None
 
+    # 異動股精簡清單（對齊「異動／有消息才列」原則）
+    alert_pool_items: dict[str, list[dict[str, Any]]] = {
+        pid: [r for r in rows if is_alert_stock(r)]
+        for pid, rows in pool_metrics.items()
+    }
+    news_digest = build_news_digest(args.out_dir)
+
     market_digest = {
         "generated_taipei": dt.datetime.now(TAIPEI_TZ).strftime("%Y-%m-%d %H:%M"),
         "twse_latest": tw_latest,
@@ -683,7 +824,14 @@ def main() -> None:
             "mops_watchlist": alerts_mops.get("mops_watchlist"),
         },
         "pool_summaries": pool_summaries,
+        "alert_pool_items": alert_pool_items,
         "pools": pool_metrics,
+        "news_digest_summary": {
+            "global_news_selected": news_digest["global_news"]["selected"],
+            "industry_primary_selected": news_digest["industry_primary"]["selected"],
+            "corp_radar_news_date": news_digest["corp_radar"]["news_date"],
+            "errors": news_digest["errors"],
+        },
     }
     with open(os.path.join(args.out_dir, "market_digest.json"), "w", encoding="utf-8") as f:
         json.dump(market_digest, f, ensure_ascii=False, indent=1)
