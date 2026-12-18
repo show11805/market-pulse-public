@@ -8,6 +8,10 @@ on:
       - AI investor relations freshness
       - AI infrastructure signals
       - Public data health
+      - Industry primary disclosures
+      - Daily foreign TX futures
+      - Taiwan premarket calendar
+      - Market research archive
     types: [completed]
     branches: [main]
 
