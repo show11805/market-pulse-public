@@ -1,11 +1,11 @@
 {
  "version": 1,
- "collected_utc": "2026-12-18T03:25:31+00:00",
+ "collected_utc": "2026-12-18T09:27:50+00:00",
  "status": {
   "JP 2026-12-18": {
-   "state": "HTTPError404",
-   "observed": 0,
-   "selected": 0
+   "state": "ok",
+   "observed": 359,
+   "selected": 2
   },
   "JP 2026-12-17": {
    "state": "ok",
@@ -163,8 +163,8 @@
    "selected": 3
   }
  },
- "current_matches": 338,
- "retained": 392,
+ "current_matches": 340,
+ "retained": 394,
  "items": [
   {
    "source": "CN-CNINFO",
@@ -190,6 +190,31 @@
    "signals": {
     "results": 0
    }
+  },
+  {
+   "source": "JP-TDnet",
+   "issuer": "マルマエ",
+   "published": "2026-12-18",
+   "title": "譲渡制限付株式報酬としての自己株式の処分に関するお知らせ",
+   "url": "https://www.release.tdnet.info/inbs/140120261218599515.pdf",
+   "category": "filing",
+   "signals": {
+    "orders": 1,
+    "results": 2
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "JP-TDnet",
+   "issuer": "アルバック",
+   "published": "2026-12-18",
+   "title": "（開示事項の経過）連結子会社の異動（株式譲渡）完了に関するお知らせ",
+   "url": "https://www.release.tdnet.info/inbs/140120261217598753.pdf",
+   "category": "filing",
+   "signals": {
+    "results": 1
+   },
+   "scan": "text_first60"
   },
   {
    "source": "KR-IR",
