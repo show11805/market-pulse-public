@@ -1,0 +1,43 @@
+name: Auto Retry Failed Workflows
+
+on:
+  workflow_run:
+    workflows:
+      - Global industry news index
+      - Market Pulse Snapshot
+      - AI investor relations freshness
+      - AI infrastructure signals
+      - Public data health
+    types: [completed]
+    branches: [main]
+
+permissions:
+  actions: write
+  contents: read
+
+concurrency:
+  group: auto-retry-${{ github.event.workflow_run.id }}
+  cancel-in-progress: false
+
+jobs:
+  retry-if-failed:
+    if: >-
+      github.event.workflow_run.conclusion == 'failure' &&
+      github.event.workflow_run.run_attempt < 3
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Backoff and rerun failed jobs
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_ID: ${{ github.event.workflow_run.id }}
+          RUN_NAME: ${{ github.event.workflow_run.name }}
+          RUN_ATTEMPT: ${{ github.event.workflow_run.run_attempt }}
+          REPO: ${{ github.repository }}
+        run: |
+          echo "偵測到失敗：$RUN_NAME (run_id=$RUN_ID, attempt=$RUN_ATTEMPT)"
+          SLEEP_SEC=$((RUN_ATTEMPT * 30))
+          echo "等待 ${SLEEP_SEC} 秒後自動重連並重跑失敗項目（最多 3 次嘗試）..."
+          sleep "$SLEEP_SEC"
+          gh api -X POST "repos/${REPO}/actions/runs/${RUN_ID}/rerun-failed-jobs"
+          echo "已觸發自動重試：$RUN_NAME (#${RUN_ID})"
