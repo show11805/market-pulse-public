@@ -213,12 +213,18 @@ def main():
                             f'{T.year-1911}{T:%m%d}' in str(r)])
         return 0
     # 2. 當日上櫃行情（最多等 40 分鐘）
+    #    連不上或回應異常時也進入等待重試，不直接失敗
+    otc_err = ''
     for i in range(9):
-        otc_json = fetch(f'{OTC}afterTrading/dailyQuotes?date={T:%Y%%2F%m%%2F%d}&type=EW&response=json')
+        try:
+            otc_json = fetch(f'{OTC}afterTrading/dailyQuotes?date={T:%Y%%2F%m%%2F%d}&type=EW&response=json')
+        except RuntimeError as e:
+            otc_json, otc_err = {}, str(e)
+            print(f'[第 {i + 1}/9 次] {otc_err}，5 分鐘後重試', flush=True)
         if otc_json.get('tables') and len(otc_json['tables'][0].get('data') or []) > 500:
             break
         if i == 8:
-            raise ValueError('櫃買中心當日行情 40 分鐘內仍未公布')
+            raise RuntimeError(otc_err or '櫃買中心當日行情 40 分鐘內仍未公布')
         time.sleep(300)
     today, tw_change = parse_quotes(T, listed, otc_json)
     with gzip.open(CACHE / f'{T}.json.gz', 'wt', encoding='utf-8') as out:
