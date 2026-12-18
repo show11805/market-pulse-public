@@ -1,17 +1,41 @@
 {
  "version": 1,
- "generated_utc": "2026-12-18T17:43:54+00:00",
+ "generated_utc": "2026-12-18T21:44:05+00:00",
  "window_hours": 40,
  "global_news": {
-  "collected_utc": "2026-12-18T17:43:33+00:00",
-  "window_total": 459,
+  "collected_utc": "2026-12-18T21:43:48+00:00",
+  "window_total": 427,
   "evidence_counts": {
-   "headline_only": 1144,
-   "publisher_feed_content": 68,
+   "publisher_feed_content": 70,
+   "headline_only": 1158,
    "article_excerpt": 187,
    "publisher_abstract": 25
   },
   "items": [
+   {
+    "region": "Global",
+    "published": "2026-12-18T21:30:00+00:00",
+    "source": "Tom’s Hardware",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "15-year-old AMD GPUs get a Vulkan update thanks to a lone Valve developer",
+    "summary": "Valve developer Timur Kristóf has once again updated the AMD GCN 1.0 GPUs , which are now 15 years old.",
+    "evidence_type": "publisher_feed_content",
+    "url": "https://www.tomshardware.com/pc-components/gpu-drivers/15-year-old-amd-gpus-get-a-vulkan-update-thanks-to-a-lone-valve-developer-select-radeon-hd-7000-and-rx-200-gpus-make-better-use-of-limited-vram-and-get-a-cache-sync-bug-fix"
+   },
+   {
+    "region": "Global",
+    "published": "2026-12-18T20:30:00+00:00",
+    "source": "Tom’s Hardware",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "Nintendo patent filing details AI trick for shrinking game files without losing quality",
+    "summary": "A recently published Nintendo patent application , titled Lossless Neural Compression With Hardware-Efficient Separable Tensor Transform Networks , describes a method for lossless data compression by …",
+    "evidence_type": "publisher_feed_content",
+    "url": "https://www.tomshardware.com/video-games/nintendo/nintendo-patent-filing-details-ai-trick-for-shrinking-game-files-without-losing-quality-tech-aims-to-skirt-cartridge-storage-and-cut-loading-times"
+   },
    {
     "region": "Global",
     "published": "2026-12-18T16:00:00+00:00",
@@ -469,36 +493,68 @@
     "summary": "IT之家 12 月 18 日消息，LG 电子官方 12 月 17 日宣布，将在 CES 2027 展会上推出迄今为止亮度最高的 Ultragear 5K2K OLED 游戏显示器 ，该显示器还将配备 AI 助手。",
     "evidence_type": "article_excerpt",
     "url": "https://www.ithome.com/1/043/849.htm"
-   },
-   {
-    "region": "JP",
-    "published": "2026-12-18T02:00:00+00:00",
-    "source": "ITmedia",
-    "tags": [
-     "PCB"
-    ],
-    "title": "高周波GaNはSiC基板からGaN基板へ？ 強みと課題を聞く",
-    "summary": "三菱電機は、GaN基板を採用した高周波GaNトランジスタで、結晶欠陥に起因する周波数分散を大幅に抑制できることを実証した。",
-    "evidence_type": "publisher_abstract",
-    "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/18/news070.html"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-18T01:35:04+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "工信部：加强电话卡入网风控和渠道管理，强化终端反诈防护能力，加快推进 AI 赋能反诈治理",
-    "summary": "要全力提升技术防范能力， 加快推进 AI 赋能反诈治理 ，精准监测识别处置各类涉诈资源，实现反诈治理智能化。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/043/837.htm"
    }
   ]
  },
  "robotics_news": {
   "count": 15,
   "items": [
+   {
+    "region": "JP",
+    "published": "2026-12-18T21:15:01+00:00",
+    "source": "西日本新聞me",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "安川電機のコーポレートロゴ - 安川電機がAI人型ロボを2028年に市場投入へ 「ヒューマノイド開発本部」を来年3月新設 - 写真・画像(1/1)",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBRS3cwakpnUVgyeHdZZUpFM0Y2TkYzTmNVVGpDS0tRd0F3cDY0Wmo4Tk9EUmpELUlzRTRVTGRvYUlOLUQ5dTdseXJndGxHaUFqWFdsaHdxZw?oc=5"
+   },
+   {
+    "region": "JP",
+    "published": "2026-12-18T21:00:00+00:00",
+    "source": "西日本新聞me",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "安川電機がAI人型ロボを2028年に市場投入へ 「ヒューマノイド開発本部」を来年3月新設",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBHcmdDa0NDcTZrWkZzYkdMMm96c2IyMGNlRVkxYnkwdjF5Q2V2ZmpsS2NSR0ZGbTFKUkQyUFhLdjVqY3dzeGdXUXlYMFBIUC04QmJ3Ynhn?oc=5"
+   },
+   {
+    "region": "Global",
+    "published": "2026-12-18T20:52:27+00:00",
+    "source": "Robotics & Automation News",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "GUMA Robots introduces software for autonomous industrial robot fleets",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPT0g3Mlk2NHA0a1dQdndHMDJvOVpYZ3lvaDhxbFJpa2JxUVR6X2I1ODZLMWdlcnQ0LTgzNkZWMm1vMjE2Q1VpMFhOamZXZ2EwUGNURFFNdnFwMUM5ajBJNGxwSUhFQWR4RUJOWWxjVjhiYU12LS1ZbldUZFgxUVJGVzJHVEU3RUZEX3p5TU8yRnZzNEdZWVVqeVVEWFhxOFF1VkZzY1BRM2J2Q041SW1EM0lBZXBkTFBTeG9NeVd0cnY2VUQ5a0E?oc=5"
+   },
+   {
+    "region": "Global",
+    "published": "2026-12-18T17:51:06+00:00",
+    "source": "Robotics & Automation News",
+    "tags": [
+     "Space",
+     "Robotics"
+    ],
+    "title": "Deep Robotics launches heavy-duty wheeled-legged robot",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQS01mY3ZnTEFzTWRMR0ZMVHFYbmtIalR6WFJYMktVOHNUN2UyQXZ0eG04MkI1bXJTOE9VMEpEUHN2T0FlNEVzdWViTzhTWXZkajFuUWQxbTZRUWY1S2w5SEhzcXhsdlByV0RvbmRxZERRUTJJNU1xcmdob19CRXdNMVp2cm5GWC0tRGxaQmc5WWxVbnFiUzMwcDlkX0VpWTdTanRfRUo4UXZXYmxZeHhZbA?oc=5"
+   },
+   {
+    "region": "Global",
+    "published": "2026-12-18T16:20:34+00:00",
+    "source": "Robotics Tomorrow",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "Your robot vendor may change. Your fleet still needs service",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSUc2SThjaXRZTnFyaHM2a21aTW9NUUp3SGdMRXJmbVhyb2JfRVJ0bTFmOUV0cEM2cWlDZkNRWDNQTVJrSGpxdlNjQXJZa0VjS05DRWZ5RnlzQ2xlMzREZkgzSUVPYmpidTFrQ28yY0NzNm1mbFRxcXBaSjRQbTZsVUVQVVdNZHJWQS0wMktWMHFpb3d3RFJKLWtQYWNPeGpFbGZMRFBzeXo1Q1FxSURPLS1RRQ?oc=5"
+   },
    {
     "region": "JP",
     "published": "2026-12-18T14:00:40+00:00",
@@ -509,17 +565,6 @@
     "title": "エディオンなんば本店にて、ヒューマノイドロボットによる店頭案内・商品説明の実証実験を開始",
     "evidence_type": "headline_only",
     "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1ZbVNNQjVpbGs1ZHZYUllPY09rX25KUVZVUGZySzdQeHNEQ0xpV21ITS0xN0gtSU41NUJ4T3E5ZVNWbWM?oc=5"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-18T13:46:36+00:00",
-    "source": "Robotics Tomorrow",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "Your robot vendor may change. Your fleet still needs service",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSUc2SThjaXRZTnFyaHM2a21aTW9NUUp3SGdMRXJmbVhyb2JfRVJ0bTFmOUV0cEM2cWlDZkNRWDNQTVJrSGpxdlNjQXJZa0VjS05DRWZ5RnlzQ2xlMzREZkgzSUVPYmpidTFrQ28yY0NzNm1mbFRxcXBaSjRQbTZsVUVQVVdNZHJWQS0wMktWMHFpb3d3RFJKLWtQYWNPeGpFbGZMRFBzeXo1Q1FxSURPLS1RRQ?oc=5"
    },
    {
     "region": "JP",
@@ -601,6 +646,17 @@
    },
    {
     "region": "Global",
+    "published": "2026-12-18T07:03:39+00:00",
+    "source": "Rare Earth Exchanges",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "China Humanoid Robot Standards and NdFeB Magnet Risk",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5WaURlcGxQRlc5RGpSRHY3WWNzLThRbFVTMVlmaUR4ejFhRzNkNnYwQWJZVmc5bldKV2xfdE4tZVp0X01pemN4ZUtYMkxibE56UjR2aGdQcFdmNC13NlZJTF9rNjRjN1BiWnNGX0t1ek5JUnNjWGc?oc=5"
+   },
+   {
+    "region": "Global",
     "published": "2026-12-18T06:56:38+00:00",
     "source": "TechStory",
     "tags": [
@@ -610,66 +666,11 @@
     "title": "Pudu Robotics to Showcase Six-Line Portfolio and Embodied AI Advances at CES 2027",
     "evidence_type": "headline_only",
     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaU03c1dzZ0ZVVEJSNWF1ZEUtMzNSSVFBVVZiVmpvU0I3b1BMR3YxTnpGMERjVlVXTUR2NG1NZVR5aGtmTzh4SzNzc2VXZmFjSFhsLWJLRXJQOTBfVDBFZldfTG1IOXZJQmFrRkFyRWd0czRmSzJDUzVNV2VNWGktQ1dTTXNzc0g4cVlCUmtEbk5aYm8tX1RzZFpxWkFDX2ctNnlmbDR3?oc=5"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-18T06:40:29+00:00",
-    "source": "Bisinfotech",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "Agility Robotics to Bring Next-Generation Humanoid Robot Capabilities at CES 2027",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWGdya2xnTHdORFRuRTZHM1pWZjBPSUdIR3BNV01ObUZHTlViaG54SlVfVWRpOGQ5RENXU1lYUGd4dmh4N0diYlplcmNLYTI3VzY2alRGUmlnMDE0NU9uemc2VlFaX0gtb2RzeXVPdkZKa1pFVjBzX1pmU1RwNDU3VURrZzBYZ09DN0c2RHFUSjJ4bkVWY2NVQ1RDdkFKNE91MnhIV1N3S1NPenpid3Fn?oc=5"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-18T05:15:02+00:00",
-    "source": "Escudo Digital",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "Following the unveiling of China's \"robot soldier\", where does Europe stand in the robotics race?",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTHBfZlNMRGV5bnFva1d2M192bk44M09tVHZmSDdna1o5OUY2Q1NTNURzVTIxOVBidWRxNmRGOEk3UUhvajZ4Y0VKeG5TRGZXQzk1VG1nak1jdkdpbXVlRkJXM3BKWWVIREd1TmVoQjhOdUJTdzFJZFU2bkVEQjVGM0lQdXNma2JEUXB2UU1IVWR1MXVhVllwQ2ZFX1pCZ3AtOTVaNnVLeWdNcTJ5eld6S3haUVQwQUV0a0lGVzAyV3pUS2ZRWkQ5dg?oc=5"
-   },
-   {
-    "region": "JP",
-    "published": "2026-12-18T04:59:00+00:00",
-    "source": "流通ニュース",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "エディオンなんば本店／人型ロボットが商品説明など行う実証実験12月19日開始",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE54UFFGQkdzdXJoQ29BRVhoVHJkWlJkU29UbmhJU2NPdVRIMlAxM2hiOWVKUUhJMm8yUGotMUVUWUZJM19yVU9PTzBNdUYyZTZKZU9BNg?oc=5"
-   },
-   {
-    "region": "JP",
-    "published": "2026-12-18T04:54:34+00:00",
-    "source": "株式会社インプレス",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "エディオンなんば本店、人型ロボットで接客実証 2体が商品説明や館内案内を担当、AI製品の体験コーナーも新設",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE42d19Md2dnRjBxRUg1QXJJazJQSVkzeDR0OFV3R1kzWHZxV1FYand3WW4tRDAtMXJOXzJGZVJXM2RqX1NMS0Ftd3B5dFhsWXA0Vnd4ZlFmUUpadExzYWFaNDJmMA?oc=5"
-   },
-   {
-    "region": "JP",
-    "published": "2026-12-18T04:46:00+00:00",
-    "source": "株式会社共同通信社",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "エディオンなんば本店、人型ロボットによる接客実験 AI家電の体験コーナーも新設",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBmMEg4WXlBNmN1YTdMZmJjd3laMkJmR1Frd2VYVE1YWFNBVnNCZ1RzNFdJcHJEeUJ0NlcxSjc1U2htdENhYm9iTXFuU1gwN3ZGN2tGZi1RUTNJbnMt?oc=5"
    }
   ]
  },
  "industry_primary": {
-  "collected_utc": "2026-12-18T13:37:56+00:00",
+  "collected_utc": "2026-12-18T21:16:12+00:00",
   "items": [
    {
     "source": "CN-CNINFO",
