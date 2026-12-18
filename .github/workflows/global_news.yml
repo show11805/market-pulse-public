@@ -50,6 +50,8 @@ jobs:
           search('Global','en-US','US','site:trendforce.com OR site:semianalysis.com OR site:omdia.tech.informa.com OR site:techinsights.com OR site:yolegroup.com')
           search('Global','en-US','US','site:lightcounting.com OR site:cignal.ai OR site:delloro.com OR site:spacenews.com')
           search('Global','en-US','US','AI server OR co-packaged optics OR advanced packaging OR data center cooling')
+          search('Global','en-US','US','humanoid robot OR Optimus OR NVIDIA Isaac OR industrial robotics OR Fanuc OR Yaskawa')
+          search('JP','ja','JP','ファナック OR 安川電機 OR ハーモニックドライブ OR ヒューマノイドロボット')
           feeds += [('Global','SpaceNews','https://spacenews.com/feed/'),
                     ('Global','SemiAnalysis','https://semianalysis.com/feed/'),
                     ('Global','TrendForce','https://www.trendforce.com/news/feed/'),
@@ -114,6 +116,7 @@ jobs:
                       'Optics':r'CPO|光通|光模|光電|광통신|optical|optics|photonics',
                       'Cooling':'散热|液冷|냉각|cooling|thermal',
                       'Space':'衛星|卫星|위성|satellite|spacecraft|launch|spacex|starlink',
+                      'Robotics':'robot|robotics|humanoid|actuator|Optimus|GR00T|Isaac|Fanuc|Yaskawa|人形機器人|協作機器人|機械手臂|減速機|滾珠螺桿|機器人|ロボット|ヒューマノイド|ファナック|安川|로봇|휴머노이드|机器人|减速器',
                       'Chips':'chip|semiconductor|半導体|半导体|반도체|HBM|DRAM|封装|packaging|패키지|하이닉스|パッケージ',
                       'AI/DC':r'\bAI\b|人工智能|生成AI|인공지능|GPU|server|data cent|服务器|データセンター|데이터센터'}
 
