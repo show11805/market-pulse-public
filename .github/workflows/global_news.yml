@@ -227,13 +227,72 @@ jobs:
               f.write(json.dumps(report,ensure_ascii=False)[:-1]+',"items":[\n')
               f.write(',\n'.join(json.dumps(r,ensure_ascii=False,separators=(',',':')) for r in items)+'\n]}\n')
           assert json.loads(path.read_text())['items']==items
+      - name: Build compact news_digest.json
+        shell: python
+        run: |
+          import datetime as dt, json, pathlib, urllib.request
+          now = dt.datetime.now(dt.timezone.utc)
+          cutoff = now - dt.timedelta(hours=40)
+          def parse_iso(v):
+              if not v or not isinstance(v, str): return None
+              try:
+                  d = dt.datetime.fromisoformat(v.replace('Z', '+00:00'))
+                  return d if d.tzinfo else d.replace(tzinfo=dt.timezone.utc)
+              except ValueError: return None
+          def load_local(p):
+              fp = pathlib.Path(p)
+              return json.loads(fp.read_text(encoding='utf-8')) if fp.exists() else {}
+          def fetch_json(url):
+              try:
+                  req = urllib.request.Request(url, headers={'User-Agent': 'MarketPulsePublic/1.0'})
+                  with urllib.request.urlopen(req, timeout=15) as r:
+                      return json.loads(r.read().decode('utf-8'))
+              except Exception: return {}
+          gn = load_local('global_news.json')
+          fresh = []
+          for it in gn.get('items', []):
+              pub = parse_iso(it.get('published'))
+              if pub and cutoff <= pub <= now + dt.timedelta(hours=2):
+                  fresh.append(it)
+          fresh.sort(key=lambda x: (bool(x.get('summary')), x.get('kind') == 'publisher', x.get('published') or ''), reverse=True)
+          def slim(x):
+              return {k: x.get(k) for k in ('region','published','source','tags','title','summary','evidence_type','url') if x.get(k) is not None}
+          robotics = [slim(x) for x in fresh if 'Robotics' in (x.get('tags') or [])][:15]
+          ip = load_local('industry_primary.json')
+          ip_items = []
+          for it in ip.get('items', []):
+              ds = str(it.get('published') or it.get('date') or '')[:10]
+              if ds:
+                  ip_items.append({'source': it.get('source'), 'region': it.get('region'), 'company': it.get('company') or it.get('name'), 'date': ds, 'title': it.get('title'), 'signals': it.get('signals'), 'url': it.get('url')})
+          ip_items.sort(key=lambda x: x.get('date') or '', reverse=True)
+          ir = load_local('ai_ir.json')
+          ir_counts = {}
+          for iss in (ir.get('issuers') or {}).values():
+              if isinstance(iss, dict):
+                  st = str(iss.get('status') or 'unknown')
+                  ir_counts[st] = ir_counts.get(st, 0) + 1
+          cr = fetch_json('https://raw.githubusercontent.com/show11805/tw-corp-radar/main/data/radar_latest.json')
+          cr_summary = {k: cr.get(k) for k in ('total_news','high_signal_count','self_eps_count','risk_alert_count','insider_count','insider_a_count') if k in cr}
+          if isinstance(cr.get('stats'), dict): cr_summary.update(cr['stats'])
+          digest = {
+              'version': 1,
+              'generated_utc': now.replace(microsecond=0).isoformat(),
+              'window_hours': 40,
+              'global_news': {'collected_utc': gn.get('collected_utc'), 'window_total': len(fresh), 'evidence_counts': gn.get('evidence_counts'), 'items': [slim(x) for x in fresh[:40]]},
+              'robotics_news': {'count': len(robotics), 'items': robotics},
+              'industry_primary': {'collected_utc': ip.get('collected_utc'), 'items': ip_items[:25]},
+              'corp_radar': {'news_date': cr.get('news_date'), 'insider_date': cr.get('insider_date'), 'summary': cr_summary},
+              'ai_ir': {'checked_utc': ir.get('checked_utc'), 'status_counts': ir_counts},
+          }
+          pathlib.Path('news_digest.json').write_text(json.dumps(digest, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
+          print('news_digest.json built:', len(fresh), 'fresh,', len(robotics), 'robotics,', len(ip_items[:25]), 'primary')
       - name: Publish only the public index
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add -- global_news.json
+          git add -- global_news.json news_digest.json
           git diff --cached --quiet && exit 0
-          git commit -m 'Refresh public global industry news index'
+          git commit -m 'Refresh public global industry news index and digest'
           for n in 1 2 3; do
             git push origin HEAD:main && exit 0
             git pull --rebase origin main
