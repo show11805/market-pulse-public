@@ -75,9 +75,9 @@ jobs:
               return ' '.join(soup.stripped_strings)
           def short(text):
               text=' '.join(text.split())
-              return ' '.join(text.split()[:22])[:125]+('…' if len(text)>125 or len(text.split())>22 else '')
+              return ' '.join(text.split()[:36])[:200]+('…' if len(text)>200 or len(text.split())>36 else '')
           def evidence(body,method):
-              sentences=[x.strip() for x in re.split(r'(?<=[。！？])|(?<=[.!?])\s+',body) if len(x.strip())>=32 and not re.search('subscribe|cookie|click here|appeared first|read more|javascript|sign in',x,re.I)]
+              sentences=[x.strip() for x in re.split(r'(?<=[。！？])|(?<=[.!?])\s+',body) if len(x.strip())>=24 and not re.search('subscribe|cookie|click here|appeared first|read more|javascript|sign in',x,re.I)]
               if not sentences: return {}
               best=max(sentences[:10],key=lambda x:sum(bool(re.search(v,x,re.I)) for v in patterns.values())+bool(re.search(r'\d[.%億万兆]|\d+ (?:million|billion|MW|GW)',x)))
               return dict(summary=short(best),evidence_type=method,checked_utc=now.isoformat(),content_sha256=hashlib.sha256(body.encode()).hexdigest(),summary_method='extractive')
@@ -93,7 +93,7 @@ jobs:
                   robots.parse(rr.text.splitlines() if rr.ok else [])
                   delay=max(1,robots.crawl_delay(agent) or 0)
                   if delay>6: return
-                  for row in rows[:6]:
+                  for row in rows[:15]:
                       link=row['url']
                       if not robots.can_fetch(agent,link): continue
                       time.sleep(delay)
@@ -168,7 +168,7 @@ jobs:
                       if len(feeds)>14 and feed in feeds[14:] and tags==['Other']: continue
                   rows.append(dict(**ev,region=region, published=date.isoformat(), title=title[:320], source=src[:100],
                                    tags=tags, url=link, kind='publisher' if publisher else 'redirect'))
-              return 'ok', sorted(rows, key=lambda x:x['published'], reverse=True)[:20]
+              return 'ok', sorted(rows, key=lambda x:x['published'], reverse=True)[:25]
 
           with cf.ThreadPoolExecutor(3) as pool:
               results = list(pool.map(collect, feeds))
