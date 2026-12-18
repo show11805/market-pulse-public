@@ -1,15 +1,15 @@
 {
  "version": 1,
- "generated_utc": "2026-12-18T17:24:12+00:00",
+ "generated_utc": "2026-12-18T17:43:54+00:00",
  "window_hours": 40,
  "global_news": {
-  "collected_utc": "2026-12-18T17:23:40+00:00",
-  "window_total": 460,
+  "collected_utc": "2026-12-18T17:43:33+00:00",
+  "window_total": 459,
   "evidence_counts": {
-   "headline_only": 1142,
+   "headline_only": 1144,
    "publisher_feed_content": 68,
-   "article_excerpt": 185,
-   "publisher_abstract": 27
+   "article_excerpt": 187,
+   "publisher_abstract": 25
   },
   "items": [
    {
