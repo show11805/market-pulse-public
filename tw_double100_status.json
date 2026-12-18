@@ -1,10 +1,6 @@
 {
- "date": "2026-12-17",
- "state": "ok",
- "message": "資料完整",
- "generated_at_taipei": "2026-12-17T17:32:47+08:00",
- "twse": 1082,
- "tpex": 874,
- "news_fail": 4,
- "high_full_history": 196
+ "date": "2026-12-18",
+ "state": "fail",
+ "message": "RuntimeError: 無法讀取 https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026%2F12%2F18&type=EW&response=json",
+ "generated_at_taipei": "2026-12-18T16:37:22+08:00"
 }
