@@ -1,17 +1,65 @@
 {
  "version": 1,
- "generated_utc": "2026-12-19T09:45:58+00:00",
+ "generated_utc": "2026-12-19T13:46:52+00:00",
  "window_hours": 40,
  "global_news": {
-  "collected_utc": "2026-12-19T09:44:31+00:00",
-  "window_total": 347,
+  "collected_utc": "2026-12-19T13:46:31+00:00",
+  "window_total": 382,
   "evidence_counts": {
-   "article_excerpt": 214,
-   "headline_only": 1199,
-   "publisher_abstract": 26,
-   "publisher_feed_content": 70
+   "headline_only": 1250,
+   "publisher_feed_content": 71,
+   "article_excerpt": 217,
+   "publisher_abstract": 26
   },
   "items": [
+   {
+    "region": "Global",
+    "published": "2026-12-19T12:20:00+00:00",
+    "source": "Tom’s Hardware",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "Firm plans to turn 347 self-storage sites into tiny AI data centers with Microsoft partnership",
+    "summary": "Private equity firm Prime Group Holdings, which is also the largest operator of self-storage units in the U.S., has partnered with Microsoft to convert 347 of its self-storage sites into small low-lat…",
+    "evidence_type": "publisher_feed_content",
+    "url": "https://www.tomshardware.com/tech-industry/data-centers/firm-plans-to-turn-self-storage-sites-into-tiny-ai-data-centers-with-microsoft-partnership-residents-protest-proposed-sites-as-developer-says-projects-are-solely-for-that-local-community"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-19T12:04:19+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "北京人形发布最新款轮式人形机器人天轶 3.0，平均无故障工作时间达千小时级",
+    "summary": "IT之家 12 月 19 日消息，12 月 19 日，以 “ 万物生 ” 为主题的北京人形全球生态伙伴大会暨品牌焕新发布在北京北人亦创国际会展中心开幕，最新款轮式人形机器人天轶 3.0 发布。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/044/595.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-19T11:22:28+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "总部设中国上海，世界人工智能合作组织进入实体化运行新阶段",
+    "summary": "IT之家 12 月 19 日消息，据央视新闻报道，12 月 19 日，世界人工智能合作组织理事会全体会议在上海举行。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/044/591.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-19T10:04:45+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "米哈游高明静谈 AI 创作：始终是辅助工具，无法取代人的灵感与判断",
+    "summary": "本次游戏论坛上，AI 一词出现的频率很高，谈及 AI 技术在游戏研发中的应用变化，米哈游公共事务总监高明静表示，前些年 AI 更多停留在概念层面与单点工具属性，如今已经深度融入内容生产的全流程管线。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/044/548.htm"
+   },
    {
     "region": "CN",
     "published": "2026-12-19T09:21:59+00:00",
@@ -445,60 +493,24 @@
     "summary": "Chinese tech giant Huawei told its suppliers that it’s targeting a shipment volume of 2 million AI chips for 2027, even as Nvidia has suspended deliveries of compliant AI chips .",
     "evidence_type": "publisher_feed_content",
     "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinas-huawei-asks-customers-to-bring-their-own-hbm-memory-as-nvidia-pauses-shipments-targets-2-million-ai-chip-deliveries-but-chinas-homegrown-hbm3e-production-only-enough-for-800-000"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-18T12:47:06+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "巨日禄创始人称字节在 AI 剧生态中“既当裁判又当运动员”，火山引擎回应称客户可自由切换模型、坚持开放合作",
-    "summary": "IT之家 12 月 18 日消息，AI 短剧工具巨日禄创始人杰夫今日在朋友圈发布长文《远离 Seedance 或许是唯一出路》，宣布将尽可能脱离字节跳动 Seed 系列视频模型， 并直指字节在 AI 剧生态中“既当裁判又当运动员” ，引发行业关注。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/044/311.htm"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-18T12:30:00+00:00",
-    "source": "Tom’s Hardware",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "Chinese AI hyperscalers seek to reduce memory purchases under long-term commitments",
-    "summary": "Just like their American counterparts, Chinese hyperscalers inked multiple long-term supply agreements with makers of DRAM and NAND memory in a bid to secure enough chips for their development.",
-    "evidence_type": "publisher_feed_content",
-    "url": "https://www.tomshardware.com/pc-components/dram/chinese-ai-hyperscalers-seek-to-reduce-memory-purchases-under-long-term-commitments-3d-nand-and-dram-demand-sinks-due-to-tight-us-chip-export-restrictions"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-18T12:30:00+00:00",
-    "source": "Tom’s Hardware",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "Researchers use AI to piece together a millennia-old Babylonian text",
-    "summary": "This comes a year after the same researchers used AI to help recover a 3000-year-old hymn.",
-    "evidence_type": "publisher_feed_content",
-    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/researchers-use-ai-to-piece-together-a-millennia-old-babylonian-text-120-recovered-lines-suggest-the-epic-may-be-propaganda"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-18T12:10:00+00:00",
-    "source": "Tom’s Hardware",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "Mistral 5 Flash vies for the crown as top open AI model outside China with Nvidia’s help",
-    "summary": "chipmaker, with Nano scaling to fit on a single GPU.",
-    "evidence_type": "publisher_feed_content",
-    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/mistral-5-flash-vies-for-the-crown-as-top-open-ai-model-outside-china-with-nvidias-help-smaller-95b-nano-fits-on-a-single-h100-and-beats-mistrals-own-1t-flagship"
    }
   ]
  },
  "robotics_news": {
   "count": 15,
   "items": [
+   {
+    "region": "CN",
+    "published": "2026-12-19T12:04:19+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "北京人形发布最新款轮式人形机器人天轶 3.0，平均无故障工作时间达千小时级",
+    "summary": "IT之家 12 月 19 日消息，12 月 19 日，以 “ 万物生 ” 为主题的北京人形全球生态伙伴大会暨品牌焕新发布在北京北人亦创国际会展中心开幕，最新款轮式人形机器人天轶 3.0 发布。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/044/595.htm"
+   },
    {
     "region": "CN",
     "published": "2026-12-19T08:23:02+00:00",
@@ -548,6 +560,50 @@
     "url": "https://www.ithome.com/1/044/397.htm"
    },
    {
+    "region": "JP",
+    "published": "2026-12-19T09:12:16+00:00",
+    "source": "北海道新聞デジタル",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "アルプスアルパイン、安川電機と繊細な把持を実現する ロボットハンド用触覚センサーの共同開発を推進",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSVV5TWxtVHhZb0lPOUhISGhodTJLTHVtRXdIb0ZnVFNFaC1XY1dHOGluQ1c2R0tIWHdoY1ltOVpEME5KSGtoZEQ1RmV2Xzh1ZV9IZVByUnduM1hRb21zVmJobVJKWHo2U1p4UzNkS1liNFdGVGt5RDFCWUZfWjFsX29TTnlvNWNO?oc=5"
+   },
+   {
+    "region": "Global",
+    "published": "2026-12-19T07:58:46+00:00",
+    "source": "The Nation (Pakistan )",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "China’s robot export licensing framework signals new phase in global robotics trade",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRHRsbkYwZl9taXJaY2RsUmlwSU8wMnZEVTk3d3JsNS04dWh4OGM2YnEwY1JUOXVoRDh0bm1tWFNaY1Vqc1pvUWVQUVM4UUJTX096SnNHT1cwdjZrTVpxM1VPZlJweFRlcXZXRlhaRVBldnlPX2Vic1p5eW10R3hVSEM3LWo5d0dYRjZwWHItM2tSbUlaWmE2bnJnbF9Zbkt3UDZlMU1lREJVTmhoYzNYb3lSb2FnNnNvcUE?oc=5"
+   },
+   {
+    "region": "Global",
+    "published": "2026-12-19T06:10:42+00:00",
+    "source": "The Robot Report",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "Learn how to scale warehouse robot fleets with safety in webinar",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxON2UzbWkzdjhjaHVlZ0pjMnpWR1hEbTRaMnVPdHY4X3lSV2FJd1AyT3pkeDBzVW1LdFJEbUxmWnZtbHByLXk3VU1fbGFsWFVMVGdmalMyaU03bzBoN1RJdEhqaGMxbXhKRUZORTNiUl9xLWdoQXJCSWRCSTUtdV9jQXZac3dqWWFLRktSVVFqNGJEQm1EcGM2OUpYS1I?oc=5"
+   },
+   {
+    "region": "JP",
+    "published": "2026-12-19T04:41:45+00:00",
+    "source": "Yahoo!ファイナンス",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "(株)安川電機【YASKY】：株価・株式情報",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1salBmckNfeGg0U1o3SzZkOEd3MjAyc19fakFKWWcteWlKMEprZGo5LU41QmpKbHdWYnA1NWdBWVBvcHFXV2k5eE05cEMyajV3?oc=5"
+   },
+   {
     "region": "Global",
     "published": "2026-12-19T04:14:12+00:00",
     "source": "The Robot Report",
@@ -594,6 +650,19 @@
    },
    {
     "region": "Global",
+    "published": "2026-12-19T01:19:51+00:00",
+    "source": "scanx.trade",
+    "tags": [
+     "Space",
+     "Robotics",
+     "AI/DC"
+    ],
+    "title": "Richtech Robotics launches ADAM livestream for AI engagement",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOckRCTmJmQlRpTWNJVXB4Ml80YXRjb1J6YnhlZDFvamZPcTB1TUk3N1dnaV9fdkNPQmlITkgwdnF6cVNYMEFWZklVS3lUVno4VURzV2xBQjNJRXVoMTRiblRQekdTejc2UVA4bXlrc3ZXaldhMlM4TnQyYWFNU2xMcEpaNEFXc1p4OV93MTBuVUtUNzNmSS1DWlRERUtYLWVEWExUZjN1aldrSnp0bTNqaW91ZTNEZUcw?oc=5"
+   },
+   {
+    "region": "Global",
     "published": "2026-12-19T00:42:49+00:00",
     "source": "The Robot Report",
     "tags": [
@@ -602,78 +671,11 @@
     "title": "Global Industrial introduces mobile robot to stretch wrap pallets",
     "evidence_type": "headline_only",
     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOczI1RU12QmVCNXNRQkZHcy1SMkRhdm9LUU5jRzMxVUlTQVI1NGFqOTdLbF9VOTFlRFY0Nk5GVDhBMHRnZnh5LTZqaDJrRjg3Q0VrVEVzYzdpZDFvUWJCbU5SMXlBbmNUWGdnalNVYWNDbVJDclBKVEJpdktCVWs2ZFdCQ1cyTWhtaWFKRTJ2c0hFTU5YUnNTcQ?oc=5"
-   },
-   {
-    "region": "JP",
-    "published": "2026-12-19T00:24:00+00:00",
-    "source": "LIMO | くらしとお金の経済メディア",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "安川電機（6506）の業績・財務｜LIMO＆ファイナンス｜専門家と実務家が発信する金融経済ニュースサイト",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5GSnp6WUhJNXUtSW1zRUNtVUpFUHRsUVlGRVk1bDlLQTRrYXFRWE5wenI0cDFLM2pkUFF5bXVFYnJYZ0Z0ei1abnZJbDJ6Tlg2cVJ4VnFoTklIVU0zSEE?oc=5"
-   },
-   {
-    "region": "JP",
-    "published": "2026-12-19T00:10:53+00:00",
-    "source": "VOI.ID",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "チェリーの所有するヒューマノイドロボットAiMOGA Mornineは、香港でゲストを歓迎し、イベントの司会者になることができます",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE85dDhzOHZlTzMxamNMTERuUU9URkltLUtnanRTelpzRTJuYXFYNVZNSDVoLUJqUmMxMlNtVW1BV0xpZlJM?oc=5"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-18T22:45:10+00:00",
-    "source": "The Robot Report",
-    "tags": [
-     "Robotics",
-     "AI/DC"
-    ],
-    "title": "Wetour Robotics works to scale Orchestra physical AI for warehouses",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOT1MyRHhkNjZENmRTZHZybjJzdXhmRFZzRGg5SF90YlM1VG1jaDJ1Q3ZhajNDVEJxS1BscE1nRHFrRDI4Y3oxbmt3eV85NTdTWktCNl92VlctUThKN2Jra3FWZU8wSGk2My05eXdvMmdzSGl1SzlNV3JMenVMUG5OZW0yYzk1MjlMTFZQWDBMdjhGeFN2bmZZ?oc=5"
-   },
-   {
-    "region": "JP",
-    "published": "2026-12-18T22:34:00+00:00",
-    "source": "Excite エキサイト",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "安川電機がAI人型ロボを2028年に市場投入へ 「ヒューマノイド開発本部」を来年3月新設",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5tdTJaRUgzUmJGUmIyM3hjN0dmWlVvYloxUk9vXzZhYU9McjdPblcyZFhmN2NtQjI3Q2VDaXlDRHJiS1kwUE04endBTDJkY3luTjFaaURGbDJPek4yaU80YV9CQ2R3dEZmTXZxeGhwTi1BNVNQeG1feg?oc=5"
-   },
-   {
-    "region": "JP",
-    "published": "2026-12-18T21:15:01+00:00",
-    "source": "西日本新聞me",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "安川電機のコーポレートロゴ - 安川電機がAI人型ロボを2028年に市場投入へ 「ヒューマノイド開発本部」を来年3月新設 - 写真・画像(1/1)",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBRS3cwakpnUVgyeHdZZUpFM0Y2TkYzTmNVVGpDS0tRd0F3cDY0Wmo4Tk9EUmpELUlzRTRVTGRvYUlOLUQ5dTdseXJndGxHaUFqWFdsaHdxZw?oc=5"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-18T20:52:27+00:00",
-    "source": "Robotics & Automation News",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "GUMA Robots introduces software for autonomous industrial robot fleets",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPT0g3Mlk2NHA0a1dQdndHMDJvOVpYZ3lvaDhxbFJpa2JxUVR6X2I1ODZLMWdlcnQ0LTgzNkZWMm1vMjE2Q1VpMFhOamZXZ2EwUGNURFFNdnFwMUM5ajBJNGxwSUhFQWR4RUJOWWxjVjhiYU12LS1ZbldUZFgxUVJGVzJHVEU3RUZEX3p5TU8yRnZzNEdZWVVqeVVEWFhxOFF1VkZzY1BRM2J2Q041SW1EM0lBZXBkTFBTeG9NeVd0cnY2VUQ5a0E?oc=5"
    }
   ]
  },
  "industry_primary": {
-  "collected_utc": "2026-12-19T09:16:53+00:00",
+  "collected_utc": "2026-12-19T13:24:59+00:00",
   "items": [
    {
     "source": "CN-CNINFO",
@@ -952,7 +954,7 @@
   "summary": {}
  },
  "ai_ir": {
-  "checked_utc": "2026-12-18T22:02:37+00:00",
+  "checked_utc": "2026-12-19T10:04:04+00:00",
   "status_counts": {
    "behind": 20,
    "unverified": 2
