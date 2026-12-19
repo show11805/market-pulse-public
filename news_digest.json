@@ -1,17 +1,65 @@
 {
  "version": 1,
- "generated_utc": "2026-12-18T21:44:05+00:00",
+ "generated_utc": "2026-12-19T01:59:04+00:00",
  "window_hours": 40,
  "global_news": {
-  "collected_utc": "2026-12-18T21:43:48+00:00",
-  "window_total": 427,
+  "collected_utc": "2026-12-19T01:58:42+00:00",
+  "window_total": 373,
   "evidence_counts": {
-   "publisher_feed_content": 70,
-   "headline_only": 1158,
-   "article_excerpt": 187,
-   "publisher_abstract": 25
+   "headline_only": 1180,
+   "publisher_abstract": 26,
+   "article_excerpt": 190,
+   "publisher_feed_content": 70
   },
   "items": [
+   {
+    "region": "JP",
+    "published": "2026-12-19T01:00:00+00:00",
+    "source": "ITmedia",
+    "tags": [
+     "Chips"
+    ],
+    "title": "ルネサスが亀山第2工場買収へ 米国で相次ぐ半導体投資",
+    "summary": "2026年12月12～18日のエレクトロニクス業界の主な動きを、EE Times Japanの記事とともに振り返ります。",
+    "evidence_type": "publisher_abstract",
+    "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/18/news104.html"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-19T00:24:38+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "美国国家安全局警告 AI 威胁后，微软宣布将加速部署后量子加密技术",
+    "summary": "此前，美国国家安全局警告称，AI 技术突破对密码技术构成重大威胁。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/044/372.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-18T23:40:22+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "AI 做了哪些关键决策？OpenAI 出题问内部研究人员，正确率仅刚过半",
+    "summary": "IT之家 12 月 19 日消息，据路透社报道，当地时间 18 日，OpenAI 披露，研究人员让自家 AI 工具代为开展实验时， 往往连 AI 做了哪些决定都说不清 ，其中甚至包括他们自己认为最重要的决定。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/044/362.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-18T22:54:36+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "OpenAI 内部自曝：AI 搞科研开始“自作主张”，一半关键操作根本不告诉人类",
+    "summary": "IT之家 12 月 19 日消息，OpenAI 昨日（12 月 18 日）发布博文，报告称 公司内部的 AI 智能体正越来越多地替研究人员“拿主意”，而且不少关键决策并未告知人类。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/044/347.htm"
+   },
    {
     "region": "Global",
     "published": "2026-12-18T21:30:00+00:00",
@@ -445,60 +493,46 @@
     "summary": "IT之家 12 月 18 日消息，开发者 Eliot Hertenstein 今天（12 月 18 日）在 X 平台发布推文， 宣布在苹果首款折叠 iPhone Duo 上，成功移植 OpenAI 的 AI 电脑操作工具 Skydive。",
     "evidence_type": "article_excerpt",
     "url": "https://www.ithome.com/1/043/927.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-18T02:50:05+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "国内首个物理 AI 原生智能计算架构：地平线推出“BPU 黎曼”，征程 7P 首搭",
-    "summary": "IT之家 12 月 18 日消息，在今天（18 日）上午的 2026 地平线技术生态大会上，地平线推出国内首个物理 AI 原生智能计算架构 ——BPU 黎曼。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/043/914.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-18T02:43:42+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "曾因使用 AI 遭差评的游戏开发商 Paradox 在内部强推 AI，“拒绝使用会有后果”",
-    "summary": "IT之家 12 月 18 日消息，据外媒 Vertical Slice 记者克里斯・克尔（Chris Kerr）当地时间 12 月 17 日报道，《十字军之王 3》《群星》开发商 Paradox Interactive 当天在一场面向员工的 AI 专题会上明确表示， 员工必须使用生成式 AI，“拒绝使用会有后果” 。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/043/906.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-18T02:21:52+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "调查显示：AI 用得越顺手，打工人越怕被觉得“没本事”",
-    "summary": "在价值认同方面，约六成（59%）AI 使用者认为 AI 帮助自己更好地完成工作，提升了工作表现。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/043/867.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-18T02:12:14+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "LG 推出内置 AI 的 45 英寸 5K2K 显示器：边打游戏边问攻略，不用切屏",
-    "summary": "IT之家 12 月 18 日消息，LG 电子官方 12 月 17 日宣布，将在 CES 2027 展会上推出迄今为止亮度最高的 Ultragear 5K2K OLED 游戏显示器 ，该显示器还将配备 AI 助手。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/043/849.htm"
    }
   ]
  },
  "robotics_news": {
   "count": 15,
   "items": [
+   {
+    "region": "JP",
+    "published": "2026-12-19T00:10:53+00:00",
+    "source": "VOI.ID",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "チェリーの所有するヒューマノイドロボットAiMOGA Mornineは、香港でゲストを歓迎し、イベントの司会者になることができます",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE85dDhzOHZlTzMxamNMTERuUU9URkltLUtnanRTelpzRTJuYXFYNVZNSDVoLUJqUmMxMlNtVW1BV0xpZlJM?oc=5"
+   },
+   {
+    "region": "Global",
+    "published": "2026-12-18T22:45:10+00:00",
+    "source": "The Robot Report",
+    "tags": [
+     "Robotics",
+     "AI/DC"
+    ],
+    "title": "Wetour Robotics works to scale Orchestra physical AI for warehouses",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOT1MyRHhkNjZENmRTZHZybjJzdXhmRFZzRGg5SF90YlM1VG1jaDJ1Q3ZhajNDVEJxS1BscE1nRHFrRDI4Y3oxbmt3eV85NTdTWktCNl92VlctUThKN2Jra3FWZU8wSGk2My05eXdvMmdzSGl1SzlNV3JMenVMUG5OZW0yYzk1MjlMTFZQWDBMdjhGeFN2bmZZ?oc=5"
+   },
+   {
+    "region": "JP",
+    "published": "2026-12-18T22:34:00+00:00",
+    "source": "Excite エキサイト",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "安川電機がAI人型ロボを2028年に市場投入へ 「ヒューマノイド開発本部」を来年3月新設",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5tdTJaRUgzUmJGUmIyM3hjN0dmWlVvYloxUk9vXzZhYU9McjdPblcyZFhmN2NtQjI3Q2VDaXlDRHJiS1kwUE04endBTDJkY3luTjFaaURGbDJPek4yaU80YV9CQ2R3dEZmTXZxeGhwTi1BNVNQeG1feg?oc=5"
+   },
    {
     "region": "JP",
     "published": "2026-12-18T21:15:01+00:00",
@@ -509,17 +543,6 @@
     "title": "安川電機のコーポレートロゴ - 安川電機がAI人型ロボを2028年に市場投入へ 「ヒューマノイド開発本部」を来年3月新設 - 写真・画像(1/1)",
     "evidence_type": "headline_only",
     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBRS3cwakpnUVgyeHdZZUpFM0Y2TkYzTmNVVGpDS0tRd0F3cDY0Wmo4Tk9EUmpELUlzRTRVTGRvYUlOLUQ5dTdseXJndGxHaUFqWFdsaHdxZw?oc=5"
-   },
-   {
-    "region": "JP",
-    "published": "2026-12-18T21:00:00+00:00",
-    "source": "西日本新聞me",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "安川電機がAI人型ロボを2028年に市場投入へ 「ヒューマノイド開発本部」を来年3月新設",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBHcmdDa0NDcTZrWkZzYkdMMm96c2IyMGNlRVkxYnkwdjF5Q2V2ZmpsS2NSR0ZGbTFKUkQyUFhLdjVqY3dzeGdXUXlYMFBIUC04QmJ3Ynhn?oc=5"
    },
    {
     "region": "Global",
@@ -623,6 +646,17 @@
     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNT1lWMkFqazRjY2ZPN19DNjJrbW1TS3diT3dtd2lsQUVIWC1xVnlKYzBlN1NXajRjSmgwZ1dGeWhsSEJiaUd5dnU5T0t2N2Q0UWh0UTJUX2dPMU83a1o2X1d2VDRhMHJIT3MxSG54M3NSWURzUEtTOXZfRmRCOFBsdXJFTmFsV1k?oc=5"
    },
    {
+    "region": "Global",
+    "published": "2026-12-18T10:56:27+00:00",
+    "source": "NewsAffinity",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "Mantis Robotics Reflex Engine opens to robot makers, bringing embedded safety to humanoids and mobile manipulators",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPVjIwdU1ld3ZMRm9XZWpFOEVBYk5PZXZkYWk5UU5EZEZISTR5RnVSVjBxak55S3l4akVDN3RITnVUUkR2ckxiazAyVDhwcXliak5yZWFtS1A3VE1zd09aY29VUmpLYS12eEU0bnNRR2lTZFNaMGRwMVJYdFJvalN1MS1hU3FITHFYQXlCZVVQS1RZRWZGZEVYVlduVlJXanlBU3hBSDkzY2I2NGpGRGhQRWc1NnJ4REI0RlAzdnZxMzYwQmVhOVNBdFBuejdjU3I3WjJwOXVB?oc=5"
+   },
+   {
     "region": "JP",
     "published": "2026-12-18T09:28:22+00:00",
     "source": "Infoseek",
@@ -632,40 +666,6 @@
     "title": "エディオンなんば本店に人型ロボット「なんでも受け答えできるレベルには達していない」課題も…気軽に触れ合える機会創出へ",
     "evidence_type": "headline_only",
     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBjSjNuYk03YmdYX0FlanRXX185ZklYbzRxcEpDaU9LNjg1LXRlWjJIWDNJeE1CV19PSHU3SmFqRFdMaDhhZ053Y1IzZjRSc3l0bWZTR01xR2lnUDIz?oc=5"
-   },
-   {
-    "region": "JP",
-    "published": "2026-12-18T08:55:06+00:00",
-    "source": "YouTube",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "【12/18日本株】安川電機は逆三尊完成！住友電気工業・イメージワンの買い時と注意点",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE93YmRhdXdPOWx1T3JvU2xEdDNWMHZsSkdLTjA1Yks3emhkUEJ5UVA0RV9YbkY4X0E2ZGRQRDNITzg0dw?oc=5"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-18T07:03:39+00:00",
-    "source": "Rare Earth Exchanges",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "China Humanoid Robot Standards and NdFeB Magnet Risk",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5WaURlcGxQRlc5RGpSRHY3WWNzLThRbFVTMVlmaUR4ejFhRzNkNnYwQWJZVmc5bldKV2xfdE4tZVp0X01pemN4ZUtYMkxibE56UjR2aGdQcFdmNC13NlZJTF9rNjRjN1BiWnNGX0t1ek5JUnNjWGc?oc=5"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-18T06:56:38+00:00",
-    "source": "TechStory",
-    "tags": [
-     "Robotics",
-     "AI/DC"
-    ],
-    "title": "Pudu Robotics to Showcase Six-Line Portfolio and Embodied AI Advances at CES 2027",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaU03c1dzZ0ZVVEJSNWF1ZEUtMzNSSVFBVVZiVmpvU0I3b1BMR3YxTnpGMERjVlVXTUR2NG1NZVR5aGtmTzh4SzNzc2VXZmFjSFhsLWJLRXJQOTBfVDBFZldfTG1IOXZJQmFrRkFyRWd0czRmSzJDUzVNV2VNWGktQ1dTTXNzc0g4cVlCUmtEbk5aYm8tX1RzZFpxWkFDX2ctNnlmbDR3?oc=5"
    }
   ]
  },
@@ -949,7 +949,7 @@
   "summary": {}
  },
  "ai_ir": {
-  "checked_utc": "2026-12-18T10:15:48+00:00",
+  "checked_utc": "2026-12-18T22:02:37+00:00",
   "status_counts": {
    "behind": 20,
    "unverified": 2
