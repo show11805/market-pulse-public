@@ -1,6 +1,6 @@
 {
  "version": 1,
- "collected_utc": "2026-12-19T13:24:59+00:00",
+ "collected_utc": "2026-12-19T21:12:04+00:00",
  "status": {
   "JP 2026-12-18": {
    "state": "ok",
@@ -42,15 +42,30 @@
    "observed": 129,
    "selected": 0
   },
-  "JP 2026-12-08": {
+  "KR 00164779": {
    "state": "ok",
-   "observed": 174,
+   "observed": 5,
+   "selected": 5
+  },
+  "KR 00126371": {
+   "state": "ok",
+   "observed": 1,
    "selected": 1
   },
-  "KR 00164779": {
-   "state": "ConnectTimeout",
+  "KR 00105961": {
+   "state": "ok",
+   "observed": 4,
+   "selected": 4
+  },
+  "KR 00107613": {
+   "state": "empty_or_unparsed",
    "observed": 0,
    "selected": 0
+  },
+  "KR 00161383": {
+   "state": "ok",
+   "observed": 1,
+   "selected": 1
   },
   "CN 深南电路": {
    "state": "ok",
@@ -69,8 +84,8 @@
   },
   "CN 生益科技": {
    "state": "ok",
-   "observed": 16,
-   "selected": 16
+   "observed": 15,
+   "selected": 15
   },
   "CN 大族数控": {
    "state": "ok",
@@ -138,7 +153,7 @@
    "selected": 3
   }
  },
- "current_matches": 327,
+ "current_matches": 336,
  "retained": 394,
  "items": [
   {
