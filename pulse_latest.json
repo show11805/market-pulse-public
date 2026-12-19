@@ -1,5 +1,5 @@
 {
-  "generated_at_taipei": "2026-12-19T07:33:56+08:00",
+  "generated_at_taipei": "2026-12-19T10:30:56+08:00",
   "mode": "all",
   "yahoo": {
     "us_indices": [
@@ -60,39 +60,39 @@
       {
         "symbol": "^TWII",
         "name": "台灣加權",
-        "date": "2026-12-17",
-        "close": 38267.23,
-        "prev_close": 36866.52,
-        "chg_1d_pct": 3.8,
-        "chg_5d_pct": -1.58,
-        "ma20": 38849.79,
-        "dev_20ma_pct": -1.5,
+        "date": "2026-12-18",
+        "close": 38437.38,
+        "prev_close": 38267.23,
+        "chg_1d_pct": 0.44,
+        "chg_5d_pct": 4.41,
+        "ma20": 38970.0,
+        "dev_20ma_pct": -1.37,
         "market_state": null,
         "source": "yahoo"
       },
       {
         "symbol": "^N225",
         "name": "日經225",
-        "date": "2026-12-17",
-        "close": 59765.96,
-        "prev_close": 58033.11,
-        "chg_1d_pct": 2.99,
-        "chg_5d_pct": -0.08,
-        "ma20": 59070.58,
-        "dev_20ma_pct": 1.18,
+        "date": "2026-12-18",
+        "close": 60482.35,
+        "prev_close": 59765.96,
+        "chg_1d_pct": 1.2,
+        "chg_5d_pct": 5.07,
+        "ma20": 59122.48,
+        "dev_20ma_pct": 2.3,
         "market_state": null,
         "source": "yahoo"
       },
       {
         "symbol": "^KS11",
         "name": "韓國綜合",
-        "date": "2026-12-17",
-        "close": 5153.66,
-        "prev_close": 5039.69,
-        "chg_1d_pct": 2.26,
-        "chg_5d_pct": -3.69,
-        "ma20": 5104.33,
-        "dev_20ma_pct": 0.97,
+        "date": "2026-12-18",
+        "close": 5150.48,
+        "prev_close": 5153.66,
+        "chg_1d_pct": -0.06,
+        "chg_5d_pct": 1.7,
+        "ma20": 5118.36,
+        "dev_20ma_pct": 0.63,
         "market_state": null,
         "source": "yahoo"
       }
@@ -140,13 +140,13 @@
       {
         "symbol": "TWD=X",
         "name": "美元兌新台幣",
-        "date": "2026-12-18",
+        "date": "2026-12-19",
         "close": 33.07,
-        "prev_close": 33.07,
-        "chg_1d_pct": 0.01,
-        "chg_5d_pct": 0.1,
-        "ma20": 32.99,
-        "dev_20ma_pct": 0.24,
+        "prev_close": 33.1,
+        "chg_1d_pct": -0.08,
+        "chg_5d_pct": 0.08,
+        "ma20": 33.0,
+        "dev_20ma_pct": 0.22,
         "market_state": null,
         "source": "yahoo"
       }
@@ -515,8 +515,8 @@
         "prev_close": 48.47,
         "chg_1d_pct": 1.01,
         "chg_5d_pct": -1.81,
-        "ma20": 50.3,
-        "dev_20ma_pct": -2.67,
+        "ma20": 50.42,
+        "dev_20ma_pct": -2.89,
         "market_state": null,
         "source": "yahoo"
       },
@@ -683,7 +683,10 @@
   "fred": {
     "BAMLH0A0HYM2": {
       "name": "美國高收益債信用利差(%)",
-      "error": "no_data"
+      "date": "2026-12-17",
+      "value": 3.71,
+      "chg_prev": -0.18,
+      "chg_5obs": -0.05
     },
     "T10Y2Y": {
       "name": "美國10Y-2Y殖利率利差(%)",
@@ -694,10 +697,7 @@
     },
     "T5YIE": {
       "name": "美國5年期預期通膨率(%)",
-      "date": "2026-12-18",
-      "value": 2.13,
-      "chg_prev": 0.02,
-      "chg_5obs": 0.04
+      "error": "no_data"
     },
     "PCOPPUSDM": {
       "name": "IMF全球銅均價(月,USD/噸)",
@@ -1404,10 +1404,10 @@
     ]
   },
   "tdcc_watchlist": {
-    "error": "curl failed (28): curl: (28) Connection timed out after 45001 milliseconds"
+    "error": "curl failed (28): curl: (28) Connection timed out after 45002 milliseconds"
   },
   "sec_recent": {
-    "cutoff_date": "2026-12-11",
+    "cutoff_date": "2026-12-12",
     "filings": {
       "AVGO": [
         {
@@ -1522,11 +1522,11 @@
       "fetch": "ok"
     },
     "mops_watchlist.tpex": {
-      "as_of": "2026-12-17",
+      "as_of": null,
       "expected": null,
-      "status": "dated",
+      "status": "unverified",
       "retried": true,
-      "fetch": "ok"
+      "fetch": "failed"
     },
     "us_indices.^DJI": {
       "as_of": "2026-12-18",
@@ -1553,21 +1553,21 @@
       "retried": false
     },
     "asia_indices.^TWII": {
-      "as_of": "2026-12-17",
+      "as_of": "2026-12-18",
       "expected": "2026-12-18",
-      "status": "older",
+      "status": "ok",
       "retried": true
     },
     "asia_indices.^N225": {
-      "as_of": "2026-12-17",
+      "as_of": "2026-12-18",
       "expected": "2026-12-18",
-      "status": "older",
+      "status": "ok",
       "retried": true
     },
     "asia_indices.^KS11": {
-      "as_of": "2026-12-17",
+      "as_of": "2026-12-18",
       "expected": "2026-12-18",
-      "status": "older",
+      "status": "ok",
       "retried": true
     },
     "rates_fx.^TNX": {
@@ -1589,7 +1589,7 @@
       "retried": false
     },
     "rates_fx.TWD=X": {
-      "as_of": "2026-12-18",
+      "as_of": "2026-12-19",
       "expected": "2026-12-18",
       "status": "ok",
       "retried": false
@@ -1598,181 +1598,181 @@
       "as_of": "2026-12-18",
       "expected": "2026-12-18",
       "status": "ok",
-      "retried": false
+      "retried": true
     },
     "us_focus_ai_chips.NVDA": {
       "as_of": "2026-12-18",
       "expected": "2026-12-18",
       "status": "ok",
-      "retried": false
+      "retried": true
     },
     "us_focus_ai_chips.AMD": {
       "as_of": "2026-12-18",
       "expected": "2026-12-18",
       "status": "ok",
-      "retried": false
+      "retried": true
     },
     "us_focus_ai_chips.AVGO": {
       "as_of": "2026-12-18",
       "expected": "2026-12-18",
       "status": "ok",
-      "retried": false
+      "retried": true
     },
     "us_focus_ai_chips.MRVL": {
       "as_of": "2026-12-18",
       "expected": "2026-12-18",
       "status": "ok",
-      "retried": false
+      "retried": true
     },
     "us_focus_ai_chips.MU": {
       "as_of": "2026-12-18",
       "expected": "2026-12-18",
       "status": "ok",
-      "retried": false
+      "retried": true
     },
     "us_focus_ai_chips.SNDK": {
       "as_of": "2026-12-18",
       "expected": "2026-12-18",
       "status": "ok",
-      "retried": false
+      "retried": true
     },
     "us_focus_ai_chips.WDC": {
       "as_of": "2026-12-18",
       "expected": "2026-12-18",
       "status": "ok",
-      "retried": false
+      "retried": true
     },
     "us_focus_cpo_power_space.LITE": {
       "as_of": "2026-12-18",
       "expected": "2026-12-18",
       "status": "ok",
-      "retried": false
+      "retried": true
     },
     "us_focus_cpo_power_space.COHR": {
       "as_of": "2026-12-18",
       "expected": "2026-12-18",
       "status": "ok",
-      "retried": false
+      "retried": true
     },
     "us_focus_cpo_power_space.CIEN": {
       "as_of": "2026-12-18",
       "expected": "2026-12-18",
       "status": "ok",
-      "retried": false
+      "retried": true
     },
     "us_focus_cpo_power_space.CRDO": {
       "as_of": "2026-12-18",
       "expected": "2026-12-18",
       "status": "ok",
-      "retried": false
+      "retried": true
     },
     "us_focus_cpo_power_space.ALAB": {
       "as_of": "2026-12-18",
       "expected": "2026-12-18",
       "status": "ok",
-      "retried": false
+      "retried": true
     },
     "us_focus_cpo_power_space.ANET": {
       "as_of": "2026-12-18",
       "expected": "2026-12-18",
       "status": "ok",
-      "retried": false
+      "retried": true
     },
     "us_focus_cpo_power_space.VRT": {
       "as_of": "2026-12-18",
       "expected": "2026-12-18",
       "status": "ok",
-      "retried": false
+      "retried": true
     },
     "us_focus_cpo_power_space.GEV": {
       "as_of": "2026-12-18",
       "expected": "2026-12-18",
       "status": "ok",
-      "retried": false
+      "retried": true
     },
     "us_focus_cpo_power_space.BE": {
       "as_of": "2026-12-18",
       "expected": "2026-12-18",
       "status": "ok",
-      "retried": false
+      "retried": true
     },
     "us_focus_cpo_power_space.RKLB": {
       "as_of": "2026-12-18",
       "expected": "2026-12-18",
       "status": "ok",
-      "retried": false
+      "retried": true
     },
     "us_focus_cpo_power_space.ASTS": {
       "as_of": "2026-12-18",
       "expected": "2026-12-18",
       "status": "ok",
-      "retried": false
+      "retried": true
     },
     "sp500_sectors.XLK": {
       "as_of": "2026-12-18",
       "expected": "2026-12-18",
       "status": "ok",
-      "retried": false
+      "retried": true
     },
     "sp500_sectors.XLE": {
       "as_of": "2026-12-18",
       "expected": "2026-12-18",
       "status": "ok",
-      "retried": false
+      "retried": true
     },
     "sp500_sectors.XLF": {
       "as_of": "2026-12-18",
       "expected": "2026-12-18",
       "status": "ok",
-      "retried": false
+      "retried": true
     },
     "sp500_sectors.XLI": {
       "as_of": "2026-12-18",
       "expected": "2026-12-18",
       "status": "ok",
-      "retried": false
+      "retried": true
     },
     "sp500_sectors.XLY": {
       "as_of": "2026-12-18",
       "expected": "2026-12-18",
       "status": "ok",
-      "retried": false
+      "retried": true
     },
     "sp500_sectors.XLP": {
       "as_of": "2026-12-18",
       "expected": "2026-12-18",
       "status": "ok",
-      "retried": false
+      "retried": true
     },
     "sp500_sectors.XLV": {
       "as_of": "2026-12-18",
       "expected": "2026-12-18",
       "status": "ok",
-      "retried": false
+      "retried": true
     },
     "sp500_sectors.XLU": {
       "as_of": "2026-12-18",
       "expected": "2026-12-18",
       "status": "ok",
-      "retried": false
+      "retried": true
     },
     "sp500_sectors.XLB": {
       "as_of": "2026-12-18",
       "expected": "2026-12-18",
       "status": "ok",
-      "retried": false
+      "retried": true
     },
     "sp500_sectors.XLRE": {
       "as_of": "2026-12-18",
       "expected": "2026-12-18",
       "status": "ok",
-      "retried": false
+      "retried": true
     },
     "sp500_sectors.XLC": {
       "as_of": "2026-12-18",
       "expected": "2026-12-18",
       "status": "ok",
-      "retried": false
+      "retried": true
     },
     "commodities.BZ=F": {
       "as_of": "2026-12-18",
@@ -1835,9 +1835,9 @@
       "retried": false
     },
     "BAMLH0A0HYM2": {
-      "as_of": null,
+      "as_of": "2026-12-17",
       "expected": null,
-      "status": "unverified",
+      "status": "dated",
       "retried": false
     },
     "T10Y2Y": {
@@ -1847,9 +1847,9 @@
       "retried": false
     },
     "T5YIE": {
-      "as_of": "2026-12-18",
+      "as_of": null,
       "expected": null,
-      "status": "dated",
+      "status": "unverified",
       "retried": false
     },
     "PCOPPUSDM": {
