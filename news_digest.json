@@ -1,17 +1,89 @@
 {
  "version": 1,
- "generated_utc": "2026-12-19T13:46:52+00:00",
+ "generated_utc": "2026-12-19T17:38:37+00:00",
  "window_hours": 40,
  "global_news": {
-  "collected_utc": "2026-12-19T13:46:31+00:00",
-  "window_total": 382,
+  "collected_utc": "2026-12-19T17:38:15+00:00",
+  "window_total": 346,
   "evidence_counts": {
-   "headline_only": 1250,
-   "publisher_feed_content": 71,
-   "article_excerpt": 217,
+   "headline_only": 1262,
+   "publisher_feed_content": 74,
+   "article_excerpt": 220,
    "publisher_abstract": 26
   },
   "items": [
+   {
+    "region": "Global",
+    "published": "2026-12-19T15:50:00+00:00",
+    "source": "Tom’s Hardware",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "Nvidia’s new rules force AI clouds to track who really rents their AI GPUs",
+    "summary": "Nvidia has introduced additional compliance requirements for AI cloud service providers to prevent Chinese entities from remotely accessing its advanced AI accelerators, CNBC reports .",
+    "evidence_type": "publisher_feed_content",
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidias-new-rules-force-ai-clouds-to-track-who-really-rents-their-ai-gpus-move-targets-chinese-remote-access-risks-shipment-delays"
+   },
+   {
+    "region": "Global",
+    "published": "2026-12-19T15:20:00+00:00",
+    "source": "Tom’s Hardware",
+    "tags": [
+     "Chips"
+    ],
+    "title": "Tesla’s R&D Terafab chip fab cost jumps 167% to $8 billion in under eight months",
+    "summary": "The Albany NanoTech Complex in Albany, New York, which is the largest semiconductor R&D facility in North America, spans 1.65 million square feet (153,300 m²).",
+    "evidence_type": "publisher_feed_content",
+    "url": "https://www.tomshardware.com/tech-industry/semiconductors/teslas-r-and-d-terafab-chip-fab-cost-jumps-167-percent-to-usd8-billion-in-under-eight-months-massive-2-million-square-foot-fab-is-larger-than-americas-largest-chip-research-complex"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-19T14:50:23+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "为 AI Coding 而生：Anthropic 开源类 Rust 语言 Rattle，含 AnTT 定理证明器和 x86 形式化模型",
+    "summary": "Anthropic 从一开始就假定编写代码和完成证明的主要工作由 AI 模型承担，Rattle 的设计目标是让 AI 模型写出的代码可以通过证明得到检验，可证明程序的正确性直至 x86-64 Linux 可执行文件的字节层面。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/044/616.htm"
+   },
+   {
+    "region": "Global",
+    "published": "2026-12-19T14:50:00+00:00",
+    "source": "Tom’s Hardware",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "Gaming PC stuffed inside an outdoor air conditioning unit runs 30C cooler on the RTX 3080 GPU",
+    "summary": "Aussie hardware modder TrashBench, who’s known for his shenanigans like leaving a gaming PC in a freezer or putting a GPU in the “wrong” place in a PC case, is at it again with another wild…",
+    "evidence_type": "publisher_feed_content",
+    "url": "https://www.tomshardware.com/pc-components/pc-cases/gaming-pc-stuffed-inside-an-outdoor-air-conditioning-unit-runs-30c-cooler-on-the-rtx-3080-gpu-intel-core-i9-14900k-cpu-temps-drop-to-20c"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-19T14:21:58+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "联想百应 AI 主机 D50 发布：AMD R5 3500U、16+500GB 存储，2999 元",
+    "summary": "该主机内置联想百应 AI（Claw）智能体协同平台，适配各类办公与经营场景，具备双引擎协同、多级记忆增强、智能上下文优化能力，支持云端 Token 成本降低 70%~95%。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/044/610.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-19T13:44:11+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "科大讯飞推出 AI 鼠标 AM60：磁吸录音 + 数字激光演示器，到手 657 元",
+    "summary": "这款鼠标厚 12.5mm，重约 59g，采用环形镂空设计；该产品定位“一机三用”，将 AI 鼠标、数字激光演示器与 AI 录音笔整合为一体，面向移动办公、会议记录与汇报演示场景。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/044/606.htm"
+   },
    {
     "region": "Global",
     "published": "2026-12-19T12:20:00+00:00",
@@ -420,79 +492,6 @@
     "summary": "A recently published Nintendo patent application , titled Lossless Neural Compression With Hardware-Efficient Separable Tensor Transform Networks , describes a method for lossless data compression by …",
     "evidence_type": "publisher_feed_content",
     "url": "https://www.tomshardware.com/video-games/nintendo/nintendo-patent-filing-details-ai-trick-for-shrinking-game-files-without-losing-quality-tech-aims-to-skirt-cartridge-storage-and-cut-loading-times"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-18T16:00:00+00:00",
-    "source": "Tom’s Hardware",
-    "tags": [
-     "Cooling",
-     "AI/DC"
-    ],
-    "title": "Texas researchers show closed-loop AI data center cooling reduces water consumption to nearly zero with digital 3D model",
-    "summary": "Faced with increasing public scrutiny related to water and power consumption, data center developers are now touting closed-loop chip cooling systems that continuously cycle water rather than letting …",
-    "evidence_type": "publisher_feed_content",
-    "url": "https://www.tomshardware.com/tech-industry/data-centers/texas-researchers-show-closed-loop-ai-data-center-cooling-reduces-water-consumption-to-nearly-zero-with-digital-3d-model-off-site-usage-still-offsets-much-of-the-benefit-of-the-cooling-system"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-18T15:13:06+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "调查显示超九成欧洲受访者支持放缓 AI 发展，仅 8% 认为不应牺牲发展速度",
-    "summary": "IT之家 12 月 18 日消息，据西班牙 IE 大学 17 日发布的《2026 年欧洲科技洞察》（European Tech Insights Report 2026）报告， 92% 的欧洲受访者认为应主动放缓 AI 发展速度 ，先落地社会层面的保护措施；仅 8% 认为不应为保护措施牺牲发展速度。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/044/340.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-18T14:39:29+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "160 块 SSD 塞进 4U 机箱：超微电脑推出 Petascale 全闪服务器，最高支持 20PB 原始容量",
-    "summary": "据超微官方介绍，这款服务器最多支持 160 块 U.2 NVMe SSD，并额外提供 4 个 E1.S SSD 插槽。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/044/333.htm"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-18T13:52:28+00:00",
-    "source": "Tom’s Hardware",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "Nvidia will charge $5 per GPU-hour to rent AI servers to its customers instead of selling them to curb smuggling to China",
-    "summary": "Under the terms, Nvidia would collect approximately the first $5 per GPU-hour, while the cloud provider would keep the portion between $5 and about $8.",
-    "evidence_type": "publisher_feed_content",
-    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-will-charge-usd5-per-gpu-hour-to-rent-ai-servers-to-its-customers-instead-of-selling-them-to-curb-smuggling-to-china-cloud-providers-will-get-a-cut-of-usd3-per-hour-and-profit-sharing-above-usd8-but-nvidia-reportedly-retains-hardware-ownership"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-18T13:36:55+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "TCL：2026 年 Token 消耗量超 14 万亿，AI 设计的首款显示器面板已发布",
-    "summary": "TCL 披露，目前已上线超 1 万个 AI Agent， 实现全流程 AI 渗透率超 30% ，培养约 2000 名 AI 人才， 2026 年 Token 消耗量超过 14 万亿 。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/044/322.htm"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-18T13:20:37+00:00",
-    "source": "Tom’s Hardware",
-    "tags": [
-     "Chips"
-    ],
-    "title": "China's Huawei asks customers to bring their own HBM memory as Nvidia pauses shipments",
-    "summary": "Chinese tech giant Huawei told its suppliers that it’s targeting a shipment volume of 2 million AI chips for 2027, even as Nvidia has suspended deliveries of compliant AI chips .",
-    "evidence_type": "publisher_feed_content",
-    "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinas-huawei-asks-customers-to-bring-their-own-hbm-memory-as-nvidia-pauses-shipments-targets-2-million-ai-chip-deliveries-but-chinas-homegrown-hbm3e-production-only-enough-for-800-000"
    }
   ]
  },
@@ -560,6 +559,50 @@
     "url": "https://www.ithome.com/1/044/397.htm"
    },
    {
+    "region": "Global",
+    "published": "2026-12-19T17:11:47+00:00",
+    "source": "The Nation (Pakistan )",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "China’s humanoid robot market set for 60% growth in 2027",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOT1BxMzFiX1ZLc3NFeGZyck92cC1TRGx5REFhMlY5dTVWUjF0U0RZenVpUlJsT05hWnU3MmRzLXB5UjZRVFlnY3lGR2JVZzdTZk5qSmlLbWl4QzlVOTlEMl84SU9zUG1HTnE4RHFzTExLaEpCM1ViZ19vcmpjUmZjMlNoc0RrX0g1V2FHN0tVTm1yOHF5WFl5ZDZB?oc=5"
+   },
+   {
+    "region": "Global",
+    "published": "2026-12-19T15:12:31+00:00",
+    "source": "The Robot Report",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "MiR Robotics and Universal Robotics Team Up to Open New Collaborative Automation Center",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRnRzZVA0UFVLZjJ1UU5rN0pwNGFaSVlCZW51Q19Bc2Jyd2d5TGF3SGRoQXRWOGdzVmdOd3c1RzBxWGM4VDBjclk3TnRBYlFBdFNydkQ1Wm5rbmxTQjZ3Yk9ZY0lQZVh6UXZvYldSdnhpMU0ydlpIOGtLMTNjd3M2TDdWRDdjVUE3ekE5dnZ1dUkydjRRQ1VvbmlkWk5ncTJra0U5MW1JdVNxVTc2VHJIc2o0OS1FQ1pCSWxJ?oc=5"
+   },
+   {
+    "region": "JP",
+    "published": "2026-12-19T13:01:23+00:00",
+    "source": "Yahoo!ニュース",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "安川電機がAI人型ロボを2028年に市場投入へ 「ヒューマノイド開発本部」を来年3月新設（西日本新聞me）",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBVOFVNaDFZTl8zUEo0WFlFVUF4RTlGOEdFTFIyMWNIQ2JnRFJ3ZHVxZWh4c1FTWXN5MDBQNTNyYmJVYVRFbXFLeDBXTDYtSmZZVnYxWEZBVERjM1BFbDJwMzV2Y1dBQ3UzLUR6VmhSOVg4ZDJaMzJBYkx4eHNsOGc?oc=5"
+   },
+   {
+    "region": "JP",
+    "published": "2026-12-19T11:25:46+00:00",
+    "source": "Yahoo!ファイナンス",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "ファナック(株)【FANUY】：株価・株式情報",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9jYklCQjR6WGdtcWFLR2VsbS0xR1FlUWN5dlNscldFUFFXRk5VWGItX1k3UEstaDkzbFZBNm44LXlBVWpaaDNJOTNQZ29VMEZn?oc=5"
+   },
+   {
     "region": "JP",
     "published": "2026-12-19T09:12:16+00:00",
     "source": "北海道新聞デジタル",
@@ -569,6 +612,17 @@
     "title": "アルプスアルパイン、安川電機と繊細な把持を実現する ロボットハンド用触覚センサーの共同開発を推進",
     "evidence_type": "headline_only",
     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSVV5TWxtVHhZb0lPOUhISGhodTJLTHVtRXdIb0ZnVFNFaC1XY1dHOGluQ1c2R0tIWHdoY1ltOVpEME5KSGtoZEQ1RmV2Xzh1ZV9IZVByUnduM1hRb21zVmJobVJKWHo2U1p4UzNkS1liNFdGVGt5RDFCWUZfWjFsX29TTnlvNWNO?oc=5"
+   },
+   {
+    "region": "Global",
+    "published": "2026-12-19T08:56:24+00:00",
+    "source": "NewsAffinity",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "China Sets 2028 Target for 100 Humanoid Robot Standards as Industry Moves Toward Wider Deployment",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeTVadU9PNFhDcjdLMmVFVnZsVE5mRXpELS1qblYzOGVRa1dGZ1NpbGhuSzNndXh0ZkJJOWVZMFpNenJjYXNUSlpDX0FoMUFuN2NGczZvY0UySWdCbV9RcTdNWURrYVI5UnB5LWx0Smt4YzNFSUJOQl85NlpaS1ZuQUpoU25OQVlrbXJUeVFsQWpIZ25YVjYtTC12bVU5d3pzNnBOU0ZqdlRjY0FscVJDSzVmMkZTRUYxWXZZNTYtVlM?oc=5"
    },
    {
     "region": "Global",
@@ -614,63 +668,6 @@
     "title": "Doozy Robotics to scale physical AI workforce worldwide",
     "evidence_type": "headline_only",
     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOa3pfQk5sdVBONVZaSFhJbTNXbWVUaG1aMzhMZTVwM1g4eVR6Zy1pSDJoZ0lISnZhd2xiQlVIR0t2cXk4U2RabXBSYXE2bC0weEJkZllWbks4bFVTTVVYUkN6ZTlBX2FBNHR0YjZQc1pqTkdvQU93Zi1haXFtM05YRm9YRzVVLUEyZDB6ME1B?oc=5"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-19T04:01:57+00:00",
-    "source": "AD HOC NEWS",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "Ubtech Robotics Wins Industrial Humanoid Contract as Beijing Maps Out Standards Drive",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNZDQ2MU5QbVlEZnRmR0VTdjh1SnFKNEtSWkNfMlFzbEVyaDRHdTVyWVVDUHlMR29wR2tNR1hCc2hGMGlHaHY2T1BfUjl6NURUV2lHVHpjNjBxa1lCbFcxMlZwWUR2ZG1TaE8xNmlyV0JvcHRackt2NzN6eFpwNnVzb3plZjB2bVBUeDExYlpJN3UtZGNZNHo4dzc2c0JyMFI3YVl2eGpOUGY0MDdZMWVCTlNCMmFScUlzaDFkNE5lZXA1MFFkMjIxZ1pFTkNXVVNsM2JFQkFuSndaa21aeGxSdFdET3ZRS3dPaEwyNWdn?oc=5"
-   },
-   {
-    "region": "JP",
-    "published": "2026-12-19T03:31:12+00:00",
-    "source": "Vietnam.vn",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "中国は人型ロボット産業における標準化を強化している。",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQUtxN1dVdmZfWnRsVk9qMktsNXFHTVpDN1ZvWW1DcXJ5TWJCckNETnBwOEl1T2w3am1nUDZkQ3AwY3hIM1pWbDhtZTRmbk9SREpvdWN6R2pReWQ3UE9HS2dRWU0yaTAyOFcyMFlKeFhzRVpNRTViOUQ2bk8tYVRUdUdaRE0yQjF2cEdpdGRzeldENHlhMU0xSl9hQQ?oc=5"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-19T01:46:00+00:00",
-    "source": "The Robot Report",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "How AMR interoperability went from a MassRobotics working group to a global standard",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbnJodDZ1c21QaXBwUnM0NWZEbDBqeFdDeXhnR3JsOWdscVA0UDlrVmtrLU9leUVRbTdiWlBZV2xZU0xmTlNqRFhkM3ZtR3lOSndRMGxuYTJoa0ZSQlJhU2FRWGEyTUNzTmJYVjdTTFJrRk10NnVQSGlEVXNmbUhXajlJWHlmMV9tanhXMjdGQjJaY1hZaVBZRDVnVXNPek9HZkpneXNxbmNNR2hhOWc?oc=5"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-19T01:19:51+00:00",
-    "source": "scanx.trade",
-    "tags": [
-     "Space",
-     "Robotics",
-     "AI/DC"
-    ],
-    "title": "Richtech Robotics launches ADAM livestream for AI engagement",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOckRCTmJmQlRpTWNJVXB4Ml80YXRjb1J6YnhlZDFvamZPcTB1TUk3N1dnaV9fdkNPQmlITkgwdnF6cVNYMEFWZklVS3lUVno4VURzV2xBQjNJRXVoMTRiblRQekdTejc2UVA4bXlrc3ZXaldhMlM4TnQyYWFNU2xMcEpaNEFXc1p4OV93MTBuVUtUNzNmSS1DWlRERUtYLWVEWExUZjN1aldrSnp0bTNqaW91ZTNEZUcw?oc=5"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-19T00:42:49+00:00",
-    "source": "The Robot Report",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "Global Industrial introduces mobile robot to stretch wrap pallets",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOczI1RU12QmVCNXNRQkZHcy1SMkRhdm9LUU5jRzMxVUlTQVI1NGFqOTdLbF9VOTFlRFY0Nk5GVDhBMHRnZnh5LTZqaDJrRjg3Q0VrVEVzYzdpZDFvUWJCbU5SMXlBbmNUWGdnalNVYWNDbVJDclBKVEJpdktCVWs2ZFdCQ1cyTWhtaWFKRTJ2c0hFTU5YUnNTcQ?oc=5"
    }
   ]
  },
