@@ -12,6 +12,7 @@ on:
       - Daily foreign TX futures
       - Taiwan premarket calendar
       - Market research archive
+      - Public Indicators (HV/MA/ETF/NewWarrants)
     types: [completed]
     branches: [main]
 
