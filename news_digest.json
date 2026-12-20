@@ -1,12 +1,12 @@
 {
  "version": 1,
- "generated_utc": "2026-12-20T17:56:17+00:00",
+ "generated_utc": "2026-12-20T21:54:41+00:00",
  "window_hours": 40,
  "global_news": {
-  "collected_utc": "2026-12-20T17:55:57+00:00",
-  "window_total": 209,
+  "collected_utc": "2026-12-20T21:54:21+00:00",
+  "window_total": 201,
   "evidence_counts": {
-   "headline_only": 1356,
+   "headline_only": 1377,
    "publisher_feed_content": 84,
    "article_excerpt": 247,
    "publisher_abstract": 26
@@ -624,28 +624,48 @@
     "url": "https://www.ithome.com/1/044/519.htm"
    },
    {
-    "region": "CN",
-    "published": "2026-12-19T03:16:05+00:00",
-    "source": "IT之家",
+    "region": "JP",
+    "published": "2026-12-20T20:55:00+00:00",
+    "source": "京都新聞デジタル",
     "tags": [
      "Robotics"
     ],
-    "title": "特斯拉在瑞士申请“TESLA ROBOT TAXI”商标，为进一步拓展自动驾驶网约车市场做准备",
-    "summary": "IT之家 12 月 19 日消息，特斯拉于 12 月 14 日向瑞士相关部门提交了“TESLA ROBOT TAXI”商标申请，显示该公司正考虑将 Robotaxi 自动驾驶网约车服务拓展至瑞士市场做准备。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/044/407.htm"
+    "title": "12月26日に、京都府精華町のイベントで「人型ロボット」登場へ 操縦体験も",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1QQkNCQTlVVUdMazk1UFRmN1doQmZGdFBZZmdHNmRxZkItdmw3MmFwWC1JeWhBaS1OaDZsbmxLcFpqTGJYWjFfT3hxZk83cjd0dWwzazJ1WTQ?oc=5"
    },
    {
-    "region": "CN",
-    "published": "2026-12-19T02:22:27+00:00",
-    "source": "IT之家",
+    "region": "Global",
+    "published": "2026-12-20T20:50:19+00:00",
+    "source": "Robotics & Automation News",
     "tags": [
      "Robotics"
     ],
-    "title": "文远知行启动右舵版 Robotaxi 自动驾驶出租车量产，首批车辆将面向新加坡及中国香港市场",
-    "summary": "IT之家 12 月 19 日消息，文远知行（WeRide）宣布，已启动右舵版 Robotaxi 自动驾驶出租车的量产工作。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/044/397.htm"
+    "title": "Nexxis raises A$10.5 million to expand industrial inspection robotics business",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOeC1aUGZzeUpCVjNxN3k0VE1NdzJWRWNpclpvaHZ2MVVpZ1Z3cnlIRFowWE1xdFNTNUZjN1l2cm1CZHlMeUYzWlhEOWtGd2RLM3dZVDNGU3dkcTFMaEo3LW5mQnlBYzV3TElGc0ZtNkg1ZDJfc1kweDNUbFFUenpNaENTTFR3OHI0MHlScGkwMGdGdG5jbnN4amp0M1FqQ2xfLUJjbm1XeHlXZEtmZG9Ia19yaHV5STFObmtnWE9FYUFHYlo1NUFJc2FfQXZHOXc?oc=5"
+   },
+   {
+    "region": "Global",
+    "published": "2026-12-20T17:45:34+00:00",
+    "source": "The Robot Report",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "Learn how to scale warehouse robot fleets with safety in webinar",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxON2UzbWkzdjhjaHVlZ0pjMnpWR1hEbTRaMnVPdHY4X3lSV2FJd1AyT3pkeDBzVW1LdFJEbUxmWnZtbHByLXk3VU1fbGFsWFVMVGdmalMyaU03bzBoN1RJdEhqaGMxbXhKRUZORTNiUl9xLWdoQXJCSWRCSTUtdV9jQXZac3dqWWFLRktSVVFqNGJEQm1EcGM2OUpYS1I?oc=5"
+   },
+   {
+    "region": "Global",
+    "published": "2026-12-20T15:13:49+00:00",
+    "source": "Robotics & Automation News",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "X-Humanoid unveils TianYi 3.0 wheeled humanoid robot in Beijing",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTUJ1NW1jcFE4SkJ5dTJfQ3MwVl9DbW11Z19qNlhJV21vSXh5b196cXFfUkpoWmYzQllFZk9KUzRXYUpvQWZxTkdDdXp6b3RYenZZN2FUSHFWOHhmcXJqcEM4c2Q0OTUwbEJpVHpObWRMb2ZvOFVpWENBVEwxSUE0UExWY01EbHQ2V2pheDNYay1NMTVpZWFleTgzMk1SM0tob2ktMDBZa0lCaDg0WWVnNzE4aXNlczVmVjlIYg?oc=5"
    },
    {
     "region": "JP",
@@ -657,34 +677,11 @@
     "title": "Generative Bionicsがジェノバのガスリーニ小児病院でヒューマノイドロボットの試験を発表",
     "evidence_type": "headline_only",
     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVm40VDVOZUlHc1RXZW1QcXBweUZPZHk0bUxmRW9ub2hBQUlRVUJGXzloTUF0VnVVRzl0aDI2ZDdwQnFtczdQSzFpNTduTHlMd3UtTEEtQUo0QnAyNmxUM0syWXQ4US1RdXZTS0RlamxpMDB4bi1tZ0NGZ0RJempYdGFLQm1iaGJzX3FxMjUtUUtnc0dvV01aZm9ncnpyc0U?oc=5"
-   },
-   {
-    "region": "KR",
-    "published": "2026-12-20T11:44:14+00:00",
-    "source": "파이낸셜신문",
-    "tags": [
-     "Robotics",
-     "AI/DC"
-    ],
-    "title": "[CES 2027] LG이노텍, CES서 로봇·자율주행 피지컬 AI 솔루션 공개",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1rS3hQUEkwYkxWNnd6Sm1RUmNjRi01NE9URnBHdXhwc0VFa0JLRjBHWExWTEpYeEpheFBydGlqTXgzZVhnS0U2QlJkdV9DbHZPb09sREpaQ0s2SXNTQUpyeHZmMmY3NHQzbUc0?oc=5"
-   },
-   {
-    "region": "JP",
-    "published": "2026-12-20T11:42:48+00:00",
-    "source": "Yahoo!ファイナンス",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "ファナック(株)【FANUY】：株価・株式情報",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9jYklCQjR6WGdtcWFLR2VsbS0xR1FlUWN5dlNscldFUFFXRk5VWGItX1k3UEstaDkzbFZBNm44LXlBVWpaaDNJOTNQZ29VMEZn?oc=5"
    }
   ]
  },
  "industry_primary": {
-  "collected_utc": "2026-12-20T13:31:49+00:00",
+  "collected_utc": "2026-12-20T21:28:07+00:00",
   "items": [
    {
     "source": "KR-IR",
