@@ -1,17 +1,101 @@
 {
  "version": 1,
- "generated_utc": "2026-12-20T01:53:00+00:00",
+ "generated_utc": "2026-12-20T05:44:39+00:00",
  "window_hours": 40,
  "global_news": {
-  "collected_utc": "2026-12-20T01:52:29+00:00",
-  "window_total": 221,
+  "collected_utc": "2026-12-20T05:44:11+00:00",
+  "window_total": 210,
   "evidence_counts": {
-   "article_excerpt": 229,
-   "headline_only": 1290,
+   "headline_only": 1311,
+   "article_excerpt": 236,
    "publisher_feed_content": 74,
    "publisher_abstract": 26
   },
   "items": [
+   {
+    "region": "CN",
+    "published": "2026-12-20T05:10:38+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "Anthropic 限制外部用户用 Claude 研究 AI 预训练，科技大佬齐反对",
+    "summary": "IT之家 12 月 20 日消息，当地时间周五，Anthropic 股价大涨 12.78%，收于 155.07 美元 （IT之家注：现汇率约合 1,041 元人民币） ，推动这家上市仅一个月的 AI 公司市值达到约 2 万亿美元 （现汇率约合 13.43 万亿元人民币） 。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/044/706.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-20T05:05:41+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Cooling"
+    ],
+    "title": "零锐创新首款风冷散热器 NEX A61 ARGB 上架：AMD AM5 平台专属积热优化，169 元起",
+    "summary": "该散热器配备一正一反两把 12025 规格半透明透光材质 FDB 轴承风扇，标称最大转速均为 1850 RPM，正叶最大静压 1.42 mmH2O，最大风量 54.87 CFM；反叶最大静压则为 1.38 mmH2O，最大风量 55.08 CFM，正反叶标称最大噪音分别为 27.9 dB(A) 和 30.3 dB(A)。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/044/705.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-20T03:59:43+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "赛迪顾问：中国 AI 核心产业规模将达 2.1 万亿元",
+    "summary": "IT之家 12 月 20 日消息，据 21 世纪经济报道今日报道，工信部旗下赛迪顾问 12 月 18 日在北京举办的“2027 年 IT 趋势”发布会上给出研判 —— 2027 年，中国人工智能核心产业规模将达 2.1 万亿元 。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/044/694.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-20T03:39:54+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "美国 AI 付费家庭占比年内翻番，超三分之二选择 ChatGPT",
+    "summary": "PNC Economics 的抽样数据显示，截至 11 月底， 美国已有 6.1% 的家庭为 AI 服务付费，是年初的两倍多。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/044/691.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-20T03:04:43+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "微软 AI 掌门人苏莱曼称没看到大家抱怨的“AI 垃圾”，自曝用 Claude 而非 Copilot 开发应用",
+    "summary": "IT之家 12 月 20 日消息，微软 AI 部门首席执行官穆斯塔法 · 苏莱曼（Mustafa Suleyman）表示，他并未看到人们一直抱怨的“AI 垃圾”（AI slop）问题，因为他相信，随着 AI 不断进步，所有人的创造力都将得到极大提升。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/044/686.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-20T02:03:00+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "程序员就业市场出现分化，掌握 AI 智能体技能可获显著薪资溢价",
+    "summary": "招聘平台 Indeed 的数据显示，在英国，招聘信息中提及 AI 智能体技术的高级软件工程师岗位，年薪中位数达到 11 万英镑 （IT之家注：现汇率约合 94.3 万元人民币） ， 比未提及该技术的同类岗位高出 57% 。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/044/675.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-20T01:49:17+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "代码显示三星正为 Samsung Wallet 应用测试 AI 购物智能体功能，用户可用 Bixby 助手快速下单商品",
+    "summary": "IT之家 12 月 20 日消息，外媒 SammyGuru 在拆解 Samsung Wallet 7.0.22 版本应用时，发现三星正在测试一项名为“Agentic Commerce”（智能体商务）的新功能，计划让旗下 Bixby AI 助手能够代替用户在线购物并完成付款。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/044/673.htm"
+   },
    {
     "region": "CN",
     "published": "2026-12-20T01:35:48+00:00",
@@ -409,90 +493,6 @@
     "summary": "结果显示，借助 AI 的文章发布速度快 7.6%，但可见信源减少 6%。",
     "evidence_type": "article_excerpt",
     "url": "https://www.ithome.com/1/044/412.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-19T03:20:13+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "拒绝让 AI 造出“脱缰野马”：Claude 下一代 Opus 不再帮你研究大模型预训练",
-    "summary": "IT之家 12 月 19 日消息，Anthropic 昨日（12 月 18 日）发布博文，宣布在 AI 研究领域扩大对 Claude 的安全限制： 从下一代 Opus 模型起，将屏蔽大语言模型预训练相关研究。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/044/408.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-19T03:16:05+00:00",
-    "source": "IT之家",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "特斯拉在瑞士申请“TESLA ROBOT TAXI”商标，为进一步拓展自动驾驶网约车市场做准备",
-    "summary": "IT之家 12 月 19 日消息，特斯拉于 12 月 14 日向瑞士相关部门提交了“TESLA ROBOT TAXI”商标申请，显示该公司正考虑将 Robotaxi 自动驾驶网约车服务拓展至瑞士市场做准备。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/044/407.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-19T03:07:34+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "内存占用仅约 30MB：开源版 Skydive 项目 Dive Makeup 登场，能当桌面 AI 导师",
-    "summary": "Skydive 是 OpenAI 推出的电脑操控型 AI 智能体，可按指令接管电脑执行操作，官方称其默认模式速度最高提升 17 倍，最快模式提升 26 倍，每分钟点击超过 300 次。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/044/405.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-19T02:51:04+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "“天书代码”甩给学术界后 Anthropic 数学家低头致歉：一半怪我，一半怪 Claude AI",
-    "summary": "相关阅读： 《 数学家联名谴责：Anthropic 故意混淆证明代码，但 41 个猜想全部通过验证 》 《 Anthropic 数学家借助 Claude 攻克黎曼猜想，百万美元奖金该给谁成难题 》 《 黎曼猜想 AI 证明代码暴砍 99.5%：只剩 7.6 万行，又是 Anthropic 》 《 Anthropic 数学家澄清 Claude 证明黎曼猜想争议：“25 万页”的说法只是开玩笑，没想到…",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/044/403.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-19T02:48:12+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "2027 考研今日开考，教育部将加强检测智能作弊设备、严防“AI 作弊”",
-    "summary": "报道提到，教育部已指导各地做好今年硕士研究生招生考试的各项保障工作，不光会 盯紧智能设备、AI 大模型作弊这些新情况 ，也提醒各位考生守好考规考纪，带齐证件、安排好出行，从容应考。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/044/402.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-19T02:35:12+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "11 个程序员撑起微软 AI 王牌？前顾问拆台微软 CEO 纳德拉，他们只是做了面子工程",
-    "summary": "IT之家注：Copilot Cowork 是微软 Microsoft 365 Copilot 里的 AI 智能体，能替用户完成多步骤工作。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/044/400.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-19T02:22:27+00:00",
-    "source": "IT之家",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "文远知行启动右舵版 Robotaxi 自动驾驶出租车量产，首批车辆将面向新加坡及中国香港市场",
-    "summary": "IT之家 12 月 19 日消息，文远知行（WeRide）宣布，已启动右舵版 Robotaxi 自动驾驶出租车的量产工作。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/044/397.htm"
    }
   ]
  },
@@ -573,6 +573,51 @@
     "url": "https://www.ithome.com/1/044/397.htm"
    },
    {
+    "region": "KR",
+    "published": "2026-12-20T03:47:20+00:00",
+    "source": "아이뉴스24",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "LG이노텍, CES 2027서 로봇의 '눈과 손' 공개",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1CT1RPQTVZaFNpNUFBaHdXUmhQRFJiYUR4QWlJUngzV0pvQjd5am1GdjA3aVN0NHJMZXRFTk52cTY2ZXVJQS1kSFJPVQ?oc=5"
+   },
+   {
+    "region": "KR",
+    "published": "2026-12-20T03:01:44+00:00",
+    "source": "지디넷코리아",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "LG이노텍, CES서 로봇용 카메라·핸즈 솔루션 최초 공개",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBXUkR5RXRfM2dLUzdlekF6cnp4TUJ2TXJzLVRTejVHbTlUQXRzVXdRZHItdkQ0V1hWdjNlYm5tM2N5TVZnY2RoaVRQcVhTaGZvWnVSSHVn?oc=5"
+   },
+   {
+    "region": "JP",
+    "published": "2026-12-20T02:06:00+00:00",
+    "source": "Vietnam.vn",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "中国の人型ロボットが助走なしで三回転宙返りを披露し、人々を驚かせた。",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSUZ0NHlicjRKZllZRnFUOHhtbEpkZWVYU1VtekxKWjVwbldXZG1IRktWM29iQTJMV2Rjb2k1d2ZTWFhQRExGaFFBLVBWYkNDeTFKQ2tYS0xoNjJ5Mklvc09jTUplVE9KbHUtcWNfSHFmekJtYW41aEJwemJ5RXRRdS1xSWM1ODl4TTgtaDdObnh0RGxtY2lVMUUwWlNVT2oyVUxxb1h3?oc=5"
+   },
+   {
+    "region": "KR",
+    "published": "2026-12-20T01:37:10+00:00",
+    "source": "전자신문",
+    "tags": [
+     "Robotics",
+     "AI/DC"
+    ],
+    "title": "LG이노텍, CES 2027서 로봇용 핵심 부품 대거 공개…피지컬 AI 공략",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9CTjlmdV9FdXZtcEd6LVIwdmx3RzlZM3dJSXhHaEhGZEJKOHhtTlpETzVzZ01NdVFMT3dPVEZxREFveWdUbnFka0JmVEQzUQ?oc=5"
+   },
+   {
     "region": "Global",
     "published": "2026-12-20T01:23:59+00:00",
     "source": "Rare Earth Exchanges",
@@ -626,55 +671,11 @@
     "title": "MiR Robotics and Universal Robotics Team Up to Open New Collaborative Automation Center",
     "evidence_type": "headline_only",
     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRnRzZVA0UFVLZjJ1UU5rN0pwNGFaSVlCZW51Q19Bc2Jyd2d5TGF3SGRoQXRWOGdzVmdOd3c1RzBxWGM4VDBjclk3TnRBYlFBdFNydkQ1Wm5rbmxTQjZ3Yk9ZY0lQZVh6UXZvYldSdnhpMU0ydlpIOGtLMTNjd3M2TDdWRDdjVUE3ekE5dnZ1dUkydjRRQ1VvbmlkWk5ncTJra0U5MW1JdVNxVTc2VHJIc2o0OS1FQ1pCSWxJ?oc=5"
-   },
-   {
-    "region": "JP",
-    "published": "2026-12-19T13:01:23+00:00",
-    "source": "Yahoo!ニュース",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "安川電機がAI人型ロボを2028年に市場投入へ 「ヒューマノイド開発本部」を来年3月新設（西日本新聞me）",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBVOFVNaDFZTl8zUEo0WFlFVUF4RTlGOEdFTFIyMWNIQ2JnRFJ3ZHVxZWh4c1FTWXN5MDBQNTNyYmJVYVRFbXFLeDBXTDYtSmZZVnYxWEZBVERjM1BFbDJwMzV2Y1dBQ3UzLUR6VmhSOVg4ZDJaMzJBYkx4eHNsOGc?oc=5"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-19T12:42:05+00:00",
-    "source": "The Robot Report",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "KUKA shows mobile robots and palletizing applications at MODEX",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSGdqZGQtcGc3bHZhS1JEX0phZXVNakMxa2xuOXBKZy1EbmdfY2JiQS1hVVFDRGFFZjZscHZEaEluUXVacUh2TUJWbkI5dWRHT0ZvNEU1MWJlT0Z3OUxtNHVsXzlSVktkTnByQXVJRjl2T00wUkpSUGFsLVphMk8tdUZzY0x1T0oydWlyR0hnSko?oc=5"
-   },
-   {
-    "region": "JP",
-    "published": "2026-12-19T11:25:46+00:00",
-    "source": "Yahoo!ファイナンス",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "ファナック(株)【FANUY】：株価・株式情報",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9jYklCQjR6WGdtcWFLR2VsbS0xR1FlUWN5dlNscldFUFFXRk5VWGItX1k3UEstaDkzbFZBNm44LXlBVWpaaDNJOTNQZ29VMEZn?oc=5"
-   },
-   {
-    "region": "JP",
-    "published": "2026-12-19T09:12:16+00:00",
-    "source": "北海道新聞デジタル",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "アルプスアルパイン、安川電機と繊細な把持を実現する ロボットハンド用触覚センサーの共同開発を推進",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSVV5TWxtVHhZb0lPOUhISGhodTJLTHVtRXdIb0ZnVFNFaC1XY1dHOGluQ1c2R0tIWHdoY1ltOVpEME5KSGtoZEQ1RmV2Xzh1ZV9IZVByUnduM1hRb21zVmJobVJKWHo2U1p4UzNkS1liNFdGVGt5RDFCWUZfWjFsX29TTnlvNWNO?oc=5"
    }
   ]
  },
  "industry_primary": {
-  "collected_utc": "2026-12-19T21:12:04+00:00",
+  "collected_utc": "2026-12-20T03:18:50+00:00",
   "items": [
    {
     "source": "CN-CNINFO",
