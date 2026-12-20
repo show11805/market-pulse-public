@@ -1,17 +1,139 @@
 {
  "version": 1,
- "generated_utc": "2026-12-20T09:44:42+00:00",
+ "generated_utc": "2026-12-20T13:59:15+00:00",
  "window_hours": 40,
  "global_news": {
-  "collected_utc": "2026-12-20T09:44:17+00:00",
-  "window_total": 211,
+  "collected_utc": "2026-12-20T13:58:52+00:00",
+  "window_total": 222,
   "evidence_counts": {
-   "headline_only": 1330,
-   "article_excerpt": 240,
-   "publisher_feed_content": 74,
+   "headline_only": 1347,
+   "article_excerpt": 245,
+   "publisher_feed_content": 79,
    "publisher_abstract": 26
   },
   "items": [
+   {
+    "region": "CN",
+    "published": "2026-12-20T13:12:51+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Robotics",
+     "AI/DC"
+    ],
+    "title": "华硕董事长施崇棠：物理 AI 将是下一波重要发展，华硕将推出人形机器人",
+    "summary": "IT之家 12 月 20 日消息，据台媒《经济日报》今天报道，华硕董事长施崇棠表示，虽然 PC 市场面临下行期，但华硕仍将以创新与扩张两大策略应对，物理 AI 将是下一波重要发展， 华硕也将推出人形机器人 。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/044/824.htm"
+   },
+   {
+    "region": "Global",
+    "published": "2026-12-20T12:50:00+00:00",
+    "source": "Tom’s Hardware",
+    "tags": [
+     "Chips",
+     "AI/DC"
+    ],
+    "title": "AMD runs DeepSeek’s 763-billion-parameter V4.1 Flash AI model on a single 192GB Ryzen chip",
+    "summary": "AMD has announced support for DeepSeek’s newest 763-billion-parameter V4.1 Flash AI model on PCs with its Ryzen AI Max PRO 400 chips.",
+    "evidence_type": "publisher_feed_content",
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/amd-runs-deepseeks-massive-763-billion-parameter-flash-ai-model-on-a-single-192gb-ryzen-chip-by-keeping-a-135gb-lookup-table-on-the-ssd-hits-up-to-32-tokens-per-second-with-a-drafter"
+   },
+   {
+    "region": "Global",
+    "published": "2026-12-20T12:30:00+00:00",
+    "source": "Tom’s Hardware",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "Students use a robotic arm controlling a mouse to play an aim trainer",
+    "summary": "The project is part of the robotics class in the Intelligent Robotics and Vision Lab, led by former Nvidia research scientist Yu Xiang, which focuses on AI-driven robotics.",
+    "evidence_type": "publisher_feed_content",
+    "url": "https://www.tomshardware.com/tech-industry/robotics/students-make-a-robotic-arm-control-a-mouse-to-play-an-aim-trainer-open-source-so-101-hits-100-percent-accuracy-and-beats-its-creators-without-ai"
+   },
+   {
+    "region": "Global",
+    "published": "2026-12-20T12:25:00+00:00",
+    "source": "Tom’s Hardware",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "Flipper Zero used as a live GPU monitor for Linux users",
+    "summary": "A popular pocket-sized hardware hacking and electronics multitool has been demonstrated working as a handy GPU monitoring gadget.",
+    "evidence_type": "publisher_feed_content",
+    "url": "https://www.tomshardware.com/pc-components/gpus/flipper-zero-used-as-a-live-gpu-monitor-for-linux-users-the-handy-gadgets-display-can-toggle-between-stats-and-charts-for-up-to-four-gpus"
+   },
+   {
+    "region": "Global",
+    "published": "2026-12-20T11:50:00+00:00",
+    "source": "Tom’s Hardware",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "Grist report warns 130 AI data center gas plants in US could rival Canada's entire 2024 emissions",
+    "summary": "While gas-powered electric generators let data centers come online sooner without affecting utility prices for local residents, Grist reports that the number of planned sites could substantially incre…",
+    "evidence_type": "publisher_feed_content",
+    "url": "https://www.tomshardware.com/tech-industry/data-centers/grist-report-warns-130-ai-data-center-gas-plants-in-us-could-rival-canadas-entire-2024-emissions-56-added-in-eight-months-highlighting-calls-for-geothermal-and-small-modular-reactors"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-20T11:39:23+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "16\" 机型＜1kg：LG 公布 gram Pro 2027 AI (16Z99V) 超轻薄本",
+    "summary": "LG gram Pro 2027 AI (16Z99V) 基于第 3 代酷睿 Ultra 处理器 \"Panther Lake\" （可选 Ultra X7），配备 2880×1800 OLED 抗反射屏幕，内置 71.34Whr 电池，外部提供 2 个 USB-C、2 个 USB-A、1 个 HDMI、1 个音频插孔。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/044/812.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-20T10:57:00+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "让生产线上的机械臂和机器人摆脱有线连接，6G 工业场景技术试验在湖北武汉启动",
+    "summary": "这个试验环境让生产线上的机械臂和机器人摆脱有线连接 ，实现低时延、高可靠、低抖动的无线连接状态，使生产线达到可以随时灵活调整的柔性制造状态。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/044/806.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-20T10:02:48+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "优必选发布 Thinker-RSI 人形机器人自进化框架，抓放成功率从 6% 升至 44%",
+    "summary": "IT之家 12 月 20 日消息，优必选今日推出 Thinker-RSI 框架，将递归自我改进（Recursive Self-Improvement，RSI）引入人形机器人全身控制：机器人在行动前预测世界变化，执行中根据实测结果纠错；智能体 Astra 可借助多模态记忆调取过去成功操作的关键画面与检查方法，指导下一次行动。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/044/790.htm"
+   },
+   {
+    "region": "KR",
+    "published": "2026-12-20T10:00:00+00:00",
+    "source": "Samsung Newsroom Korea",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "삼성전자, CES 2027서 ‘비스포크 AI 콤보’ 신모델 공개",
+    "summary": "삼성전자가 고급·기능성 의류도 집에서 손쉽게 관리할 수 있는 세탁건조기 신제품을 다음달 미국 라스베이거스에서 열리는 ‘CES 2027’에서 선보인다.",
+    "evidence_type": "publisher_feed_content",
+    "url": "https://news.samsung.com/kr/%ec%82%bc%ec%84%b1%ec%a0%84%ec%9e%90-ces-2027%ec%84%9c-%eb%b9%84%ec%8a%a4%ed%8f%ac%ed%81%ac-ai-%ec%bd%a4%eb%b3%b4-%ec%8b%a0%eb%aa%a8%eb%8d%b8-%ea%b3%b5%ea%b0%9c"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-20T09:52:14+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "2029 提前至 2027 年底：微软宣布关键产品服务转入混合密码，应对 AI 密码分析风险",
+    "summary": "IT之家 12 月 20 日消息，据微软官方安全博客 12 月 18 日消息，微软将面向全球的关键产品和服务迁移至混合密码体系的目标时间从 2029 年提前至 2027 年底 ，以应对 AI 加速的密码分析风险。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/044/787.htm"
+   },
    {
     "region": "CN",
     "published": "2026-12-20T09:19:57+00:00",
@@ -372,133 +494,61 @@
     "summary": "本次游戏论坛上，AI 一词出现的频率很高，谈及 AI 技术在游戏研发中的应用变化，米哈游公共事务总监高明静表示，前些年 AI 更多停留在概念层面与单点工具属性，如今已经深度融入内容生产的全流程管线。",
     "evidence_type": "article_excerpt",
     "url": "https://www.ithome.com/1/044/548.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-19T09:21:59+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "韩国公布 AI for All 上线三天数据：日均用户 203.3 万，三家企业瓜分 1700 亿韩元 GPU 补贴",
-    "summary": "IT之家 12 月 19 日消息，据首尔经济日报报道，韩国科学技术信息通信部 12 月 19 日表示，政府联合 SK 电讯、KT、Kakao 牵头三大财团共建的公共 AI 服务“AI for All”（“全民 AI”），自 12 月 15 日正式上线后三天内累计下载 120 万次， 日均用户 203.3 万人 ，活跃用户 63.1 万人。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/044/536.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-19T09:07:23+00:00",
-    "source": "IT之家",
-    "tags": [
-     "Space"
-    ],
-    "title": "长光卫星：“吉星”宽幅 02C01 星将于近期在珠海附近海域发射",
-    "summary": "同属宽幅系列的 \" 吉林一号 \" 宽幅 02B 系列为超大幅宽亚米级光学遥感卫星，可提供 150 千米幅宽、0.5 米分辨率的高清影像产品。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/044/534.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-19T08:39:28+00:00",
-    "source": "IT之家",
-    "tags": [
-     "PCB",
-     "Chips"
-    ],
-    "title": "布局先进封装：TCL 展出玻璃基封装载板、310mm×310mm 方形硅片",
-    "summary": "TCL 华星展出了高密度巨量玻璃通孔（TGV）样品，单片通孔数量超过 500 万个；510 毫米 × 515 毫米面板级玻璃芯基板实现 12 层再布线层（RDL）堆叠，为高性能计算芯片的高密度集成与互联提供技术支撑。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/044/528.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-19T08:23:02+00:00",
-    "source": "IT之家",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "全球首例！众擎量产版人形机器人 T800 完成三周空翻特技",
-    "summary": "众擎机器人创始人兼 CEO 赵同阳也在朋友圈转发了这段视频，并配文称：“又一个记录哈，众擎 T800 1.73 米，75-80 公斤，原地空翻三圈！",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/044/525.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-19T07:39:51+00:00",
-    "source": "IT之家",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "北京人形熊友军：马拉松是机器人极限测试场景，明年全程不允许跟随",
-    "summary": "IT之家 12 月 19 日消息，据新浪科技今日报道，12 月 19 日，北京人形全球生态大会在北京举办，北京人形机器人创新中心总经理熊友军在与媒体交流时表示，马拉松是极限测试场景，能一次性检验关节、导航、运动控制、环境感知和大小脑，“ 是对整个人形机器人全产业链能力的检验 ”。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/044/519.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-19T07:31:34+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "最高 97.6%：DeepSeek 披露 V4 系列 AI 大模型 KV 缓存平均命中率",
-    "summary": "用于 KV Cache 的 3FS 实例有 300 个存储节点，每个存储节点的硬件配置如下： 在性能指标方面，论文显示相关信息如下： 实测一周生产数据显示： DeepSeek-V4-Flash: 命中率始终高于 92.0%, 平均 95.0%。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/044/511.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-19T07:21:41+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "网易《天下：无限》官宣：共创“数值与养成”、AI+DLSS 重做美术资产，2028 年上线",
-    "summary": "网易将《天下：无限》的数值与养成设计宗旨概括为“花小钱，玩数值”，并借鉴赛季制 RPG 与 SLG 品类的设计，推出两套独立于现有《天下》服务器生态的方案 —— 轻享服生态与大战场生态。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/044/509.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-19T05:41:30+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "AOC“宙斯盾 Q27G4Z8”27 英寸显示器上架：2K 280Hz、支持“48 分区 AI 动态低蓝光”功能，1110 元",
-    "summary": "该机配备一块 2560x1440 分辨率 280Hz Fast IPS 面板，支持“48 分区 AI 动态低蓝光”功能，显示器峰值亮度 450 尼特，MPRT 响应速度 0.3ms，显示器支持 10-Bit 色彩，覆盖 100% sRGB、93% DCI-P3 色域。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/044/487.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-19T05:39:23+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "Meta 最强本地 AI 模型：Muse Glimmer 1.5 发布，32GB 显存装下 100 万词元上下文",
-    "summary": "IT之家 12 月 19 日消息， Meta 昨日（12 月 18 日）推出开源多模态模型 Muse Glimmer 1.5，为 30B 参数的稠密 AI 模型，可以在消费级显卡设备上部署运行。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/044/486.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-19T05:21:41+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "OpenAI AI 安全部门大洗牌：高管与研究员闹翻，首席研究官亲自接管",
-    "summary": "另据多个州周三在联邦法院对包括 OpenAI 在内的多家领先 AI 开发商提起的诉讼，相关声明称，Glaese 曾训斥一名就某模型提出安全担忧的研究人员。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/044/483.htm"
    }
   ]
  },
  "robotics_news": {
   "count": 15,
   "items": [
+   {
+    "region": "CN",
+    "published": "2026-12-20T13:12:51+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Robotics",
+     "AI/DC"
+    ],
+    "title": "华硕董事长施崇棠：物理 AI 将是下一波重要发展，华硕将推出人形机器人",
+    "summary": "IT之家 12 月 20 日消息，据台媒《经济日报》今天报道，华硕董事长施崇棠表示，虽然 PC 市场面临下行期，但华硕仍将以创新与扩张两大策略应对，物理 AI 将是下一波重要发展， 华硕也将推出人形机器人 。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/044/824.htm"
+   },
+   {
+    "region": "Global",
+    "published": "2026-12-20T12:30:00+00:00",
+    "source": "Tom’s Hardware",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "Students use a robotic arm controlling a mouse to play an aim trainer",
+    "summary": "The project is part of the robotics class in the Intelligent Robotics and Vision Lab, led by former Nvidia research scientist Yu Xiang, which focuses on AI-driven robotics.",
+    "evidence_type": "publisher_feed_content",
+    "url": "https://www.tomshardware.com/tech-industry/robotics/students-make-a-robotic-arm-control-a-mouse-to-play-an-aim-trainer-open-source-so-101-hits-100-percent-accuracy-and-beats-its-creators-without-ai"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-20T10:57:00+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "让生产线上的机械臂和机器人摆脱有线连接，6G 工业场景技术试验在湖北武汉启动",
+    "summary": "这个试验环境让生产线上的机械臂和机器人摆脱有线连接 ，实现低时延、高可靠、低抖动的无线连接状态，使生产线达到可以随时灵活调整的柔性制造状态。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/044/806.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-20T10:02:48+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "优必选发布 Thinker-RSI 人形机器人自进化框架，抓放成功率从 6% 升至 44%",
+    "summary": "IT之家 12 月 20 日消息，优必选今日推出 Thinker-RSI 框架，将递归自我改进（Recursive Self-Improvement，RSI）引入人形机器人全身控制：机器人在行动前预测世界变化，执行中根据实测结果纠错；智能体 Astra 可借助多模态记忆调取过去成功操作的关键画面与检查方法，指导下一次行动。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/044/790.htm"
+   },
    {
     "region": "CN",
     "published": "2026-12-19T23:07:05+00:00",
@@ -574,6 +624,28 @@
    },
    {
     "region": "JP",
+    "published": "2026-12-20T13:29:07+00:00",
+    "source": "Pasquale Pillitteri",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "Generative Bionicsがジェノバのガスリーニ小児病院でヒューマノイドロボットの試験を発表",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVm40VDVOZUlHc1RXZW1QcXBweUZPZHk0bUxmRW9ub2hBQUlRVUJGXzloTUF0VnVVRzl0aDI2ZDdwQnFtczdQSzFpNTduTHlMd3UtTEEtQUo0QnAyNmxUM0syWXQ4US1RdXZTS0RlamxpMDB4bi1tZ0NGZ0RJempYdGFLQm1iaGJzX3FxMjUtUUtnc0dvV01aZm9ncnpyc0U?oc=5"
+   },
+   {
+    "region": "JP",
+    "published": "2026-12-20T11:42:48+00:00",
+    "source": "Yahoo!ファイナンス",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "ファナック(株)【FANUY】：株価・株式情報",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9jYklCQjR6WGdtcWFLR2VsbS0xR1FlUWN5dlNscldFUFFXRk5VWGItX1k3UEstaDkzbFZBNm44LXlBVWpaaDNJOTNQZ29VMEZn?oc=5"
+   },
+   {
+    "region": "JP",
     "published": "2026-12-20T06:07:23+00:00",
     "source": "Yahoo!ファイナンス",
     "tags": [
@@ -604,78 +676,11 @@
     "title": "2回戦 安川電機 BLUE BLAZE vs 大阪府警察",
     "evidence_type": "headline_only",
     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE02WklMUzVKYlFOS25qNnRTUnV6WS0ydTlGUEg0LTZpcmYzd1FGbElqTk9YMkJhbzI0TzZoQ1JRNHNINkRvLUVxbEdiODVfaXJaRElYZjFR?oc=5"
-   },
-   {
-    "region": "KR",
-    "published": "2026-12-20T03:47:20+00:00",
-    "source": "아이뉴스24",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "LG이노텍, CES 2027서 로봇의 '눈과 손' 공개",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1CT1RPQTVZaFNpNUFBaHdXUmhQRFJiYUR4QWlJUngzV0pvQjd5am1GdjA3aVN0NHJMZXRFTk52cTY2ZXVJQS1kSFJPVQ?oc=5"
-   },
-   {
-    "region": "KR",
-    "published": "2026-12-20T03:01:44+00:00",
-    "source": "지디넷코리아",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "LG이노텍, CES서 로봇용 카메라·핸즈 솔루션 최초 공개",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBXUkR5RXRfM2dLUzdlekF6cnp4TUJ2TXJzLVRTejVHbTlUQXRzVXdRZHItdkQ0V1hWdjNlYm5tM2N5TVZnY2RoaVRQcVhTaGZvWnVSSHVn?oc=5"
-   },
-   {
-    "region": "JP",
-    "published": "2026-12-20T02:06:00+00:00",
-    "source": "Vietnam.vn",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "中国の人型ロボットが助走なしで三回転宙返りを披露し、人々を驚かせた。",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSUZ0NHlicjRKZllZRnFUOHhtbEpkZWVYU1VtekxKWjVwbldXZG1IRktWM29iQTJMV2Rjb2k1d2ZTWFhQRExGaFFBLVBWYkNDeTFKQ2tYS0xoNjJ5Mklvc09jTUplVE9KbHUtcWNfSHFmekJtYW41aEJwemJ5RXRRdS1xSWM1ODl4TTgtaDdObnh0RGxtY2lVMUUwWlNVT2oyVUxxb1h3?oc=5"
-   },
-   {
-    "region": "KR",
-    "published": "2026-12-20T01:37:10+00:00",
-    "source": "전자신문",
-    "tags": [
-     "Robotics",
-     "AI/DC"
-    ],
-    "title": "LG이노텍, CES 2027서 로봇용 핵심 부품 대거 공개…피지컬 AI 공략",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9CTjlmdV9FdXZtcEd6LVIwdmx3RzlZM3dJSXhHaEhGZEJKOHhtTlpETzVzZ01NdVFMT3dPVEZxREFveWdUbnFka0JmVEQzUQ?oc=5"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-20T01:23:59+00:00",
-    "source": "Rare Earth Exchanges",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "US vs China Robotics Scale: Industrial Robot Installs 2025",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBkWjNRN0Mxc3luU0FqQTNWWWtlc29kSHlTMlpmQjMzd3c2YTBjU0RGZDVpdkN2NDMyREZxYUF5MGJDTVBUZWpaUlM1VTRsVEZHRk1TY05rV2NxOVptOUV1V2IzLWp5LXg0MUZlb3pWR2VSQQ?oc=5"
-   },
-   {
-    "region": "KR",
-    "published": "2026-12-20T00:57:00+00:00",
-    "source": "Chosunbiz",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "LG이노텍, CES 2027서 로봇 손·자율주행 센서 통합 모듈 첫 공개",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQXY2cGs5TnZ0UGx3U29PajUteE9CWDVXdlpPODNpU1lRNTlJcURZazhJR09SUE9TNnllbGVyaTFJelRrY1dSekFVVmFCcU5iWEJNU1pRbEVrVS1NeG1jWEE0Q0ZvQjN0RVpITHI4YjdKT0cxemtVbGIyY3RjZ2hPc0JB0gGWAUFVX3lxTE56QTBzc1NRNnVGOGl5T2ZlYmdIUWlhZTBUMFA5V1pmVEktQzY5aGFQTmZXYzVlcnkzWHQxRXEwSU9yWnBpWFlNLUZublJtSG9abDRaNW93QnVNazA2S2tLaUxmWU5TNDVxbURtWVlzTTJXdmYyZEhuU3g3TkliS2g1QTZ2U2MxV0dfOHJEakkyNzlOY2VPZw?oc=5"
    }
   ]
  },
  "industry_primary": {
-  "collected_utc": "2026-12-20T09:16:24+00:00",
+  "collected_utc": "2026-12-20T13:31:49+00:00",
   "items": [
    {
     "source": "KR-IR",
@@ -952,7 +957,7 @@
   "summary": {}
  },
  "ai_ir": {
-  "checked_utc": "2026-12-19T21:58:20+00:00",
+  "checked_utc": "2026-12-20T10:02:16+00:00",
   "status_counts": {
    "behind": 20,
    "unverified": 2
