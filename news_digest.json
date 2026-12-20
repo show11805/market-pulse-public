@@ -1,17 +1,126 @@
 {
  "version": 1,
- "generated_utc": "2026-12-19T21:40:37+00:00",
+ "generated_utc": "2026-12-20T01:53:00+00:00",
  "window_hours": 40,
  "global_news": {
-  "collected_utc": "2026-12-19T21:40:19+00:00",
-  "window_total": 286,
+  "collected_utc": "2026-12-20T01:52:29+00:00",
+  "window_total": 221,
   "evidence_counts": {
-   "headline_only": 1274,
+   "article_excerpt": 229,
+   "headline_only": 1290,
    "publisher_feed_content": 74,
-   "article_excerpt": 220,
    "publisher_abstract": 26
   },
   "items": [
+   {
+    "region": "CN",
+    "published": "2026-12-20T01:35:48+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "马斯克回应 Grok Bot 额度限制：要么收支平衡，要么允许使用用户数据训练 AI",
+    "summary": "IT之家 12 月 20 日消息，当地时间 12 月 19 日，埃隆 · 马斯克（Elon Musk）在社交平台 X 上发文，解释了旗下 AI 智能体 Grok Bot 设置使用额度限制的原因。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/044/671.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-20T00:33:24+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "OpenAI 发现更多开发者利用 Codex 接管科研设计决策，多数场合 AI 却未主动告知人类重要调整",
+    "summary": "IT之家 12 月 20 日消息，OpenAI 近日公布的一项内部研究显示，其 AI 智能体正在科研工作中承担越来越多的设计决策任务，但负责监督的研究人员却越来越难以全面掌握这些决策。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/044/660.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-20T00:07:48+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "22 岁青年在 Anthropic 总部外绝食近 26 天，要求给 Claude 加一行 AI 风险提示",
+    "summary": "这座光鲜亮丽的摩天大楼距离谷歌、Meta、赛富时（Salesforce）以及十几家 AI 初创公司的办公室仅几步之遥。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/044/652.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-19T23:55:52+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Space"
+    ],
+    "title": "SpaceX 星舰完成堆叠迎接第 16 次试飞，有望首次实现“筷子”双回收",
+    "summary": "IT之家 12 月 20 日消息，在计划于当地时间 12 月 20 日进行的试飞前，SpaceX 星舰已完成堆叠，以完整姿态矗立在发射台上。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/044/650.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-19T23:28:25+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "Anthropic 限制 Claude 协助研究 AI 大模型训练，联合创始人称旨在防止友商开发“安全措施缩水的竞品”",
+    "summary": "IT之家 12 月 20 日消息，据外媒 The Information 报道，Anthropic 在当地时间周五进一步限制了旗下 AI 助手 Claude 帮助用户研究如何训练自有大语言模型（LLM）的能力，随即引发依赖 Anthropic 技术的 AI 初创公司、投资者和研究人员不满。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/044/645.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-19T23:24:06+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "谷歌 DeepMind 研究员辞职：呼吁放缓 AI 研发，警告行业或酿成“AI 版切尔诺贝利事故”",
+    "summary": "IT之家 12 月 20 日消息，在 AI 技术突飞猛进、展现出巨大潜力的同时，越来越多的人发出警告，称这些系统可能在不久的将来迅速脱离人类的控制。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/044/643.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-19T23:11:04+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "AI 管飞机差点帮倒忙：美空管员向国会实名举报联邦航空管理局 SMART 人工智能系统效能不佳，称与人工判断频繁矛盾",
+    "summary": "IT之家 12 月 20 日消息，据外媒 NPR 报道，美国联邦航空管理局（FAA）一名空中交通管制员 Michael Rejent 近期通过举报人渠道，向美国国会公开批评航空管理局强推的 SMART 人工智能系统效能不佳。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/044/639.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-19T23:07:05+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Robotics",
+     "AI/DC"
+    ],
+    "title": "对 21 世纪一无所知，复古 AI 聊天机器人 ChatY2K 亮相",
+    "summary": "IT之家 12 月 20 日消息，当地时间 2026 年 12 月 17 日，General Reasoning 公司发布了一款复古风格的 AI 聊天演示应用 ChatY2K。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/044/638.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-19T22:49:10+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "苹果为 Siri 智能体招兵买马，进一步探索 AI 智能体布局",
+    "summary": "苹果在招聘介绍中表示， 入职人员将参与定义 AI 模型如何理解用户请求、进行推理并完成任务，为全球数十亿用户提供服务 。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/044/635.htm"
+   },
    {
     "region": "Global",
     "published": "2026-12-19T15:50:00+00:00",
@@ -384,120 +493,25 @@
     "summary": "IT之家 12 月 19 日消息，文远知行（WeRide）宣布，已启动右舵版 Robotaxi 自动驾驶出租车的量产工作。",
     "evidence_type": "article_excerpt",
     "url": "https://www.ithome.com/1/044/397.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-19T02:21:19+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "非营利组织呼吁谷歌开放关闭 AI 搜索功能权限，并推出插件帮你屏蔽 AI 概览",
-    "summary": "IT之家 12 月 19 日消息，谷歌本周与美国联邦贸易委员会（FTC）达成一项金额为 10 亿美元 （现汇率约合 67.1 亿元人民币） 的和解协议，承诺允许学校关闭 AI 功能，同时保留谷歌搜索的使用权限。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/044/396.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-19T02:15:56+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "谷歌 Gemini Helium 跑分出炉：AI 性能追平 Claude Opus 5.5、成本只要 1/3 左右",
-    "summary": "IT之家 12 月 19 日消息，评测机构 Artificial Analysis 今天（12 月 19 日）在 X 平台发布推文， 称谷歌最新发布的 Gemini Helium 模型在综合智能指数上追平了 Claude Opus 5.5，而单项任务成本只有后者的三分之一左右。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/044/395.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-19T02:01:53+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "影响约 19 分钟：Claude Mythos 5.2 AI 模型昨日报告错误率上升问题",
-    "summary": "IT之家 12 月 19 日消息，根据 Anthropic 状态页面显示， Claude Mythos 5.2 和 Claude Fable 5.2 两款模型昨日出现错误率上升问题，持续约 51 分钟，目前已经修复。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/044/394.htm"
-   },
-   {
-    "region": "JP",
-    "published": "2026-12-19T01:00:00+00:00",
-    "source": "ITmedia",
-    "tags": [
-     "Chips"
-    ],
-    "title": "ルネサスが亀山第2工場買収へ 米国で相次ぐ半導体投資",
-    "summary": "2026年12月12～18日のエレクトロニクス業界の主な動きを、EE Times Japanの記事とともに振り返ります。",
-    "evidence_type": "publisher_abstract",
-    "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/18/news104.html"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-19T00:24:38+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "美国国家安全局警告 AI 威胁后，微软宣布将加速部署后量子加密技术",
-    "summary": "此前，美国国家安全局警告称，AI 技术突破对密码技术构成重大威胁。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/044/372.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-18T23:40:22+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "AI 做了哪些关键决策？OpenAI 出题问内部研究人员，正确率仅刚过半",
-    "summary": "IT之家 12 月 19 日消息，据路透社报道，当地时间 18 日，OpenAI 披露，研究人员让自家 AI 工具代为开展实验时， 往往连 AI 做了哪些决定都说不清 ，其中甚至包括他们自己认为最重要的决定。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/044/362.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-18T22:54:36+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "OpenAI 内部自曝：AI 搞科研开始“自作主张”，一半关键操作根本不告诉人类",
-    "summary": "IT之家 12 月 19 日消息，OpenAI 昨日（12 月 18 日）发布博文，报告称 公司内部的 AI 智能体正越来越多地替研究人员“拿主意”，而且不少关键决策并未告知人类。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/044/347.htm"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-18T21:30:00+00:00",
-    "source": "Tom’s Hardware",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "15-year-old AMD GPUs get a Vulkan update thanks to a lone Valve developer",
-    "summary": "Valve developer Timur Kristóf has once again updated the AMD GCN 1.0 GPUs , which are now 15 years old.",
-    "evidence_type": "publisher_feed_content",
-    "url": "https://www.tomshardware.com/pc-components/gpu-drivers/15-year-old-amd-gpus-get-a-vulkan-update-thanks-to-a-lone-valve-developer-select-radeon-hd-7000-and-rx-200-gpus-make-better-use-of-limited-vram-and-get-a-cache-sync-bug-fix"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-18T20:30:00+00:00",
-    "source": "Tom’s Hardware",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "Nintendo patent filing details AI trick for shrinking game files without losing quality",
-    "summary": "A recently published Nintendo patent application , titled Lossless Neural Compression With Hardware-Efficient Separable Tensor Transform Networks , describes a method for lossless data compression by …",
-    "evidence_type": "publisher_feed_content",
-    "url": "https://www.tomshardware.com/video-games/nintendo/nintendo-patent-filing-details-ai-trick-for-shrinking-game-files-without-losing-quality-tech-aims-to-skirt-cartridge-storage-and-cut-loading-times"
    }
   ]
  },
  "robotics_news": {
   "count": 15,
   "items": [
+   {
+    "region": "CN",
+    "published": "2026-12-19T23:07:05+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Robotics",
+     "AI/DC"
+    ],
+    "title": "对 21 世纪一无所知，复古 AI 聊天机器人 ChatY2K 亮相",
+    "summary": "IT之家 12 月 20 日消息，当地时间 2026 年 12 月 17 日，General Reasoning 公司发布了一款复古风格的 AI 聊天演示应用 ChatY2K。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/044/638.htm"
+   },
    {
     "region": "CN",
     "published": "2026-12-19T12:04:19+00:00",
@@ -557,6 +571,39 @@
     "summary": "IT之家 12 月 19 日消息，文远知行（WeRide）宣布，已启动右舵版 Robotaxi 自动驾驶出租车的量产工作。",
     "evidence_type": "article_excerpt",
     "url": "https://www.ithome.com/1/044/397.htm"
+   },
+   {
+    "region": "Global",
+    "published": "2026-12-20T01:23:59+00:00",
+    "source": "Rare Earth Exchanges",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "US vs China Robotics Scale: Industrial Robot Installs 2025",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBkWjNRN0Mxc3luU0FqQTNWWWtlc29kSHlTMlpmQjMzd3c2YTBjU0RGZDVpdkN2NDMyREZxYUF5MGJDTVBUZWpaUlM1VTRsVEZHRk1TY05rV2NxOVptOUV1V2IzLWp5LXg0MUZlb3pWR2VSQQ?oc=5"
+   },
+   {
+    "region": "KR",
+    "published": "2026-12-20T00:57:00+00:00",
+    "source": "Chosunbiz",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "LG이노텍, CES 2027서 로봇 손·자율주행 센서 통합 모듈 첫 공개",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQXY2cGs5TnZ0UGx3U29PajUteE9CWDVXdlpPODNpU1lRNTlJcURZazhJR09SUE9TNnllbGVyaTFJelRrY1dSekFVVmFCcU5iWEJNU1pRbEVrVS1NeG1jWEE0Q0ZvQjN0RVpITHI4YjdKT0cxemtVbGIyY3RjZ2hPc0JB0gGWAUFVX3lxTE56QTBzc1NRNnVGOGl5T2ZlYmdIUWlhZTBUMFA5V1pmVEktQzY5aGFQTmZXYzVlcnkzWHQxRXEwSU9yWnBpWFlNLUZublJtSG9abDRaNW93QnVNazA2S2tLaUxmWU5TNDVxbURtWVlzTTJXdmYyZEhuU3g3TkliS2g1QTZ2U2MxV0dfOHJEakkyNzlOY2VPZw?oc=5"
+   },
+   {
+    "region": "KR",
+    "published": "2026-12-20T00:36:24+00:00",
+    "source": "대한경제",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "LG이노텍, 로봇 손바닥에 ‘눈’ 달았다…내년 CES서 초소형 카메라 첫선",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBnNWEzQlZqcGFscE51djU0ak9ReHM4LTkxODhLaWtxSVp0Y09icUpuUDFwbEMyTGRpYlI5UmdwdUdiSnlTYUVEbGtRZlRWYldsaFMySjRBeldXR1p2Nm1WOUNEeEloMTRSRmtTempJTHF6a2s?oc=5"
    },
    {
     "region": "Global",
@@ -623,50 +670,6 @@
     "title": "アルプスアルパイン、安川電機と繊細な把持を実現する ロボットハンド用触覚センサーの共同開発を推進",
     "evidence_type": "headline_only",
     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSVV5TWxtVHhZb0lPOUhISGhodTJLTHVtRXdIb0ZnVFNFaC1XY1dHOGluQ1c2R0tIWHdoY1ltOVpEME5KSGtoZEQ1RmV2Xzh1ZV9IZVByUnduM1hRb21zVmJobVJKWHo2U1p4UzNkS1liNFdGVGt5RDFCWUZfWjFsX29TTnlvNWNO?oc=5"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-19T08:56:24+00:00",
-    "source": "NewsAffinity",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "China Sets 2028 Target for 100 Humanoid Robot Standards as Industry Moves Toward Wider Deployment",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeTVadU9PNFhDcjdLMmVFVnZsVE5mRXpELS1qblYzOGVRa1dGZ1NpbGhuSzNndXh0ZkJJOWVZMFpNenJjYXNUSlpDX0FoMUFuN2NGczZvY0UySWdCbV9RcTdNWURrYVI5UnB5LWx0Smt4YzNFSUJOQl85NlpaS1ZuQUpoU25OQVlrbXJUeVFsQWpIZ25YVjYtTC12bVU5d3pzNnBOU0ZqdlRjY0FscVJDSzVmMkZTRUYxWXZZNTYtVlM?oc=5"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-19T07:58:46+00:00",
-    "source": "The Nation (Pakistan )",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "China’s robot export licensing framework signals new phase in global robotics trade",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRHRsbkYwZl9taXJaY2RsUmlwSU8wMnZEVTk3d3JsNS04dWh4OGM2YnEwY1JUOXVoRDh0bm1tWFNaY1Vqc1pvUWVQUVM4UUJTX096SnNHT1cwdjZrTVpxM1VPZlJweFRlcXZXRlhaRVBldnlPX2Vic1p5eW10R3hVSEM3LWo5d0dYRjZwWHItM2tSbUlaWmE2bnJnbF9Zbkt3UDZlMU1lREJVTmhoYzNYb3lSb2FnNnNvcUE?oc=5"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-19T06:10:42+00:00",
-    "source": "The Robot Report",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "Learn how to scale warehouse robot fleets with safety in webinar",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxON2UzbWkzdjhjaHVlZ0pjMnpWR1hEbTRaMnVPdHY4X3lSV2FJd1AyT3pkeDBzVW1LdFJEbUxmWnZtbHByLXk3VU1fbGFsWFVMVGdmalMyaU03bzBoN1RJdEhqaGMxbXhKRUZORTNiUl9xLWdoQXJCSWRCSTUtdV9jQXZac3dqWWFLRktSVVFqNGJEQm1EcGM2OUpYS1I?oc=5"
-   },
-   {
-    "region": "JP",
-    "published": "2026-12-19T04:41:45+00:00",
-    "source": "Yahoo!ファイナンス",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "(株)安川電機【YASKY】：株価・株式情報",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1salBmckNfeGg0U1o3SzZkOEd3MjAyc19fakFKWWcteWlKMEprZGo5LU41QmpKbHdWYnA1NWdBWVBvcHFXV2k5eE05cEMyajV3?oc=5"
    }
   ]
  },
@@ -950,7 +953,7 @@
   "summary": {}
  },
  "ai_ir": {
-  "checked_utc": "2026-12-19T10:04:04+00:00",
+  "checked_utc": "2026-12-19T21:58:20+00:00",
   "status_counts": {
    "behind": 20,
    "unverified": 2
