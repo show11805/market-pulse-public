@@ -1,21 +1,21 @@
 # 台股研究｜排程健康中心
 
-台北 2026-12-19 21:54　·　到期未通過 0 項　·　要求補跑 0 項
+台北 2026-12-20 19:38　·　到期未通過 0 項　·　要求補跑 0 項
 
 僅監測公開資料。私人研究與 Claude 網頁須在 Claude 確認。灰色請看實際日期，非交易日不代表失敗。
 
 ## GitHub 儲存庫容量
 
-**容量狀態：🟢 正常**　·　16.22 MiB（16,612 KiB）
+**容量狀態：🟢 正常**　·　17.48 MiB（17,895 KiB）
 
-近 7 天淨變化：缺比較日資料　·　近 30 天淨變化：缺比較日資料
+近 7 天淨變化：+10.04 MiB　·　近 30 天淨變化：缺比較日資料
 
 依 GitHub 回報的儲存庫大小，可能延遲。內部提醒門檻為 500 MiB、1 GiB、3 GiB。每天保留最新成功值，保存 90 天。
 
 | 公開來源與執行紀錄 | 資料日期或產檔時間 | 狀態 | 驗證範圍 |
 |---|---|---|---|
-| [共用市場快照](https://github.com/show11805/market-pulse-public/actions/workflows/market_pulse.yml) | 2026-12-19T10:30:56+08:00 | 🟢 驗證通過 | 只驗產檔時段，行情日另核 |
-| [週日晚間快照](https://github.com/show11805/market-pulse-public/actions/workflows/market_pulse.yml) | 2026-12-13T19:45:33+08:00 | ⚪ 非本時段／待更新 | 只驗產檔時段，行情日另核 |
+| [共用市場快照](https://github.com/show11805/market-pulse-public/actions/workflows/market_pulse.yml) | 2026-12-19T10:30:56+08:00 | ⚪ 非本時段／待更新 | 只驗產檔時段，行情日另核 |
+| [週日晚間快照](https://github.com/show11805/market-pulse-public/actions/workflows/market_pulse.yml) | 2026-12-20T18:59:21+08:00 | 🟢 驗證通過 | 只驗產檔時段，行情日另核 |
 | [雙百與廣度](https://github.com/show11805/market-pulse-public/actions/workflows/tw_double100.yml) | 2026-12-18 | ⚪ 非本時段／待更新 | 200 筆、兩市場六條均線 |
 | [外資台指期網頁](https://github.com/show11805/market-pulse-public/actions/workflows/foreign_tx_report.yml) | 2026-12-18 | ⚪ 非本時段／待更新 | 回讀公開頁交易日 |
 | [台股週報](https://github.com/show11805/market-pulse-public/actions/workflows/tw_weekly.yml) | 2026-12-18 | 🟢 驗證通過 | 週別、重複日及缺欄 |
