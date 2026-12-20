@@ -1,17 +1,102 @@
 {
  "version": 1,
- "generated_utc": "2026-12-20T13:59:15+00:00",
+ "generated_utc": "2026-12-20T17:56:17+00:00",
  "window_hours": 40,
  "global_news": {
-  "collected_utc": "2026-12-20T13:58:52+00:00",
-  "window_total": 222,
+  "collected_utc": "2026-12-20T17:55:57+00:00",
+  "window_total": 209,
   "evidence_counts": {
-   "headline_only": 1347,
-   "article_excerpt": 245,
-   "publisher_feed_content": 79,
+   "headline_only": 1356,
+   "publisher_feed_content": 84,
+   "article_excerpt": 247,
    "publisher_abstract": 26
   },
   "items": [
+   {
+    "region": "Global",
+    "published": "2026-12-20T16:31:45+00:00",
+    "source": "Tom’s Hardware",
+    "tags": [
+     "Chips",
+     "AI/DC"
+    ],
+    "title": "US blacklists three Nvidia-backed Japanese AI firms for chip smuggling, adds them to Entity List",
+    "summary": "The agency says that the companies have been involved in AI chip diversion, although it did not disclose which transactions or where the alleged AI chip shipments eventually ended up.",
+    "evidence_type": "publisher_feed_content",
+    "url": "https://www.tomshardware.com/tech-industry/policy/us-blacklists-three-nvidia-backed-japanese-ai-firms-for-chip-smuggling-adds-them-to-entity-list-move-comes-amid-scrutiny-of-nvidia-commerce-sec-lutnick-for-chip-smuggling"
+   },
+   {
+    "region": "Global",
+    "published": "2026-12-20T16:15:00+00:00",
+    "source": "Tom’s Hardware",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "Get 70% off Meshy 7.5 — create detailed 3D game models that go easy on your GPU",
+    "summary": "Meshy 7.5, the newest version of Meshy's AI 3D model generation, tackles that problem, and you can get 70% off your first month with the exclusive Tom's Hardware code TOMESHY70 .",
+    "evidence_type": "publisher_feed_content",
+    "url": "https://www.tomshardware.com/software/get-70-percent-off-meshy-7-5-create-detailed-3d-game-models-that-go-easy-on-your-gpu"
+   },
+   {
+    "region": "Global",
+    "published": "2026-12-20T16:05:00+00:00",
+    "source": "Tom’s Hardware",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "Ukraine airdrops explosive ground robots from aerial drones to blow up Russian dugouts",
+    "summary": "We’ve seen several innovations, like the first deployments of fiber-optic drones to combat radio jamming and interference, Ukraine’s use of “flying modems” after its Starlink receivers were limited fr…",
+    "evidence_type": "publisher_feed_content",
+    "url": "https://www.tomshardware.com/tech-industry/drones/ukraine-airdrops-explosive-ground-robots-from-aerial-drones-to-blow-up-russian-dugouts-10-month-operation-whale-recaptures-over-300-square-miles-across-a-45-mile-frontline"
+   },
+   {
+    "region": "Global",
+    "published": "2026-12-20T15:45:00+00:00",
+    "source": "Tom’s Hardware",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "EFF blocks Google Search AI overviews with an open-source, human-made browser extension",
+    "summary": "The Electronic Frontier Foundation (EFF) just launched a browser extension that blocks AI overviews in Google and Bing without lowering the quality of search results or disabling useful features, such…",
+    "evidence_type": "publisher_feed_content",
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/eff-blocks-google-search-ai-overviews-with-an-open-source-human-made-browser-extension-just-the-links-runs-in-all-major-browsers-and-doesnt-ruin-the-search-results"
+   },
+   {
+    "region": "Global",
+    "published": "2026-12-20T14:50:00+00:00",
+    "source": "Tom’s Hardware",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "Dev makes a better Bambu Lab print watcher that doesn’t use AI to stop failed prints",
+    "summary": "🔥🔥 https://t.co/Rm2m5zsGGf December 16, 2026 3D-print-monitor , while built with AI, doesn’t necessarily need AI.",
+    "evidence_type": "publisher_feed_content",
+    "url": "https://www.tomshardware.com/3d-printing/dev-makes-a-better-bambu-lab-print-watcher-that-doesnt-use-ai-to-stop-failed-prints-3d-print-monitor-uses-simulated-g-code-and-computer-vision-to-match-real-world-geometry"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-20T14:45:04+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "Anthropic 宣布限制 AI 研究后，英伟达官号发文称“试图限制研究让我们感到困惑”",
+    "summary": "IT之家 12 月 20 日消息， 英伟达官方 X 平台账号“NVIDIA AI”今日发文称：“试图限制研究让我们感到困惑” ，并配上公司 CEO 黄仁勋此前的受访视频。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/044/836.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-20T14:24:29+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "7 项核心工艺：北京人形中试验证平台实现“机器人造机器人”",
+    "summary": "IT之家 12 月 20 日消息，据新华社报道，12 月 19 日在 2026 北京人形全球生态伙伴大会上，北京人形机器人创新中心有限公司 CTO 唐剑介绍，北京人形中试验证平台已实现“机器人造机器人”。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/044/835.htm"
+   },
    {
     "region": "CN",
     "published": "2026-12-20T13:12:51+00:00",
@@ -33,7 +118,7 @@
      "Chips",
      "AI/DC"
     ],
-    "title": "AMD runs DeepSeek’s 763-billion-parameter V4.1 Flash AI model on a single 192GB Ryzen chip",
+    "title": "AMD runs DeepSeek’s 763-billion-parameter AI model on a single 192GB Ryzen chip",
     "summary": "AMD has announced support for DeepSeek’s newest 763-billion-parameter V4.1 Flash AI model on PCs with its Ryzen AI Max PRO 400 chips.",
     "evidence_type": "publisher_feed_content",
     "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/amd-runs-deepseeks-massive-763-billion-parameter-flash-ai-model-on-a-single-192gb-ryzen-chip-by-keeping-a-135gb-lookup-table-on-the-ssd-hits-up-to-32-tokens-per-second-with-a-drafter"
@@ -57,7 +142,7 @@
     "tags": [
      "AI/DC"
     ],
-    "title": "Flipper Zero used as a live GPU monitor for Linux users",
+    "title": "Flipper Zero used as a live GPU monitor to monitor stats",
     "summary": "A popular pocket-sized hardware hacking and electronics multitool has been demonstrated working as a handy GPU monitoring gadget.",
     "evidence_type": "publisher_feed_content",
     "url": "https://www.tomshardware.com/pc-components/gpus/flipper-zero-used-as-a-live-gpu-monitor-for-linux-users-the-handy-gadgets-display-can-toggle-between-stats-and-charts-for-up-to-four-gpus"
@@ -69,7 +154,7 @@
     "tags": [
      "AI/DC"
     ],
-    "title": "Grist report warns 130 AI data center gas plants in US could rival Canada's entire 2024 emissions",
+    "title": "Report warns 130 AI data center gas plants in US could rival Canada's entire 2024 emissions",
     "summary": "While gas-powered electric generators let data centers come online sooner without affecting utility prices for local residents, Grist reports that the number of planned sites could substantially incre…",
     "evidence_type": "publisher_feed_content",
     "url": "https://www.tomshardware.com/tech-industry/data-centers/grist-report-warns-130-ai-data-center-gas-plants-in-us-could-rival-canadas-entire-2024-emissions-56-added-in-eight-months-highlighting-calls-for-geothermal-and-small-modular-reactors"
@@ -410,96 +495,36 @@
     "summary": "Anthropic 从一开始就假定编写代码和完成证明的主要工作由 AI 模型承担，Rattle 的设计目标是让 AI 模型写出的代码可以通过证明得到检验，可证明程序的正确性直至 x86-64 Linux 可执行文件的字节层面。",
     "evidence_type": "article_excerpt",
     "url": "https://www.ithome.com/1/044/616.htm"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-19T14:50:00+00:00",
-    "source": "Tom’s Hardware",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "Gaming PC stuffed inside an outdoor air conditioning unit runs 30C cooler on the RTX 3080 GPU",
-    "summary": "Aussie hardware modder TrashBench, who’s known for his shenanigans like leaving a gaming PC in a freezer or putting a GPU in the “wrong” place in a PC case, is at it again with another wild…",
-    "evidence_type": "publisher_feed_content",
-    "url": "https://www.tomshardware.com/pc-components/pc-cases/gaming-pc-stuffed-inside-an-outdoor-air-conditioning-unit-runs-30c-cooler-on-the-rtx-3080-gpu-intel-core-i9-14900k-cpu-temps-drop-to-20c"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-19T14:21:58+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "联想百应 AI 主机 D50 发布：AMD R5 3500U、16+500GB 存储，2999 元",
-    "summary": "该主机内置联想百应 AI（Claw）智能体协同平台，适配各类办公与经营场景，具备双引擎协同、多级记忆增强、智能上下文优化能力，支持云端 Token 成本降低 70%~95%。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/044/610.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-19T13:44:11+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "科大讯飞推出 AI 鼠标 AM60：磁吸录音 + 数字激光演示器，到手 657 元",
-    "summary": "这款鼠标厚 12.5mm，重约 59g，采用环形镂空设计；该产品定位“一机三用”，将 AI 鼠标、数字激光演示器与 AI 录音笔整合为一体，面向移动办公、会议记录与汇报演示场景。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/044/606.htm"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-19T12:20:00+00:00",
-    "source": "Tom’s Hardware",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "Firm plans to turn 347 self-storage sites into tiny AI data centers with Microsoft partnership",
-    "summary": "Private equity firm Prime Group Holdings, which is also the largest operator of self-storage units in the U.S., has partnered with Microsoft to convert 347 of its self-storage sites into small low-lat…",
-    "evidence_type": "publisher_feed_content",
-    "url": "https://www.tomshardware.com/tech-industry/data-centers/firm-plans-to-turn-self-storage-sites-into-tiny-ai-data-centers-with-microsoft-partnership-residents-protest-proposed-sites-as-developer-says-projects-are-solely-for-that-local-community"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-19T12:04:19+00:00",
-    "source": "IT之家",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "北京人形发布最新款轮式人形机器人天轶 3.0，平均无故障工作时间达千小时级",
-    "summary": "IT之家 12 月 19 日消息，12 月 19 日，以 “ 万物生 ” 为主题的北京人形全球生态伙伴大会暨品牌焕新发布在北京北人亦创国际会展中心开幕，最新款轮式人形机器人天轶 3.0 发布。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/044/595.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-19T11:22:28+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "总部设中国上海，世界人工智能合作组织进入实体化运行新阶段",
-    "summary": "IT之家 12 月 19 日消息，据央视新闻报道，12 月 19 日，世界人工智能合作组织理事会全体会议在上海举行。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/044/591.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-19T10:04:45+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "米哈游高明静谈 AI 创作：始终是辅助工具，无法取代人的灵感与判断",
-    "summary": "本次游戏论坛上，AI 一词出现的频率很高，谈及 AI 技术在游戏研发中的应用变化，米哈游公共事务总监高明静表示，前些年 AI 更多停留在概念层面与单点工具属性，如今已经深度融入内容生产的全流程管线。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/044/548.htm"
    }
   ]
  },
  "robotics_news": {
   "count": 15,
   "items": [
+   {
+    "region": "Global",
+    "published": "2026-12-20T16:05:00+00:00",
+    "source": "Tom’s Hardware",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "Ukraine airdrops explosive ground robots from aerial drones to blow up Russian dugouts",
+    "summary": "We’ve seen several innovations, like the first deployments of fiber-optic drones to combat radio jamming and interference, Ukraine’s use of “flying modems” after its Starlink receivers were limited fr…",
+    "evidence_type": "publisher_feed_content",
+    "url": "https://www.tomshardware.com/tech-industry/drones/ukraine-airdrops-explosive-ground-robots-from-aerial-drones-to-blow-up-russian-dugouts-10-month-operation-whale-recaptures-over-300-square-miles-across-a-45-mile-frontline"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-20T14:24:29+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "7 项核心工艺：北京人形中试验证平台实现“机器人造机器人”",
+    "summary": "IT之家 12 月 20 日消息，据新华社报道，12 月 19 日在 2026 北京人形全球生态伙伴大会上，北京人形机器人创新中心有限公司 CTO 唐剑介绍，北京人形中试验证平台已实现“机器人造机器人”。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/044/835.htm"
+   },
    {
     "region": "CN",
     "published": "2026-12-20T13:12:51+00:00",
@@ -634,6 +659,18 @@
     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVm40VDVOZUlHc1RXZW1QcXBweUZPZHk0bUxmRW9ub2hBQUlRVUJGXzloTUF0VnVVRzl0aDI2ZDdwQnFtczdQSzFpNTduTHlMd3UtTEEtQUo0QnAyNmxUM0syWXQ4US1RdXZTS0RlamxpMDB4bi1tZ0NGZ0RJempYdGFLQm1iaGJzX3FxMjUtUUtnc0dvV01aZm9ncnpyc0U?oc=5"
    },
    {
+    "region": "KR",
+    "published": "2026-12-20T11:44:14+00:00",
+    "source": "파이낸셜신문",
+    "tags": [
+     "Robotics",
+     "AI/DC"
+    ],
+    "title": "[CES 2027] LG이노텍, CES서 로봇·자율주행 피지컬 AI 솔루션 공개",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1rS3hQUEkwYkxWNnd6Sm1RUmNjRi01NE9URnBHdXhwc0VFa0JLRjBHWExWTEpYeEpheFBydGlqTXgzZVhnS0U2QlJkdV9DbHZPb09sREpaQ0s2SXNTQUpyeHZmMmY3NHQzbUc0?oc=5"
+   },
+   {
     "region": "JP",
     "published": "2026-12-20T11:42:48+00:00",
     "source": "Yahoo!ファイナンス",
@@ -643,39 +680,6 @@
     "title": "ファナック(株)【FANUY】：株価・株式情報",
     "evidence_type": "headline_only",
     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9jYklCQjR6WGdtcWFLR2VsbS0xR1FlUWN5dlNscldFUFFXRk5VWGItX1k3UEstaDkzbFZBNm44LXlBVWpaaDNJOTNQZ29VMEZn?oc=5"
-   },
-   {
-    "region": "JP",
-    "published": "2026-12-20T06:07:23+00:00",
-    "source": "Yahoo!ファイナンス",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "(株)安川電機【YASKY】：株価・株式情報",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1salBmckNfeGg0U1o3SzZkOEd3MjAyc19fakFKWWcteWlKMEprZGo5LU41QmpKbHdWYnA1NWdBWVBvcHFXV2k5eE05cEMyajV3?oc=5"
-   },
-   {
-    "region": "JP",
-    "published": "2026-12-20T04:32:21+00:00",
-    "source": "Vietnam.vn",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "米国は中国との人型ロボット開発競争で逆転できるだろうか？",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOY3BNbEIxZFFGMmVhYzRuN2ZGZkhTQUlibDB4TlkwS05jSU1JbklnUGI4NXhBZW95YjI1bXBRaUZ2NGhjX29IcDhpRGZGZ280M1JndTVuZ1VMempHRHJPQlhUQ2Zfa29ULUlGelRHSXB3aF9aOFpzYTBhUkhscy1PMHhjeHo3RGdiMjZQRlpabw?oc=5"
-   },
-   {
-    "region": "JP",
-    "published": "2026-12-20T04:00:00+00:00",
-    "source": "関西ラグビーフットボール協会 -",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "2回戦 安川電機 BLUE BLAZE vs 大阪府警察",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE02WklMUzVKYlFOS25qNnRTUnV6WS0ydTlGUEg0LTZpcmYzd1FGbElqTk9YMkJhbzI0TzZoQ1JRNHNINkRvLUVxbEdiODVfaXJaRElYZjFR?oc=5"
    }
   ]
  },
