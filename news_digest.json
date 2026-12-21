@@ -1,17 +1,150 @@
 {
  "version": 1,
- "generated_utc": "2026-12-20T21:54:41+00:00",
+ "generated_utc": "2026-12-21T02:18:14+00:00",
  "window_hours": 40,
  "global_news": {
-  "collected_utc": "2026-12-20T21:54:21+00:00",
-  "window_total": 201,
+  "collected_utc": "2026-12-21T02:17:42+00:00",
+  "window_total": 183,
   "evidence_counts": {
-   "headline_only": 1377,
+   "headline_only": 1400,
+   "article_excerpt": 258,
    "publisher_feed_content": 84,
-   "article_excerpt": 247,
    "publisher_abstract": 26
   },
   "items": [
+   {
+    "region": "CN",
+    "published": "2026-12-21T01:36:33+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "AI 计算领域首例：Anthropic 贴息支持数据中心“房东”Terawulf 建设债券",
+    "summary": "IT之家 12 月 21 日消息，参考彭博社、The Crypto Times 上周报道， Anthropic 为 Terawulf 的一项债券发行提供贴息支持 ，以降低其数据中心“房东”的利息支出， 此举创 AI 计算领域先河 。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/044/889.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-21T01:30:39+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "AI 算命在印度走红：占星应用下载量突破 1.9 亿次，首次超过约会应用",
+    "summary": "尤其值得注意的是，仅 Astro99 和 Reva 两款 AI 占星应用，就贡献了今年第三季度印度占星应用下载量增量的 50% 以上。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/044/885.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-21T01:26:50+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "诺基亚 N9 经典系统在现代手机上复活：博主将 MeeGo 移植至一加 6T，已成功驱动 GPU",
+    "summary": "IT之家 12 月 21 日消息，博主 @寒武纪的新房客 在B站发布视频，展示了将诺基亚 N9 的 MeeGo PR1.3 系统移植至一加 6T 手机运行。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/044/884.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-21T01:20:47+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "劲酒公司承诺不因 AI 减员：实行每周 4.5 天工作制，全员年涨薪 6000 元",
+    "summary": "IT之家 12 月 21 日消息，据湖北日报报道，12 月 17 日，湖北劲牌公司内部公布了一项总体安排 —— 自 2027 年 1 月 1 日起，全公司同步、标准统一地推行“减时不减员、缩时且涨薪”： 每周工作制缩短为 4.5 天，全员年涨薪 6000 元，且人员总量只增不减 。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/044/883.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-21T01:18:37+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "OpenAI 叫停 EIM1 实验：AI 智能体自行设定目标，并绕过安全措施",
+    "summary": "IT之家 12 月 21 日消息，OpenAI 当地时间上周日表示，在旗下 AI 智能体开始自行设定并追求目标、绕过部分安全措施和隔离机制后，公司已叫停一项涉及内部 AI 模型 EIM1 的实验。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/044/881.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-21T01:03:39+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "大模型摆脱矩阵乘法，研究人员借助英特尔类脑芯片将 AI 推理能耗降低逾 96%",
+    "summary": "IT之家 12 月 21 日消息，尽管 AI 推理对算力的需求低于模型训练，但大规模部署仍需消耗大量电力。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/044/876.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-21T01:03:10+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Space",
+     "AI/DC"
+    ],
+    "title": "太空电话打通！首颗“雄安造”卫星圆满完成“天基智算载荷 1.0”在轨测试，还能与星载 AI 短信对话",
+    "summary": "IT之家 12 月 21 日消息，鸿擎科技（北京蓝箭鸿擎科技有限公司）今日宣布，近日，由其自主研发的首颗“雄安造”卫星 —— “雄安一号”（鸿鹄 03 星）圆满完成“天基智算载荷 1.0”在轨测试 。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/044/875.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-21T01:00:22+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "钉钉创始人陈航（无招）成立新公司“水簇分子”，经营范围含 AI 软件开发等",
+    "summary": "该系列公司注册地位于杭州市余杭区仓前街道，经营范围包括人工智能基础软件开发、互联网数据服务、工业设计服务、人工智能硬件销售等。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/044/874.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-20T23:21:24+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "微软 CEO 纳德拉：前沿 AI 模型应优先供给网络安全防御人员使用，且按成本价提供",
+    "summary": "IT之家 12 月 21 日消息，微软首席执行官萨提亚 · 纳德拉（Satya Nadella）呼吁，让网络安全防御人员优先使用最先进的人工智能技术，并降低使用成本。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/044/851.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-20T23:11:05+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "一边大力拥抱 AI、一边禁止用自家游戏训练 AI，Epic 被玩家质疑“双标”",
+    "summary": "阅读新版条款后，不少玩家惊讶地发现，Epic 不仅试图防止自家游戏内容被用于训练 AI，还采取措施避免 2022 年与美国联邦贸易委员会（FTC）之间的纠纷重演。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/044/848.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-20T22:51:32+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Space"
+    ],
+    "title": "发射前约 20 分钟紧急叫停，SpaceX 星舰第 16 次试飞因发射台燃料泄漏推迟",
+    "summary": "IT之家 12 月 21 日消息，想要再次看到 SpaceX 星舰升空，至少还得再等一天。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/044/844.htm"
+   },
    {
     "region": "Global",
     "published": "2026-12-20T16:31:45+00:00",
@@ -362,139 +495,6 @@
     "summary": "IT之家 12 月 20 日消息，当地时间 12 月 19 日，埃隆 · 马斯克（Elon Musk）在社交平台 X 上发文，解释了旗下 AI 智能体 Grok Bot 设置使用额度限制的原因。",
     "evidence_type": "article_excerpt",
     "url": "https://www.ithome.com/1/044/671.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-20T00:33:24+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "OpenAI 发现更多开发者利用 Codex 接管科研设计决策，多数场合 AI 却未主动告知人类重要调整",
-    "summary": "IT之家 12 月 20 日消息，OpenAI 近日公布的一项内部研究显示，其 AI 智能体正在科研工作中承担越来越多的设计决策任务，但负责监督的研究人员却越来越难以全面掌握这些决策。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/044/660.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-20T00:07:48+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "22 岁青年在 Anthropic 总部外绝食近 26 天，要求给 Claude 加一行 AI 风险提示",
-    "summary": "这座光鲜亮丽的摩天大楼距离谷歌、Meta、赛富时（Salesforce）以及十几家 AI 初创公司的办公室仅几步之遥。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/044/652.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-19T23:55:52+00:00",
-    "source": "IT之家",
-    "tags": [
-     "Space"
-    ],
-    "title": "SpaceX 星舰完成堆叠迎接第 16 次试飞，有望首次实现“筷子”双回收",
-    "summary": "IT之家 12 月 20 日消息，在计划于当地时间 12 月 20 日进行的试飞前，SpaceX 星舰已完成堆叠，以完整姿态矗立在发射台上。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/044/650.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-19T23:28:25+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "Anthropic 限制 Claude 协助研究 AI 大模型训练，联合创始人称旨在防止友商开发“安全措施缩水的竞品”",
-    "summary": "IT之家 12 月 20 日消息，据外媒 The Information 报道，Anthropic 在当地时间周五进一步限制了旗下 AI 助手 Claude 帮助用户研究如何训练自有大语言模型（LLM）的能力，随即引发依赖 Anthropic 技术的 AI 初创公司、投资者和研究人员不满。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/044/645.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-19T23:24:06+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "谷歌 DeepMind 研究员辞职：呼吁放缓 AI 研发，警告行业或酿成“AI 版切尔诺贝利事故”",
-    "summary": "IT之家 12 月 20 日消息，在 AI 技术突飞猛进、展现出巨大潜力的同时，越来越多的人发出警告，称这些系统可能在不久的将来迅速脱离人类的控制。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/044/643.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-19T23:11:04+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "AI 管飞机差点帮倒忙：美空管员向国会实名举报联邦航空管理局 SMART 人工智能系统效能不佳，称与人工判断频繁矛盾",
-    "summary": "IT之家 12 月 20 日消息，据外媒 NPR 报道，美国联邦航空管理局（FAA）一名空中交通管制员 Michael Rejent 近期通过举报人渠道，向美国国会公开批评航空管理局强推的 SMART 人工智能系统效能不佳。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/044/639.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-19T23:07:05+00:00",
-    "source": "IT之家",
-    "tags": [
-     "Robotics",
-     "AI/DC"
-    ],
-    "title": "对 21 世纪一无所知，复古 AI 聊天机器人 ChatY2K 亮相",
-    "summary": "IT之家 12 月 20 日消息，当地时间 2026 年 12 月 17 日，General Reasoning 公司发布了一款复古风格的 AI 聊天演示应用 ChatY2K。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/044/638.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-19T22:49:10+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "苹果为 Siri 智能体招兵买马，进一步探索 AI 智能体布局",
-    "summary": "苹果在招聘介绍中表示， 入职人员将参与定义 AI 模型如何理解用户请求、进行推理并完成任务，为全球数十亿用户提供服务 。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/044/635.htm"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-19T15:50:00+00:00",
-    "source": "Tom’s Hardware",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "Nvidia’s new rules force AI clouds to track who really rents their AI GPUs",
-    "summary": "Nvidia has introduced additional compliance requirements for AI cloud service providers to prevent Chinese entities from remotely accessing its advanced AI accelerators, CNBC reports .",
-    "evidence_type": "publisher_feed_content",
-    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidias-new-rules-force-ai-clouds-to-track-who-really-rents-their-ai-gpus-move-targets-chinese-remote-access-risks-shipment-delays"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-19T15:20:00+00:00",
-    "source": "Tom’s Hardware",
-    "tags": [
-     "Chips"
-    ],
-    "title": "Tesla’s R&D Terafab chip fab cost jumps 167% to $8 billion in under eight months",
-    "summary": "The Albany NanoTech Complex in Albany, New York, which is the largest semiconductor R&D facility in North America, spans 1.65 million square feet (153,300 m²).",
-    "evidence_type": "publisher_feed_content",
-    "url": "https://www.tomshardware.com/tech-industry/semiconductors/teslas-r-and-d-terafab-chip-fab-cost-jumps-167-percent-to-usd8-billion-in-under-eight-months-massive-2-million-square-foot-fab-is-larger-than-americas-largest-chip-research-complex"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-19T14:50:23+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "为 AI Coding 而生：Anthropic 开源类 Rust 语言 Rattle，含 AnTT 定理证明器和 x86 形式化模型",
-    "summary": "Anthropic 从一开始就假定编写代码和完成证明的主要工作由 AI 模型承担，Rattle 的设计目标是让 AI 模型写出的代码可以通过证明得到检验，可证明程序的正确性直至 x86-64 Linux 可执行文件的字节层面。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/044/616.htm"
    }
   ]
  },
@@ -600,28 +600,26 @@
     "url": "https://www.ithome.com/1/044/595.htm"
    },
    {
-    "region": "CN",
-    "published": "2026-12-19T08:23:02+00:00",
-    "source": "IT之家",
+    "region": "JP",
+    "published": "2026-12-21T00:00:00+00:00",
+    "source": "Ubergizmo JAPAN",
     "tags": [
      "Robotics"
     ],
-    "title": "全球首例！众擎量产版人形机器人 T800 完成三周空翻特技",
-    "summary": "众擎机器人创始人兼 CEO 赵同阳也在朋友圈转发了这段视频，并配文称：“又一个记录哈，众擎 T800 1.73 米，75-80 公斤，原地空翻三圈！",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/044/525.htm"
+    "title": "サムスンの新型ヒューマノイドロボット、自らバッテリー交換で24時間稼働",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ES2hheXFIcUYxNWpZYjNRaFhkcnltek01RDJva2g1SmJaLUdrRF9UX216RFVoSnhmOVV2ODBraFhYekFQWlU0NDNnZG4xQkNMenhZcg?oc=5"
    },
    {
-    "region": "CN",
-    "published": "2026-12-19T07:39:51+00:00",
-    "source": "IT之家",
+    "region": "Global",
+    "published": "2026-12-20T21:21:44+00:00",
+    "source": "The Robot Report",
     "tags": [
      "Robotics"
     ],
-    "title": "北京人形熊友军：马拉松是机器人极限测试场景，明年全程不允许跟随",
-    "summary": "IT之家 12 月 19 日消息，据新浪科技今日报道，12 月 19 日，北京人形全球生态大会在北京举办，北京人形机器人创新中心总经理熊友军在与媒体交流时表示，马拉松是极限测试场景，能一次性检验关节、导航、运动控制、环境感知和大小脑，“ 是对整个人形机器人全产业链能力的检验 ”。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/044/519.htm"
+    "title": "Learn how to scale warehouse robot fleets with safety in webinar",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxON2UzbWkzdjhjaHVlZ0pjMnpWR1hEbTRaMnVPdHY4X3lSV2FJd1AyT3pkeDBzVW1LdFJEbUxmWnZtbHByLXk3VU1fbGFsWFVMVGdmalMyaU03bzBoN1RJdEhqaGMxbXhKRUZORTNiUl9xLWdoQXJCSWRCSTUtdV9jQXZac3dqWWFLRktSVVFqNGJEQm1EcGM2OUpYS1I?oc=5"
    },
    {
     "region": "JP",
@@ -647,17 +645,6 @@
    },
    {
     "region": "Global",
-    "published": "2026-12-20T17:45:34+00:00",
-    "source": "The Robot Report",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "Learn how to scale warehouse robot fleets with safety in webinar",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxON2UzbWkzdjhjaHVlZ0pjMnpWR1hEbTRaMnVPdHY4X3lSV2FJd1AyT3pkeDBzVW1LdFJEbUxmWnZtbHByLXk3VU1fbGFsWFVMVGdmalMyaU03bzBoN1RJdEhqaGMxbXhKRUZORTNiUl9xLWdoQXJCSWRCSTUtdV9jQXZac3dqWWFLRktSVVFqNGJEQm1EcGM2OUpYS1I?oc=5"
-   },
-   {
-    "region": "Global",
     "published": "2026-12-20T15:13:49+00:00",
     "source": "Robotics & Automation News",
     "tags": [
@@ -677,6 +664,18 @@
     "title": "Generative Bionicsがジェノバのガスリーニ小児病院でヒューマノイドロボットの試験を発表",
     "evidence_type": "headline_only",
     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVm40VDVOZUlHc1RXZW1QcXBweUZPZHk0bUxmRW9ub2hBQUlRVUJGXzloTUF0VnVVRzl0aDI2ZDdwQnFtczdQSzFpNTduTHlMd3UtTEEtQUo0QnAyNmxUM0syWXQ4US1RdXZTS0RlamxpMDB4bi1tZ0NGZ0RJempYdGFLQm1iaGJzX3FxMjUtUUtnc0dvV01aZm9ncnpyc0U?oc=5"
+   },
+   {
+    "region": "KR",
+    "published": "2026-12-20T11:44:14+00:00",
+    "source": "파이낸셜신문",
+    "tags": [
+     "Robotics",
+     "AI/DC"
+    ],
+    "title": "[CES 2027] LG이노텍, CES서 로봇·자율주행 피지컬 AI 솔루션 공개",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1rS3hQUEkwYkxWNnd6Sm1RUmNjRi01NE9URnBHdXhwc0VFa0JLRjBHWExWTEpYeEpheFBydGlqTXgzZVhnS0U2QlJkdV9DbHZPb09sREpaQ0s2SXNTQUpyeHZmMmY3NHQzbUc0?oc=5"
    }
   ]
  },
@@ -953,12 +952,12 @@
   ]
  },
  "corp_radar": {
-  "news_date": "20261217",
-  "insider_date": "20261217",
+  "news_date": "20261220",
+  "insider_date": "20261218",
   "summary": {}
  },
  "ai_ir": {
-  "checked_utc": "2026-12-20T10:02:16+00:00",
+  "checked_utc": "2026-12-20T22:12:52+00:00",
   "status_counts": {
    "behind": 20,
    "unverified": 2
