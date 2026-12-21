@@ -1,17 +1,53 @@
 {
  "version": 1,
- "generated_utc": "2026-12-21T02:18:14+00:00",
+ "generated_utc": "2026-12-21T06:06:14+00:00",
  "window_hours": 40,
  "global_news": {
-  "collected_utc": "2026-12-21T02:17:42+00:00",
-  "window_total": 183,
+  "collected_utc": "2026-12-21T06:05:52+00:00",
+  "window_total": 206,
   "evidence_counts": {
-   "headline_only": 1400,
-   "article_excerpt": 258,
+   "headline_only": 1433,
+   "article_excerpt": 261,
    "publisher_feed_content": 84,
    "publisher_abstract": 26
   },
   "items": [
+   {
+    "region": "CN",
+    "published": "2026-12-21T05:02:55+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "玩家耗时三年打造《荒野大镖客：救赎》高清重制 Mod：4K 材质、动态天气、AI 新增剧情对话",
+    "summary": "IT之家注意到，该模组的 4.3 版本已于当地时间 12 月 18 日发布，大小约为 3.5GB，可免费下载，并配有图形化安装程序。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/044/992.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-21T04:08:39+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "两款 PS1 老游戏悄然现身 Steam：原开发商不见踪影，玩家质疑有人用 AI 重编译制作",
+    "summary": "尽管商店页面并未披露使用 AI 的情况，但玩家发现，游戏纹理存在 AI 超分辨率处理的痕迹，甚至整段过场动画都被替换成了 AI 生成的版本。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/044/985.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-21T02:37:45+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Space"
+    ],
+    "title": "我国成功发射卫星互联网低轨 32 组卫星",
+    "summary": "IT之家 12 月 21 日消息，据央视新闻报道，今日 8 时 46 分，我国在海南商业航天发射场使用长征八号甲运载火箭，成功将卫星互联网低轨 32 组卫星发射升空，卫星顺利进入预定轨道，发射任务获得圆满成功。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/044/905.htm"
+   },
    {
     "region": "CN",
     "published": "2026-12-21T01:36:33+00:00",
@@ -459,42 +495,6 @@
     "summary": "IT之家 12 月 20 日消息，微软 AI 部门首席执行官穆斯塔法 · 苏莱曼（Mustafa Suleyman）表示，他并未看到人们一直抱怨的“AI 垃圾”（AI slop）问题，因为他相信，随着 AI 不断进步，所有人的创造力都将得到极大提升。",
     "evidence_type": "article_excerpt",
     "url": "https://www.ithome.com/1/044/686.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-20T02:03:00+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "程序员就业市场出现分化，掌握 AI 智能体技能可获显著薪资溢价",
-    "summary": "招聘平台 Indeed 的数据显示，在英国，招聘信息中提及 AI 智能体技术的高级软件工程师岗位，年薪中位数达到 11 万英镑 （IT之家注：现汇率约合 94.3 万元人民币） ， 比未提及该技术的同类岗位高出 57% 。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/044/675.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-20T01:49:17+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "代码显示三星正为 Samsung Wallet 应用测试 AI 购物智能体功能，用户可用 Bixby 助手快速下单商品",
-    "summary": "IT之家 12 月 20 日消息，外媒 SammyGuru 在拆解 Samsung Wallet 7.0.22 版本应用时，发现三星正在测试一项名为“Agentic Commerce”（智能体商务）的新功能，计划让旗下 Bixby AI 助手能够代替用户在线购物并完成付款。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/044/673.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-20T01:35:48+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "马斯克回应 Grok Bot 额度限制：要么收支平衡，要么允许使用用户数据训练 AI",
-    "summary": "IT之家 12 月 20 日消息，当地时间 12 月 19 日，埃隆 · 马斯克（Elon Musk）在社交平台 X 上发文，解释了旗下 AI 智能体 Grok Bot 设置使用额度限制的原因。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/044/671.htm"
    }
   ]
  },
@@ -588,16 +588,38 @@
     "url": "https://www.ithome.com/1/044/638.htm"
    },
    {
-    "region": "CN",
-    "published": "2026-12-19T12:04:19+00:00",
-    "source": "IT之家",
+    "region": "JP",
+    "published": "2026-12-21T04:47:16+00:00",
+    "source": "流通スーパーニュース",
     "tags": [
      "Robotics"
     ],
-    "title": "北京人形发布最新款轮式人形机器人天轶 3.0，平均无故障工作时间达千小时级",
-    "summary": "IT之家 12 月 19 日消息，12 月 19 日，以 “ 万物生 ” 为主题的北京人形全球生态伙伴大会暨品牌焕新发布在北京北人亦创国际会展中心开幕，最新款轮式人形机器人天轶 3.0 发布。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/044/595.htm"
+    "title": "エディオンnews｜｢なんば本店｣でヒューマノイドロボットの実証実験を開始",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9RUUZkME9fckIzejRZQ2VaanduUnp6Q25TLUpJWmk2emlzRDZsd3ZqUFV3RUtjdzBUWjFaLWE2c0M3QkFWWFpHTFRKeVVNaXhqMXI0NQ?oc=5"
+   },
+   {
+    "region": "JP",
+    "published": "2026-12-21T04:00:00+00:00",
+    "source": "ZDNET Japan",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "「ヒューマノイドロボット用MLCCの世界市場」市場規模・動向・予測レポートを発行、年平均73.2%で成長する見込み",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9nakJxYy1lRVdIWUFmZWx5bjBYalRGZl9xUDVZV0xFYkpzYU90Q2FlUjczcW16T3BRSzJsVHlTMWozWXdBTXZ6aXlNcmJFa0NMRTRR?oc=5"
+   },
+   {
+    "region": "Global",
+    "published": "2026-12-21T01:26:13+00:00",
+    "source": "The Robot Report",
+    "tags": [
+     "Robotics",
+     "AI/DC"
+    ],
+    "title": "Doozy Robotics to scale physical AI workforce worldwide",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOa3pfQk5sdVBONVZaSFhJbTNXbWVUaG1aMzhMZTVwM1g4eVR6Zy1pSDJoZ0lISnZhd2xiQlVIR0t2cXk4U2RabXBSYXE2bC0weEJkZllWbks4bFVTTVVYUkN6ZTlBX2FBNHR0YjZQc1pqTkdvQU93Zi1haXFtM05YRm9YRzVVLUEyZDB6ME1B?oc=5"
    },
    {
     "region": "JP",
@@ -653,35 +675,21 @@
     "title": "X-Humanoid unveils TianYi 3.0 wheeled humanoid robot in Beijing",
     "evidence_type": "headline_only",
     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTUJ1NW1jcFE4SkJ5dTJfQ3MwVl9DbW11Z19qNlhJV21vSXh5b196cXFfUkpoWmYzQllFZk9KUzRXYUpvQWZxTkdDdXp6b3RYenZZN2FUSHFWOHhmcXJqcEM4c2Q0OTUwbEJpVHpObWRMb2ZvOFVpWENBVEwxSUE0UExWY01EbHQ2V2pheDNYay1NMTVpZWFleTgzMk1SM0tob2ktMDBZa0lCaDg0WWVnNzE4aXNlczVmVjlIYg?oc=5"
-   },
-   {
-    "region": "JP",
-    "published": "2026-12-20T13:29:07+00:00",
-    "source": "Pasquale Pillitteri",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "Generative Bionicsがジェノバのガスリーニ小児病院でヒューマノイドロボットの試験を発表",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVm40VDVOZUlHc1RXZW1QcXBweUZPZHk0bUxmRW9ub2hBQUlRVUJGXzloTUF0VnVVRzl0aDI2ZDdwQnFtczdQSzFpNTduTHlMd3UtTEEtQUo0QnAyNmxUM0syWXQ4US1RdXZTS0RlamxpMDB4bi1tZ0NGZ0RJempYdGFLQm1iaGJzX3FxMjUtUUtnc0dvV01aZm9ncnpyc0U?oc=5"
-   },
-   {
-    "region": "KR",
-    "published": "2026-12-20T11:44:14+00:00",
-    "source": "파이낸셜신문",
-    "tags": [
-     "Robotics",
-     "AI/DC"
-    ],
-    "title": "[CES 2027] LG이노텍, CES서 로봇·자율주행 피지컬 AI 솔루션 공개",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1rS3hQUEkwYkxWNnd6Sm1RUmNjRi01NE9URnBHdXhwc0VFa0JLRjBHWExWTEpYeEpheFBydGlqTXgzZVhnS0U2QlJkdV9DbHZPb09sREpaQ0s2SXNTQUpyeHZmMmY3NHQzbUc0?oc=5"
    }
   ]
  },
  "industry_primary": {
-  "collected_utc": "2026-12-20T21:28:07+00:00",
+  "collected_utc": "2026-12-21T03:35:45+00:00",
   "items": [
+   {
+    "source": "KR-IR",
+    "region": null,
+    "company": null,
+    "date": "2026-12-21",
+    "title": "삼성전자, ‘더 퍼스트 룩 2027’ 예고 영상 공개",
+    "signals": {},
+    "url": "https://news.samsung.com/kr/%ec%82%bc%ec%84%b1%ec%a0%84%ec%9e%90-%eb%8d%94-%ed%8d%bc%ec%8a%a4%ed%8a%b8-%eb%a3%a9-2027-%ec%98%88%ea%b3%a0-%ec%98%81%ec%83%81-%ea%b3%b5%ea%b0%9c"
+   },
    {
     "source": "KR-IR",
     "region": null,
@@ -937,17 +945,6 @@
      "orders": 2
     },
     "url": "https://static.cninfo.com.cn/finalpage/2026-12-17/1225729797.PDF"
-   },
-   {
-    "source": "TW-MOPS-L",
-    "region": null,
-    "company": null,
-    "date": "2026-12-17",
-    "title": "3037 11511 月營收",
-    "signals": {
-     "results": 0
-    },
-    "url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L"
    }
   ]
  },
