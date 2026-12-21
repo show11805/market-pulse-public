@@ -1,6 +1,6 @@
 # 台股研究｜排程健康中心
 
-台北 2026-12-21 18:26　·　到期未通過 0 項　·　要求補跑 0 項
+台北 2026-12-21 19:21　·　到期未通過 0 項　·　要求補跑 0 項
 
 僅監測公開資料。私人研究與 Claude 網頁須在 Claude 確認。灰色請看實際日期，非交易日不代表失敗。
 
@@ -14,7 +14,7 @@
 
 | 公開來源與執行紀錄 | 資料日期或產檔時間 | 狀態 | 驗證範圍 |
 |---|---|---|---|
-| [共用市場快照](https://github.com/show11805/market-pulse-public/actions/workflows/market_pulse.yml) | 2026-12-21T17:37:42+08:00 | 🟢 驗證通過 | 只驗產檔時段，行情日另核 |
+| [共用市場快照](https://github.com/show11805/market-pulse-public/actions/workflows/market_pulse.yml) | 2026-12-21T18:57:34+08:00 | 🟢 驗證通過 | 只驗產檔時段，行情日另核 |
 | [週日晚間快照](https://github.com/show11805/market-pulse-public/actions/workflows/market_pulse.yml) | 2026-12-20T18:59:21+08:00 | ⚪ 非本時段／待更新 | 只驗產檔時段，行情日另核 |
 | [雙百與廣度](https://github.com/show11805/market-pulse-public/actions/workflows/tw_double100.yml) | 2026-12-21 | 🟢 驗證通過 | 200 筆、兩市場六條均線 |
 | [外資台指期網頁](https://github.com/show11805/market-pulse-public/actions/workflows/foreign_tx_report.yml) | 2026-12-21 | 🟢 驗證通過 | 回讀公開頁交易日 |
