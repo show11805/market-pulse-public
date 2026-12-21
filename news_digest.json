@@ -1,17 +1,101 @@
 {
  "version": 1,
- "generated_utc": "2026-12-21T06:06:14+00:00",
+ "generated_utc": "2026-12-21T10:08:43+00:00",
  "window_hours": 40,
  "global_news": {
-  "collected_utc": "2026-12-21T06:05:52+00:00",
-  "window_total": 206,
+  "collected_utc": "2026-12-21T10:08:14+00:00",
+  "window_total": 266,
   "evidence_counts": {
-   "headline_only": 1433,
-   "article_excerpt": 261,
+   "headline_only": 1494,
+   "article_excerpt": 269,
    "publisher_feed_content": 84,
    "publisher_abstract": 26
   },
   "items": [
+   {
+    "region": "CN",
+    "published": "2026-12-21T09:22:31+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Chips"
+    ],
+    "title": "创同类投资规模之最，消息称三星将投超 20 万亿韩元用于 HBM4E 产线",
+    "summary": "IT之家 12 月 21 日消息，据韩国经济新闻今日报道，三星电子计划投入超过 20 万亿韩元 （IT之家注：现汇率约合 1,001.4 亿元人民币） ，用于建设第七代高带宽内存（HBM4E）的生产线，该产品预计将于明年上半年正式问世。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/045/196.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-21T09:15:19+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "三星 Galaxy S25 系列国行版推送 One UI 9.0 大版本更新，升级 Android 17 与盖乐世 AI 新功能",
+    "summary": "IT之家 12 月 21 日消息，三星 Galaxy S25 系列国行版推送 One UI 9.0 大版本更新，本次升级带来盖乐世 AI、效率提升与多任务处理、隐私安全、三星健康、Bixby 及辅助功能等多项改进。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/045/195.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-21T07:54:02+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "美媒民调：71% 美国人担心 AI 明年引发重大危机，68% 认为政府监管不足",
+    "summary": "具体来看， 71% 美国人担心 AI 在未来一年内引发重大危机 ， 其中 25% 表示“非常担心” 。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/045/160.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-21T07:45:32+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Space"
+    ],
+    "title": "北京卫星小镇核心区明年投用，力争到 2030 年实现在轨卫星超千颗",
+    "summary": "北京卫星小镇位于海淀北部永丰片区，统筹片区内航天院所、产业园区约 24.5 平方公里资源。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/045/144.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-21T07:14:35+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "英伟达开源电脑操作智能体框架 NOCA：从模型外部限制 AI 权限",
+    "summary": "该项目以 Apache License 2.0 许可证分发， 允许研究人员测试和比较五种管控机制 ， 通过模型之外的程序限制智能体权限和操作 。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/045/055.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-21T05:54:25+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Cooling"
+    ],
+    "title": "曝 iQOO Z 系列中端线性能机春节后登场：最高骁龙 8 Gen5 处理器 + 内置主动散热风扇",
+    "summary": "Z 系列新机春节后登场，目前看全系切 1.5K OLED， 最高骁龙 8G5 + 内置主动散热风扇 ；新开有一块 6.83\"1.5K 超高刷新屏， 最高有 10000mAh 级大电池 ，定位中端线性能机。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/044/999.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-21T05:40:13+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "打通比价 / 下单 / 履约全流程：美团推出全新“小美”App，同步上线“AI 钱包”功能",
+    "summary": "同时，全新小美同步推出“AI 钱包”功能，并将资金与数据的控制权交由用户自主管理。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/044/998.htm"
+   },
    {
     "region": "CN",
     "published": "2026-12-21T05:02:55+00:00",
@@ -23,6 +107,18 @@
     "summary": "IT之家注意到，该模组的 4.3 版本已于当地时间 12 月 18 日发布，大小约为 3.5GB，可免费下载，并配有图形化安装程序。",
     "evidence_type": "article_excerpt",
     "url": "https://www.ithome.com/1/044/992.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-21T04:48:52+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Chips"
+    ],
+    "title": "CounterPoint：2027 年三星电子 HBM 出货份额预计达 40%，超越 SK 海力士登顶",
+    "summary": "IT之家 12 月 21 日消息，根据 Counterpoint Research 最新预测，三星电子预计将在 2027 年以 40% 的 HBM（高带宽内存）出货份额超越 SK 海力士（37%）， 登顶全球第一 。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/044/989.htm"
    },
    {
     "region": "CN",
@@ -399,102 +495,6 @@
     "summary": "IT之家 12 月 20 日消息，12 月 18 日，比亚迪仰望汽车官方微博宣布，仰望 U8L 鼎藏版、鼎世版 2026 款、鼎世版 2025 款推送全域 OTA 升级，AI 超级智能体「迪迪虾」随本次升级上线。",
     "evidence_type": "article_excerpt",
     "url": "https://www.ithome.com/1/044/780.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-20T09:06:51+00:00",
-    "source": "IT之家",
-    "tags": [
-     "Chips"
-    ],
-    "title": "DRAM、NAND 现货价下跌，SK 海力士 CEO 郭鲁正称合约价基本未变",
-    "summary": "市场研究机构 DRAMeXchange 数据显示，17 日，标准 DRAM 产品（DDR4 8Gb 1Gx8）的平均现货价格为 39.36 美元 （IT之家注：现汇率约合 264.2 元人民币） ，较 9 月底的 46.32 美元 （现汇率约合 311 元人民币） 下跌了 15%。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/044/779.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-20T07:12:25+00:00",
-    "source": "IT之家",
-    "tags": [
-     "Space"
-    ],
-    "title": "SpaceX 有望明年 1 月首次从佛州发射星舰，已完成超级重型助推器推进剂加注",
-    "summary": "IT之家 12 月 20 日消息，SpaceX 朝着首次从美国佛罗里达州发射星舰巨型火箭的目标又迈进了一步。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/044/725.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-20T07:06:09+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "谷歌财经应用登陆 iOS 平台，提供 AI 驱动的金融问答功能",
-    "summary": "此外， 用户还可以围绕金融领域提出问题 ， 然后 AI 会生成回答并给出网页链接 ，深入分析市场趋势、对比不同股票，了解与自身投资组合相关的背景信息。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/044/723.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-20T05:10:38+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "Anthropic 限制外部用户用 Claude 研究 AI 预训练，科技大佬齐反对",
-    "summary": "IT之家 12 月 20 日消息，当地时间周五，Anthropic 股价大涨 12.78%，收于 155.07 美元 （IT之家注：现汇率约合 1,041 元人民币） ，推动这家上市仅一个月的 AI 公司市值达到约 2 万亿美元 （现汇率约合 13.43 万亿元人民币） 。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/044/706.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-20T05:05:41+00:00",
-    "source": "IT之家",
-    "tags": [
-     "Cooling"
-    ],
-    "title": "零锐创新首款风冷散热器 NEX A61 ARGB 上架：AMD AM5 平台专属积热优化，169 元起",
-    "summary": "该散热器配备一正一反两把 12025 规格半透明透光材质 FDB 轴承风扇，标称最大转速均为 1850 RPM，正叶最大静压 1.42 mmH2O，最大风量 54.87 CFM；反叶最大静压则为 1.38 mmH2O，最大风量 55.08 CFM，正反叶标称最大噪音分别为 27.9 dB(A) 和 30.3 dB(A)。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/044/705.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-20T03:59:43+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "赛迪顾问：中国 AI 核心产业规模将达 2.1 万亿元",
-    "summary": "IT之家 12 月 20 日消息，据 21 世纪经济报道今日报道，工信部旗下赛迪顾问 12 月 18 日在北京举办的“2027 年 IT 趋势”发布会上给出研判 —— 2027 年，中国人工智能核心产业规模将达 2.1 万亿元 。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/044/694.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-20T03:39:54+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "美国 AI 付费家庭占比年内翻番，超三分之二选择 ChatGPT",
-    "summary": "PNC Economics 的抽样数据显示，截至 11 月底， 美国已有 6.1% 的家庭为 AI 服务付费，是年初的两倍多。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/044/691.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-20T03:04:43+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "微软 AI 掌门人苏莱曼称没看到大家抱怨的“AI 垃圾”，自曝用 Claude 而非 Copilot 开发应用",
-    "summary": "IT之家 12 月 20 日消息，微软 AI 部门首席执行官穆斯塔法 · 苏莱曼（Mustafa Suleyman）表示，他并未看到人们一直抱怨的“AI 垃圾”（AI slop）问题，因为他相信，随着 AI 不断进步，所有人的创造力都将得到极大提升。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/044/686.htm"
    }
   ]
  },
@@ -589,25 +589,81 @@
    },
    {
     "region": "JP",
-    "published": "2026-12-21T04:47:16+00:00",
+    "published": "2026-12-21T09:55:51+00:00",
+    "source": "日本経済新聞",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "フィジカルAI株が国産モデル開発で大幅高 ファナック2カ月ぶり高値",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB6aTJQMERzdzY0dU5PMXVVaWd1MUx6RGVXOFhtQXp5X0hwS284UU4wWUxNTVhZLVhLbkNUSkNSeERiOWZwbTZvWG41SkI4Tl9ZYWtUbUNJM2ttM1ZsVHRveTJTS0ljSFJiNVRKVg?oc=5"
+   },
+   {
+    "region": "JP",
+    "published": "2026-12-21T08:56:00+00:00",
+    "source": "BigGo ファイナンス",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "中国ロボット「バブル論」に反論する北京革新センター…「厳冬期ではなく成長期、2027年の勝負は現場で」",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBIR0lUb00wYWRLMFdTYk0zekk4V2xpaGZRY0ZmdUd3LUtCNVJ5NEFhQUpqQ0psd1k0Q05LNXJTNld6cUxmZ1kxWG5rTFp3UTRXRzJ3LUs5ZXd5QnRoQzVzMnhTRS1RNkJCSUo1LWpfNHRXNXJ6?oc=5"
+   },
+   {
+    "region": "Global",
+    "published": "2026-12-21T08:43:05+00:00",
+    "source": "The Robot Report",
+    "tags": [
+     "Robotics",
+     "AI/DC"
+    ],
+    "title": "Wetour Robotics works to scale Orchestra physical AI for warehouses",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOT1MyRHhkNjZENmRTZHZybjJzdXhmRFZzRGg5SF90YlM1VG1jaDJ1Q3ZhajNDVEJxS1BscE1nRHFrRDI4Y3oxbmt3eV85NTdTWktCNl92VlctUThKN2Jra3FWZU8wSGk2My05eXdvMmdzSGl1SzlNV3JMenVMUG5OZW0yYzk1MjlMTFZQWDBMdjhGeFN2bmZZ?oc=5"
+   },
+   {
+    "region": "Global",
+    "published": "2026-12-21T07:59:57+00:00",
+    "source": "The Robot Report",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "MiR Robotics Growing and Expanding",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5HNGVKVW9FMS12ZVRGUUFKbU9NMXRsYUN6VjZoWUZpVFNPR2R2Z1gzRGN0ZmQ5U0FkQ1VzSnk4TFhrTlktUU1MOW04VkZoT3BsblF6blE1WGd3V2Fmel92Qlc5N2xWeGRiSnBJYTNHV1c4dGxM?oc=5"
+   },
+   {
+    "region": "Global",
+    "published": "2026-12-21T06:03:39+00:00",
+    "source": "TimesTech",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "Sim-to-Real Robotics Transfer Technology Market to Reach $4.4 Billion by 2035",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaVBidWNBSngyZk1hTjNfYUNtbXNQNVZzR2hIQVZxWmQ4RGpfQzgwMVQyUTVLaXdfTTZreGVvRGo3YkxYWUlIOXZYb01sS0lEOHhkX20zTUZWUHVXRDEtY2NKT244NXZzdWlTYmJydDBka0FWOEh3SmtjZEVzU3RrbXpZMTFXT0FROG1mSHphVWVXZkg1SU91YUp4Uk1tR0E?oc=5"
+   },
+   {
+    "region": "JP",
+    "published": "2026-12-21T05:31:55+00:00",
     "source": "流通スーパーニュース",
     "tags": [
      "Robotics"
     ],
-    "title": "エディオンnews｜｢なんば本店｣でヒューマノイドロボットの実証実験を開始",
+    "title": "エディオンnews｜｢なんば本店｣でAIヒューマノイドロボットの実証実験",
     "evidence_type": "headline_only",
     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9RUUZkME9fckIzejRZQ2VaanduUnp6Q25TLUpJWmk2emlzRDZsd3ZqUFV3RUtjdzBUWjFaLWE2c0M3QkFWWFpHTFRKeVVNaXhqMXI0NQ?oc=5"
    },
    {
     "region": "JP",
     "published": "2026-12-21T04:00:00+00:00",
-    "source": "ZDNET Japan",
+    "source": "ライブドアニュース",
     "tags": [
      "Robotics"
     ],
     "title": "「ヒューマノイドロボット用MLCCの世界市場」市場規模・動向・予測レポートを発行、年平均73.2%で成長する見込み",
     "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9nakJxYy1lRVdIWUFmZWx5bjBYalRGZl9xUDVZV0xFYkpzYU90Q2FlUjczcW16T3BRSzJsVHlTMWozWXdBTXZ6aXlNcmJFa0NMRTRR?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE80YTJ1V3dtdG9mUjZoSUx5UnRYcjlnd2lrbUk1S2daU05iNnJnQU9keTZnOTJ3aGY5U0p5OGtOT1ZFMFdwVTdNNjNTY3ZSanlrb0d0Zl9iRHJET20yYV8taHln?oc=5"
    },
    {
     "region": "Global",
@@ -620,67 +676,42 @@
     "title": "Doozy Robotics to scale physical AI workforce worldwide",
     "evidence_type": "headline_only",
     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOa3pfQk5sdVBONVZaSFhJbTNXbWVUaG1aMzhMZTVwM1g4eVR6Zy1pSDJoZ0lISnZhd2xiQlVIR0t2cXk4U2RabXBSYXE2bC0weEJkZllWbks4bFVTTVVYUkN6ZTlBX2FBNHR0YjZQc1pqTkdvQU93Zi1haXFtM05YRm9YRzVVLUEyZDB6ME1B?oc=5"
-   },
-   {
-    "region": "JP",
-    "published": "2026-12-21T00:00:00+00:00",
-    "source": "Ubergizmo JAPAN",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "サムスンの新型ヒューマノイドロボット、自らバッテリー交換で24時間稼働",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ES2hheXFIcUYxNWpZYjNRaFhkcnltek01RDJva2g1SmJaLUdrRF9UX216RFVoSnhmOVV2ODBraFhYekFQWlU0NDNnZG4xQkNMenhZcg?oc=5"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-20T21:21:44+00:00",
-    "source": "The Robot Report",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "Learn how to scale warehouse robot fleets with safety in webinar",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxON2UzbWkzdjhjaHVlZ0pjMnpWR1hEbTRaMnVPdHY4X3lSV2FJd1AyT3pkeDBzVW1LdFJEbUxmWnZtbHByLXk3VU1fbGFsWFVMVGdmalMyaU03bzBoN1RJdEhqaGMxbXhKRUZORTNiUl9xLWdoQXJCSWRCSTUtdV9jQXZac3dqWWFLRktSVVFqNGJEQm1EcGM2OUpYS1I?oc=5"
-   },
-   {
-    "region": "JP",
-    "published": "2026-12-20T20:55:00+00:00",
-    "source": "京都新聞デジタル",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "12月26日に、京都府精華町のイベントで「人型ロボット」登場へ 操縦体験も",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1QQkNCQTlVVUdMazk1UFRmN1doQmZGdFBZZmdHNmRxZkItdmw3MmFwWC1JeWhBaS1OaDZsbmxLcFpqTGJYWjFfT3hxZk83cjd0dWwzazJ1WTQ?oc=5"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-20T20:50:19+00:00",
-    "source": "Robotics & Automation News",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "Nexxis raises A$10.5 million to expand industrial inspection robotics business",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOeC1aUGZzeUpCVjNxN3k0VE1NdzJWRWNpclpvaHZ2MVVpZ1Z3cnlIRFowWE1xdFNTNUZjN1l2cm1CZHlMeUYzWlhEOWtGd2RLM3dZVDNGU3dkcTFMaEo3LW5mQnlBYzV3TElGc0ZtNkg1ZDJfc1kweDNUbFFUenpNaENTTFR3OHI0MHlScGkwMGdGdG5jbnN4amp0M1FqQ2xfLUJjbm1XeHlXZEtmZG9Ia19yaHV5STFObmtnWE9FYUFHYlo1NUFJc2FfQXZHOXc?oc=5"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-20T15:13:49+00:00",
-    "source": "Robotics & Automation News",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "X-Humanoid unveils TianYi 3.0 wheeled humanoid robot in Beijing",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTUJ1NW1jcFE4SkJ5dTJfQ3MwVl9DbW11Z19qNlhJV21vSXh5b196cXFfUkpoWmYzQllFZk9KUzRXYUpvQWZxTkdDdXp6b3RYenZZN2FUSHFWOHhmcXJqcEM4c2Q0OTUwbEJpVHpObWRMb2ZvOFVpWENBVEwxSUE0UExWY01EbHQ2V2pheDNYay1NMTVpZWFleTgzMk1SM0tob2ktMDBZa0lCaDg0WWVnNzE4aXNlczVmVjlIYg?oc=5"
    }
   ]
  },
  "industry_primary": {
-  "collected_utc": "2026-12-21T03:35:45+00:00",
+  "collected_utc": "2026-12-21T09:39:22+00:00",
   "items": [
+   {
+    "source": "JP-TDnet",
+    "region": null,
+    "company": null,
+    "date": "2026-12-21",
+    "title": "自己株式の消却に関するお知らせ",
+    "signals": {},
+    "url": "https://www.release.tdnet.info/inbs/140120261221500112.pdf"
+   },
+   {
+    "source": "JP-TDnet",
+    "region": null,
+    "company": null,
+    "date": "2026-12-21",
+    "title": "Coral Bay Nickel Corporationの生産終了に関するお知らせ",
+    "signals": {
+     "capacity": 1,
+     "results": 1
+    },
+    "url": "https://www.release.tdnet.info/inbs/140120261221500118.pdf"
+   },
+   {
+    "source": "JP-IR",
+    "region": null,
+    "company": null,
+    "date": "2026-12-21",
+    "title": "2026.12.21 経営・事業 NEDO省エネルギー技術開発賞「理事長賞」を受賞",
+    "signals": {},
+    "url": "https://jp.mitsuichemicals.com/jp/release/2026/2026_1221/index.htm"
+   },
    {
     "source": "KR-IR",
     "region": null,
@@ -689,6 +720,26 @@
     "title": "삼성전자, ‘더 퍼스트 룩 2027’ 예고 영상 공개",
     "signals": {},
     "url": "https://news.samsung.com/kr/%ec%82%bc%ec%84%b1%ec%a0%84%ec%9e%90-%eb%8d%94-%ed%8d%bc%ec%8a%a4%ed%8a%b8-%eb%a3%a9-2027-%ec%98%88%ea%b3%a0-%ec%98%81%ec%83%81-%ea%b3%b5%ea%b0%9c"
+   },
+   {
+    "source": "KR-DART",
+    "region": null,
+    "company": null,
+    "date": "2026-12-21",
+    "title": "(유가)SK하이닉스 - 자기주식취득결과보고서",
+    "signals": {
+     "results": 0
+    },
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000336"
+   },
+   {
+    "source": "JP-IR",
+    "region": null,
+    "company": null,
+    "date": "2026-12-21",
+    "title": "インフィニオンとレゾナック、200 mm SiC技術への移行を支援する新たな複数年契約を締結し、パートナーシップを強化",
+    "signals": {},
+    "url": "https://www.resonac.com/jp/news/2026/12/21/4138.html"
    },
    {
     "source": "KR-IR",
@@ -892,59 +943,6 @@
      "results": 0
     },
     "url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L"
-   },
-   {
-    "source": "TW-MOPS-archive",
-    "region": null,
-    "company": null,
-    "date": "2026-12-17",
-    "title": "6510 2026-11 月營收（資料更新日）",
-    "signals": {
-     "results": 0
-    },
-    "url": "https://raw.githubusercontent.com/show11805/market-pulse-public/main/revenue_monthly/months/2026-11.csv"
-   },
-   {
-    "source": "CN-CNINFO",
-    "region": null,
-    "company": null,
-    "date": "2026-12-17",
-    "title": "生益科技2026年第三次临时股东会决议公告",
-    "signals": {},
-    "url": "https://static.cninfo.com.cn/finalpage/2026-12-17/1225730574.PDF"
-   },
-   {
-    "source": "CN-CNINFO",
-    "region": null,
-    "company": null,
-    "date": "2026-12-17",
-    "title": "北京市康达（广州）律师事务所关于生益科技2026年第三次临时股东会的法律意见书",
-    "signals": {},
-    "url": "https://static.cninfo.com.cn/finalpage/2026-12-17/1225730577.PDF"
-   },
-   {
-    "source": "TW-MOPS-L",
-    "region": null,
-    "company": null,
-    "date": "2026-12-17",
-    "title": "2367 11511 月營收",
-    "signals": {
-     "results": 0
-    },
-    "url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L"
-   },
-   {
-    "source": "CN-CNINFO",
-    "region": null,
-    "company": null,
-    "date": "2026-12-17",
-    "title": "投资者活动关系记录表",
-    "signals": {
-     "capacity": 1,
-     "results": 1,
-     "orders": 2
-    },
-    "url": "https://static.cninfo.com.cn/finalpage/2026-12-17/1225729797.PDF"
    }
   ]
  },
