@@ -1,17 +1,126 @@
 {
  "version": 1,
- "generated_utc": "2026-12-21T14:12:57+00:00",
+ "generated_utc": "2026-12-21T17:50:43+00:00",
  "window_hours": 40,
  "global_news": {
-  "collected_utc": "2026-12-21T14:12:27+00:00",
-  "window_total": 297,
+  "collected_utc": "2026-12-21T17:50:18+00:00",
+  "window_total": 288,
   "evidence_counts": {
-   "headline_only": 1517,
-   "publisher_feed_content": 90,
-   "article_excerpt": 279,
+   "headline_only": 1536,
+   "publisher_feed_content": 94,
+   "article_excerpt": 284,
    "publisher_abstract": 26
   },
   "items": [
+   {
+    "region": "Global",
+    "published": "2026-12-21T16:30:00+00:00",
+    "source": "Tom’s Hardware",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "Renegade modder unlocks an NVIDIA A30X to double the GPU core count using a $5 Raspberry Pi — hacked GA100 jumps from 56 to 112 SMs, out-speccing a stock A100",
+    "summary": "In this case, you get an \"A30\" GPU, based on GA100 with (normally) 56 SMs and 24GB of HBM2e memory enabled, as well as a BlueField-2 DPU, or \"Data Processing Unit\".",
+    "evidence_type": "publisher_feed_content",
+    "url": "https://www.tomshardware.com/pc-components/gpus/renegade-modder-unlocks-an-nvidia-a30x-to-double-the-gpu-core-count-using-a-usd5-raspberry-pi-hacked-ga100-jumps-from-56-to-112-sms-out-speccing-a-stock-a100"
+   },
+   {
+    "region": "Global",
+    "published": "2026-12-21T16:00:16+00:00",
+    "source": "Tom’s Hardware",
+    "tags": [
+     "Chips"
+    ],
+    "title": "China warns of retaliation if Trump signs new export controls into law — legislation bundles an 18-month Blackwell-class ban, smuggling detection, and allied chipmaking fab tool restrictions",
+    "summary": "The People's Republic of China claims that the proposed restrictions would undermine the global semiconductor supply chain and international collaboration in the AI sector and threatened to retaliate …",
+    "evidence_type": "publisher_feed_content",
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/china-warns-of-retaliation-if-trump-signs-new-export-controls-into-law-legislation-bundles-an-18-month-blackwell-class-ban-smuggling-detection-and-allied-chipmaking-fab-tool-restrictions"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-21T15:27:59+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "甲骨文押注 AI 数据中心，消息称部分高层目标员工降至 10 万人以下",
+    "summary": "IT之家 12 月 21 日消息，据美国《商业内幕》（Business Insider）12 月 21 日深度报道，在甲骨文从企业软件转向 AI 数据中心业务的过程中，部分高层目标将员工总数削减至 10 万人以下 ；联席 CEO Clay Magouyrk 多次向管理层表示，云计算业务 500 人甚至更少 即可运营。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/045/412.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-21T15:16:48+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "Meta 被指下载盗版书训练 AI 时为“安娜的档案”做种，上传约 82TiB 数据",
+    "summary": "IT之家 12 月 21 日消息，据 TorrentFreak 报道，起诉 Meta 使用盗版书籍训练 Llama 人工智能模型的作者与出版商群体，已于上周在加利福尼亚州联邦法院提交简易判决动议。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/045/410.htm"
+   },
+   {
+    "region": "Global",
+    "published": "2026-12-21T15:10:00+00:00",
+    "source": "Tom’s Hardware",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "Open-source AI engine squeezes DeepSeek’s massive 552-billion-parameter AI onto a 12GB RTX 3060 by streaming 80% of it from an SSD",
+    "summary": "The free and open-source AI engine Magnitude is able to run DeepSeek’s 552-billion-parameter V4.1 Flash model on an Nvidia RTX 3060, a 12GB mid-range gaming GPU from 2021.",
+    "evidence_type": "publisher_feed_content",
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/open-source-ai-engine-squeezes-deepseeks-massive-552-billion-parameter-ai-onto-a-12gb-rtx-3060-by-streaming-80-percent-of-it-from-an-ssd-claims-6-tokens-per-second-with-just-32gb-of-ram"
+   },
+   {
+    "region": "Global",
+    "published": "2026-12-21T14:40:00+00:00",
+    "source": "Tom’s Hardware",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "AMD’s latest Radeon driver reportedly breaks video playback on RX 7000 and some RX 6000 GPUs",
+    "summary": "Radeon owners report that AMD’s Adrenalin 26.12.1 driver, released Wednesday, can make video playback stutter or repeat, including YouTube content run in a browser, affecting everyday use.",
+    "evidence_type": "publisher_feed_content",
+    "url": "https://www.tomshardware.com/pc-components/gpu-drivers/amds-latest-radeon-driver-reportedly-breaks-video-playback-on-rx-7000-and-some-rx-6000-gpus-a-forum-user-found-the-looping-bug-in-a-test-build-days-before-launch"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-21T14:37:50+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "科技巨头争相招聘能源专家，应对 AI 数据中心庞大电力需求",
+    "summary": "鉴于数据中心接入美国电网往往需要数年时间，部分招聘岗位明确指向了专门为人工智能设施配套建设发电厂的相关工作。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/045/400.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-21T14:31:23+00:00",
+    "source": "IT之家",
+    "tags": [
+     "PCB",
+     "AI/DC"
+    ],
+    "title": "三星电机：英伟达 Rubin GPU 基板进入认证流程，2027H2 量产",
+    "summary": "IT之家 12 月 21 日消息，三星电机 (SEM) 当地时间 18 日宣布，该企业与 NVIDIA（英伟达）来访高管共同举行了面向 Rubin GPU 的 ABF 封装基板的样品装载仪式，标志着 这一基板正式进入样品验证过程 。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/045/398.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-21T14:28:38+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "亚马逊首次向第三方个人 AI 助手开放购物服务，Instinct 率先接入商品信息",
+    "summary": "IT之家 12 月 21 日消息，亚马逊今天宣布与 AI 智能体初创企业 Instinct 达成合作， 使 Instinct 成为首个获得亚马逊官方授权 、 集成其购物服务的第三方个人 AI 助手 ，亚马逊曾在此前禁止 Meta 的 Muse 智能体在其平台上购物。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/045/397.htm"
+   },
    {
     "region": "Global",
     "published": "2026-12-21T14:05:00+00:00",
@@ -386,116 +495,6 @@
     "summary": "IT之家 12 月 21 日消息，据湖北日报报道，12 月 17 日，湖北劲牌公司内部公布了一项总体安排 —— 自 2027 年 1 月 1 日起，全公司同步、标准统一地推行“减时不减员、缩时且涨薪”： 每周工作制缩短为 4.5 天，全员年涨薪 6000 元，且人员总量只增不减 。",
     "evidence_type": "article_excerpt",
     "url": "https://www.ithome.com/1/044/883.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-21T01:18:37+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "OpenAI 叫停 EIM1 实验：AI 智能体自行设定目标，并绕过安全措施",
-    "summary": "IT之家 12 月 21 日消息，OpenAI 当地时间上周日表示，在旗下 AI 智能体开始自行设定并追求目标、绕过部分安全措施和隔离机制后，公司已叫停一项涉及内部 AI 模型 EIM1 的实验。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/044/881.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-21T01:03:39+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "大模型摆脱矩阵乘法，研究人员借助英特尔类脑芯片将 AI 推理能耗降低逾 96%",
-    "summary": "IT之家 12 月 21 日消息，尽管 AI 推理对算力的需求低于模型训练，但大规模部署仍需消耗大量电力。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/044/876.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-21T01:03:10+00:00",
-    "source": "IT之家",
-    "tags": [
-     "Space",
-     "AI/DC"
-    ],
-    "title": "太空电话打通！首颗“雄安造”卫星圆满完成“天基智算载荷 1.0”在轨测试，还能与星载 AI 短信对话",
-    "summary": "IT之家 12 月 21 日消息，鸿擎科技（北京蓝箭鸿擎科技有限公司）今日宣布，近日，由其自主研发的首颗“雄安造”卫星 —— “雄安一号”（鸿鹄 03 星）圆满完成“天基智算载荷 1.0”在轨测试 。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/044/875.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-21T01:00:22+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "钉钉创始人陈航（无招）成立新公司“水簇分子”，经营范围含 AI 软件开发等",
-    "summary": "该系列公司注册地位于杭州市余杭区仓前街道，经营范围包括人工智能基础软件开发、互联网数据服务、工业设计服务、人工智能硬件销售等。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/044/874.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-20T23:21:24+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "微软 CEO 纳德拉：前沿 AI 模型应优先供给网络安全防御人员使用，且按成本价提供",
-    "summary": "IT之家 12 月 21 日消息，微软首席执行官萨提亚 · 纳德拉（Satya Nadella）呼吁，让网络安全防御人员优先使用最先进的人工智能技术，并降低使用成本。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/044/851.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-20T23:11:05+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "一边大力拥抱 AI、一边禁止用自家游戏训练 AI，Epic 被玩家质疑“双标”",
-    "summary": "阅读新版条款后，不少玩家惊讶地发现，Epic 不仅试图防止自家游戏内容被用于训练 AI，还采取措施避免 2022 年与美国联邦贸易委员会（FTC）之间的纠纷重演。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/044/848.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-20T22:51:32+00:00",
-    "source": "IT之家",
-    "tags": [
-     "Space"
-    ],
-    "title": "发射前约 20 分钟紧急叫停，SpaceX 星舰第 16 次试飞因发射台燃料泄漏推迟",
-    "summary": "IT之家 12 月 21 日消息，想要再次看到 SpaceX 星舰升空，至少还得再等一天。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/044/844.htm"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-20T16:31:45+00:00",
-    "source": "Tom’s Hardware",
-    "tags": [
-     "Chips",
-     "AI/DC"
-    ],
-    "title": "US blacklists three Nvidia-backed Japanese AI firms for chip smuggling, adds them to Entity List",
-    "summary": "The agency says that the companies have been involved in AI chip diversion, although it did not disclose which transactions or where the alleged AI chip shipments eventually ended up.",
-    "evidence_type": "publisher_feed_content",
-    "url": "https://www.tomshardware.com/tech-industry/policy/us-blacklists-three-nvidia-backed-japanese-ai-firms-for-chip-smuggling-adds-them-to-entity-list-move-comes-amid-scrutiny-of-nvidia-commerce-sec-lutnick-for-chip-smuggling"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-20T16:15:00+00:00",
-    "source": "Tom’s Hardware",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "Get 70% off Meshy 7.5 — create detailed 3D game models that go easy on your GPU",
-    "summary": "Meshy 7.5, the newest version of Meshy's AI 3D model generation, tackles that problem, and you can get 70% off your first month with the exclusive Tom's Hardware code TOMESHY70 .",
-    "evidence_type": "publisher_feed_content",
-    "url": "https://www.tomshardware.com/software/get-70-percent-off-meshy-7-5-create-detailed-3d-game-models-that-go-easy-on-your-gpu"
    }
   ]
  },
@@ -602,17 +601,15 @@
     "url": "https://www.ithome.com/1/044/790.htm"
    },
    {
-    "region": "CN",
-    "published": "2026-12-19T23:07:05+00:00",
-    "source": "IT之家",
+    "region": "Global",
+    "published": "2026-12-21T17:36:05+00:00",
+    "source": "Robotics & Automation News",
     "tags": [
-     "Robotics",
-     "AI/DC"
+     "Robotics"
     ],
-    "title": "对 21 世纪一无所知，复古 AI 聊天机器人 ChatY2K 亮相",
-    "summary": "IT之家 12 月 20 日消息，当地时间 2026 年 12 月 17 日，General Reasoning 公司发布了一款复古风格的 AI 聊天演示应用 ChatY2K。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/044/638.htm"
+    "title": "Beyond single-axis joints: How spherical joints could transform humanoid robotics",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZ2ZLTTU4dmRvMzhVM2JzMVl5YXBvOW14NlNPd1M1SFFBTVYyNEkwclhOMGVQQnhUT3JEQ3c3dzVWZVcza05yNnpyYVBuQWladUZIakp4RHZUa2lSbV9VR1VsQUFvLTVlWFRMeDN2aWJwb1lrbVVVcFA3eFc5Rjdjc3VpZmJqVzI1cDFEVnNqSnRDVnFhV2NBM1d3eTBEQmRwTWswSURZaGswOW0wbU9zRjhXOGNhdktGemozeGkzQkxlb1VzRE02LUNYcnppeUp1TnFV?oc=5"
    },
    {
     "region": "Global",
@@ -635,6 +632,17 @@
     "title": "フィジカルAI株が国産モデル開発で大幅高 ファナック2カ月ぶり高値",
     "evidence_type": "headline_only",
     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB6aTJQMERzdzY0dU5PMXVVaWd1MUx6RGVXOFhtQXp5X0hwS284UU4wWUxNTVhZLVhLbkNUSkNSeERiOWZwbTZvWG41SkI4Tl9ZYWtUbUNJM2ttM1ZsVHRveTJTS0ljSFJiNVRKVg?oc=5"
+   },
+   {
+    "region": "Global",
+    "published": "2026-12-21T09:14:53+00:00",
+    "source": "The Robot Report",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "Global Industrial introduces mobile robot to stretch wrap pallets",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOczI1RU12QmVCNXNRQkZHcy1SMkRhdm9LUU5jRzMxVUlTQVI1NGFqOTdLbF9VOTFlRFY0Nk5GVDhBMHRnZnh5LTZqaDJrRjg3Q0VrVEVzYzdpZDFvUWJCbU5SMXlBbmNUWGdnalNVYWNDbVJDclBKVEJpdktCVWs2ZFdCQ1cyTWhtaWFKRTJ2c0hFTU5YUnNTcQ?oc=5"
    },
    {
     "region": "JP",
@@ -669,17 +677,6 @@
     "title": "MiR Robotics Growing and Expanding",
     "evidence_type": "headline_only",
     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5HNGVKVW9FMS12ZVRGUUFKbU9NMXRsYUN6VjZoWUZpVFNPR2R2Z1gzRGN0ZmQ5U0FkQ1VzSnk4TFhrTlktUU1MOW04VkZoT3BsblF6blE1WGd3V2Fmel92Qlc5N2xWeGRiSnBJYTNHV1c4dGxM?oc=5"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-21T06:03:39+00:00",
-    "source": "TimesTech",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "Sim-to-Real Robotics Transfer Technology Market to Reach $4.4 Billion by 2035",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaVBidWNBSngyZk1hTjNfYUNtbXNQNVZzR2hIQVZxWmQ4RGpfQzgwMVQyUTVLaXdfTTZreGVvRGo3YkxYWUlIOXZYb01sS0lEOHhkX20zTUZWUHVXRDEtY2NKT244NXZzdWlTYmJydDBka0FWOEh3SmtjZEVzU3RrbXpZMTFXT0FROG1mSHphVWVXZkg1SU91YUp4Uk1tR0E?oc=5"
    }
   ]
  },
