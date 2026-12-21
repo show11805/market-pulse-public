@@ -1,10 +1,10 @@
 {
  "version": 1,
- "collected_utc": "2026-12-20T21:28:07+00:00",
+ "collected_utc": "2026-12-21T03:35:45+00:00",
  "status": {
   "JP 2026-12-21": {
-   "state": "empty_or_unparsed",
-   "observed": 0,
+   "state": "ok",
+   "observed": 38,
    "selected": 0
   },
   "JP 2026-12-18": {
@@ -154,8 +154,17 @@
   }
  },
  "current_matches": 336,
- "retained": 395,
+ "retained": 398,
  "items": [
+  {
+   "source": "KR-IR",
+   "issuer": "Samsung",
+   "published": "2026-12-21",
+   "title": "삼성전자, ‘더 퍼스트 룩 2027’ 예고 영상 공개",
+   "url": "https://news.samsung.com/kr/%ec%82%bc%ec%84%b1%ec%a0%84%ec%9e%90-%eb%8d%94-%ed%8d%bc%ec%8a%a4%ed%8a%b8-%eb%a3%a9-2027-%ec%98%88%ea%b3%a0-%ec%98%81%ec%83%81-%ea%b3%b5%ea%b0%9c",
+   "category": "company_release",
+   "signals": {}
+  },
   {
    "source": "KR-IR",
    "issuer": "Samsung",
@@ -1065,6 +1074,15 @@
    "source": "KR-IR",
    "issuer": "SK hynix",
    "published": "2026-12-17",
+   "title": "SK hynix unveils next-generation HBM STCO platform linking devices to AI systems at IEDM 2026",
+   "url": "https://news.skhynix.com/en/sk-hynix-unveils-next-generation-hbm-stco-platform-linking-devices-to-ai-systems-at-iedm-2026/",
+   "category": "company_release",
+   "signals": {}
+  },
+  {
+   "source": "KR-IR",
+   "issuer": "SK hynix",
+   "published": "2026-12-17",
    "title": "Different AI services require different ‘optimal memory’ solutions: SK hynix unveils next-generation HBM STCO platform linking devices to AI systems at IEDM 2026",
    "url": "https://news.skhynix.com/en/hbm-stco-in-iedm-2026/",
    "category": "company_release",
@@ -1500,6 +1518,15 @@
    "published": "2026-12-15",
    "title": "‘Memory performance is AI performance’: SK hynix presents vision for integrated AI memory platform in IEDM 2026 plenary keynote",
    "url": "https://news.skhynix.com/en/keynote-speech-in-iedm-2026/",
+   "category": "company_release",
+   "signals": {}
+  },
+  {
+   "source": "KR-IR",
+   "issuer": "SK hynix",
+   "published": "2026-12-15",
+   "title": "SK hynix presents vision for integrated AI memory platform in IEDM 2026 plenary keynote",
+   "url": "https://news.skhynix.com/en/sk-hynix-presents-vision-for-integrated-ai-memory-platform-in-iedm-2026-plenary-keynote/",
    "category": "company_release",
    "signals": {}
   },
