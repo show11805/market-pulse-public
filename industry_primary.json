@@ -1,11 +1,11 @@
 {
  "version": 1,
- "collected_utc": "2026-12-21T03:35:45+00:00",
+ "collected_utc": "2026-12-21T09:39:22+00:00",
  "status": {
   "JP 2026-12-21": {
    "state": "ok",
-   "observed": 38,
-   "selected": 0
+   "observed": 177,
+   "selected": 2
   },
   "JP 2026-12-18": {
    "state": "ok",
@@ -44,8 +44,8 @@
   },
   "KR 00164779": {
    "state": "ok",
-   "observed": 5,
-   "selected": 5
+   "observed": 6,
+   "selected": 6
   },
   "KR 00126371": {
    "state": "ok",
@@ -129,8 +129,8 @@
   },
   "JP IR Resonac": {
    "state": "ok",
-   "observed": 92,
-   "selected": 21
+   "observed": 93,
+   "selected": 22
   },
   "JP IR 日東紡": {
    "state": "ok",
@@ -144,24 +144,76 @@
   },
   "JP IR 三井化学": {
    "state": "ok",
-   "observed": 118,
-   "selected": 31
+   "observed": 119,
+   "selected": 32
   },
   "JP IR DISCO": {
-   "state": "ok",
-   "observed": 147,
-   "selected": 3
+   "state": "ConnectTimeout",
+   "observed": 0,
+   "selected": 0
   }
  },
- "current_matches": 336,
- "retained": 398,
+ "current_matches": 338,
+ "retained": 403,
  "items": [
+  {
+   "source": "JP-TDnet",
+   "issuer": "住友鉱",
+   "published": "2026-12-21",
+   "title": "自己株式の消却に関するお知らせ",
+   "url": "https://www.release.tdnet.info/inbs/140120261221500112.pdf",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
+  {
+   "source": "JP-TDnet",
+   "issuer": "住友鉱",
+   "published": "2026-12-21",
+   "title": "Coral Bay Nickel Corporationの生産終了に関するお知らせ",
+   "url": "https://www.release.tdnet.info/inbs/140120261221500118.pdf",
+   "category": "filing",
+   "signals": {
+    "capacity": 1,
+    "results": 1
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "JP-IR",
+   "issuer": "三井化学",
+   "published": "2026-12-21",
+   "title": "2026.12.21 経営・事業 NEDO省エネルギー技術開発賞「理事長賞」を受賞",
+   "url": "https://jp.mitsuichemicals.com/jp/release/2026/2026_1221/index.htm",
+   "category": "company_release",
+   "signals": {}
+  },
   {
    "source": "KR-IR",
    "issuer": "Samsung",
    "published": "2026-12-21",
    "title": "삼성전자, ‘더 퍼스트 룩 2027’ 예고 영상 공개",
    "url": "https://news.samsung.com/kr/%ec%82%bc%ec%84%b1%ec%a0%84%ec%9e%90-%eb%8d%94-%ed%8d%bc%ec%8a%a4%ed%8a%b8-%eb%a3%a9-2027-%ec%98%88%ea%b3%a0-%ec%98%81%ec%83%81-%ea%b3%b5%ea%b0%9c",
+   "category": "company_release",
+   "signals": {}
+  },
+  {
+   "source": "KR-DART",
+   "issuer": "SK하이닉스",
+   "published": "2026-12-21",
+   "title": "(유가)SK하이닉스 - 자기주식취득결과보고서",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000336",
+   "category": "filing",
+   "signals": {
+    "results": 0
+   }
+  },
+  {
+   "source": "JP-IR",
+   "issuer": "Resonac",
+   "published": "2026-12-21",
+   "title": "インフィニオンとレゾナック、200 mm SiC技術への移行を支援する新たな複数年契約を締結し、パートナーシップを強化",
+   "url": "https://www.resonac.com/jp/news/2026/12/21/4138.html",
    "category": "company_release",
    "signals": {}
   },
