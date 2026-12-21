@@ -1,10 +1,10 @@
 {
  "version": 1,
- "collected_utc": "2026-12-21T09:39:22+00:00",
+ "collected_utc": "2026-12-21T13:45:22+00:00",
  "status": {
   "JP 2026-12-21": {
    "state": "ok",
-   "observed": 177,
+   "observed": 180,
    "selected": 2
   },
   "JP 2026-12-18": {
@@ -148,14 +148,24 @@
    "selected": 32
   },
   "JP IR DISCO": {
-   "state": "ConnectTimeout",
-   "observed": 0,
-   "selected": 0
+   "state": "ok",
+   "observed": 147,
+   "selected": 3
   }
  },
- "current_matches": 338,
- "retained": 403,
+ "current_matches": 341,
+ "retained": 404,
  "items": [
+  {
+   "source": "CN-CNINFO",
+   "issuer": "大族数控",
+   "published": "2026-12-21",
+   "title": "H股公告-有关联席公司秘书变更及获授豁免严格遵守上市规则第3.28及第8.17条的更新",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-12-21/1225737560.PDF",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
   {
    "source": "JP-TDnet",
    "issuer": "住友鉱",
