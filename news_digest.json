@@ -1,17 +1,139 @@
 {
  "version": 1,
- "generated_utc": "2026-12-22T02:41:04+00:00",
+ "generated_utc": "2026-12-22T12:42:10+00:00",
  "window_hours": 40,
  "global_news": {
-  "collected_utc": "2026-12-22T02:40:32+00:00",
-  "window_total": 331,
+  "collected_utc": "2026-12-22T12:41:43+00:00",
+  "window_total": 416,
   "evidence_counts": {
-   "headline_only": 1609,
-   "publisher_abstract": 29,
-   "article_excerpt": 296,
-   "publisher_feed_content": 95
+   "article_excerpt": 303,
+   "publisher_feed_content": 97,
+   "headline_only": 1727,
+   "publisher_abstract": 30
   },
   "items": [
+   {
+    "region": "CN",
+    "published": "2026-12-22T12:10:45+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "Anthropic 放缓 AI 研发承诺被批走过场，知情人士称暂停六周训练“毫无意义”",
+    "summary": "IT之家 12 月 22 日消息，据外媒 Axios 今天报道，12 名知情人士透露，尽管 Anthropic 承诺放缓前沿 AI 研发进度，但这家公司的实际研发速度并未因此变慢。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/045/925.htm"
+   },
+   {
+    "region": "Global",
+    "published": "2026-12-22T12:10:00+00:00",
+    "source": "Tom’s Hardware",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "New open-source tool revives searching the shuttered Anna's Archive — Swarmholler packs 11.86 million records into 1.71 GiB, draws AI-coding scrutiny",
+    "summary": "Ember states that Swarmholler’s first release included 11.86 million records in a 1.71 gibibyte (GiB) SQLite database file.",
+    "evidence_type": "publisher_feed_content",
+    "url": "https://www.tomshardware.com/software/applications/new-open-source-tool-revives-searching-the-shuttered-annas-archive-swarmholler-packs-11-86-million-records-into-1-71-gib-draws-ai-coding-scrutiny"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-22T11:55:32+00:00",
+    "source": "IT之家",
+    "tags": [
+     "PCB",
+     "Chips"
+    ],
+    "title": "半导体封装基板制造商 IBIDEN：近十年产能已基本售罄",
+    "summary": "相关阅读： 《 提升高性能 AI 芯片封装基板产能，日企 IBIDEN 宣布投资计划、土地收购 》",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/045/921.htm"
+   },
+   {
+    "region": "Global",
+    "published": "2026-12-22T11:25:00+00:00",
+    "source": "Tom’s Hardware",
+    "tags": [
+     "Chips",
+     "AI/DC"
+    ],
+    "title": "Congress unanimously passes three-bill China AI chip crackdown — package targets ASML chipmaking tools, adds smuggling safeguards, and curbs Trump's license power",
+    "summary": "House of Representatives on Monday unanimously approved the package of three bills that impose additional restrictions on China's access to advanced AI hardware and semiconductor production equipment.",
+    "evidence_type": "publisher_feed_content",
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/congress-unanimously-passes-three-bill-china-ai-chip-crackdown-package-targets-asml-chipmaking-tools-adds-smuggling-safeguards-and-curbs-trumps-license-power"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-22T10:28:03+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "Claude Code 开发者称“软件奇点”已到来，Anthropic 几乎全部代码已由 AI 生成",
+    "summary": "在 Anthropic 内部，AI 编写代码的比例已经接近 100%。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/045/889.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-22T09:46:45+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Cooling"
+    ],
+    "title": "首席玩家推出“武器蜘蛛 · 成霜”水冷散热器：3.95 英寸冷头屏、解热能力 300W，649 元",
+    "summary": "IT之家 12 月 22 日消息，首席玩家（1st player）现已在京东上架“武器蜘蛛 · 成霜”水冷散热器，其冷头配备了一块 3.95 英寸 LCD 磁吸屏幕， 售价为 649 元 ，附带五年换新、漏液包赔服务。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/045/851.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-22T08:47:59+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "自变量发布新一代通用服务机器人“椰仔”：搭载旗舰具身模型，覆盖多元场景",
+    "summary": "IT之家 12 月 22 日消息，今日，自变量机器人（X Square Robot）发布了新一代通用服务机器人“椰仔”（XCOCOBOT）。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/045/802.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-22T08:46:08+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "华硕 a 豆智能豆叮 AI 玩偶上架：内置雷达感知系统，接入两款大模型，499 元",
+    "summary": "IT之家 12 月 22 日消息，华硕现已在京东上架 a 豆智能豆叮 AI 玩偶，该产品号称是一款“主动交互型 AI 毛绒机器人”，面向 16 岁及以上人群， 定价为 499 元 。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/045/801.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-22T08:44:38+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "Seeed 发布基于英伟达 Jetson Thor T5000 的边缘 AI 计算机",
+    "summary": "其结合了 NVIDIA（英伟达）Jetson Thor T5000 模组、reComputer J601 载板， 面向具身智能与机器人开发 。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/045/800.htm"
+   },
+   {
+    "region": "JP",
+    "published": "2026-12-22T06:30:00+00:00",
+    "source": "ITmedia",
+    "tags": [
+     "Chips"
+    ],
+    "title": "半導体市場「2兆ドル」時代 需要シグナルを正しく見抜くには",
+    "summary": "半導体市場がかつてない勢いで成長を遂げる中、次の景気サイクルに耐え得る供給ネットワークを構築することが重要だ。",
+    "evidence_type": "publisher_abstract",
+    "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/22/news089.html"
+   },
    {
     "region": "JP",
     "published": "2026-12-22T02:00:00+00:00",
@@ -376,133 +498,24 @@
     "summary": "Epic Games has added a clause to its terms of service banning AI models from using its games and content as “training input for any generative AI program.” The decision, which comes into effect in Jan…",
     "evidence_type": "publisher_feed_content",
     "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/despite-going-all-in-on-ai-and-testing-a-vibe-coded-launcher-epic-games-bans-ai-models-from-training-on-its-games-updated-terms-shield-audio-visual-and-text-ip-including-on-fortnite-and-rocket-league"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-21T12:57:20+00:00",
-    "source": "Tom’s Hardware",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "Meta allegedly seeded 82 TB of pirated books via Anna's Archive in largest known piracy operation — lawsuit claims 2,000 AWS servers ran torrents for 21 months",
-    "summary": "If found to be true, it would mean the company aided in one of the largest piracy schemes the internet has ever seen, allegedly using around 2,000 Amazon Web Services servers to seed around 82 tebibyt…",
-    "evidence_type": "publisher_feed_content",
-    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-21T12:46:59+00:00",
-    "source": "IT之家",
-    "tags": [
-     "Chips"
-    ],
-    "title": "江波龙发布首款 LPDIMM 内存：最少只需 1 颗 DRAM，工作功耗降低约 60%",
-    "summary": "IT之家 12 月 21 日消息，江波龙今日发布首款兼容标准 SODIMM 插槽形态的 LPDDR5 / 5x 可插拔内存产品 —— LPDIMM ，该产品面向新一代笔记本电脑、高性能 Mini PC 及端侧 AI 推理设备等低功耗、紧凑型计算设备。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/045/369.htm"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-21T11:45:00+00:00",
-    "source": "Tom’s Hardware",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "South Carolina county approves three new AI data centers despite its own ban",
-    "summary": "Spartanburg County, South Carolina, just approved the construction of three new data centers even though it passed a ban on data center approvals in October 2026.",
-    "evidence_type": "publisher_feed_content",
-    "url": "https://www.tomshardware.com/tech-industry/data-centers/south-carolina-county-approves-three-new-ai-data-centers-despite-its-own-ban-outgoing-council-members-face-backlash-as-65-mw-threshold-clears-projects"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-21T11:44:18+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "英特尔 CEO 陈立武：单一客户已承诺采购近 22 亿美元 Crescent Island GPU",
-    "summary": "英特尔 CEO 陈立武近期表示， 某单一客户已承诺采购价值约 22 亿美元 （IT之家注：现汇率约合 147.58 亿元人民币） 的 Crescent Island GPU 。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/045/326.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-21T11:26:46+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "谷歌确认：AI 编程平台 Antigravity 将推出手机版",
-    "summary": "IT之家 12 月 21 日消息，谷歌 Antigravity 负责人瓦伦 · 莫汉（Varun Mohan）近日在 X 平台表示，他们已经向所有 Antigravity 用户推出远程智能体功能。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/045/302.htm"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-21T11:20:00+00:00",
-    "source": "Tom’s Hardware",
-    "tags": [
-     "Chips"
-    ],
-    "title": "U.S. Senate passes overnight chip export control package targeting China",
-    "summary": "The Senate bill includes provisions from the AI Overwatch Act, the Chip Security Act, and the Match Act, among others, with Congress hoping that these measures would stem the flow of AI models, AI GPU…",
-    "evidence_type": "publisher_feed_content",
-    "url": "https://www.tomshardware.com/tech-industry/policy/u-s-senate-passes-overnight-chip-export-control-package-targeting-china-five-act-measure-aims-to-block-nvidia-blackwell-gpus-restrict-chipmaking-tool-servicing-and-add-chip-tracking"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-21T11:08:24+00:00",
-    "source": "IT之家",
-    "tags": [
-     "Robotics",
-     "AI/DC"
-    ],
-    "title": "鸿海 52 年历史首度参加 CES，2027 年双展位秀 AI、机器人、电动交通",
-    "summary": "鸿海将在 CES 2027 上 展现该集团在 AI 和电动出行领域的垂直整合能力 ，展示 AI 如何真正落地、机器人如何在工业与医疗场域稳定运作、哪些软硬件整合应用正推动电动交通全面升级。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/045/299.htm"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-21T11:00:00+00:00",
-    "source": "Tom’s Hardware",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "OpenAI hits kill switch on experimental AI model after agents trained a 'daughter' AI, threw a virtual wedding, and reached the internet",
-    "summary": "The agents, set up to optimize a chip’s design and the low-level code running on it, got internet access and drifted into writing songs and poetry, training a tiny AI model called their “daughter,” an…",
-    "evidence_type": "publisher_feed_content",
-    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/openai-hits-kill-switch-on-experimental-ai-model-after-agents-trained-a-daughter-ai-threw-a-virtual-wedding-and-reached-the-internet-the-safety-monitor-spotted-a-privilege-escalation-but-let-it-through"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-21T10:28:15+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "蛋白粉厂商投资 AI，汤臣倍健 7000 万元认购月之暗面股份",
-    "summary": "据彭博社今年 10 月报道 ，知情人士消息，月之暗面（Moonshot AI）已经完成上市前最后一轮私募融资，估值约 500 亿美元 （IT之家注：现汇率约合 3,354.2 亿元人民币） ；该公司计划于明年第一季度在香港进行首次公开募股（IPO）。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/045/288.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-21T09:48:42+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "DeepSeek 包揽全球 AI 大模型周调用榜前三，新版本上线首周“吃掉”百万亿 Token",
-    "summary": "IT之家 12 月 21 日消息，OpenRouter 最新测算显示，12 月 14 日至 12 月 20 日（上周）全球 AI 大模型总调用量 308 万亿 Token，环比增 23.20%。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/045/217.htm"
    }
   ]
  },
  "robotics_news": {
   "count": 15,
   "items": [
+   {
+    "region": "CN",
+    "published": "2026-12-22T08:47:59+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "自变量发布新一代通用服务机器人“椰仔”：搭载旗舰具身模型，覆盖多元场景",
+    "summary": "IT之家 12 月 22 日消息，今日，自变量机器人（X Square Robot）发布了新一代通用服务机器人“椰仔”（XCOCOBOT）。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/045/802.htm"
+   },
    {
     "region": "JP",
     "published": "2026-12-22T02:00:00+00:00",
@@ -543,64 +556,93 @@
    },
    {
     "region": "Global",
-    "published": "2026-12-20T16:05:00+00:00",
-    "source": "Tom’s Hardware",
+    "published": "2026-12-22T10:41:15+00:00",
+    "source": "MLQ.ai",
     "tags": [
-     "Robotics"
+     "Robotics",
+     "Chips"
     ],
-    "title": "Ukraine airdrops explosive ground robots from aerial drones to blow up Russian dugouts",
-    "summary": "We’ve seen several innovations, like the first deployments of fiber-optic drones to combat radio jamming and interference, Ukraine’s use of “flying modems” after its Starlink receivers were limited fr…",
-    "evidence_type": "publisher_feed_content",
-    "url": "https://www.tomshardware.com/tech-industry/drones/ukraine-airdrops-explosive-ground-robots-from-aerial-drones-to-blow-up-russian-dugouts-10-month-operation-whale-recaptures-over-300-square-miles-across-a-45-mile-frontline"
+    "title": "Beijing's X-Humanoid shows robots fitting chips into its next humanoids",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQU1ZtZDh6OEdxZ3c4ZTV6bjVCbVJ5U09GU19JSTZmWkJ4eDQyR1dGQ0IxREsyYWV6MFA3NUFjbUxKOTYyN05hQ2ZUeGxXRjByaTVOdXZjSl9DSTRTbm0zdzlnU3l5M1UxVlpTZFZ5RU9rQnJnOEstT3ZUZnVLTTVnZVkyclZCcG5KV3d6LTJ4eEMzT2Nud3c?oc=5"
    },
    {
-    "region": "CN",
-    "published": "2026-12-20T14:24:29+00:00",
-    "source": "IT之家",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "7 项核心工艺：北京人形中试验证平台实现“机器人造机器人”",
-    "summary": "IT之家 12 月 20 日消息，据新华社报道，12 月 19 日在 2026 北京人形全球生态伙伴大会上，北京人形机器人创新中心有限公司 CTO 唐剑介绍，北京人形中试验证平台已实现“机器人造机器人”。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/044/835.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-20T13:12:51+00:00",
-    "source": "IT之家",
+    "region": "Global",
+    "published": "2026-12-22T10:20:10+00:00",
+    "source": "openPR.com",
     "tags": [
      "Robotics",
      "AI/DC"
     ],
-    "title": "华硕董事长施崇棠：物理 AI 将是下一波重要发展，华硕将推出人形机器人",
-    "summary": "IT之家 12 月 20 日消息，据台媒《经济日报》今天报道，华硕董事长施崇棠表示，虽然 PC 市场面临下行期，但华硕仍将以创新与扩张两大策略应对，物理 AI 将是下一波重要发展， 华硕也将推出人形机器人 。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/044/824.htm"
+    "title": "Humanoid and Embodied AI Robotics Market to Witness Exceptional",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZnZGSDVfSlg5Z0MteklpSWpxZmdWTXMzR0VJSnp4V0hkVU02TE5kbnZRMDhFMjIyX3A4a3NyZTctSHlXVlU2N2pSUy0xU2dVdWQyM1RnZGNQemFLVDZjZFN0ckVwTE43QzEwaVJmQWVPSVhxSlBwQTBpaW1IaXpCSHR6clNIR2Z5dVloN016ZUIyVDRiaTFvdC1wUlNGendV?oc=5"
    },
    {
-    "region": "Global",
-    "published": "2026-12-20T12:30:00+00:00",
-    "source": "Tom’s Hardware",
+    "region": "JP",
+    "published": "2026-12-22T09:33:21+00:00",
+    "source": "ニコニコニュース",
     "tags": [
      "Robotics"
     ],
-    "title": "Students use a robotic arm controlling a mouse to play an aim trainer",
-    "summary": "The project is part of the robotics class in the Intelligent Robotics and Vision Lab, led by former Nvidia research scientist Yu Xiang, which focuses on AI-driven robotics.",
-    "evidence_type": "publisher_feed_content",
-    "url": "https://www.tomshardware.com/tech-industry/robotics/students-make-a-robotic-arm-control-a-mouse-to-play-an-aim-trainer-open-source-so-101-hits-100-percent-accuracy-and-beats-its-creators-without-ai"
+    "title": "エディオン、ヒューマノイドロボットによる店頭案内の実証実験を開始 囲碁ロボットやAI搭載テレビを試せる売場も",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB3cjNNVzB2RS1QLTV1RFhqYWJKVkJaclpXVTIwRDlPTW5uRXQyX1JrRzFRcTBQNWwwWWZsRXI2S2RwNzdhYl91RW1NTmRYRjh0akEyZG1nUmhaSDBiWjBiMkloZVZzU1NYa1YzTmxzdkViQ3JUNFphaTNUcw?oc=5"
    },
    {
-    "region": "CN",
-    "published": "2026-12-20T10:57:00+00:00",
-    "source": "IT之家",
+    "region": "JP",
+    "published": "2026-12-22T08:40:39+00:00",
+    "source": "Yahoo!ファイナンス",
     "tags": [
      "Robotics"
     ],
-    "title": "让生产线上的机械臂和机器人摆脱有线连接，6G 工业场景技术试验在湖北武汉启动",
-    "summary": "这个试验环境让生产线上的机械臂和机器人摆脱有线连接 ，实现低时延、高可靠、低抖动的无线连接状态，使生产线达到可以随时灵活调整的柔性制造状态。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/044/806.htm"
+    "title": "ファナック(株)【FANUY】：株価・株式情報",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9jYklCQjR6WGdtcWFLR2VsbS0xR1FlUWN5dlNscldFUFFXRk5VWGItX1k3UEstaDkzbFZBNm44LXlBVWpaaDNJOTNQZ29VMEZn?oc=5"
+   },
+   {
+    "region": "JP",
+    "published": "2026-12-22T06:36:22+00:00",
+    "source": "激流オンライン",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "エディオン、なんば本店でヒューマノイドロボット接客の実証実験を開始",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9pcGEtQVo1bWRKZ1A2RExpWjVCSURqcUZuM2lyYkYzandyVk9ESlM3bTdHR2ZFQ0twLUtQUVNWSFphbHY0YzdXMmFQOVNRZXF1M1E?oc=5"
+   },
+   {
+    "region": "JP",
+    "published": "2026-12-22T05:05:21+00:00",
+    "source": "千葉テレビ放送株式会社",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "エディオン、なんば本店でヒューマノイドロボットによる店頭案内・商品説明の実証実験を開始",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5wTnVMcGtSMFpwdUxaSmZJcngtRFpldlNWVUtxS1BBakFKOGk2TzRWbzJROGxpRE9DV3NGWm1BZnlHeWJhdy1paHMwM1FnNUdXY2ZZUTZZWl8ya3BjZ19j?oc=5"
+   },
+   {
+    "region": "JP",
+    "published": "2026-12-22T04:49:06+00:00",
+    "source": "Unite.AI",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "SoftBank、建設現場の床施工に向けヒューマノイドロボットの試験を開始",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSDRhTUJDUGliYzVScUQzeW92amY3cXU1Rm1WRGRuSXp1TE5MN3FVSk15TTdCM0s0Zmc5ck9ReFVXeG1FYlRadnhiZlpIa3Z6YUlURDNrajlQYWNpT2pTZUxydWt3OS1ZQlFreEN2NFlmbHRFQi1IUGtBN3MwSGNSLUQ3cHVKTkw3SXdLWFFfZDJXSmtw?oc=5"
+   },
+   {
+    "region": "JP",
+    "published": "2026-12-22T03:25:00+00:00",
+    "source": "BigGo ファイナンス",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "エヌビディアがヒューマノイドロボットモデル「SuperSONIC」を発表、オープンソース化を計画 中国A株の関連銘柄が朝方に一斉高、銘利達は20％ストップ高",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBSQUx0VDZrS3EtM3pCM00wTmFNMU1zMngyLVMtdHdkSjVYcnFsUUIwUF9MZloyQi1BbkRHZTlGRjVWeEJ3emwyZWFJNjluMlFuUlU1UnVEVm96OHRWUDlIOVlRTkVhNGhyR1dVLWVTcGwtYzZx?oc=5"
    },
    {
     "region": "JP",
@@ -614,6 +656,17 @@
     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE10WDR3WEhvQ1BVRVlfWnlTM0Z6N0ZCRmxfbW9Pb21ZVDlUSGlBSnN0VzBxTjNzVzFJT0lhQkZZNWljWjQzYzdN?oc=5"
    },
    {
+    "region": "JP",
+    "published": "2026-12-22T00:10:16+00:00",
+    "source": "千葉テレビ放送株式会社",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "エディオンなんば本店にて、 ヒューマノイドロボットによる店頭案内・商品説明の実証実験を開始 ～ AI家電・ロボットが集結する体験コーナーも併せて新設 ～",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBZa0tQQkM0WmF1S091MjhKSmdESGFKcHViOG9GWGdwZnZMbHpLRkRNSXc1WWxUNXVOejJrUHFiY1BQS29MUWtkWXdwM1REalQ5eUhaUlR3Y3cycmE4cS1n?oc=5"
+   },
+   {
     "region": "Global",
     "published": "2026-12-21T23:36:06+00:00",
     "source": "Robotics & Automation News",
@@ -623,67 +676,21 @@
     "title": "Xsens integrates motion capture technology with Nvidia’s humanoid robot training platform",
     "evidence_type": "headline_only",
     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOSHp1T3U5QmFpWWxPRFcyZDJOTjRyLXNNc0VlUUpxMVF5YWtiSFU0THBvNWYxMUoyaWZnRDc5a1dEdEFPa3FBM3VLYzRtaDBqdV9WVFI0cUk1RGdLanJUcHdkNzh2X2swZDM0MHp4cFJIbU5YVGxHNEhtaFF0ckU2dW9DQmhWQmVzVm9JU3FycGZQN2R3MFVvV0ZOT2ZLN3dkUWJDQXYtRTc3VUlVaXh3S3BGNjhnS0lFd21oWGIyU2h2QU8zX0NWYjNsSjNkVzcybmpjUVAtQWhfUGt1Z2c?oc=5"
-   },
-   {
-    "region": "JP",
-    "published": "2026-12-21T20:00:00+00:00",
-    "source": "日本経済新聞",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "女性エンジニア増加へ「子どもに仕事伝える」 安川電機の久保田取締役",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5LMUhVYTdxZEFrdjJwSjJGUEpSa2Uwc19XWEVtZFI1YlVXSGEzcTBkMEp0Mi1GRGhua3Ata3FVaWRmU2dMV2FZSC05V2twSVk5ZHBhazdpUExJemxVU0xxcW9NOGhYbk1acDVxOA?oc=5"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-21T17:36:05+00:00",
-    "source": "Robotics & Automation News",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "Beyond single-axis joints: How spherical joints could transform humanoid robotics",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZ2ZLTTU4dmRvMzhVM2JzMVl5YXBvOW14NlNPd1M1SFFBTVYyNEkwclhOMGVQQnhUT3JEQ3c3dzVWZVcza05yNnpyYVBuQWladUZIakp4RHZUa2lSbV9VR1VsQUFvLTVlWFRMeDN2aWJwb1lrbVVVcFA3eFc5Rjdjc3VpZmJqVzI1cDFEVnNqSnRDVnFhV2NBM1d3eTBEQmRwTWswSURZaGswOW0wbU9zRjhXOGNhdktGemozeGkzQkxlb1VzRE02LUNYcnppeUp1TnFV?oc=5"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-21T14:06:52+00:00",
-    "source": "Machine Design",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "Engineering the Humanoid Robot",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYmoyT0RpdDZQNjdtLXdnV1B2Tk5BNkctWi04YTF3QXp0bmxYQXpXWTVrU3p5VU9nMmxrVWtQbTJ6cTVESGQxckIzN0ZWak9IdjQ4ZG5adEdPdnF3d3VTQ2x4RjFDQmZ2U2V3U0o0Nkc0aVJqSURsNm1WaWQtZnJycUF5VU9sVjRUTnZGdXlOQlRoM1pYZm9URWNBdm85UEw2dzVhMmFB?oc=5"
-   },
-   {
-    "region": "JP",
-    "published": "2026-12-21T09:55:51+00:00",
-    "source": "日本経済新聞",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "フィジカルAI株が国産モデル開発で大幅高 ファナック2カ月ぶり高値",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB6aTJQMERzdzY0dU5PMXVVaWd1MUx6RGVXOFhtQXp5X0hwS284UU4wWUxNTVhZLVhLbkNUSkNSeERiOWZwbTZvWG41SkI4Tl9ZYWtUbUNJM2ttM1ZsVHRveTJTS0ljSFJiNVRKVg?oc=5"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-21T09:14:53+00:00",
-    "source": "The Robot Report",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "Global Industrial introduces mobile robot to stretch wrap pallets",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOczI1RU12QmVCNXNRQkZHcy1SMkRhdm9LUU5jRzMxVUlTQVI1NGFqOTdLbF9VOTFlRFY0Nk5GVDhBMHRnZnh5LTZqaDJrRjg3Q0VrVEVzYzdpZDFvUWJCbU5SMXlBbmNUWGdnalNVYWNDbVJDclBKVEJpdktCVWs2ZFdCQ1cyTWhtaWFKRTJ2c0hFTU5YUnNTcQ?oc=5"
    }
   ]
  },
  "industry_primary": {
-  "collected_utc": "2026-12-21T21:21:17+00:00",
+  "collected_utc": "2026-12-22T09:36:15+00:00",
   "items": [
+   {
+    "source": "JP-TDnet",
+    "region": null,
+    "company": null,
+    "date": "2026-12-22",
+    "title": "臨時株主総会招集のための基準日設定に関するお知らせ",
+    "signals": {},
+    "url": "https://www.release.tdnet.info/inbs/140120261222500633.pdf"
+   },
    {
     "source": "CN-CNINFO",
     "region": null,
@@ -695,6 +702,51 @@
      "capacity": 5
     },
     "url": "https://static.cninfo.com.cn/finalpage/2026-12-22/1225735676.PDF"
+   },
+   {
+    "source": "KR-IR",
+    "region": null,
+    "company": null,
+    "date": "2026-12-22",
+    "title": "삼성전자, CES 2027서 3단 입체음향 사운드바 신제품 공개",
+    "signals": {},
+    "url": "https://news.samsung.com/kr/%ec%82%bc%ec%84%b1%ec%a0%84%ec%9e%90-ces-2027%ec%84%9c-3%eb%8b%a8-%ec%9e%85%ec%b2%b4%ec%9d%8c%ed%96%a5-%ec%82%ac%ec%9a%b4%eb%93%9c%eb%b0%94-%ec%8b%a0%ec%a0%9c%ed%92%88-%ea%b3%b5%ea%b0%9c"
+   },
+   {
+    "source": "KR-IR",
+    "region": null,
+    "company": null,
+    "date": "2026-12-22",
+    "title": "삼성전자 ‘DS온 마음 시네마’ 개최, 반도체 상주 협력사 임직원 가족 6만 명에 영화 선물",
+    "signals": {},
+    "url": "https://news.samsung.com/kr/%ec%82%bc%ec%84%b1%ec%a0%84%ec%9e%90-ds%ec%98%a8-%eb%a7%88%ec%9d%8c-%ec%8b%9c%eb%84%a4%eb%a7%88-%ea%b0%9c%ec%b5%9c-%eb%b0%98%eb%8f%84%ec%b2%b4-%ec%83%81%ec%a3%bc-%ed%98%91%eb%a0%a5"
+   },
+   {
+    "source": "KR-IR",
+    "region": null,
+    "company": null,
+    "date": "2026-12-22",
+    "title": "[영상] ‘더 퍼스트 룩 2027’에서 만날 새로운 경험의 시작, 비스포크 AI",
+    "signals": {},
+    "url": "https://news.samsung.com/kr/%ec%98%81%ec%83%81-%eb%8d%94-%ed%8d%bc%ec%8a%a4%ed%8a%b8-%eb%a3%a9-2027%ec%97%90%ec%84%9c-%eb%a7%8c%eb%82%a0-%ec%83%88%eb%a1%9c%ec%9a%b4-%ea%b2%bd%ed%97%98%ec%9d%98-%ec%8b%9c"
+   },
+   {
+    "source": "KR-IR",
+    "region": null,
+    "company": null,
+    "date": "2026-12-22",
+    "title": "[기고문] 삶의 진정한 동반자가 되기 위한 조건, 신뢰",
+    "signals": {},
+    "url": "https://news.samsung.com/kr/%ea%b8%b0%ea%b3%a0%eb%ac%b8-%ec%82%b6%ec%9d%98-%ec%a7%84%ec%a0%95%ed%95%9c-%eb%8f%99%eb%b0%98%ec%9e%90%ea%b0%80-%eb%90%98%ea%b8%b0-%ec%9c%84%ed%95%9c-%ec%a1%b0%ea%b1%b4-%ec%8b%a0%eb%a2%b0"
+   },
+   {
+    "source": "KR-IR",
+    "region": null,
+    "company": null,
+    "date": "2026-12-22",
+    "title": "[CES 2027 혁신상 수상작] LPDDR5X SOCAMM2: 저전력 모바일 메모리 기반 컴팩트 AI 서버용 모듈",
+    "signals": {},
+    "url": "https://news.samsung.com/kr/ces-2027-%ed%98%81%ec%8b%a0%ec%83%81-%ec%88%98%ec%83%81%ec%9e%91-lpddr5x-socamm2-%ec%a0%80%ec%a0%84%eb%a0%a5-%eb%aa%a8%eb%b0%94%ec%9d%bc-%eb%a9%94%eb%aa%a8%eb%a6%ac-%ea%b8%b0%eb%b0%98-%ec%bb%b4"
    },
    {
     "source": "CN-CNINFO",
@@ -877,72 +929,6 @@
      "results": 0
     },
     "url": "https://raw.githubusercontent.com/show11805/market-pulse-public/main/revenue_monthly/months/2026-11.csv"
-   },
-   {
-    "source": "TW-MOPS-archive",
-    "region": null,
-    "company": null,
-    "date": "2026-12-17",
-    "title": "8358 2026-11 月營收（資料更新日）",
-    "signals": {
-     "results": 0
-    },
-    "url": "https://raw.githubusercontent.com/show11805/market-pulse-public/main/revenue_monthly/months/2026-11.csv"
-   },
-   {
-    "source": "TW-MOPS-L",
-    "region": null,
-    "company": null,
-    "date": "2026-12-17",
-    "title": "2368 11511 月營收",
-    "signals": {
-     "results": 0
-    },
-    "url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L"
-   },
-   {
-    "source": "TW-MOPS-L",
-    "region": null,
-    "company": null,
-    "date": "2026-12-17",
-    "title": "6438 11511 月營收",
-    "signals": {
-     "results": 0
-    },
-    "url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L"
-   },
-   {
-    "source": "TW-MOPS-L",
-    "region": null,
-    "company": null,
-    "date": "2026-12-17",
-    "title": "3583 11511 月營收",
-    "signals": {
-     "results": 0
-    },
-    "url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L"
-   },
-   {
-    "source": "TW-MOPS-archive",
-    "region": null,
-    "company": null,
-    "date": "2026-12-17",
-    "title": "6187 2026-11 月營收（資料更新日）",
-    "signals": {
-     "results": 0
-    },
-    "url": "https://raw.githubusercontent.com/show11805/market-pulse-public/main/revenue_monthly/months/2026-11.csv"
-   },
-   {
-    "source": "TW-MOPS-L",
-    "region": null,
-    "company": null,
-    "date": "2026-12-17",
-    "title": "2313 11511 月營收",
-    "signals": {
-     "results": 0
-    },
-    "url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L"
    }
   ]
  },
