@@ -1,5 +1,5 @@
 {
-  "generated_at_taipei": "2026-12-22T05:47:44+08:00",
+  "generated_at_taipei": "2026-12-22T17:29:29+08:00",
   "mode": "all",
   "yahoo": {
     "us_indices": [
@@ -60,39 +60,39 @@
       {
         "symbol": "^TWII",
         "name": "台灣加權",
-        "date": "2026-12-18",
-        "close": 38437.38,
-        "prev_close": 38267.23,
-        "chg_1d_pct": 0.44,
-        "chg_5d_pct": 4.41,
-        "ma20": 38970.0,
-        "dev_20ma_pct": -1.37,
+        "date": "2026-12-22",
+        "close": 38667.49,
+        "prev_close": 39520.69,
+        "chg_1d_pct": -2.16,
+        "chg_5d_pct": 7.11,
+        "ma20": 39032.69,
+        "dev_20ma_pct": -0.94,
         "market_state": null,
         "source": "yahoo"
       },
       {
         "symbol": "^N225",
         "name": "日經225",
-        "date": "2026-12-18",
-        "close": 60482.35,
-        "prev_close": 59765.96,
-        "chg_1d_pct": 1.2,
-        "chg_5d_pct": 5.07,
-        "ma20": 59122.48,
-        "dev_20ma_pct": 2.3,
+        "date": "2026-12-22",
+        "close": 61013.6,
+        "prev_close": 61438.76,
+        "chg_1d_pct": -0.69,
+        "chg_5d_pct": 4.84,
+        "ma20": 59491.04,
+        "dev_20ma_pct": 2.56,
         "market_state": null,
         "source": "yahoo"
       },
       {
         "symbol": "^KS11",
         "name": "韓國綜合",
-        "date": "2026-12-18",
-        "close": 5150.48,
-        "prev_close": 5153.66,
-        "chg_1d_pct": -0.06,
-        "chg_5d_pct": 1.7,
-        "ma20": 5118.36,
-        "dev_20ma_pct": 0.63,
+        "date": "2026-12-22",
+        "close": 5173.41,
+        "prev_close": 5290.34,
+        "chg_1d_pct": -2.21,
+        "chg_5d_pct": 3.26,
+        "ma20": 5155.82,
+        "dev_20ma_pct": 0.34,
         "market_state": null,
         "source": "yahoo"
       }
@@ -127,26 +127,26 @@
       {
         "symbol": "DX-Y.NYB",
         "name": "美元指數",
-        "date": "2026-12-21",
-        "close": 106.18,
-        "prev_close": 106.29,
-        "chg_1d_pct": -0.1,
-        "chg_5d_pct": 0.25,
-        "ma20": 105.08,
-        "dev_20ma_pct": 1.05,
+        "date": "2026-12-22",
+        "close": 106.04,
+        "prev_close": 106.16,
+        "chg_1d_pct": -0.11,
+        "chg_5d_pct": 0.31,
+        "ma20": 105.17,
+        "dev_20ma_pct": 0.83,
         "market_state": null,
         "source": "yahoo"
       },
       {
         "symbol": "TWD=X",
         "name": "美元兌新台幣",
-        "date": "2026-12-21",
-        "close": 33.02,
+        "date": "2026-12-22",
+        "close": 33.12,
         "prev_close": 33.1,
-        "chg_1d_pct": -0.25,
-        "chg_5d_pct": -0.09,
-        "ma20": 33.0,
-        "dev_20ma_pct": 0.06,
+        "chg_1d_pct": 0.04,
+        "chg_5d_pct": 0.19,
+        "ma20": 33.01,
+        "dev_20ma_pct": 0.31,
         "market_state": null,
         "source": "yahoo"
       }
@@ -551,130 +551,130 @@
       {
         "symbol": "BZ=F",
         "name": "布蘭特原油",
-        "date": "2026-12-21",
-        "close": 88.79,
-        "prev_close": 90.02,
+        "date": "2026-12-22",
+        "close": 89.37,
+        "prev_close": 90.61,
         "chg_1d_pct": -1.37,
-        "chg_5d_pct": 4.73,
-        "ma20": 90.45,
-        "dev_20ma_pct": -1.84,
+        "chg_5d_pct": 7.45,
+        "ma20": 90.54,
+        "dev_20ma_pct": -1.3,
         "market_state": null,
         "source": "yahoo"
       },
       {
         "symbol": "CL=F",
         "name": "WTI原油",
-        "date": "2026-12-21",
-        "close": 81.84,
-        "prev_close": 81.25,
-        "chg_1d_pct": 0.73,
-        "chg_5d_pct": 5.57,
-        "ma20": 81.69,
-        "dev_20ma_pct": 0.18,
+        "date": "2026-12-22",
+        "close": 82.42,
+        "prev_close": 81.94,
+        "chg_1d_pct": 0.59,
+        "chg_5d_pct": 8.33,
+        "ma20": 81.81,
+        "dev_20ma_pct": 0.75,
         "market_state": null,
         "source": "yahoo"
       },
       {
         "symbol": "NG=F",
         "name": "美國天然氣",
-        "date": "2026-12-21",
-        "close": 3.486,
-        "prev_close": 3.571,
-        "chg_1d_pct": -2.38,
-        "chg_5d_pct": -11.5,
-        "ma20": 3.6,
-        "dev_20ma_pct": -3.11,
+        "date": "2026-12-22",
+        "close": 3.614,
+        "prev_close": 3.499,
+        "chg_1d_pct": 3.29,
+        "chg_5d_pct": -6.18,
+        "ma20": 3.62,
+        "dev_20ma_pct": -0.17,
         "market_state": null,
         "source": "yahoo"
       },
       {
         "symbol": "HG=F",
         "name": "COMEX銅",
-        "date": "2026-12-21",
-        "close": 5.496,
-        "prev_close": 5.383,
-        "chg_1d_pct": 2.1,
-        "chg_5d_pct": 4.99,
-        "ma20": 5.45,
-        "dev_20ma_pct": 0.85,
+        "date": "2026-12-22",
+        "close": 5.463,
+        "prev_close": 5.416,
+        "chg_1d_pct": 0.87,
+        "chg_5d_pct": 4.19,
+        "ma20": 5.44,
+        "dev_20ma_pct": 0.47,
         "market_state": null,
         "source": "yahoo"
       },
       {
         "symbol": "GC=F",
         "name": "黃金",
-        "date": "2026-12-21",
-        "close": 3632.5,
-        "prev_close": 3677.9,
-        "chg_1d_pct": -1.23,
-        "chg_5d_pct": -1.55,
-        "ma20": 3695.03,
-        "dev_20ma_pct": -1.69,
+        "date": "2026-12-22",
+        "close": 3609.2,
+        "prev_close": 3635.9,
+        "chg_1d_pct": -0.73,
+        "chg_5d_pct": -3.45,
+        "ma20": 3693.09,
+        "dev_20ma_pct": -2.27,
         "market_state": null,
         "source": "yahoo"
       },
       {
         "symbol": "SI=F",
         "name": "白銀",
-        "date": "2026-12-21",
-        "close": 42.16,
-        "prev_close": 42.75,
-        "chg_1d_pct": -1.38,
-        "chg_5d_pct": 1.02,
-        "ma20": 43.26,
-        "dev_20ma_pct": -2.55,
+        "date": "2026-12-22",
+        "close": 41.58,
+        "prev_close": 41.92,
+        "chg_1d_pct": -0.83,
+        "chg_5d_pct": -3.17,
+        "ma20": 43.17,
+        "dev_20ma_pct": -3.69,
         "market_state": null,
         "source": "yahoo"
       },
       {
         "symbol": "ALI=F",
         "name": "鋁期貨",
-        "date": "2026-12-21",
-        "close": 2813.25,
-        "prev_close": 2929.0,
-        "chg_1d_pct": -3.95,
-        "chg_5d_pct": -3.18,
-        "ma20": 2878.9,
-        "dev_20ma_pct": -2.28,
+        "date": "2026-12-22",
+        "close": 2786.5,
+        "prev_close": 2892.75,
+        "chg_1d_pct": -3.67,
+        "chg_5d_pct": -4.18,
+        "ma20": 2877.32,
+        "dev_20ma_pct": -3.16,
         "market_state": null,
         "source": "yahoo"
       },
       {
         "symbol": "ZS=F",
         "name": "黃豆",
-        "date": "2026-12-21",
-        "close": 1292.75,
-        "prev_close": 1271.25,
-        "chg_1d_pct": 1.69,
-        "chg_5d_pct": 3.09,
-        "ma20": 1259.16,
-        "dev_20ma_pct": 2.67,
+        "date": "2026-12-22",
+        "close": 1293.0,
+        "prev_close": 1295.25,
+        "chg_1d_pct": -0.17,
+        "chg_5d_pct": 4.23,
+        "ma20": 1262.5,
+        "dev_20ma_pct": 2.42,
         "market_state": null,
         "source": "yahoo"
       },
       {
         "symbol": "ZC=F",
         "name": "玉米",
-        "date": "2026-12-21",
-        "close": 448.25,
-        "prev_close": 441.25,
-        "chg_1d_pct": 1.59,
-        "chg_5d_pct": 5.41,
-        "ma20": 440.05,
-        "dev_20ma_pct": 1.86,
+        "date": "2026-12-22",
+        "close": 446.25,
+        "prev_close": 448.75,
+        "chg_1d_pct": -0.56,
+        "chg_5d_pct": 0.56,
+        "ma20": 440.68,
+        "dev_20ma_pct": 1.27,
         "market_state": null,
         "source": "yahoo"
       },
       {
         "symbol": "ZW=F",
         "name": "小麥",
-        "date": "2026-12-21",
-        "close": 557.25,
-        "prev_close": 550.5,
-        "chg_1d_pct": 1.23,
-        "chg_5d_pct": 5.39,
-        "ma20": 555.33,
-        "dev_20ma_pct": 0.35,
+        "date": "2026-12-22",
+        "close": 556.75,
+        "prev_close": 557.5,
+        "chg_1d_pct": -0.13,
+        "chg_5d_pct": -1.07,
+        "ma20": 554.33,
+        "dev_20ma_pct": 0.44,
         "market_state": null,
         "source": "yahoo"
       }
@@ -690,17 +690,17 @@
     },
     "T10Y2Y": {
       "name": "美國10Y-2Y殖利率利差(%)",
-      "date": "2026-12-18",
-      "value": 0.17,
+      "date": "2026-12-21",
+      "value": 0.16,
       "chg_prev": -0.01,
-      "chg_5obs": 0.03
+      "chg_5obs": 0.02
     },
     "T5YIE": {
       "name": "美國5年期預期通膨率(%)",
-      "date": "2026-12-18",
+      "date": "2026-12-21",
       "value": 2.13,
-      "chg_prev": 0.02,
-      "chg_5obs": 0.04
+      "chg_prev": 0.0,
+      "chg_5obs": 0.06
     },
     "PCOPPUSDM": {
       "name": "IMF全球銅均價(月,USD/噸)",
@@ -713,163 +713,163 @@
   "taifex": {
     "tx_regular": [
       {
-        "date": "20261218",
+        "date": "20261221",
         "month": "202701",
-        "open": 39500.0,
-        "high": 39667.0,
-        "low": 38400.0,
-        "last": 38757.0,
-        "settlement": 38729.0,
-        "change": 220.0,
-        "pct": "0.57%",
-        "volume": 71265.0,
-        "oi": 123886.0
+        "open": 39575.0,
+        "high": 39965.0,
+        "low": 39056.0,
+        "last": 39873.0,
+        "settlement": 39892.0,
+        "change": 1144.0,
+        "pct": "2.95%",
+        "volume": 53505.0,
+        "oi": 126195.0
       },
       {
-        "date": "20261218",
+        "date": "20261221",
         "month": "202702",
-        "open": 39623.0,
-        "high": 39687.0,
-        "low": 38602.0,
-        "last": 38903.0,
-        "settlement": 38903.0,
-        "change": 252.0,
-        "pct": "0.65%",
-        "volume": 210.0,
-        "oi": 250.0
+        "open": 39665.0,
+        "high": 40090.0,
+        "low": 39192.0,
+        "last": 39997.0,
+        "settlement": 40022.0,
+        "change": 1094.0,
+        "pct": "2.81%",
+        "volume": 208.0,
+        "oi": 334.0
       }
     ],
     "tx_night": [
       {
-        "date": "20261218",
+        "date": "20261221",
         "month": "202701",
-        "open": 38535.0,
-        "high": 40111.0,
-        "low": 38533.0,
-        "last": 40075.0,
+        "open": 38670.0,
+        "high": 39766.0,
+        "low": 38651.0,
+        "last": 39571.0,
         "settlement": null,
-        "change": 1538.0,
-        "pct": "3.99%",
-        "volume": 39465.0,
+        "change": 842.0,
+        "pct": "2.17%",
+        "volume": 35406.0,
         "oi": null
       },
       {
-        "date": "20261218",
+        "date": "20261221",
         "month": "202702",
-        "open": 38765.0,
-        "high": 40181.0,
-        "low": 38700.0,
-        "last": 40124.0,
+        "open": 38903.0,
+        "high": 39895.0,
+        "low": 38900.0,
+        "last": 39733.0,
         "settlement": null,
-        "change": 1473.0,
-        "pct": "3.81%",
-        "volume": 129.0,
+        "change": 830.0,
+        "pct": "2.13%",
+        "volume": 63.0,
         "oi": null
       }
     ],
     "tx_institutional_oi": [
       {
-        "date": "20261221",
+        "date": "20261222",
         "item": "自營商",
-        "trading_net": -1098,
-        "oi_long": 1334,
-        "oi_short": 4614,
-        "oi_net": -3280
+        "trading_net": 13,
+        "oi_long": 1326,
+        "oi_short": 4603,
+        "oi_net": -3277
       },
       {
-        "date": "20261221",
+        "date": "20261222",
         "item": "投信",
-        "trading_net": 1837,
-        "oi_long": 105674,
-        "oi_short": 3288,
-        "oi_net": 102386
+        "trading_net": -2132,
+        "oi_long": 103623,
+        "oi_short": 3369,
+        "oi_net": 100254
       },
       {
-        "date": "20261221",
+        "date": "20261222",
         "item": "外資及陸資",
-        "trading_net": -2619,
-        "oi_long": 3546,
-        "oi_short": 111034,
-        "oi_net": -107488
+        "trading_net": 2373,
+        "oi_long": 3849,
+        "oi_short": 109015,
+        "oi_net": -105166
       }
     ],
     "tx_large_traders": [
       {
-        "Date": "20261218",
+        "Date": "20261221",
         "Contract": "TX",
         "ContractName": "臺股期貨(TX+MTX/4)",
         "SettlementMonth": "202701",
         "TypeOfTraders": "0",
-        "Top5Buy": "94374",
-        "Top5Sell": "63268",
-        "Top10Buy": "105332",
-        "Top10Sell": "89457",
-        "OIOfMarket": "129984"
+        "Top5Buy": "96227",
+        "Top5Sell": "63705",
+        "Top10Buy": "107591",
+        "Top10Sell": "90150",
+        "OIOfMarket": "133134"
       },
       {
-        "Date": "20261218",
+        "Date": "20261221",
         "Contract": "TX",
         "ContractName": "臺股期貨(TX+MTX/4)",
         "SettlementMonth": "666666",
         "TypeOfTraders": "0",
-        "Top5Buy": "71",
-        "Top5Sell": "78",
-        "Top10Buy": "76",
-        "Top10Sell": "80",
-        "OIOfMarket": "80"
+        "Top5Buy": "103",
+        "Top5Sell": "129",
+        "Top10Buy": "124",
+        "Top10Sell": "131",
+        "OIOfMarket": "132"
       },
       {
-        "Date": "20261218",
+        "Date": "20261221",
         "Contract": "TX",
         "ContractName": "臺股期貨(TX+MTX/4)",
         "SettlementMonth": "666666",
         "TypeOfTraders": "1",
-        "Top5Buy": "12",
-        "Top5Sell": "23",
-        "Top10Buy": "13",
-        "Top10Sell": "23",
-        "OIOfMarket": "80"
+        "Top5Buy": "40",
+        "Top5Sell": "71",
+        "Top10Buy": "40",
+        "Top10Sell": "71",
+        "OIOfMarket": "132"
       },
       {
-        "Date": "20261218",
+        "Date": "20261221",
         "Contract": "TX",
         "ContractName": "臺股期貨(TX+MTX/4)",
         "SettlementMonth": "202701",
         "TypeOfTraders": "1",
-        "Top5Buy": "91174",
-        "Top5Sell": "63268",
-        "Top10Buy": "99912",
-        "Top10Sell": "89457",
-        "OIOfMarket": "129984"
+        "Top5Buy": "92757",
+        "Top5Sell": "63705",
+        "Top10Buy": "100921",
+        "Top10Sell": "90150",
+        "OIOfMarket": "133134"
       },
       {
-        "Date": "20261218",
+        "Date": "20261221",
         "Contract": "TX",
         "ContractName": "臺股期貨(TX+MTX/4)",
         "SettlementMonth": "999912",
         "TypeOfTraders": "0",
-        "Top5Buy": "94374",
-        "Top5Sell": "63528",
-        "Top10Buy": "105392",
-        "Top10Sell": "89732",
-        "OIOfMarket": "131933"
+        "Top5Buy": "96227",
+        "Top5Sell": "63967",
+        "Top10Buy": "107650",
+        "Top10Sell": "90511",
+        "OIOfMarket": "135251"
       },
       {
-        "Date": "20261218",
+        "Date": "20261221",
         "Contract": "TX",
         "ContractName": "臺股期貨(TX+MTX/4)",
         "SettlementMonth": "999912",
         "TypeOfTraders": "1",
-        "Top5Buy": "91174",
-        "Top5Sell": "63528",
-        "Top10Buy": "99971",
-        "Top10Sell": "89732",
-        "OIOfMarket": "131933"
+        "Top5Buy": "92757",
+        "Top5Sell": "63967",
+        "Top10Buy": "100980",
+        "Top10Sell": "90511",
+        "OIOfMarket": "135251"
       }
     ],
     "fx_official_latest": {
-      "Date": "20261221",
-      "USD/NTD": "33.032",
+      "Date": "20261222",
+      "USD/NTD": "33.120",
       "source": "CBC"
     },
     "oi_source": "TAIFEX futContractsDateDown"
@@ -881,7 +881,7 @@
         "watchlist_hits": []
       },
       "tpex": {
-        "total_market_count": 45,
+        "total_market_count": 23,
         "watchlist_hits": [
           {
             "Date": "1151221",
@@ -898,46 +898,6 @@
             "TradingInformation": "最近六個營業日(自當日之前一個營業日起)之當日沖銷成交量占總成交量比率達70.8%，當日之前一個營業日當日沖銷成交量占總成交量達67.68%（第十三款)",
             "ClosePrice": "579.00",
             "PriceEarningRatio": "54.93"
-          },
-          {
-            "Date": "1151218",
-            "SecuritiesCompanyCode": "3081",
-            "CompanyName": "聯亞",
-            "TradingInformation": "當日本益比為95.34、股價淨值比為25.81且為其所屬產業類別股價淨值比之5.81倍、當日週轉率達6.71%、摩根士丹利證券公司當日賣出該有價證券之成交金額達14.56億元，且占當日該有價證券之總成交金額14.01%、單一投資人當日賣出該有價證券之成交金額達14.27億元，且占當日該有價證券之總成交金額13.73%(第六款)",
-            "ClosePrice": "1495.00",
-            "PriceEarningRatio": "95.34"
-          },
-          {
-            "Date": "1151218",
-            "SecuritiesCompanyCode": "3105",
-            "CompanyName": "穩懋",
-            "TradingInformation": "最近六個營業日(含當日)之累積週轉率為52.23%，當日週轉率達15.21%(第十款)",
-            "ClosePrice": "586.00",
-            "PriceEarningRatio": "55.60"
-          },
-          {
-            "Date": "1151218",
-            "SecuritiesCompanyCode": "3491",
-            "CompanyName": "昇達科",
-            "TradingInformation": "當日本益比為109.85、股價淨值比為24.06且為其所屬產業類別股價淨值比之5.41倍、當日週轉率達5.06%(第六款)",
-            "ClosePrice": "1640.00",
-            "PriceEarningRatio": "109.85"
-          },
-          {
-            "Date": "1151218",
-            "SecuritiesCompanyCode": "7717",
-            "CompanyName": "萊德光電-KY",
-            "TradingInformation": "最近六個營業日(自當日之前一個營業日起)之當日沖銷成交量占總成交量比率達68.95%，當日之前一個營業日當日沖銷成交量占總成交量達75.76%（第十三款)",
-            "ClosePrice": "765.00",
-            "PriceEarningRatio": "94.10"
-          },
-          {
-            "Date": "1151218",
-            "SecuritiesCompanyCode": "8358",
-            "CompanyName": "金居",
-            "TradingInformation": "最近六個營業日(自當日之前一個營業日起)之當日沖銷成交量占總成交量比率達65.46%，當日之前一個營業日當日沖銷成交量占總成交量達70.27%（第十三款)",
-            "ClosePrice": "260.50",
-            "PriceEarningRatio": "32.08"
           }
         ]
       }
@@ -962,7 +922,7 @@
         ]
       },
       "tpex": {
-        "total_market_count": 16,
+        "total_market_count": 12,
         "watchlist_hits": [
           {
             "Date": "1151217",
@@ -1081,8 +1041,31 @@
         ]
       },
       "tpex": {
-        "total_count": 3,
-        "watchlist_hits": []
+        "total_count": 87,
+        "watchlist_hits": [
+          {
+            "Date": "1151222",
+            "發言日期": "1151221",
+            "發言時間": "102227",
+            "SecuritiesCompanyCode": "3105",
+            "CompanyName": "穩懋",
+            "主旨": "澄清媒體報導",
+            "符合條款": "第53款",
+            "事實發生日": "1151221",
+            "說明": "1.事實發生日:115/12/21\n2.公司名稱:穩懋半導體股份有限公司\n3.與公司關係(請輸入本公司或子公司):本公司\n4.相互持股比例:不適用\n5.傳播媒體名稱:工商時報08版\n6.報導內容:”...，法人看好2027年營收年增近3成，受惠產品組合優化及產能\n利用率提升，全年每股稅後純益上看22元。”\n7.發生緣由:澄清媒體上述報導。\n8.因應措施:除本公司已公告揭露之資訊外，本公司並未公佈對未來財務數字的預測，\n  以上報導係媒體自行揣測或媒體引用法人看法。有關本公司財務、業務資訊，請依\n  公開資訊觀測站公告為準。\n9.其他應敘明事項:無。"
+          },
+          {
+            "Date": "1151222",
+            "發言日期": "1151221",
+            "發言時間": "143715",
+            "SecuritiesCompanyCode": "3081",
+            "CompanyName": "聯亞",
+            "主旨": "本公司有價證券近期多次達公布注意交易資訊標準，故公告\r\n相關訊息，以利投資人區別暸解",
+            "符合條款": "第53款",
+            "事實發生日": "1151221",
+            "說明": "1.事實發生日:115/12/21\n2.發生緣由:依財團法人中華民國證券櫃檯買賣中心通知辦理。\n3.公司每股面額(元):10元\n4.財務業務資訊（倘公司股票每股面額非10元，每股盈餘、每股淨值\n及每股股利等，與其他每股面額10元之公司可能無法直接比較，建議\n投資人參考公開資訊觀測站公佈之財務比率分析資料，包含股價淨值比\n、股東權益報酬率、股利殖利率及本益比等，以保障自身權益）:\n(1)單月\n                          最近一月單月       去年同月      與去年同期增減%\n                             (115/11)          (114/11)\n--------------------------------------------------------------------------\n營業收入(百萬元)               636             210            203%\n稅前淨利(百萬元)               294              70            320%\n本期淨利(百萬元)               235              56            320%\n每股盈餘(元)(除權後追溯調整)  2.31            0.60            284%\n==========================================================================\n(2)單季\n                          最近一季單季       去年同期      與去年同期增減%\n                           (115第3季)       (114第3季)\n--------------------------------------------------------------------------\n營業收入(百萬元)             1,562             553            182%\n稅前淨利(百萬元)               777             124            527%\n本期淨利(百萬元)               621              99            527%\n每股盈餘(元)(除權後追溯調整)  6.12            0.98            525%\n==========================================================================\n(3)最近四季累計\n                          114年第4季至115年第3季\n--------------------------------------------------------------------------\n營業收入(百萬元)                  4,330\n稅前淨利(百萬元)                  1,987\n本期淨利(百萬元)                  1,598\n每股盈餘(元)(除權後追溯調整)      15.76\n\n5.有無「財團法人中華民國證券櫃檯買賣中心對有價證券上櫃公司\n重大訊息之查證暨公開處理程序 」第4條所列重大訊息之情事（如\n「有」，請說明）:無\n6.有無「財團法人中華民國證券櫃檯買賣中心對有價證券上櫃公司\n重大訊息之查證暨公開處理程序」第11條所列重大訊息說明記者會\n之情事:無\n7.其他應敘明事項:\n(1)以上115年11月及去年同期比較數之財務資料係本公司採IFRS會計準則編製之\n   數字，未經會計師查核(閱)，僅供投資人參考。\n(2)最近一季115年第3季係指單季數字，非為最近財務報告中之累計數字，且係\n   本公司採IFRS下編製之數字，業經會計師查核(閱)，僅供投資人參考。\n(3)最近四季累計係本公司114年第4季至115年第3季採IFRS編製之數字，業經\n   會計師查核(閱)，僅供投資人參考。"
+          }
+        ]
       }
     },
     "all_notice_items": [
@@ -1169,94 +1152,6 @@
       {
         "code": "8272",
         "date": "1151221"
-      },
-      {
-        "code": "3081",
-        "date": "1151218"
-      },
-      {
-        "code": "3105",
-        "date": "1151218"
-      },
-      {
-        "code": "3147",
-        "date": "1151218"
-      },
-      {
-        "code": "3259",
-        "date": "1151218"
-      },
-      {
-        "code": "3441",
-        "date": "1151218"
-      },
-      {
-        "code": "3491",
-        "date": "1151218"
-      },
-      {
-        "code": "3594",
-        "date": "1151218"
-      },
-      {
-        "code": "4198",
-        "date": "1151218"
-      },
-      {
-        "code": "5212",
-        "date": "1151218"
-      },
-      {
-        "code": "6199",
-        "date": "1151218"
-      },
-      {
-        "code": "6231",
-        "date": "1151218"
-      },
-      {
-        "code": "6241",
-        "date": "1151218"
-      },
-      {
-        "code": "6590",
-        "date": "1151218"
-      },
-      {
-        "code": "6690",
-        "date": "1151218"
-      },
-      {
-        "code": "6874",
-        "date": "1151218"
-      },
-      {
-        "code": "7714",
-        "date": "1151218"
-      },
-      {
-        "code": "7717",
-        "date": "1151218"
-      },
-      {
-        "code": "7767",
-        "date": "1151218"
-      },
-      {
-        "code": "8088",
-        "date": "1151218"
-      },
-      {
-        "code": "8272",
-        "date": "1151218"
-      },
-      {
-        "code": "8358",
-        "date": "1151218"
-      },
-      {
-        "code": "8932",
-        "date": "1151218"
       }
     ],
     "all_punish_items": [
@@ -1303,53 +1198,37 @@
       {
         "code": "6274",
         "period": "1151216~1151222"
-      },
-      {
-        "code": "1799",
-        "period": "1151215~1151221"
-      },
-      {
-        "code": "4174",
-        "period": "1151215~1151221"
-      },
-      {
-        "code": "6590",
-        "period": "1151215~1151221"
-      },
-      {
-        "code": "6865",
-        "period": "1151215~1151221"
       }
     ]
   },
   "field_checks": {
     "tx_regular": {
-      "as_of": "2026-12-18",
-      "expected": "2026-12-21",
+      "as_of": "2026-12-21",
+      "expected": "2026-12-22",
       "status": "older",
       "retried": true
     },
     "tx_night": {
-      "as_of": "2026-12-18",
-      "expected": "2026-12-21",
+      "as_of": "2026-12-21",
+      "expected": "2026-12-22",
       "status": "older",
       "retried": true
     },
     "tx_institutional_oi": {
-      "as_of": "2026-12-21",
-      "expected": "2026-12-21",
+      "as_of": "2026-12-22",
+      "expected": "2026-12-22",
       "status": "ok",
       "retried": true
     },
     "tx_large_traders": {
-      "as_of": "2026-12-18",
-      "expected": "2026-12-21",
+      "as_of": "2026-12-21",
+      "expected": "2026-12-22",
       "status": "older",
       "retried": true
     },
     "fx_official_latest": {
-      "as_of": "2026-12-21",
-      "expected": "2026-12-21",
+      "as_of": "2026-12-22",
+      "expected": "2026-12-22",
       "status": "ok",
       "retried": true
     },
@@ -1389,7 +1268,7 @@
       "fetch": "ok"
     },
     "mops_watchlist.tpex": {
-      "as_of": "2026-12-20",
+      "as_of": "2026-12-21",
       "expected": null,
       "status": "dated",
       "retried": true,
@@ -1420,22 +1299,22 @@
       "retried": false
     },
     "asia_indices.^TWII": {
-      "as_of": "2026-12-18",
-      "expected": "2026-12-21",
-      "status": "older",
-      "retried": true
+      "as_of": "2026-12-22",
+      "expected": "2026-12-22",
+      "status": "ok",
+      "retried": false
     },
     "asia_indices.^N225": {
-      "as_of": "2026-12-18",
-      "expected": "2026-12-21",
-      "status": "older",
-      "retried": true
+      "as_of": "2026-12-22",
+      "expected": "2026-12-22",
+      "status": "ok",
+      "retried": false
     },
     "asia_indices.^KS11": {
-      "as_of": "2026-12-18",
-      "expected": "2026-12-21",
-      "status": "older",
-      "retried": true
+      "as_of": "2026-12-22",
+      "expected": "2026-12-22",
+      "status": "ok",
+      "retried": false
     },
     "rates_fx.^TNX": {
       "as_of": "2026-12-21",
@@ -1450,13 +1329,13 @@
       "retried": false
     },
     "rates_fx.DX-Y.NYB": {
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "expected": "2026-12-21",
       "status": "ok",
       "retried": false
     },
     "rates_fx.TWD=X": {
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "expected": "2026-12-21",
       "status": "ok",
       "retried": false
@@ -1642,61 +1521,61 @@
       "retried": false
     },
     "commodities.BZ=F": {
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "expected": "2026-12-21",
       "status": "ok",
       "retried": false
     },
     "commodities.CL=F": {
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "expected": "2026-12-21",
       "status": "ok",
       "retried": false
     },
     "commodities.NG=F": {
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "expected": "2026-12-21",
       "status": "ok",
       "retried": false
     },
     "commodities.HG=F": {
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "expected": "2026-12-21",
       "status": "ok",
       "retried": false
     },
     "commodities.GC=F": {
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "expected": "2026-12-21",
       "status": "ok",
       "retried": false
     },
     "commodities.SI=F": {
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "expected": "2026-12-21",
       "status": "ok",
       "retried": false
     },
     "commodities.ALI=F": {
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "expected": "2026-12-21",
       "status": "ok",
       "retried": false
     },
     "commodities.ZS=F": {
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "expected": "2026-12-21",
       "status": "ok",
       "retried": false
     },
     "commodities.ZC=F": {
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "expected": "2026-12-21",
       "status": "ok",
       "retried": false
     },
     "commodities.ZW=F": {
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "expected": "2026-12-21",
       "status": "ok",
       "retried": false
@@ -1708,13 +1587,13 @@
       "retried": false
     },
     "T10Y2Y": {
-      "as_of": "2026-12-18",
+      "as_of": "2026-12-21",
       "expected": null,
       "status": "dated",
       "retried": false
     },
     "T5YIE": {
-      "as_of": "2026-12-18",
+      "as_of": "2026-12-21",
       "expected": null,
       "status": "dated",
       "retried": false
