@@ -1,10 +1,15 @@
 {
  "version": 1,
- "collected_utc": "2026-12-22T09:36:15+00:00",
+ "collected_utc": "2026-12-22T19:40:04+00:00",
  "status": {
+  "JP 2026-12-23": {
+   "state": "empty_or_unparsed",
+   "observed": 0,
+   "selected": 0
+  },
   "JP 2026-12-22": {
    "state": "ok",
-   "observed": 236,
+   "observed": 241,
    "selected": 1
   },
   "JP 2026-12-21": {
@@ -37,13 +42,28 @@
    "observed": 283,
    "selected": 3
   },
-  "JP 2026-12-11": {
+  "KR 00164779": {
    "state": "ok",
-   "observed": 308,
+   "observed": 19,
+   "selected": 19
+  },
+  "KR 00126371": {
+   "state": "empty_or_unparsed",
+   "observed": 0,
    "selected": 0
   },
-  "KR 00164779": {
-   "state": "ConnectTimeout",
+  "KR 00105961": {
+   "state": "empty_or_unparsed",
+   "observed": 0,
+   "selected": 0
+  },
+  "KR 00107613": {
+   "state": "ok",
+   "observed": 1,
+   "selected": 1
+  },
+  "KR 00161383": {
+   "state": "empty_or_unparsed",
    "observed": 0,
    "selected": 0
   },
@@ -54,13 +74,13 @@
   },
   "CN 沪电股份": {
    "state": "ok",
-   "observed": 12,
-   "selected": 12
+   "observed": 11,
+   "selected": 11
   },
   "CN 胜宏科技": {
    "state": "ok",
-   "observed": 28,
-   "selected": 28
+   "observed": 29,
+   "selected": 29
   },
   "CN 生益科技": {
    "state": "ok",
@@ -74,8 +94,8 @@
   },
   "CN 东山精密": {
    "state": "ok",
-   "observed": 27,
-   "selected": 27
+   "observed": 26,
+   "selected": 26
   },
   "CN 南亚新材": {
    "state": "ok",
@@ -133,9 +153,58 @@
    "selected": 3
   }
  },
- "current_matches": 320,
- "retained": 411,
+ "current_matches": 339,
+ "retained": 430,
  "items": [
+  {
+   "source": "CN-CNINFO",
+   "issuer": "南亚新材",
+   "published": "2026-12-23",
+   "title": "国浩律师（上海）事务所关于南亚新材料科技股份有限公司2026年第五次临时股东会的法律意见书",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-12-23/1225738794.PDF",
+   "category": "filing",
+   "signals": {},
+   "scan": "no_text"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "南亚新材",
+   "published": "2026-12-23",
+   "title": "关于回购注销公司2025 年员工持股计划未解锁股份并减少公司注册资本暨通知债权人的公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-12-23/1225738779.PDF",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "南亚新材",
+   "published": "2026-12-23",
+   "title": "2026年第五次临时股东会决议公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-12-23/1225738768.PDF",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
+  {
+   "source": "KR-DART",
+   "issuer": "이수페타시스",
+   "published": "2026-12-22",
+   "title": "(유가)이수페타시스 - 소송등의판결ㆍ결정(자율공시:일정금액미만의청구)",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800892",
+   "category": "filing",
+   "signals": {}
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "胜宏科技",
+   "published": "2026-12-22",
+   "title": "H股公告-翌日披露報表",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-12-22/1225739482.PDF",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
   {
    "source": "JP-TDnet",
    "issuer": "東邦鉛",
@@ -202,6 +271,132 @@
    "title": "[CES 2027 혁신상 수상작] LPDDR5X SOCAMM2: 저전력 모바일 메모리 기반 컴팩트 AI 서버용 모듈",
    "url": "https://news.samsung.com/kr/ces-2027-%ed%98%81%ec%8b%a0%ec%83%81-%ec%88%98%ec%83%81%ec%9e%91-lpddr5x-socamm2-%ec%a0%80%ec%a0%84%eb%a0%a5-%eb%aa%a8%eb%b0%94%ec%9d%bc-%eb%a9%94%eb%aa%a8%eb%a6%ac-%ea%b8%b0%eb%b0%98-%ec%bb%b4",
    "category": "company_release",
+   "signals": {}
+  },
+  {
+   "source": "KR-DART",
+   "issuer": "SK하이닉스",
+   "published": "2026-12-22",
+   "title": "(유가)SK하이닉스 - 특수관계인에대한증여",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000515",
+   "category": "filing",
+   "signals": {}
+  },
+  {
+   "source": "KR-DART",
+   "issuer": "SK하이닉스",
+   "published": "2026-12-22",
+   "title": "(유가)SK하이닉스 - 특수관계인에대한부동산임대",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000511",
+   "category": "filing",
+   "signals": {}
+  },
+  {
+   "source": "KR-DART",
+   "issuer": "SK하이닉스",
+   "published": "2026-12-22",
+   "title": "(유가)SK하이닉스 - 특수관계인에대한부동산임대",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000509",
+   "category": "filing",
+   "signals": {}
+  },
+  {
+   "source": "KR-DART",
+   "issuer": "SK하이닉스",
+   "published": "2026-12-22",
+   "title": "(유가)SK하이닉스 - 특수관계인과의내부거래",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000403",
+   "category": "filing",
+   "signals": {}
+  },
+  {
+   "source": "KR-DART",
+   "issuer": "SK하이닉스",
+   "published": "2026-12-22",
+   "title": "(유가)SK하이닉스 - 동일인등출자계열회사와의상품ㆍ용역거래변경",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000475",
+   "category": "filing",
+   "signals": {}
+  },
+  {
+   "source": "KR-DART",
+   "issuer": "SK하이닉스",
+   "published": "2026-12-22",
+   "title": "(유가)SK하이닉스 - 동일인등출자계열회사와의상품ㆍ용역거래변경",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000461",
+   "category": "filing",
+   "signals": {}
+  },
+  {
+   "source": "KR-DART",
+   "issuer": "SK하이닉스",
+   "published": "2026-12-22",
+   "title": "(유가)SK하이닉스 - 동일인등출자계열회사와의상품ㆍ용역거래",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000498",
+   "category": "filing",
+   "signals": {}
+  },
+  {
+   "source": "KR-DART",
+   "issuer": "SK하이닉스",
+   "published": "2026-12-22",
+   "title": "(유가)SK하이닉스 - 동일인등출자계열회사와의상품ㆍ용역거래",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000481",
+   "category": "filing",
+   "signals": {}
+  },
+  {
+   "source": "KR-DART",
+   "issuer": "SK하이닉스",
+   "published": "2026-12-22",
+   "title": "(유가)SK하이닉스 - 동일인등출자계열회사와의상품ㆍ용역거래",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000469",
+   "category": "filing",
+   "signals": {}
+  },
+  {
+   "source": "KR-DART",
+   "issuer": "SK하이닉스",
+   "published": "2026-12-22",
+   "title": "(유가)SK하이닉스 - 동일인등출자계열회사와의상품ㆍ용역거래",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000456",
+   "category": "filing",
+   "signals": {}
+  },
+  {
+   "source": "KR-DART",
+   "issuer": "SK하이닉스",
+   "published": "2026-12-22",
+   "title": "(유가)SK하이닉스 - 동일인등출자계열회사와의상품ㆍ용역거래",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000452",
+   "category": "filing",
+   "signals": {}
+  },
+  {
+   "source": "KR-DART",
+   "issuer": "SK하이닉스",
+   "published": "2026-12-22",
+   "title": "(유가)SK하이닉스 - 동일인등출자계열회사와의상품ㆍ용역거래",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000445",
+   "category": "filing",
+   "signals": {}
+  },
+  {
+   "source": "KR-DART",
+   "issuer": "SK하이닉스",
+   "published": "2026-12-22",
+   "title": "(유가)SK하이닉스 - 동일인등출자계열회사와의상품ㆍ용역거래",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000434",
+   "category": "filing",
+   "signals": {}
+  },
+  {
+   "source": "KR-DART",
+   "issuer": "SK하이닉스",
+   "published": "2026-12-22",
+   "title": "(유가)SK하이닉스 - 동일인등출자계열회사와의상품ㆍ용역거래",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000415",
+   "category": "filing",
    "signals": {}
   },
   {
