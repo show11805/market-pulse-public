@@ -1,17 +1,211 @@
 {
  "version": 1,
- "generated_utc": "2026-12-21T17:50:43+00:00",
+ "generated_utc": "2026-12-22T02:41:04+00:00",
  "window_hours": 40,
  "global_news": {
-  "collected_utc": "2026-12-21T17:50:18+00:00",
-  "window_total": 288,
+  "collected_utc": "2026-12-22T02:40:32+00:00",
+  "window_total": 331,
   "evidence_counts": {
-   "headline_only": 1536,
-   "publisher_feed_content": 94,
-   "article_excerpt": 284,
-   "publisher_abstract": 26
+   "headline_only": 1609,
+   "publisher_abstract": 29,
+   "article_excerpt": 296,
+   "publisher_feed_content": 95
   },
   "items": [
+   {
+    "region": "JP",
+    "published": "2026-12-22T02:00:00+00:00",
+    "source": "ITmedia",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "ルネサス、R-Carでヒューマノイドの「頭脳」へ ロボティクス事業を本格化",
+    "summary": "関節のモーター制御やセンシングに加え、車載SoC（System on Chip）「R-Car」を活用したヒューマノイドの中央演算部分への展開も視野に入れる。",
+    "evidence_type": "publisher_abstract",
+    "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/22/news024.html"
+   },
+   {
+    "region": "JP",
+    "published": "2026-12-22T01:30:00+00:00",
+    "source": "ITmedia",
+    "tags": [
+     "Chips"
+    ],
+    "title": "半導体市場はどこまで伸びる？ 2026年の市場予測総まとめ",
+    "summary": "AI関連需要の拡大を背景に、2026年は半導体市場の成長見通しが大きく変化した。",
+    "evidence_type": "publisher_abstract",
+    "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/22/news068.html"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-22T00:59:52+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "领英联合创始人霍夫曼：有些大学生“跟风抵制 AI”，这可是大错特错",
+    "summary": "26% 的受访者自称对 AI 有抵触情绪，只有 7% 的人称自己全力拥抱 AI。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/045/452.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-22T00:58:28+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "Anthropic 试验为 AI 自我进化“限速”：暂停使用最新模型研发更强 AI 达 14 天",
+    "summary": "Anthropic 表示，这项限制措施既保证了 AI 安全研究正常开展，又将新模型用于上述研究的算力占比降至 0.3%，而上一代模型的这一比例约为 12%。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/045/451.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-22T00:54:27+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "不到一杯咖啡钱：模拟网络战 DeepSeek 拿下 AI 攻击榜第一，单次约 1.5 元击穿企业内网",
+    "summary": "IT之家 12 月 22 日消息，网络安全初创公司 Thoughtful Lab 今天（12 月 22 日）宣布推出 CyberWarBench 基准，并指出在一次模拟攻击中， DeepSeek 仅花费 0.23 美元 （IT之家注：现汇率约合 1.5 元人民币） 就攻破了多个系统。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/045/449.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-22T00:46:28+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "AI 取代打工人，英国研究对人工智能征税",
+    "summary": "英国智库公共政策研究所（IPPR）当地时间周二表示， 如果 AI 导致大量工作岗位流失，且 AI 创造的利润流向在海外纳税的企业，那么到 2036 至 2037 财年，英国公共财政可能面临高达 1,100 亿英镑（IT之家注：现汇率约合 9,432.83 亿元人民币）的资金缺口。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/045/447.htm"
+   },
+   {
+    "region": "JP",
+    "published": "2026-12-22T00:30:00+00:00",
+    "source": "ITmedia",
+    "tags": [
+     "PCB",
+     "Chips"
+    ],
+    "title": "GaNパワー半導体の普及へ一歩、低欠陥の6インチ基板を開発",
+    "summary": "三菱ケミカル（MCC）と日本製鋼所（JSW）は、低圧酸性アモノサーマル技術を用いることで、従来の気相法に比べ結晶欠陥密度を100分の1～1000分の1に低減する技術を用い、低欠陥の6インチ窒化ガリウム（GaN）単結晶基板を開発した。",
+    "evidence_type": "publisher_abstract",
+    "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/22/news033.html"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-22T00:18:12+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "Anthropic 修订《Claude 宪法》：未经人类确认不得执行破坏性操作，不得盲从其它 AI 指令",
+    "summary": "IT之家 12 月 22 日消息，据路透社报道，Anthropic 当地时间周一为 Claude 推出了一系列新的安全措施，旨在防止自主性日益增强的 AI 系统在执行更复杂的任务时，擅自采取行动或做出有害行为。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/045/443.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-22T00:03:52+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "澳大利亚接连遭遇黑客攻击，网络安全部长警告该国未来数月恐迎 AI 诈骗潮",
+    "summary": "人们可能会接连收到诈骗电话，电话那头既可能是犯罪分子，也可能是 AI 机器人。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/045/441.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-21T23:53:50+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Space"
+    ],
+    "title": "马斯克和 SpaceX 开始向 920 万名美国儿童赠送股票，总价值约 28 亿美元",
+    "summary": "IT之家 12 月 22 日消息，据路透社报道，埃隆 · 马斯克（Elon Musk）及其旗下的 SpaceX 公司当地时间周一开始向 920 万名美国儿童的投资账户发放总价值约 28 亿美元 （IT之家注：现汇率约合 187.84 亿元人民币） 的股票。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/045/438.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-21T23:45:45+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "OpenAI 提议以“困惑度”为 AI 发展限速标尺，GPT-4o 和 o1 却拿到了相同的分数",
+    "summary": "然而，按照 OpenAI 如今希望用来控制 AI 发展速度的一项指标衡量，这两款模型的表现却完全相同。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/045/437.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-21T23:35:20+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "谷歌上线手机版 Antigravity，能让你躺床上用手机指挥 AI 写代码",
+    "summary": "IT之家 12 月 22 日消息，谷歌昨日（12 月 21 日）发布博文， 宣布旗下 AI 编程智能体工具 Antigravity 现已作为原生移动应用登陆 Android 和 iOS 移动端。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/045/434.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-21T23:25:55+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "发文称 AI 搜索让点击原文的人大幅减少，谷歌删文致歉",
+    "summary": "该文章此前承认， 随着 AI 搜索的普及，点击链接查看原始信息来源的用户已“大幅减少” 。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/045/431.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-21T23:05:42+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Space"
+    ],
+    "title": "我国成功发射微厘空间低轨卫星系统 07 组 01 星、02 星",
+    "summary": "IT之家 12 月 22 日消息，据央视新闻报道，12 月 22 日 2 时 37 分，我国在酒泉卫星发射中心使用快舟一号甲运载火箭，成功将 微厘空间低轨卫星系统 07 组 01 星、02 星 发射升空，卫星顺利进入预定轨道，发射任务取得圆满成功。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/045/427.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-21T22:52:36+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Space"
+    ],
+    "title": "SpaceX 星舰第 16 次试飞成功入轨，时隔近两年发射塔接住“超级重型”助推器",
+    "summary": "IT之家 12 月 22 日消息，时隔近两年，SpaceX 再次成功回收了星舰巨型火箭的一级助推器。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/045/426.htm"
+   },
+   {
+    "region": "Global",
+    "published": "2026-12-21T20:00:00+00:00",
+    "source": "Tom’s Hardware",
+    "tags": [
+     "Chips",
+     "AI/DC"
+    ],
+    "title": "OpenAI Voyager debuts for AI-assisted chip design and the 'next generation of game development'",
+    "summary": "OpenAI revealed its new Voyager program on Monday to give select partners \"access to emerging AI capabilities.\" The program is starting with the GPT-Ada model, and OpenAI says the model is capable of …",
+    "evidence_type": "publisher_feed_content",
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/openai-voyager-debuts-for-ai-assisted-chip-design-and-the-next-generation-of-game-development-amd-and-epic-games-among-first-customers-using-new-gpt-ada-model"
+   },
    {
     "region": "Global",
     "published": "2026-12-21T16:30:00+00:00",
@@ -19,7 +213,7 @@
     "tags": [
      "AI/DC"
     ],
-    "title": "Renegade modder unlocks an NVIDIA A30X to double the GPU core count using a $5 Raspberry Pi — hacked GA100 jumps from 56 to 112 SMs, out-speccing a stock A100",
+    "title": "Renegade modder unlocks an NVIDIA A30X to double the GPU core count using a $5 Raspberry Pi",
     "summary": "In this case, you get an \"A30\" GPU, based on GA100 with (normally) 56 SMs and 24GB of HBM2e memory enabled, as well as a BlueField-2 DPU, or \"Data Processing Unit\".",
     "evidence_type": "publisher_feed_content",
     "url": "https://www.tomshardware.com/pc-components/gpus/renegade-modder-unlocks-an-nvidia-a30x-to-double-the-gpu-core-count-using-a-usd5-raspberry-pi-hacked-ga100-jumps-from-56-to-112-sms-out-speccing-a-stock-a100"
@@ -303,204 +497,24 @@
     "summary": "IT之家 12 月 21 日消息，OpenRouter 最新测算显示，12 月 14 日至 12 月 20 日（上周）全球 AI 大模型总调用量 308 万亿 Token，环比增 23.20%。",
     "evidence_type": "article_excerpt",
     "url": "https://www.ithome.com/1/045/217.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-21T09:48:18+00:00",
-    "source": "IT之家",
-    "tags": [
-     "Space"
-    ],
-    "title": "千帆星座预计明年初步组网：打造中国的低轨卫星互联网，累计成功发射 274 颗",
-    "summary": "IT之家 12 月 21 日消息，据科创板日报今日报道，在巡天千河总部基地启用活动上，上海市松江区政府党组成员李磊表示， 千帆星座已累计成功发射卫星 274 颗，预计明年上半年完成初步组网 。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/045/215.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-21T09:22:31+00:00",
-    "source": "IT之家",
-    "tags": [
-     "Chips"
-    ],
-    "title": "创同类投资规模之最，消息称三星将投超 20 万亿韩元用于 HBM4E 产线",
-    "summary": "IT之家 12 月 21 日消息，据韩国经济新闻今日报道，三星电子计划投入超过 20 万亿韩元 （IT之家注：现汇率约合 1,001.4 亿元人民币） ，用于建设第七代高带宽内存（HBM4E）的生产线，该产品预计将于明年上半年正式问世。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/045/196.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-21T09:15:19+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "三星 Galaxy S25 系列国行版推送 One UI 9.0 大版本更新，升级 Android 17 与盖乐世 AI 新功能",
-    "summary": "IT之家 12 月 21 日消息，三星 Galaxy S25 系列国行版推送 One UI 9.0 大版本更新，本次升级带来盖乐世 AI、效率提升与多任务处理、隐私安全、三星健康、Bixby 及辅助功能等多项改进。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/045/195.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-21T07:54:02+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "美媒民调：71% 美国人担心 AI 明年引发重大危机，68% 认为政府监管不足",
-    "summary": "具体来看， 71% 美国人担心 AI 在未来一年内引发重大危机 ， 其中 25% 表示“非常担心” 。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/045/160.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-21T07:45:32+00:00",
-    "source": "IT之家",
-    "tags": [
-     "Space"
-    ],
-    "title": "北京卫星小镇核心区明年投用，力争到 2030 年实现在轨卫星超千颗",
-    "summary": "北京卫星小镇位于海淀北部永丰片区，统筹片区内航天院所、产业园区约 24.5 平方公里资源。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/045/144.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-21T07:14:35+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "英伟达开源电脑操作智能体框架 NOCA：从模型外部限制 AI 权限",
-    "summary": "该项目以 Apache License 2.0 许可证分发， 允许研究人员测试和比较五种管控机制 ， 通过模型之外的程序限制智能体权限和操作 。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/045/055.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-21T05:54:25+00:00",
-    "source": "IT之家",
-    "tags": [
-     "Cooling"
-    ],
-    "title": "曝 iQOO Z 系列中端线性能机春节后登场：最高骁龙 8 Gen5 处理器 + 内置主动散热风扇",
-    "summary": "Z 系列新机春节后登场，目前看全系切 1.5K OLED， 最高骁龙 8G5 + 内置主动散热风扇 ；新开有一块 6.83\"1.5K 超高刷新屏， 最高有 10000mAh 级大电池 ，定位中端线性能机。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/044/999.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-21T05:40:13+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "打通比价 / 下单 / 履约全流程：美团推出全新“小美”App，同步上线“AI 钱包”功能",
-    "summary": "同时，全新小美同步推出“AI 钱包”功能，并将资金与数据的控制权交由用户自主管理。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/044/998.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-21T05:02:55+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "玩家耗时三年打造《荒野大镖客：救赎》高清重制 Mod：4K 材质、动态天气、AI 新增剧情对话",
-    "summary": "IT之家注意到，该模组的 4.3 版本已于当地时间 12 月 18 日发布，大小约为 3.5GB，可免费下载，并配有图形化安装程序。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/044/992.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-21T04:48:52+00:00",
-    "source": "IT之家",
-    "tags": [
-     "Chips"
-    ],
-    "title": "CounterPoint：2027 年三星电子 HBM 出货份额预计达 40%，超越 SK 海力士登顶",
-    "summary": "IT之家 12 月 21 日消息，根据 Counterpoint Research 最新预测，三星电子预计将在 2027 年以 40% 的 HBM（高带宽内存）出货份额超越 SK 海力士（37%）， 登顶全球第一 。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/044/989.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-21T04:08:39+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "两款 PS1 老游戏悄然现身 Steam：原开发商不见踪影，玩家质疑有人用 AI 重编译制作",
-    "summary": "尽管商店页面并未披露使用 AI 的情况，但玩家发现，游戏纹理存在 AI 超分辨率处理的痕迹，甚至整段过场动画都被替换成了 AI 生成的版本。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/044/985.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-21T02:37:45+00:00",
-    "source": "IT之家",
-    "tags": [
-     "Space"
-    ],
-    "title": "我国成功发射卫星互联网低轨 32 组卫星",
-    "summary": "IT之家 12 月 21 日消息，据央视新闻报道，今日 8 时 46 分，我国在海南商业航天发射场使用长征八号甲运载火箭，成功将卫星互联网低轨 32 组卫星发射升空，卫星顺利进入预定轨道，发射任务获得圆满成功。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/044/905.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-21T01:36:33+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "AI 计算领域首例：Anthropic 贴息支持数据中心“房东”Terawulf 建设债券",
-    "summary": "IT之家 12 月 21 日消息，参考彭博社、The Crypto Times 上周报道， Anthropic 为 Terawulf 的一项债券发行提供贴息支持 ，以降低其数据中心“房东”的利息支出， 此举创 AI 计算领域先河 。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/044/889.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-21T01:30:39+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "AI 算命在印度走红：占星应用下载量突破 1.9 亿次，首次超过约会应用",
-    "summary": "尤其值得注意的是，仅 Astro99 和 Reva 两款 AI 占星应用，就贡献了今年第三季度印度占星应用下载量增量的 50% 以上。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/044/885.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-21T01:26:50+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "诺基亚 N9 经典系统在现代手机上复活：博主将 MeeGo 移植至一加 6T，已成功驱动 GPU",
-    "summary": "IT之家 12 月 21 日消息，博主 @寒武纪的新房客 在B站发布视频，展示了将诺基亚 N9 的 MeeGo PR1.3 系统移植至一加 6T 手机运行。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/044/884.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-21T01:20:47+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "劲酒公司承诺不因 AI 减员：实行每周 4.5 天工作制，全员年涨薪 6000 元",
-    "summary": "IT之家 12 月 21 日消息，据湖北日报报道，12 月 17 日，湖北劲牌公司内部公布了一项总体安排 —— 自 2027 年 1 月 1 日起，全公司同步、标准统一地推行“减时不减员、缩时且涨薪”： 每周工作制缩短为 4.5 天，全员年涨薪 6000 元，且人员总量只增不减 。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/044/883.htm"
    }
   ]
  },
  "robotics_news": {
   "count": 15,
   "items": [
+   {
+    "region": "JP",
+    "published": "2026-12-22T02:00:00+00:00",
+    "source": "ITmedia",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "ルネサス、R-Carでヒューマノイドの「頭脳」へ ロボティクス事業を本格化",
+    "summary": "関節のモーター制御やセンシングに加え、車載SoC（System on Chip）「R-Car」を活用したヒューマノイドの中央演算部分への展開も視野に入れる。",
+    "evidence_type": "publisher_abstract",
+    "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/22/news024.html"
+   },
    {
     "region": "CN",
     "published": "2026-12-21T14:00:28+00:00",
@@ -589,16 +603,37 @@
     "url": "https://www.ithome.com/1/044/806.htm"
    },
    {
-    "region": "CN",
-    "published": "2026-12-20T10:02:48+00:00",
-    "source": "IT之家",
+    "region": "JP",
+    "published": "2026-12-22T01:39:45+00:00",
+    "source": "Dellows News",
     "tags": [
      "Robotics"
     ],
-    "title": "优必选发布 Thinker-RSI 人形机器人自进化框架，抓放成功率从 6% 升至 44%",
-    "summary": "IT之家 12 月 20 日消息，优必选今日推出 Thinker-RSI 框架，将递归自我改进（Recursive Self-Improvement，RSI）引入人形机器人全身控制：机器人在行动前预测世界变化，执行中根据实测结果纠错；智能体 Astra 可借助多模态记忆调取过去成功操作的关键画面与检查方法，指导下一次行动。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/044/790.htm"
+    "title": "ソフトバンクと大和ハウス工業、建設現場でヒューマノイドロボットの共同検証",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE10WDR3WEhvQ1BVRVlfWnlTM0Z6N0ZCRmxfbW9Pb21ZVDlUSGlBSnN0VzBxTjNzVzFJT0lhQkZZNWljWjQzYzdN?oc=5"
+   },
+   {
+    "region": "Global",
+    "published": "2026-12-21T23:36:06+00:00",
+    "source": "Robotics & Automation News",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "Xsens integrates motion capture technology with Nvidia’s humanoid robot training platform",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOSHp1T3U5QmFpWWxPRFcyZDJOTjRyLXNNc0VlUUpxMVF5YWtiSFU0THBvNWYxMUoyaWZnRDc5a1dEdEFPa3FBM3VLYzRtaDBqdV9WVFI0cUk1RGdLanJUcHdkNzh2X2swZDM0MHp4cFJIbU5YVGxHNEhtaFF0ckU2dW9DQmhWQmVzVm9JU3FycGZQN2R3MFVvV0ZOT2ZLN3dkUWJDQXYtRTc3VUlVaXh3S3BGNjhnS0lFd21oWGIyU2h2QU8zX0NWYjNsSjNkVzcybmpjUVAtQWhfUGt1Z2c?oc=5"
+   },
+   {
+    "region": "JP",
+    "published": "2026-12-21T20:00:00+00:00",
+    "source": "日本経済新聞",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "女性エンジニア増加へ「子どもに仕事伝える」 安川電機の久保田取締役",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5LMUhVYTdxZEFrdjJwSjJGUEpSa2Uwc19XWEVtZFI1YlVXSGEzcTBkMEp0Mi1GRGhua3Ata3FVaWRmU2dMV2FZSC05V2twSVk5ZHBhazdpUExJemxVU0xxcW9NOGhYbk1acDVxOA?oc=5"
    },
    {
     "region": "Global",
@@ -643,46 +678,24 @@
     "title": "Global Industrial introduces mobile robot to stretch wrap pallets",
     "evidence_type": "headline_only",
     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOczI1RU12QmVCNXNRQkZHcy1SMkRhdm9LUU5jRzMxVUlTQVI1NGFqOTdLbF9VOTFlRFY0Nk5GVDhBMHRnZnh5LTZqaDJrRjg3Q0VrVEVzYzdpZDFvUWJCbU5SMXlBbmNUWGdnalNVYWNDbVJDclBKVEJpdktCVWs2ZFdCQ1cyTWhtaWFKRTJ2c0hFTU5YUnNTcQ?oc=5"
-   },
-   {
-    "region": "JP",
-    "published": "2026-12-21T08:56:00+00:00",
-    "source": "BigGo ファイナンス",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "中国ロボット「バブル論」に反論する北京革新センター…「厳冬期ではなく成長期、2027年の勝負は現場で」",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBIR0lUb00wYWRLMFdTYk0zekk4V2xpaGZRY0ZmdUd3LUtCNVJ5NEFhQUpqQ0psd1k0Q05LNXJTNld6cUxmZ1kxWG5rTFp3UTRXRzJ3LUs5ZXd5QnRoQzVzMnhTRS1RNkJCSUo1LWpfNHRXNXJ6?oc=5"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-21T08:43:05+00:00",
-    "source": "The Robot Report",
-    "tags": [
-     "Robotics",
-     "AI/DC"
-    ],
-    "title": "Wetour Robotics works to scale Orchestra physical AI for warehouses",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOT1MyRHhkNjZENmRTZHZybjJzdXhmRFZzRGg5SF90YlM1VG1jaDJ1Q3ZhajNDVEJxS1BscE1nRHFrRDI4Y3oxbmt3eV85NTdTWktCNl92VlctUThKN2Jra3FWZU8wSGk2My05eXdvMmdzSGl1SzlNV3JMenVMUG5OZW0yYzk1MjlMTFZQWDBMdjhGeFN2bmZZ?oc=5"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-21T07:59:57+00:00",
-    "source": "The Robot Report",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "MiR Robotics Growing and Expanding",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5HNGVKVW9FMS12ZVRGUUFKbU9NMXRsYUN6VjZoWUZpVFNPR2R2Z1gzRGN0ZmQ5U0FkQ1VzSnk4TFhrTlktUU1MOW04VkZoT3BsblF6blE1WGd3V2Fmel92Qlc5N2xWeGRiSnBJYTNHV1c4dGxM?oc=5"
    }
   ]
  },
  "industry_primary": {
-  "collected_utc": "2026-12-21T13:45:22+00:00",
+  "collected_utc": "2026-12-21T21:21:17+00:00",
   "items": [
+   {
+    "source": "CN-CNINFO",
+    "region": null,
+    "company": null,
+    "date": "2026-12-22",
+    "title": "浙江华正新材料股份有限公司2026年第一次临时股东会会议资料",
+    "signals": {
+     "results": 3,
+     "capacity": 5
+    },
+    "url": "https://static.cninfo.com.cn/finalpage/2026-12-22/1225735676.PDF"
+   },
    {
     "source": "CN-CNINFO",
     "region": null,
@@ -930,27 +943,16 @@
      "results": 0
     },
     "url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L"
-   },
-   {
-    "source": "TW-MOPS-L",
-    "region": null,
-    "company": null,
-    "date": "2026-12-17",
-    "title": "4958 11511 月營收",
-    "signals": {
-     "results": 0
-    },
-    "url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L"
    }
   ]
  },
  "corp_radar": {
-  "news_date": "20261220",
-  "insider_date": "20261218",
+  "news_date": "20261221",
+  "insider_date": "20261221",
   "summary": {}
  },
  "ai_ir": {
-  "checked_utc": "2026-12-21T10:24:34+00:00",
+  "checked_utc": "2026-12-21T22:10:21+00:00",
   "status_counts": {
    "behind": 20,
    "unverified": 2
