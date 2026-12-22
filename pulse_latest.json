@@ -1,5 +1,5 @@
 {
-  "generated_at_taipei": "2026-12-22T17:29:29+08:00",
+  "generated_at_taipei": "2026-12-22T18:51:49+08:00",
   "mode": "all",
   "yahoo": {
     "us_indices": [
@@ -128,12 +128,12 @@
         "symbol": "DX-Y.NYB",
         "name": "美元指數",
         "date": "2026-12-22",
-        "close": 106.04,
+        "close": 106.13,
         "prev_close": 106.16,
-        "chg_1d_pct": -0.11,
-        "chg_5d_pct": 0.31,
+        "chg_1d_pct": -0.03,
+        "chg_5d_pct": 0.38,
         "ma20": 105.17,
-        "dev_20ma_pct": 0.83,
+        "dev_20ma_pct": 0.91,
         "market_state": null,
         "source": "yahoo"
       },
@@ -141,12 +141,12 @@
         "symbol": "TWD=X",
         "name": "美元兌新台幣",
         "date": "2026-12-22",
-        "close": 33.12,
+        "close": 33.11,
         "prev_close": 33.1,
-        "chg_1d_pct": 0.04,
-        "chg_5d_pct": 0.19,
+        "chg_1d_pct": 0.01,
+        "chg_5d_pct": 0.16,
         "ma20": 33.01,
-        "dev_20ma_pct": 0.31,
+        "dev_20ma_pct": 0.29,
         "market_state": null,
         "source": "yahoo"
       }
@@ -552,12 +552,12 @@
         "symbol": "BZ=F",
         "name": "布蘭特原油",
         "date": "2026-12-22",
-        "close": 89.37,
+        "close": 89.6,
         "prev_close": 90.61,
-        "chg_1d_pct": -1.37,
-        "chg_5d_pct": 7.45,
-        "ma20": 90.54,
-        "dev_20ma_pct": -1.3,
+        "chg_1d_pct": -1.11,
+        "chg_5d_pct": 7.73,
+        "ma20": 90.56,
+        "dev_20ma_pct": -1.06,
         "market_state": null,
         "source": "yahoo"
       },
@@ -565,12 +565,12 @@
         "symbol": "CL=F",
         "name": "WTI原油",
         "date": "2026-12-22",
-        "close": 82.42,
+        "close": 82.63,
         "prev_close": 81.94,
-        "chg_1d_pct": 0.59,
-        "chg_5d_pct": 8.33,
-        "ma20": 81.81,
-        "dev_20ma_pct": 0.75,
+        "chg_1d_pct": 0.84,
+        "chg_5d_pct": 8.61,
+        "ma20": 81.82,
+        "dev_20ma_pct": 0.99,
         "market_state": null,
         "source": "yahoo"
       },
@@ -578,12 +578,12 @@
         "symbol": "NG=F",
         "name": "美國天然氣",
         "date": "2026-12-22",
-        "close": 3.614,
+        "close": 3.584,
         "prev_close": 3.499,
-        "chg_1d_pct": 3.29,
-        "chg_5d_pct": -6.18,
+        "chg_1d_pct": 2.43,
+        "chg_5d_pct": -6.96,
         "ma20": 3.62,
-        "dev_20ma_pct": -0.17,
+        "dev_20ma_pct": -0.96,
         "market_state": null,
         "source": "yahoo"
       },
@@ -591,12 +591,12 @@
         "symbol": "HG=F",
         "name": "COMEX銅",
         "date": "2026-12-22",
-        "close": 5.463,
+        "close": 5.443,
         "prev_close": 5.416,
-        "chg_1d_pct": 0.87,
-        "chg_5d_pct": 4.19,
+        "chg_1d_pct": 0.5,
+        "chg_5d_pct": 3.8,
         "ma20": 5.44,
-        "dev_20ma_pct": 0.47,
+        "dev_20ma_pct": 0.12,
         "market_state": null,
         "source": "yahoo"
       },
@@ -604,12 +604,12 @@
         "symbol": "GC=F",
         "name": "黃金",
         "date": "2026-12-22",
-        "close": 3609.2,
+        "close": 3607.6,
         "prev_close": 3635.9,
-        "chg_1d_pct": -0.73,
-        "chg_5d_pct": -3.45,
-        "ma20": 3693.09,
-        "dev_20ma_pct": -2.27,
+        "chg_1d_pct": -0.78,
+        "chg_5d_pct": -3.49,
+        "ma20": 3693.01,
+        "dev_20ma_pct": -2.31,
         "market_state": null,
         "source": "yahoo"
       },
@@ -617,12 +617,12 @@
         "symbol": "SI=F",
         "name": "白銀",
         "date": "2026-12-22",
-        "close": 41.58,
+        "close": 41.34,
         "prev_close": 41.92,
-        "chg_1d_pct": -0.83,
-        "chg_5d_pct": -3.17,
-        "ma20": 43.17,
-        "dev_20ma_pct": -3.69,
+        "chg_1d_pct": -1.41,
+        "chg_5d_pct": -3.73,
+        "ma20": 43.16,
+        "dev_20ma_pct": -4.22,
         "market_state": null,
         "source": "yahoo"
       },
@@ -630,12 +630,12 @@
         "symbol": "ALI=F",
         "name": "鋁期貨",
         "date": "2026-12-22",
-        "close": 2786.5,
+        "close": 2776.0,
         "prev_close": 2892.75,
-        "chg_1d_pct": -3.67,
-        "chg_5d_pct": -4.18,
-        "ma20": 2877.32,
-        "dev_20ma_pct": -3.16,
+        "chg_1d_pct": -4.04,
+        "chg_5d_pct": -4.54,
+        "ma20": 2876.8,
+        "dev_20ma_pct": -3.5,
         "market_state": null,
         "source": "yahoo"
       },
@@ -643,12 +643,12 @@
         "symbol": "ZS=F",
         "name": "黃豆",
         "date": "2026-12-22",
-        "close": 1293.0,
+        "close": 1294.5,
         "prev_close": 1295.25,
-        "chg_1d_pct": -0.17,
-        "chg_5d_pct": 4.23,
-        "ma20": 1262.5,
-        "dev_20ma_pct": 2.42,
+        "chg_1d_pct": -0.06,
+        "chg_5d_pct": 4.35,
+        "ma20": 1262.58,
+        "dev_20ma_pct": 2.53,
         "market_state": null,
         "source": "yahoo"
       },
@@ -881,8 +881,16 @@
         "watchlist_hits": []
       },
       "tpex": {
-        "total_market_count": 23,
+        "total_market_count": 41,
         "watchlist_hits": [
+          {
+            "Date": "1151222",
+            "SecuritiesCompanyCode": "3491",
+            "CompanyName": "昇達科",
+            "TradingInformation": "當日本益比為108.51、股價淨值比為23.77且為其所屬產業類別股價淨值比之5.14倍、當日週轉率達6.5%(第六款)",
+            "ClosePrice": "1620.00",
+            "PriceEarningRatio": "108.51"
+          },
           {
             "Date": "1151221",
             "SecuritiesCompanyCode": "1815",
@@ -922,7 +930,7 @@
         ]
       },
       "tpex": {
-        "total_market_count": 12,
+        "total_market_count": 15,
         "watchlist_hits": [
           {
             "Date": "1151217",
@@ -1070,6 +1078,74 @@
     },
     "all_notice_items": [
       {
+        "code": "3259",
+        "date": "1151222"
+      },
+      {
+        "code": "3491",
+        "date": "1151222"
+      },
+      {
+        "code": "3529",
+        "date": "1151222"
+      },
+      {
+        "code": "3558",
+        "date": "1151222"
+      },
+      {
+        "code": "4198",
+        "date": "1151222"
+      },
+      {
+        "code": "4534",
+        "date": "1151222"
+      },
+      {
+        "code": "4561",
+        "date": "1151222"
+      },
+      {
+        "code": "5212",
+        "date": "1151222"
+      },
+      {
+        "code": "5490",
+        "date": "1151222"
+      },
+      {
+        "code": "6163",
+        "date": "1151222"
+      },
+      {
+        "code": "6241",
+        "date": "1151222"
+      },
+      {
+        "code": "6697",
+        "date": "1151222"
+      },
+      {
+        "code": "7767",
+        "date": "1151222"
+      },
+      {
+        "code": "7819",
+        "date": "1151222"
+      },
+      {
+        "code": "8050",
+        "date": "1151222"
+      },
+      {
+        "code": "8234",
+        "date": "1151222"
+      },
+      {
+        "code": "8272",
+        "date": "1151222"
+      },
+      {
         "code": "1815",
         "date": "1151221"
       },
@@ -1168,6 +1244,14 @@
         "period": "115/12/16～115/12/22"
       },
       {
+        "code": "4198",
+        "period": "1151223~1151230"
+      },
+      {
+        "code": "6241",
+        "period": "1151223~1151230"
+      },
+      {
         "code": "6590",
         "period": "1151222~1151229"
       },
@@ -1240,7 +1324,7 @@
       "fetch": "ok"
     },
     "notice.tpex": {
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "expected": null,
       "status": "dated",
       "retried": true,
@@ -1254,7 +1338,7 @@
       "fetch": "ok"
     },
     "punish.tpex": {
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "expected": null,
       "status": "dated",
       "retried": true,
