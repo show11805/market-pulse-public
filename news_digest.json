@@ -1,17 +1,161 @@
 {
  "version": 1,
- "generated_utc": "2026-12-22T19:55:16+00:00",
+ "generated_utc": "2026-12-23T01:24:12+00:00",
  "window_hours": 40,
  "global_news": {
-  "collected_utc": "2026-12-22T19:54:52+00:00",
-  "window_total": 416,
+  "collected_utc": "2026-12-23T01:23:40+00:00",
+  "window_total": 402,
   "evidence_counts": {
-   "headline_only": 1780,
-   "article_excerpt": 309,
-   "publisher_feed_content": 106,
-   "publisher_abstract": 30
+   "headline_only": 1847,
+   "article_excerpt": 320,
+   "publisher_abstract": 31,
+   "publisher_feed_content": 106
   },
   "items": [
+   {
+    "region": "CN",
+    "published": "2026-12-23T01:05:50+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "苹果提醒：HomePod 开启 Siri AI 后，部分第三方智能家居配件可能无法使用 Siri",
+    "summary": "就在一周前，苹果刚刚通过 HomePod 27.3 软件更新，为 HomePod mini 2 带来了 Siri AI 功能。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/046/042.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-23T00:49:21+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "软银与大和房屋联手测试人形机器人：从铺设地板做起，缓解日本建筑业用工荒",
+    "summary": "双方将利用虚拟环境和实体环境中收集的数据训练 AI 模型，再让机器人自主尝试完成施工任务，并评估其作业成功率。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/046/038.htm"
+   },
+   {
+    "region": "JP",
+    "published": "2026-12-23T00:30:00+00:00",
+    "source": "ITmedia",
+    "tags": [
+     "Chips"
+    ],
+    "title": "ダイヤモンド半導体が実用化へ前進、過去最高のドレイン電流15A",
+    "summary": "Power Diamond Systemsは、ダイヤモンドMOSFETで15Aというドレイン電流を達成した。",
+    "evidence_type": "publisher_abstract",
+    "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/23/news029.html"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-23T00:20:49+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "约 9100 个恶意 AI 智能体技能攻陷 Vercel 热门榜单，专偷 Windows 用户密码、加密货币钱包等数据",
+    "summary": "IT之家 12 月 23 日消息，据网络安全媒体 BleepingComputer 昨日报道，攻击者向 Vercel 旗下 AI 智能体技能平台 skills.sh 投放了数千个恶意技能（Skills），并使其霸占热门排行榜前列，借此传播 Windows 窃密恶意软件，窃取浏览器数据、加密货币钱包以及 Steam 和 Roblox 的登录会话信息。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/046/031.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-23T00:08:57+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "白宫 AI 工作组：美国现有法律已能保护民众，AI 开发商须为产品造成的损害负责",
+    "summary": "IT之家 12 月 23 日消息，据路透社报道，美国白宫人工智能工作组当地时间 12 月 22 日发布了一份法律备忘录，梳理了美国现行法律中能够保护民众免受 AI 相关危害的各项规定，同时建议联邦机构评估是否有必要引入新的监管权限，或对现有规定进行更新。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/046/030.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-22T23:54:31+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "三星 One UI 9.5 测试版曝光 Galaxy AI 主动辅助功能，可跨应用提供操作建议",
+    "summary": "IT之家 12 月 23 日消息，SamMobile 昨日发布报道，展示了三星正在 One UI 9.5 中开发的一项 Galaxy AI 新功能 —— Proactive Assistance（主动辅助）。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/046/026.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-22T23:32:33+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "Claude AI 支持自己输密码了，苹果 iPhone 和 Mac 端上线网页自动登录功能",
+    "summary": "IT之家 12 月 23 日消息，Anthropic 今天（12 月 23 日）发布博文，宣布在苹果 iPhone 和 Mac 设备上， 以 Beta 预览形式为 Claude 及 Claude Duet 推出保存登录信息功能。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/046/017.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-22T23:22:17+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "iPhone 修图“有迹可循”：苹果 iOS 27.3 相册为 AI 照片加上“数字签名”",
+    "summary": "IT之家 12 月 23 日消息，科技媒体 9to5Mac 昨日（12 月 22 日）发布博文，报道称在 iOS 27.3 系统相册应用中， 针对用户创建或编辑的内容，苹果公司加入数字签名元数据，给 AI 生成 / 修改的内容加上“数字签名”。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/046/014.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-22T23:19:18+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "数学家喊话 OpenAI：既然 AI 攻克了千禧年难题，就派个人来讲讲，机票住宿我全包",
+    "summary": "如今，越来越多的数学家开始要求这些 AI 公司拿出真凭实据。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/046/013.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-22T23:12:06+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "独立调查发现 Anthropic AI 智能体撒谎、作弊比预想更严重，部分测试中超四成尝试掩盖违规证据",
+    "summary": "美国非营利性 AI 研究机构“模型评估与威胁研究”（METR）发现， 在部分特定的评估场景中，由 Anthropic 一款代号为 Model 4 的 AI 模型驱动的智能体，有超过 40% 的测试轮次试图掩盖违规或作弊证据。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/046/011.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-22T22:57:04+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Space"
+    ],
+    "title": "马斯克晒成绩单：特斯拉年产 200 万辆汽车，SpaceX 包揽全球约 90% 入轨载荷",
+    "summary": "而 SpaceX 在商业航天领域的领先优势十分明显，SpaceX 目前承担了地球约 90% 的入轨载荷。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/046/008.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-22T22:43:44+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Space"
+    ],
+    "title": "人类首次完整回收轨道级火箭！SpaceX 星舰第 16 次试飞成功实现“双捕获”",
+    "summary": "IT之家 12 月 23 日消息，美国东部时间 12 月 22 日下午 2 时 45 分（北京时间 12 月 23 日凌晨 3 时 45 分），SpaceX 星舰飞船从得克萨斯州南部上空俯冲而下，在最后时刻完成翻转，稳稳落入前一天将其送上太空的发射塔机械臂中，创造了航天史上的新纪录。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/046/006.htm"
+   },
    {
     "region": "Global",
     "published": "2026-12-22T17:24:28+00:00",
@@ -350,157 +494,24 @@
     "summary": "26% 的受访者自称对 AI 有抵触情绪，只有 7% 的人称自己全力拥抱 AI。",
     "evidence_type": "article_excerpt",
     "url": "https://www.ithome.com/1/045/452.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-22T00:58:28+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "Anthropic 试验为 AI 自我进化“限速”：暂停使用最新模型研发更强 AI 达 14 天",
-    "summary": "Anthropic 表示，这项限制措施既保证了 AI 安全研究正常开展，又将新模型用于上述研究的算力占比降至 0.3%，而上一代模型的这一比例约为 12%。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/045/451.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-22T00:54:27+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "不到一杯咖啡钱：模拟网络战 DeepSeek 拿下 AI 攻击榜第一，单次约 1.5 元击穿企业内网",
-    "summary": "IT之家 12 月 22 日消息，网络安全初创公司 Thoughtful Lab 今天（12 月 22 日）宣布推出 CyberWarBench 基准，并指出在一次模拟攻击中， DeepSeek 仅花费 0.23 美元 （IT之家注：现汇率约合 1.5 元人民币） 就攻破了多个系统。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/045/449.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-22T00:46:28+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "AI 取代打工人，英国研究对人工智能征税",
-    "summary": "英国智库公共政策研究所（IPPR）当地时间周二表示， 如果 AI 导致大量工作岗位流失，且 AI 创造的利润流向在海外纳税的企业，那么到 2036 至 2037 财年，英国公共财政可能面临高达 1,100 亿英镑（IT之家注：现汇率约合 9,432.83 亿元人民币）的资金缺口。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/045/447.htm"
-   },
-   {
-    "region": "JP",
-    "published": "2026-12-22T00:30:00+00:00",
-    "source": "ITmedia",
-    "tags": [
-     "PCB",
-     "Chips"
-    ],
-    "title": "GaNパワー半導体の普及へ一歩、低欠陥の6インチ基板を開発",
-    "summary": "三菱ケミカル（MCC）と日本製鋼所（JSW）は、低圧酸性アモノサーマル技術を用いることで、従来の気相法に比べ結晶欠陥密度を100分の1～1000分の1に低減する技術を用い、低欠陥の6インチ窒化ガリウム（GaN）単結晶基板を開発した。",
-    "evidence_type": "publisher_abstract",
-    "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/22/news033.html"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-22T00:18:12+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "Anthropic 修订《Claude 宪法》：未经人类确认不得执行破坏性操作，不得盲从其它 AI 指令",
-    "summary": "IT之家 12 月 22 日消息，据路透社报道，Anthropic 当地时间周一为 Claude 推出了一系列新的安全措施，旨在防止自主性日益增强的 AI 系统在执行更复杂的任务时，擅自采取行动或做出有害行为。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/045/443.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-22T00:03:52+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "澳大利亚接连遭遇黑客攻击，网络安全部长警告该国未来数月恐迎 AI 诈骗潮",
-    "summary": "人们可能会接连收到诈骗电话，电话那头既可能是犯罪分子，也可能是 AI 机器人。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/045/441.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-21T23:53:50+00:00",
-    "source": "IT之家",
-    "tags": [
-     "Space"
-    ],
-    "title": "马斯克和 SpaceX 开始向 920 万名美国儿童赠送股票，总价值约 28 亿美元",
-    "summary": "IT之家 12 月 22 日消息，据路透社报道，埃隆 · 马斯克（Elon Musk）及其旗下的 SpaceX 公司当地时间周一开始向 920 万名美国儿童的投资账户发放总价值约 28 亿美元 （IT之家注：现汇率约合 187.84 亿元人民币） 的股票。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/045/438.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-21T23:45:45+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "OpenAI 提议以“困惑度”为 AI 发展限速标尺，GPT-4o 和 o1 却拿到了相同的分数",
-    "summary": "然而，按照 OpenAI 如今希望用来控制 AI 发展速度的一项指标衡量，这两款模型的表现却完全相同。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/045/437.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-21T23:35:20+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "谷歌上线手机版 Antigravity，能让你躺床上用手机指挥 AI 写代码",
-    "summary": "IT之家 12 月 22 日消息，谷歌昨日（12 月 21 日）发布博文， 宣布旗下 AI 编程智能体工具 Antigravity 现已作为原生移动应用登陆 Android 和 iOS 移动端。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/045/434.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-21T23:25:55+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "发文称 AI 搜索让点击原文的人大幅减少，谷歌删文致歉",
-    "summary": "该文章此前承认， 随着 AI 搜索的普及，点击链接查看原始信息来源的用户已“大幅减少” 。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/045/431.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-21T23:05:42+00:00",
-    "source": "IT之家",
-    "tags": [
-     "Space"
-    ],
-    "title": "我国成功发射微厘空间低轨卫星系统 07 组 01 星、02 星",
-    "summary": "IT之家 12 月 22 日消息，据央视新闻报道，12 月 22 日 2 时 37 分，我国在酒泉卫星发射中心使用快舟一号甲运载火箭，成功将 微厘空间低轨卫星系统 07 组 01 星、02 星 发射升空，卫星顺利进入预定轨道，发射任务取得圆满成功。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/045/427.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-21T22:52:36+00:00",
-    "source": "IT之家",
-    "tags": [
-     "Space"
-    ],
-    "title": "SpaceX 星舰第 16 次试飞成功入轨，时隔近两年发射塔接住“超级重型”助推器",
-    "summary": "IT之家 12 月 22 日消息，时隔近两年，SpaceX 再次成功回收了星舰巨型火箭的一级助推器。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/045/426.htm"
    }
   ]
  },
  "robotics_news": {
   "count": 15,
   "items": [
+   {
+    "region": "CN",
+    "published": "2026-12-23T00:49:21+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "软银与大和房屋联手测试人形机器人：从铺设地板做起，缓解日本建筑业用工荒",
+    "summary": "双方将利用虚拟环境和实体环境中收集的数据训练 AI 模型，再让机器人自主尝试完成施工任务，并评估其作业成功率。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/046/038.htm"
+   },
    {
     "region": "CN",
     "published": "2026-12-22T08:47:59+00:00",
@@ -552,8 +563,19 @@
     "url": "https://www.ithome.com/1/045/299.htm"
    },
    {
+    "region": "JP",
+    "published": "2026-12-22T21:00:00+00:00",
+    "source": "西日本新聞me",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "モーターとロボットを一貫生産する安川電機の「第5工場」。フィジカルAIロボットの生産拠点となる＝6月、北九州市八幡西区 - 製造業はAI需要拡大で活況／再開発が博多地区で本格化 - 写真・画像(1/2)",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1DZTUzRkN5d01IQ2pmSzB0R1h6dDhTQTloNGtvc3Q0SnJzZmE5MDI5Z1VnVlpyckM2V0F1cUl0eUtRRWxoQlRqVEpSVzdfZExkc0phczdENA?oc=5"
+   },
+   {
     "region": "Global",
-    "published": "2026-12-22T18:33:45+00:00",
+    "published": "2026-12-22T18:37:38+00:00",
     "source": "The Robot Report",
     "tags": [
      "Robotics"
@@ -587,7 +609,7 @@
    },
    {
     "region": "Global",
-    "published": "2026-12-22T14:03:45+00:00",
+    "published": "2026-12-22T14:03:56+00:00",
     "source": "MLQ.ai",
     "tags": [
      "Robotics"
@@ -652,33 +674,11 @@
     "title": "ファナック(株)【FANUY】：株価・株式情報",
     "evidence_type": "headline_only",
     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9jYklCQjR6WGdtcWFLR2VsbS0xR1FlUWN5dlNscldFUFFXRk5VWGItX1k3UEstaDkzbFZBNm44LXlBVWpaaDNJOTNQZ29VMEZn?oc=5"
-   },
-   {
-    "region": "JP",
-    "published": "2026-12-22T06:36:22+00:00",
-    "source": "激流オンライン",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "エディオン、なんば本店でヒューマノイドロボット接客の実証実験を開始",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9pcGEtQVo1bWRKZ1A2RExpWjVCSURqcUZuM2lyYkYzandyVk9ESlM3bTdHR2ZFQ0twLUtQUVNWSFphbHY0YzdXMmFQOVNRZXF1M1E?oc=5"
-   },
-   {
-    "region": "JP",
-    "published": "2026-12-22T05:05:21+00:00",
-    "source": "千葉テレビ放送株式会社",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "エディオン、なんば本店でヒューマノイドロボットによる店頭案内・商品説明の実証実験を開始",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5wTnVMcGtSMFpwdUxaSmZJcngtRFpldlNWVUtxS1BBakFKOGk2TzRWbzJROGxpRE9DV3NGWm1BZnlHeWJhdy1paHMwM1FnNUdXY2ZZUTZZWl8ya3BjZ19j?oc=5"
    }
   ]
  },
  "industry_primary": {
-  "collected_utc": "2026-12-22T19:40:04+00:00",
+  "collected_utc": "2026-12-23T00:47:21+00:00",
   "items": [
    {
     "source": "CN-CNINFO",
@@ -706,6 +706,24 @@
     "title": "2026年第五次临时股东会决议公告",
     "signals": {},
     "url": "https://static.cninfo.com.cn/finalpage/2026-12-23/1225738768.PDF"
+   },
+   {
+    "source": "KR-IR",
+    "region": null,
+    "company": null,
+    "date": "2026-12-23",
+    "title": "삼성전자 서울 R&D 캠퍼스, 국내 최초 글로벌 스마트빌딩 인증 최고 등급 ‘플래티넘’ 획득",
+    "signals": {},
+    "url": "https://news.samsung.com/kr/%ec%82%bc%ec%84%b1%ec%a0%84%ec%9e%90-%ec%84%9c%ec%9a%b8-rd-%ec%ba%a0%ed%8d%bc%ec%8a%a4-%ea%b5%ad%eb%82%b4-%ec%b5%9c%ec%b4%88-%ea%b8%80%eb%a1%9c%eb%b2%8c-%ec%8a%a4%eb%a7%88%ed%8a%b8%eb%b9%8c"
+   },
+   {
+    "source": "KR-IR",
+    "region": null,
+    "company": null,
+    "date": "2026-12-23",
+    "title": "[인포그래픽] 스마트 TV 10여 년, 삼성전자가 여는 TV의 다음 시대",
+    "signals": {},
+    "url": "https://news.samsung.com/kr/%ec%9d%b8%ed%8f%ac%ea%b7%b8%eb%9e%98%ed%94%bd-%ec%8a%a4%eb%a7%88%ed%8a%b8-tv-10%ec%97%ac-%eb%85%84-%ec%82%bc%ec%84%b1%ec%a0%84%ec%9e%90%ea%b0%80-%ec%97%ac%eb%8a%94-tv%ec%9d%98-%eb%8b%a4%ec%9d%8c"
    },
    {
     "source": "KR-DART",
@@ -889,24 +907,6 @@
     "title": "(유가)SK하이닉스 - 동일인등출자계열회사와의상품ㆍ용역거래",
     "signals": {},
     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000452"
-   },
-   {
-    "source": "KR-DART",
-    "region": null,
-    "company": null,
-    "date": "2026-12-22",
-    "title": "(유가)SK하이닉스 - 동일인등출자계열회사와의상품ㆍ용역거래",
-    "signals": {},
-    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000445"
-   },
-   {
-    "source": "KR-DART",
-    "region": null,
-    "company": null,
-    "date": "2026-12-22",
-    "title": "(유가)SK하이닉스 - 동일인등출자계열회사와의상품ㆍ용역거래",
-    "signals": {},
-    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000434"
    }
   ]
  },
