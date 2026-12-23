@@ -1,17 +1,247 @@
 {
  "version": 1,
- "generated_utc": "2026-12-23T12:18:16+00:00",
+ "generated_utc": "2026-12-23T19:36:09+00:00",
  "window_hours": 40,
  "global_news": {
-  "collected_utc": "2026-12-23T12:17:49+00:00",
-  "window_total": 429,
+  "collected_utc": "2026-12-23T19:35:38+00:00",
+  "window_total": 416,
   "evidence_counts": {
-   "headline_only": 1952,
-   "publisher_feed_content": 107,
-   "article_excerpt": 327,
+   "headline_only": 2005,
+   "publisher_feed_content": 116,
+   "article_excerpt": 337,
    "publisher_abstract": 33
   },
   "items": [
+   {
+    "region": "Global",
+    "published": "2026-12-23T16:40:00+00:00",
+    "source": "Tom’s Hardware",
+    "tags": [
+     "Chips"
+    ],
+    "title": "Chinese firms signed deals for over $512 million of restricted Nvidia chips from 2023 to 2026",
+    "summary": "Whether these firms acquired Nvidia chips through proper channels or used other means to get their hands on them, the reported $177.5 million in delivered AI servers is just the tip of the iceberg whe…",
+    "evidence_type": "publisher_feed_content",
+    "url": "https://www.tomshardware.com/tech-industry/policy/chinese-firms-signed-deals-for-over-usd512-million-of-restricted-nvidia-chips-from-2023-to-2026-public-stock-exchange-filings-reveal-continued-demand-for-ai-chips-despite-export-controls"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-23T16:25:56+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "腾讯版“龙虾”退场，QClaw 微信远程办公 AI 助手今日停运",
+    "summary": "IT之家 12 月 24 日消息，腾讯 QClaw 微信远程办公 AI 助手 QClaw 今日 00:00 正式停止运营。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/046/607.htm"
+   },
+   {
+    "region": "Global",
+    "published": "2026-12-23T16:20:00+00:00",
+    "source": "Tom’s Hardware",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "Power grid bottlenecks are already slowing China's massive 34-gigawatt AI data center buildout in Inner Mongolia",
+    "summary": "However, despite the fact that the region boasts some 300 GW of installed electricity generation capacity and exports 40% of the power it produces, its ability to deliver electricity to new data cente…",
+    "evidence_type": "publisher_feed_content",
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/power-grid-bottlenecks-are-already-slowing-chinas-massive-34-gigawatt-ai-data-center-buildout-in-inner-mongolia-substation-lags-threaten-goals-despite-300-gigawatts-of-power-capacity"
+   },
+   {
+    "region": "Global",
+    "published": "2026-12-23T15:51:50+00:00",
+    "source": "Tom’s Hardware",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "PewDiePie's 'uncensored' Odysseus AI agent hit by critical prompt injection flaw",
+    "summary": "While Odysseus is far less popular than agents like OpenClaw, Hermes, Grokbot, Claude Duet, and Meta Muse, it still enjoys a large user base due to its viral May 2026 launch (which was preceded by Pew…",
+    "evidence_type": "publisher_feed_content",
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/pewdiepies-uncensored-odysseus-ai-agent-hit-by-critical-prompt-injection-flaw-rss-headlines-and-calendar-invites-can-execute-malicious-commands-with-no-stable-patch-yet"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-23T15:34:27+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "摩根士丹利：预计 2050 年全球机器人硬件销售额将达 25 万亿美元",
+    "summary": "IT之家 12 月 23 日消息，摩根士丹利具身智能团队近日预计，全球机器人硬件销售额将从 2030 年的约 4,500 亿美元 （IT之家注：现汇率约合 3.02 万亿元人民币） ，增至 2040 年的 8.6 万亿美元 （现汇率约合 57.73 万亿元人民币） ， 并于 2050 年达到约 25 万亿美元 （现汇率约合 167.81 万亿元人民币） 。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/046/600.htm"
+   },
+   {
+    "region": "Global",
+    "published": "2026-12-23T15:00:00+00:00",
+    "source": "Tom’s Hardware",
+    "tags": [
+     "Chips",
+     "AI/DC"
+    ],
+    "title": "Custom AI chips projected to outsell GPUs in 2027 — how AI agents threaten Nvidia’s CUDA moat, why hyperscalers are building their own silicon, and the risk of going custom",
+    "summary": "Graphics processing units (GPUs) have come a long way, evolving from relatively specialized video-game processors into the foundation of multi-hundred-billion-dollar AI infrastructure and HPC industri…",
+    "evidence_type": "publisher_feed_content",
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/custom-ai-chips-projected-to-outsell-gpus-in-2027-how-ai-agents-threaten-nvidias-cuda-moat-why-hyperscalers-are-building-their-own-silicon-and-the-risk-of-going-custom"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-23T14:53:13+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "智谱开源 GLM-5.4 AI 模型，总参数 754B",
+    "summary": "IT之家 12 月 23 日消息，智谱 GLM 5.4 权重现已在 Hugging Face、ModelScope 开放， 总参数 754B 。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/046/592.htm"
+   },
+   {
+    "region": "Global",
+    "published": "2026-12-23T14:30:00+00:00",
+    "source": "Tom’s Hardware",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "Community-made NoExcuse mod brings 6x ML multi-frame generation and RX 9000 upscaling to AMD RX 6000 and 7000 GPUs",
+    "summary": "NoExcuse comes in two flavors and with a launcher .",
+    "evidence_type": "publisher_feed_content",
+    "url": "https://www.tomshardware.com/pc-components/gpu-drivers/community-made-noexcuse-mod-brings-6x-ml-multi-frame-generation-and-rx-9000-upscaling-to-amd-rx-6000-and-7000-gpus-works-on-rx-9000-cards-too"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-23T14:11:54+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "华为工程师助力 Linux 7.5 优化，进一步降低 AMD EPYC 服务器延迟",
+    "summary": "IT之家 12 月 23 日消息，得益于华为工程师 Luo Gengkun 最新提交的代码，AMD EPYC 服务器处理器有望从 Linux 7.5 内核调度器更新中获得更多额外性能提升。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/046/584.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-23T14:07:02+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "摩托罗拉 Moto AI Pin 吊坠曝光，预计 CES 2027 亮相",
+    "summary": "IT之家 12 月 23 日消息，外媒 MIXED 近日曝光摩托罗拉即将推出的 Moto AI Pin 吊坠，该产品设计小巧，定位日常穿戴设备， 预计将在 CES 2027 亮相 。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/046/583.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-23T14:02:32+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Chips"
+    ],
+    "title": "前英特尔 CEO 基辛格谈中国半导体技术突破，提及自由电子激光器 FEL 路线",
+    "summary": "IT之家 12 月 23 日消息，前英特尔 CEO 帕特 · 基辛格 12 月 16 日在 Semafor《Future Proof》播客节目中谈及中国半导体产业的发展时，提到了自由电子激光器（FEL）技术。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/046/582.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-23T14:02:11+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "法拉第未来宣布 FFR 加州新工厂启动试生产和测试，设计产能 1 万台机器人",
+    "summary": "IT之家注意到，本月 14 日，法拉第未来宣布， 计划整体出售整车业务及相关资产，正式退出 AI 整车制造业务 ，进一步聚焦机器人产业链 AI 技术和 AI 视舱平台应用及 Physical AI 投资控股业务。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/046/581.htm"
+   },
+   {
+    "region": "Global",
+    "published": "2026-12-23T14:00:00+00:00",
+    "source": "Tom’s Hardware",
+    "tags": [
+     "Chips"
+    ],
+    "title": "Samsung's semiconductor employees get a 100% bonus on base salary for H2 2026 alongside $340,000 payouts",
+    "summary": "Following yet another year of record-breaking AI hardware profits, Samsung Electronics' semiconductor division is preparing to pay employees an H2 2026 bonus of up to 100% of their base salary.",
+    "evidence_type": "publisher_feed_content",
+    "url": "https://www.tomshardware.com/tech-industry/semiconductors/samsungs-semiconductor-employees-get-a-100-percent-bonus-on-base-salary-for-h2-2026-alongside-usd340-000-payouts-previous-bonus-payouts-reduced-productivity-in-other-samsung-electronics-divisions"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-23T13:37:45+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "微软高管解释 XBOX 服务故障原因：云服务器数据同步问题，团队已迅速修复",
+    "summary": "这名高管表示， 事件的起因是 Xbox Live 各项服务的云服务器之间，出现了数据不同步情况 ，导致大量玩家无法正常登录账号。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/046/574.htm"
+   },
+   {
+    "region": "Global",
+    "published": "2026-12-23T13:30:00+00:00",
+    "source": "Tom’s Hardware",
+    "tags": [
+     "Chips",
+     "AI/DC"
+    ],
+    "title": "China-aligned hacking group reportedly deploys agentic AI attacks against chipmakers and government agencies in the US",
+    "summary": "The group’s first campaign, lasting for most of November, targeted semiconductor designers, foundries, hardware suppliers, semiconductor-affiliated software suppliers, rare earth mineral suppliers, an…",
+    "evidence_type": "publisher_feed_content",
+    "url": "https://www.tomshardware.com/tech-industry/cyber-security/china-aligned-hacking-group-reportedly-deploys-agentic-ai-attacks-against-chipmakers-and-government-agencies-in-the-us-artex-pentesting-tool-exploits-poor-security-policies-to-gain-access-at-a-range-of-institutions"
+   },
+   {
+    "region": "Global",
+    "published": "2026-12-23T13:18:13+00:00",
+    "source": "Tom’s Hardware",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "Latest SteamOS preview makes Nvidia GPUs workable at last",
+    "summary": "Still, the SteamOS image provided on Valve's website is the 3.8 release, so gamers desperate to run it on an Nvidia machine need to disable their GPU before running the installer, then re-enable the G…",
+    "evidence_type": "publisher_feed_content",
+    "url": "https://www.tomshardware.com/software/linux/latest-steamos-preview-makes-nvidia-gpus-workable-at-last-near-stable-support-comes-with-the-caveat-of-an-awkward-installation-process"
+   },
+   {
+    "region": "Global",
+    "published": "2026-12-23T12:30:00+00:00",
+    "source": "Tom’s Hardware",
+    "tags": [
+     "Chips"
+    ],
+    "title": "TrendForce forecasts mild NAND flash oversupply and improving DRAM supply in 2027",
+    "summary": "The memory and storage chip shortage could finally start easing next year, as server demand is estimated to fall due to tighter U.S.",
+    "evidence_type": "publisher_feed_content",
+    "url": "https://www.tomshardware.com/pc-components/ddr5/trendforce-forecasts-mild-nand-flash-oversupply-and-improving-dram-supply-in-2027-stricter-us-government-rules-against-remote-ai-gpu-access-from-china-squeeze-cloud-service-provider-revenues-tightening-spending-plans"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-23T12:09:08+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "英伟达今年投资至少 700 亿美元：被称“AI 央行”，参与 148 轮融资",
+    "summary": "IT之家 12 月 23 日消息，据 CNBC 报道，英伟达在 2026 年大幅强化了其投资策略，不仅为人工智能基础设施项目提供财务担保，还在 2026 年投入了至少 700 亿美元 （IT之家注：现汇率约合 4,698.68 亿元人民币） ，主要投向处于 AI 热潮中的企业。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/046/558.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-23T11:58:44+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "技嘉 AORUS Master 游戏本预热：搭载 AMD 锐龙 AI 500 处理器，CES 2027 正式亮相",
+    "summary": "IT之家 12 月 23 日消息，技嘉宣布将推出搭载 AMD 下一代 Ryzen AI 处理器的 AORUS Master 游戏笔记本电脑，并计划于 2027 年 1 月 5 日通过线上活动正式展示这款新品。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/046/557.htm"
+   },
    {
     "region": "Global",
     "published": "2026-12-23T11:30:00+00:00",
@@ -19,7 +249,7 @@
     "tags": [
      "AI/DC"
     ],
-    "title": "Rogue dev sells unlicensed AI-slop remake of PS1 classic game that's 'buggy as hell' — dubious dev omits AI disclosure, ships 32 of 40 advertised levels, and bans critic",
+    "title": "Rogue dev sells unlicensed AI-slop remake of PS1 classic game that's 'buggy as hell'",
     "summary": "These typically AI-generated tribute titles are also invariably terrible and, more than most things, deserve to be branded \"AI slop.\" A case in point revealed by YouTuber AnotherFunkingGamer (AFG) is …",
     "evidence_type": "publisher_feed_content",
     "url": "https://www.tomshardware.com/video-games/retro-gaming/rogue-dev-sells-unlicensed-ai-slop-remake-of-ps1-classic-game-thats-buggy-as-hell-dubious-dev-omits-ai-disclosure-ships-32-of-40-advertised-levels-and-bans-critic"
@@ -264,243 +494,36 @@
     "summary": "而 SpaceX 在商业航天领域的领先优势十分明显，SpaceX 目前承担了地球约 90% 的入轨载荷。",
     "evidence_type": "article_excerpt",
     "url": "https://www.ithome.com/1/046/008.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-22T22:43:44+00:00",
-    "source": "IT之家",
-    "tags": [
-     "Space"
-    ],
-    "title": "人类首次完整回收轨道级火箭！SpaceX 星舰第 16 次试飞成功实现“双捕获”",
-    "summary": "IT之家 12 月 23 日消息，美国东部时间 12 月 22 日下午 2 时 45 分（北京时间 12 月 23 日凌晨 3 时 45 分），SpaceX 星舰飞船从得克萨斯州南部上空俯冲而下，在最后时刻完成翻转，稳稳落入前一天将其送上太空的发射塔机械臂中，创造了航天史上的新纪录。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/046/006.htm"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-22T17:24:28+00:00",
-    "source": "SpaceNews",
-    "tags": [
-     "Other"
-    ],
-    "title": "Italian startup Space Industries maps growth plans for new factory",
-    "summary": "ATLANTA – Space Industries S.p.A., a Turin, Italy-based startup, is aiming to bolster manufacturing in Europe through a differentiated 20 million euro ($21.4 million) factory that opened in October.",
-    "evidence_type": "article_excerpt",
-    "url": "https://spacenews.com/italian-startup-space-industries-maps-growth-plans-for-new-factory/"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-22T16:46:09+00:00",
-    "source": "Tom’s Hardware",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "New ‘GPUScope’ exploit uses GPU activity to spy across Chrome and Firefox tabs",
-    "summary": "Developed by a team at Ruhr University Bochum and the Max Planck Institute for Security and Privacy, GPUScope successfully guessed what a victim was viewing with up to 90% accuracy in some tests.",
-    "evidence_type": "publisher_feed_content",
-    "url": "https://www.tomshardware.com/tech-industry/cyber-security/new-gpuscope-exploit-uses-gpu-activity-to-spy-across-chrome-and-firefox-tabs-identifies-websites-and-exact-youtube-videos-with-up-to-90-percent-accuracy-using-javascript-and-machine-learning"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-22T15:57:13+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "谷歌集中清退部分 AI Pro 违规订阅用户，黑五 99 美元优惠购买后也遭退款",
-    "summary": "部分用户表示，自己此前通过黑五促销活动，以 99 美元 （IT之家注：现汇率约合 664.5 元人民币） 的价格购买了 Google AI Pro 年度订阅，并非通过学生免费计划或试用活动获取权益，同样收到了自动退款通知。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/045/997.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-22T15:29:57+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "AI 订阅太贵催生算力黑市：200 美元年费账号仅卖 3 美元，初创公司损失超 4100 万美元",
-    "summary": "据彭博社今日报道，科技咨询公司 Eight Arms Intelligence 最新研究显示，仅 Plati.Market 和 GGSel 这两个线上交易平台，AI 初创公司因账号倒卖遭受的损失就已至少达到 4,100 万美元 （IT之家注：现汇率约合 2.75 亿元人民币） ，实际损失可能更高。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/045/990.htm"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-22T15:00:00+00:00",
-    "source": "SpaceNews",
-    "tags": [
-     "Other"
-    ],
-    "title": "Sparkwing is ready for GEO: First geostationary flight wing completed for SWISSto12’s HummingSat",
-    "summary": "The commercial-off-the-shelf (COTS) smallsat solar array line built by Airbus Netherlands has completed its first geostationary (GEO) flight wing and executed its initial deployment test for Swiss sat…",
-    "evidence_type": "article_excerpt",
-    "url": "https://spacenews.com/sparkwing-is-ready-for-geo-first-geostationary-flight-wing-completed-for-swissto12s-hummingsat/"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-22T14:42:21+00:00",
-    "source": "Tom’s Hardware",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "Intel reportedly lands up to $22 billion in Crescent Island AI GPU commitments from Chinese cloud giants",
-    "summary": "Intel has reportedly secured purchase commitments worth $16 billion to $22 billion for over two million of its Crescent Island AI accelerators from Chinese cloud service providers, including Alibaba, …",
-    "evidence_type": "publisher_feed_content",
-    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/intel-reportedly-lands-up-to-usd22-billion-in-crescent-island-ai-gpu-commitments-from-chinese-cloud-giants-alibaba-bytedance-and-tencent-said-to-want-over-two-million-accelerators"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-22T14:19:26+00:00",
-    "source": "IT之家",
-    "tags": [
-     "Chips"
-    ],
-    "title": "中国半导体行业协会就美国《出口管制现代化法案》发表声明，呼吁业界同仁不要再抱有任何幻想",
-    "summary": "IT之家 12 月 22 日消息，中国半导体行业协会今日就美国《出口管制现代化法案》发表声明，称它不仅给中国半导体产业带来压力，也必将对全球半导体产业链带来巨大的冲击。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/045/957.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-22T13:56:43+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "巴克莱调查：73% 投资者预计 AI 资本支出将在未来两年内见顶",
-    "summary": "IT之家 12 月 22 日消息，据彭博社今天报道，巴克莱近日对 288 名投资者进行调查，结果显示 73% 受访者预计 AI 资本支出将在未来两年内达到峰值，约四分之一预计峰值将在 2029 年或更晚出现。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/045/950.htm"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-22T13:40:00+00:00",
-    "source": "Tom’s Hardware",
-    "tags": [
-     "Chips",
-     "AI/DC"
-    ],
-    "title": "Custom AI chips projected to outsell AI GPUs for the first time in 2027, report claims",
-    "summary": "Despite AMD’s ambitious AI hardware roadmap and numerous deals with major AI companies, its share of global HBM demand is forecast to increase from 6.4% this year to just 7.8% in 2027, below its 11% s…",
-    "evidence_type": "publisher_feed_content",
-    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/google-tpus-will-close-in-on-nvidias-hbm-share-for-ai-accelerators-next-year-report-claims-the-two-companies-will-consume-71-9-percent-of-global-hbm-supply-in-2027"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-22T13:20:00+00:00",
-    "source": "Tom’s Hardware",
-    "tags": [
-     "Chips"
-    ],
-    "title": "ASML and EU condemn new US bans on chipmaking equipment for China",
-    "summary": "Congress could jeopardize its intellectual property, accelerate development of rival lithography systems in China, and worsen existing semiconductor shortages.",
-    "evidence_type": "publisher_feed_content",
-    "url": "https://www.tomshardware.com/tech-industry/semiconductors/asml-and-eu-condemn-new-us-bans-on-chipmaking-equipment-for-china-warn-servicing-curbs-could-worsen-chip-shortages-and-put-ip-at-risk"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-22T12:55:42+00:00",
-    "source": "Tom’s Hardware",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "Amazon goes nuclear with deal for 12 small modular reactors for AI data centers",
-    "summary": "The data center boom’s electricity demand is pushing tech giants to invest in power infrastructure, with companies like Amazon, Microsoft, and Google striking deals with various nuclear tech firms to …",
-    "evidence_type": "publisher_feed_content",
-    "url": "https://www.tomshardware.com/tech-industry/data-centers/amazon-goes-nuclear-with-deal-for-12-small-modular-reactors-for-ai-data-centers-up-to-960-mw-project-is-amazons-third-nuclear-deal-toward-its-5-gw-goal"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-22T12:50:00+00:00",
-    "source": "Tom’s Hardware",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "Anthropic’s AI agents bury themselves in bureaucracy, asking for permission 61,435 times in one day and adding 11 agents just for paperwork",
-    "summary": "Anthropic, maker of the popular Claude AI model, says in a report that one of its internal AI agent teams started to bury routine work in procedures, with every simple command requiring its own “scrip…",
-    "evidence_type": "publisher_feed_content",
-    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropics-ai-agents-bury-themselves-in-bureaucracy-asking-for-permission-61-435-times-in-one-day-and-adding-11-agents-just-for-paperwork-internal-rulebooks-surged-1-200-percent-in-three-weeks"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-22T12:10:45+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "Anthropic 放缓 AI 研发承诺被批走过场，知情人士称暂停六周训练“毫无意义”",
-    "summary": "IT之家 12 月 22 日消息，据外媒 Axios 今天报道，12 名知情人士透露，尽管 Anthropic 承诺放缓前沿 AI 研发进度，但这家公司的实际研发速度并未因此变慢。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/045/925.htm"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-22T12:10:00+00:00",
-    "source": "Tom’s Hardware",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "New open-source tool revives searching the shuttered Anna's Archive — Swarmholler packs 11.86 million records into 1.71 GiB, draws AI-coding scrutiny",
-    "summary": "Ember states that Swarmholler’s first release included 11.86 million records in a 1.71 gibibyte (GiB) SQLite database file.",
-    "evidence_type": "publisher_feed_content",
-    "url": "https://www.tomshardware.com/software/applications/new-open-source-tool-revives-searching-the-shuttered-annas-archive-swarmholler-packs-11-86-million-records-into-1-71-gib-draws-ai-coding-scrutiny"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-22T11:55:32+00:00",
-    "source": "IT之家",
-    "tags": [
-     "PCB",
-     "Chips"
-    ],
-    "title": "半导体封装基板制造商 IBIDEN：近十年产能已基本售罄",
-    "summary": "相关阅读： 《 提升高性能 AI 芯片封装基板产能，日企 IBIDEN 宣布投资计划、土地收购 》",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/045/921.htm"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-22T11:25:00+00:00",
-    "source": "Tom’s Hardware",
-    "tags": [
-     "Chips",
-     "AI/DC"
-    ],
-    "title": "Congress unanimously passes three-bill China AI chip crackdown",
-    "summary": "House of Representatives on Monday unanimously approved the package of three bills that impose additional restrictions on China's access to advanced AI hardware and semiconductor production equipment.",
-    "evidence_type": "publisher_feed_content",
-    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/congress-unanimously-passes-three-bill-china-ai-chip-crackdown-package-targets-asml-chipmaking-tools-adds-smuggling-safeguards-and-curbs-trumps-license-power"
-   },
-   {
-    "region": "KR",
-    "published": "2026-12-22T11:00:00+00:00",
-    "source": "Samsung Newsroom Korea",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "[영상] ‘더 퍼스트 룩 2027’에서 만날 새로운 경험의 시작, 비스포크 AI",
-    "summary": "가전의 발전과 함께 우리의 일상은 한결 편안해졌다.",
-    "evidence_type": "publisher_feed_content",
-    "url": "https://news.samsung.com/kr/%ec%98%81%ec%83%81-%eb%8d%94-%ed%8d%bc%ec%8a%a4%ed%8a%b8-%eb%a3%a9-2027%ec%97%90%ec%84%9c-%eb%a7%8c%eb%82%a0-%ec%83%88%eb%a1%9c%ec%9a%b4-%ea%b2%bd%ed%97%98%ec%9d%98-%ec%8b%9c"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-22T10:28:03+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "Claude Code 开发者称“软件奇点”已到来，Anthropic 几乎全部代码已由 AI 生成",
-    "summary": "在 Anthropic 内部，AI 编写代码的比例已经接近 100%。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/045/889.htm"
    }
   ]
  },
  "robotics_news": {
   "count": 15,
   "items": [
+   {
+    "region": "CN",
+    "published": "2026-12-23T15:34:27+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "摩根士丹利：预计 2050 年全球机器人硬件销售额将达 25 万亿美元",
+    "summary": "IT之家 12 月 23 日消息，摩根士丹利具身智能团队近日预计，全球机器人硬件销售额将从 2030 年的约 4,500 亿美元 （IT之家注：现汇率约合 3.02 万亿元人民币） ，增至 2040 年的 8.6 万亿美元 （现汇率约合 57.73 万亿元人民币） ， 并于 2050 年达到约 25 万亿美元 （现汇率约合 167.81 万亿元人民币） 。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/046/600.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-23T14:02:11+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "法拉第未来宣布 FFR 加州新工厂启动试生产和测试，设计产能 1 万台机器人",
+    "summary": "IT之家注意到，本月 14 日，法拉第未来宣布， 计划整体出售整车业务及相关资产，正式退出 AI 整车制造业务 ，进一步聚焦机器人产业链 AI 技术和 AI 视舱平台应用及 Physical AI 投资控股业务。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/046/581.htm"
+   },
    {
     "region": "CN",
     "published": "2026-12-23T10:36:26+00:00",
@@ -562,16 +585,83 @@
     "url": "https://www.ithome.com/1/045/802.htm"
    },
    {
+    "region": "Global",
+    "published": "2026-12-23T17:16:50+00:00",
+    "source": "Reuters",
+    "tags": [
+     "Robotics",
+     "AI/DC"
+    ],
+    "title": "Europe bets on factory know-how in AI robot race against US, China",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdUFtdDZUR1M1WTJlVGJNWnhWTGthenhpTE5Bc2EwazlxWHZJRW81VnNiaGJOZV9paU5vVnFXczA2TzBRQU9NaDkyTmN4U2g2ZHBVUy1qaFIzdFhfX3dkb2NZZEJtWGxFMlFPTWVHV1VKUjd4cVJna2pYMHdEc0YzYks4ak9BX21tUWk3UE5LWGNzbnJRTVo0enpMbmlxeHJqNFlNaU1vQnhDd2c?oc=5"
+   },
+   {
     "region": "JP",
-    "published": "2026-12-22T02:00:00+00:00",
-    "source": "ITmedia",
+    "published": "2026-12-23T15:32:53+00:00",
+    "source": "財経新聞",
     "tags": [
      "Robotics"
     ],
-    "title": "ルネサス、R-Carでヒューマノイドの「頭脳」へ ロボティクス事業を本格化",
-    "summary": "関節のモーター制御やセンシングに加え、車載SoC（System on Chip）「R-Car」を活用したヒューマノイドの中央演算部分への展開も視野に入れる。",
-    "evidence_type": "publisher_abstract",
-    "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/22/news024.html"
+    "title": "APTOとダイドーが業務提携、ヒューマノイドロボットのAI開発で連携",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5URE41RE1Cb21aUTE4OUpwS1BhbVAydW9oLW9telIxWlV2R2V5bHF6anBURmhRX09UaXZoNUhGME1Cd1Fkalluam9kdWdHTTZlMFloU2lpajVUS0x2RWQ3NmpJMNIBaEFVX3lxTE9mbUVtUDV6QTdId1hRMGZaRUItZWVXZ3lkMGVZU1l0ZHBYZm56WGMtNURRRG0tUkpkdU40THJScGhISjc5SjJYQ1N3SVBZV05fcDEwSk9IZTBOejJ2eTZnWmxMckdyNnUw?oc=5"
+   },
+   {
+    "region": "JP",
+    "published": "2026-12-23T15:32:00+00:00",
+    "source": "財経新聞",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "[写真]APTOとダイドーが業務提携、ヒューマノイドロボットのAI開発で連携",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9VNjBZc1VxZ25EU0dWTUVIamRvNFFCaDdtOVctdG1uX3BiakxZTkkxWFFuaUhwbkZYelI3M0xCX0U5Vjd6M1pTeDN4YlAxR3ppMGNITg?oc=5"
+   },
+   {
+    "region": "JP",
+    "published": "2026-12-23T13:46:26+00:00",
+    "source": "Yahoo!ファイナンス",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "【アナリスト予想】ファナック、27年3月期経常予想。対前週0.2%上昇。(アイフィス株予報)",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORmVIZUZYZXZuMnVZMUYtcXItWmQ2NGpFbGI5QXlvVUlxNDcxM2xnWjN1LWFxaWlsZFVJOV9LTzRFTGozSVNRcjBrdGFQTmhNQnNNSW1FLUpHeGtETjFSamItcEZtRUdka193VExaZWtMMzM4X2w3SHBhZ0lXRU1wX2lxeVlGVzQ?oc=5"
+   },
+   {
+    "region": "Global",
+    "published": "2026-12-23T13:42:23+00:00",
+    "source": "Tech Edition",
+    "tags": [
+     "Robotics",
+     "AI/DC"
+    ],
+    "title": "Foxconn and Kawasaki plan AI robotics joint venture in Taiwan",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORndXOGVZV3phY0dibld5akQ5YllXZjQxaGE2YkZPbnZKdEswOGpFcWs2YUZPWGMyVFIxcVRmYzU3SVJUYVhoYjVFYXJQM3lTM2g3ejk4NzZ6VU1VNlI0dEdGNWZPNFpsUXlJX1JnZ0dWZmJJdmktdzYtU05Uck1Cc0FIbU9XcjJ1UUpIRklR?oc=5"
+   },
+   {
+    "region": "Global",
+    "published": "2026-12-23T13:21:24+00:00",
+    "source": "KarloBag.eu",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "Super Humanoid: KNR Systems' 300 kg industrial robot",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYVgxc3FwcE5sd2RORDBBTGJucFpIcmh2UkJYSUhUeVJha1ZCSFFvakJ6SnE5MTd3Zm5fdUZFMGR2dm54eWJZNHhiYVE0bjdiaE5TajJmYTVhdHU2THBhRDZnY1Z6S3JmMjU4Q2dKeENqa0tjeU5rbzk0eE8zN1JvcTRJS3ltNkMtZktWWkJmQkhBRE9Ta2ZUX0R2SE1fRTNlRmVtZl91YUdWZThEVW1XNE9ocTZMZGM5UkhqbGF3?oc=5"
+   },
+   {
+    "region": "JP",
+    "published": "2026-12-23T12:24:41+00:00",
+    "source": "Yahoo!ファイナンス",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "ファナック(株)【FANUY】：株価・株式情報",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9jYklCQjR6WGdtcWFLR2VsbS0xR1FlUWN5dlNscldFUFFXRk5VWGItX1k3UEstaDkzbFZBNm44LXlBVWpaaDNJOTNQZ29VMEZn?oc=5"
    },
    {
     "region": "Global",
@@ -584,102 +674,96 @@
     "title": "Europe Leverages Industrial Expertise To Challenge US And China In AI Robotics Race",
     "evidence_type": "headline_only",
     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUmJpOEl0czRvQ2drRFAzVFhXWGVCMnhyLW9yY253U0J2VXNZT2twMFpjdWo2cXJTYkg4cVY2cnFBNHRmckZHemNBNWFqZk5VTFFwZXBBMTFZVXhBdWVucFVoY0w3NkNNZFU1ZXExTUhzcUF2RWY4YmlyMl8xVllKY3JGRDgtdjBHaHdYckw1TXVSOXNhYy0yaFBCbE1SRTNGaVpZMld0OHU?oc=5"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-23T09:05:44+00:00",
-    "source": "Xinhua",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "Zhengzhou builds robotics industry ecosystem in China's Henan",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBtSnZFZVZtRlY3X2JLYmxHOXpJWDZuUnhIbzJmYTJpS1VTbG5Felc0Y2RLcVgtWC13ekhjajJVbnZrdlI1Y21ka0E1MWx4ZUo4ME5kaGczNEVVc2xaUGZJenlOVzFJRzYyU0VCQUx1c2lMeU9rNU5fT21namI?oc=5"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-23T08:57:58+00:00",
-    "source": "Reuters",
-    "tags": [
-     "Robotics",
-     "AI/DC"
-    ],
-    "title": "Europe bets on factory know-how in AI robot race against US, China",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdUFtdDZUR1M1WTJlVGJNWnhWTGthenhpTE5Bc2EwazlxWHZJRW81VnNiaGJOZV9paU5vVnFXczA2TzBRQU9NaDkyTmN4U2g2ZHBVUy1qaFIzdFhfX3dkb2NZZEJtWGxFMlFPTWVHV1VKUjd4cVJna2pYMHdEc0YzYks4ak9BX21tUWk3UE5LWGNzbnJRTVo0enpMbmlxeHJqNFlNaU1vQnhDd2c?oc=5"
-   },
-   {
-    "region": "JP",
-    "published": "2026-12-23T08:50:00+00:00",
-    "source": "ITmedia",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "人型ロボ「時計は8階にあるで」――エディオンはなぜ、“売り物ではないロボット”を置くのか【実物を見てきた】",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5sWHVZNTh4TUFIbzNLOEJFNDJpZXZ0alVIYnc5bE9SS0hZSWxsMmdTWDhZcXRMbjFTdzJQYVFVWFNkU2VjNl92TTdHNk54S2lJYks5QVRlX1BGREpFQl9fbWRmbjMyOWRXSHliS1hEbi1SZw?oc=5"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-23T08:01:31+00:00",
-    "source": "news.lavx.hu",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "Booster Robotics Opens Presale for BOOSTER 1 Home Companion Humanoid",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQUx0dkJ1WnJzNzhBa3RWbmo0SHV5c0JGY09LbXhEWndWcVFZTDYtaGpHRUNtMlNYOEM2b3hBcGhrRjVTY2FON09IbEpXSmpncHh4bmNqM2taTkhPZ0FXX0dqNU5aV1FkUVhjcHRlbnlJMkJzRWY3a0NZdmJMUG8tZVcyQ1lHYzNjWWViVFR3bGpfSXBLSFZkbm5DOU9UUQ?oc=5"
-   },
-   {
-    "region": "JP",
-    "published": "2026-12-23T07:25:00+00:00",
-    "source": "TradingView",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "＊ファナック－SBIが投資判断を「買い」継続、目標株価8500円→7400円",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9yRFJ5SnkwbDNmRTJ6MWRjTkZKcE5nRWVGTVMwdl8xbTZHUFdTSXBHZTczaWxXc0ZMSUQ1ckxZNE1sdFBZb1ZlV3hpTzZ6MW1BbGFzQzFNbDFxUDhoUEx1Y1ZNRTVpcEdEUGhzejBYN0E?oc=5"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-23T05:04:00+00:00",
-    "source": "Interesting Engineering",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "Giant 2-ton Super Humanoid robot packs a massive 1,323-pound lifting capacity",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVkdXQkhpOGpGTXFBd214T0FGcDdNbUE2Y2tPdTJkTExiUVpmQzJfQ0VMXzByU3NfTTRKazE4YzVMemxDQmctenhsMUlzbTV0UUpzY3ltV0c0VWw4Tk1XVW80UnpnUzFjcXRXUHhPRktwcENYREI1ejRmak9MdFJTT014ZG9BM1pvdGl4bDNlSWxIeG4z?oc=5"
-   },
-   {
-    "region": "JP",
-    "published": "2026-12-23T04:45:34+00:00",
-    "source": "Infoseek",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "APTO、ダイドーと業務提携 ヒューマノイドロボットの現場実装に向けAI開発を担う",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBteHU3aTJsOXdpekFmY3lYYUFTXzRzZlBMbjNzNGVwN1lzMEZNNEVyWmVUMURsQl9kUkZFV1ZvY3ZHX3Q3eXhWV3NYX1pOWF8tdUE5Ymc2VENvZlJ0NjhRRlhrNTBrbU5xaVZreUd3R1pLUQ?oc=5"
-   },
-   {
-    "region": "KR",
-    "published": "2026-12-23T04:32:48+00:00",
-    "source": "스트레이트뉴스",
-    "tags": [
-     "Space",
-     "Robotics"
-    ],
-    "title": "LG이노텍, 우주용 카메라 모듈로 지구 촬영 성공…위성·탐사 로봇 시장 공략",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1fQUtnWXNXM3dwV1RCalRMSHV2MWNYVnhQT3R4eTczYV9MVmc3ODJsVWEtNjhOS01TUWk4aXd1TEE3QkkxSmR6bTFLVTBwbjU0dTRsSTNGNmRHOWFYSGNqLWdfQ29KN1hCcDFxV3MwMlFBZUXSAXdBVV95cUxOVS1mdjREZUE0alpVcHNWOUFfeG9oY2NOSVl6N3FmaGhFYUp5WTMtYzR0STQwbk16YkNrWGxXTGt0YVgyVGVUMnBtLXBqbEhSZnE4MzF2cUxGNTZ0Q2NDQjVJN0dycXM1b1NlSmM0ZTVYSUtUM2h4WQ?oc=5"
    }
   ]
  },
  "industry_primary": {
-  "collected_utc": "2026-12-23T09:09:10+00:00",
+  "collected_utc": "2026-12-23T19:20:50+00:00",
   "items": [
+   {
+    "source": "CN-CNINFO",
+    "region": null,
+    "company": null,
+    "date": "2026-12-24",
+    "title": "深南电路股份有限公司向特定对象发行股票发行情况报告书",
+    "signals": {
+     "results": 0
+    },
+    "url": "https://static.cninfo.com.cn/finalpage/2026-12-24/1225740863.PDF"
+   },
+   {
+    "source": "CN-CNINFO",
+    "region": null,
+    "company": null,
+    "date": "2026-12-24",
+    "title": "国泰海通证券股份有限公司、中航证券有限公司关于深南电路股份有限公司向特定对象发行股票的发行过程和认购对象合规性报告",
+    "signals": {
+     "results": 0
+    },
+    "url": "https://static.cninfo.com.cn/finalpage/2026-12-24/1225740864.PDF"
+   },
+   {
+    "source": "CN-CNINFO",
+    "region": null,
+    "company": null,
+    "date": "2026-12-24",
+    "title": "北京市嘉源律师事务所关于深南电路股份有限公司2026年度向特定对象发行股票发行过程和发行对象合规性的见证法律意见书",
+    "signals": {
+     "results": 3
+    },
+    "url": "https://static.cninfo.com.cn/finalpage/2026-12-24/1225740865.PDF"
+   },
+   {
+    "source": "CN-CNINFO",
+    "region": null,
+    "company": null,
+    "date": "2026-12-24",
+    "title": "关于开立募集资金专户并签订四方监管协议的公告",
+    "signals": {
+     "results": 1
+    },
+    "url": "https://static.cninfo.com.cn/finalpage/2026-12-24/1225740866.PDF"
+   },
+   {
+    "source": "CN-CNINFO",
+    "region": null,
+    "company": null,
+    "date": "2026-12-24",
+    "title": "关于向特定对象发行股票发行情况报告书披露的提示性公告",
+    "signals": {
+     "results": 0
+    },
+    "url": "https://static.cninfo.com.cn/finalpage/2026-12-24/1225740867.PDF"
+   },
+   {
+    "source": "CN-CNINFO",
+    "region": null,
+    "company": null,
+    "date": "2026-12-24",
+    "title": "关于在子公司之间调剂担保额度及为控股子公司提供担保的进展公告",
+    "signals": {},
+    "url": "https://static.cninfo.com.cn/finalpage/2026-12-24/1225740034.PDF"
+   },
+   {
+    "source": "CN-CNINFO",
+    "region": null,
+    "company": null,
+    "date": "2026-12-24",
+    "title": "浙江华正新材料股份有限公司关于以集中竞价交易方式回购股份的进展公告",
+    "signals": {
+     "results": 1
+    },
+    "url": "https://static.cninfo.com.cn/finalpage/2026-12-24/1225739929.PDF"
+   },
+   {
+    "source": "CN-CNINFO",
+    "region": null,
+    "company": null,
+    "date": "2026-12-23",
+    "title": "H股公告-翌日披露報表",
+    "signals": {},
+    "url": "https://static.cninfo.com.cn/finalpage/2026-12-23/1225741515.PDF"
+   },
    {
     "source": "CN-CNINFO",
     "region": null,
@@ -835,88 +919,16 @@
     "title": "(유가)SK하이닉스 - 특수관계인에대한부동산임대",
     "signals": {},
     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000509"
-   },
-   {
-    "source": "KR-DART",
-    "region": null,
-    "company": null,
-    "date": "2026-12-22",
-    "title": "(유가)SK하이닉스 - 특수관계인과의내부거래",
-    "signals": {},
-    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000403"
-   },
-   {
-    "source": "KR-DART",
-    "region": null,
-    "company": null,
-    "date": "2026-12-22",
-    "title": "(유가)SK하이닉스 - 동일인등출자계열회사와의상품ㆍ용역거래변경",
-    "signals": {},
-    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000475"
-   },
-   {
-    "source": "KR-DART",
-    "region": null,
-    "company": null,
-    "date": "2026-12-22",
-    "title": "(유가)SK하이닉스 - 동일인등출자계열회사와의상품ㆍ용역거래변경",
-    "signals": {},
-    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000461"
-   },
-   {
-    "source": "KR-DART",
-    "region": null,
-    "company": null,
-    "date": "2026-12-22",
-    "title": "(유가)SK하이닉스 - 동일인등출자계열회사와의상품ㆍ용역거래",
-    "signals": {},
-    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000498"
-   },
-   {
-    "source": "KR-DART",
-    "region": null,
-    "company": null,
-    "date": "2026-12-22",
-    "title": "(유가)SK하이닉스 - 동일인등출자계열회사와의상품ㆍ용역거래",
-    "signals": {},
-    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000481"
-   },
-   {
-    "source": "KR-DART",
-    "region": null,
-    "company": null,
-    "date": "2026-12-22",
-    "title": "(유가)SK하이닉스 - 동일인등출자계열회사와의상품ㆍ용역거래",
-    "signals": {},
-    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000469"
-   },
-   {
-    "source": "KR-DART",
-    "region": null,
-    "company": null,
-    "date": "2026-12-22",
-    "title": "(유가)SK하이닉스 - 동일인등출자계열회사와의상품ㆍ용역거래",
-    "signals": {},
-    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000456"
-   },
-   {
-    "source": "KR-DART",
-    "region": null,
-    "company": null,
-    "date": "2026-12-22",
-    "title": "(유가)SK하이닉스 - 동일인등출자계열회사와의상품ㆍ용역거래",
-    "signals": {},
-    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000452"
    }
   ]
  },
  "corp_radar": {
   "news_date": "20261222",
-  "insider_date": "20261222",
+  "insider_date": "20261223",
   "summary": {}
  },
  "ai_ir": {
-  "checked_utc": "2026-12-23T01:37:40+00:00",
+  "checked_utc": "2026-12-23T16:50:31+00:00",
   "status_counts": {
    "behind": 20,
    "unverified": 2
