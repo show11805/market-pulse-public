@@ -1,17 +1,138 @@
 {
  "version": 1,
- "generated_utc": "2026-12-23T01:24:12+00:00",
+ "generated_utc": "2026-12-23T12:18:16+00:00",
  "window_hours": 40,
  "global_news": {
-  "collected_utc": "2026-12-23T01:23:40+00:00",
-  "window_total": 402,
+  "collected_utc": "2026-12-23T12:17:49+00:00",
+  "window_total": 429,
   "evidence_counts": {
-   "headline_only": 1847,
-   "article_excerpt": 320,
-   "publisher_abstract": 31,
-   "publisher_feed_content": 106
+   "headline_only": 1952,
+   "publisher_feed_content": 107,
+   "article_excerpt": 327,
+   "publisher_abstract": 33
   },
   "items": [
+   {
+    "region": "Global",
+    "published": "2026-12-23T11:30:00+00:00",
+    "source": "Tom’s Hardware",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "Rogue dev sells unlicensed AI-slop remake of PS1 classic game that's 'buggy as hell' — dubious dev omits AI disclosure, ships 32 of 40 advertised levels, and bans critic",
+    "summary": "These typically AI-generated tribute titles are also invariably terrible and, more than most things, deserve to be branded \"AI slop.\" A case in point revealed by YouTuber AnotherFunkingGamer (AFG) is …",
+    "evidence_type": "publisher_feed_content",
+    "url": "https://www.tomshardware.com/video-games/retro-gaming/rogue-dev-sells-unlicensed-ai-slop-remake-of-ps1-classic-game-thats-buggy-as-hell-dubious-dev-omits-ai-disclosure-ships-32-of-40-advertised-levels-and-bans-critic"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-23T10:36:26+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "宇树 G1-D 双臂人形机器人在汽配产线落地，承担多个工件上料与下料作业",
+    "summary": "IT之家 12 月 23 日消息，宇树科技今日宣布，前段时间，宇树科技成功将 G1-D 双臂人形机器人 部署到汽配工厂，承担汽车零部件生产中的 多任务多个工件上料与下料作业 。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/046/462.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-23T10:17:10+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Space"
+    ],
+    "title": "SpaceX 计划 2027 年采购约 2500 亿美元英伟达芯片，占后者预期销售额约三分之一",
+    "summary": "IT之家 12 月 23 日消息，据《纽约时报》今日报道，SpaceX 计划 2027 年采购价值约 2,500 亿美元 （IT之家注：现汇率约合 1.68 万亿元人民币） 的英伟达 AI 芯片。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/046/455.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-23T10:10:57+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "我国重点行业 AI 整体渗透率突破 80%，已有 1245 款生成式人工智能服务完成备案",
+    "summary": "今年以来，我国人工智能产业延续高速增长态势， 重点行业的人工智能整体渗透率突破 80% 。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/046/453.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-23T08:41:52+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "驰为推出 Unibox AI495 Pro 迷你主机：锐龙 AI Max+ Pro 495 处理器，192GB 内存",
+    "summary": "据介绍， 这款迷你主机搭载 AMD 锐龙 AI Max+ Pro 495 处理器 ， 搭配 192GB LPDDR5X-8533 统一内存 。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/046/366.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-23T08:38:28+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "Meta 遭印度反垄断调查：涉嫌屏蔽竞争对手 AI 智能体，WhatsApp 在当地拥有超 5 亿用户",
+    "summary": "个人 AI 智能体与传统聊天机器人不同，能够代表用户执行任务，例如购物、预订旅行和发送电子邮件。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/046/365.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-23T08:30:08+00:00",
+    "source": "IT之家",
+    "tags": [
+     "PCB",
+     "AI/DC"
+    ],
+    "title": "八部门：支持民营企业主动谋划发起人工智能、集成电路、具身智能、生物制造等领域重大项目",
+    "summary": "IT之家 12 月 23 日消息，国家发展改革委官网 12 月 22 日发布公告，经国务院同意，近日，国家发展改革委、科技部、工业和信息化部、自然资源部、住房城乡建设部、交通运输部、水利部、国家能源局联合印发《 关于完善民营企业参与国家重大项目建设长效机制的实施方案 》（以下简称《实施方案》）。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/046/362.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-23T08:16:10+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "消息称荣耀 Robot Phone 手机二代也在做，暂定明年 Q2 登场",
+    "summary": "IT之家 12 月 23 日消息，博主 @旺仔百事通 今日发文透露， 荣耀 Robot Phone 二代也在做 ，暂定明年 Q2 登场。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/046/353.htm"
+   },
+   {
+    "region": "JP",
+    "published": "2026-12-23T04:30:00+00:00",
+    "source": "ITmedia",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "電力網への接続を待たず稼働も 日立のモジュール型AIデータセンター",
+    "summary": "日立製作所は、NVIDIAの最新世代ラックに対応した「モジュール型AIデータセンター」の標準モデルを策定したと発表した。",
+    "evidence_type": "publisher_abstract",
+    "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/23/news031.html"
+   },
+   {
+    "region": "JP",
+    "published": "2026-12-23T02:00:00+00:00",
+    "source": "ITmedia",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "指先にはAI、関節にはGaN TIが描くヒューマノイドの技術戦略",
+    "summary": "ヒューマノイドの開発が加速する中、モーター制御やセンシングなどを担う半導体には、従来の産業用ロボットとは異なる性能が求められている。",
+    "evidence_type": "publisher_abstract",
+    "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/23/news059.html"
+   },
    {
     "region": "CN",
     "published": "2026-12-23T01:05:50+00:00",
@@ -374,132 +495,48 @@
     "summary": "在 Anthropic 内部，AI 编写代码的比例已经接近 100%。",
     "evidence_type": "article_excerpt",
     "url": "https://www.ithome.com/1/045/889.htm"
-   },
-   {
-    "region": "KR",
-    "published": "2026-12-22T10:20:14+00:00",
-    "source": "Samsung Newsroom Korea",
-    "tags": [
-     "Chips"
-    ],
-    "title": "삼성전자 ‘DS온 마음 시네마’ 개최, 반도체 상주 협력사 임직원 가족 6만 명에 영화 선물",
-    "summary": "삼성전자가 12월 21일부터 23일까지 반도체 상주 협력사 임직원과 가족들을 초청해 함께 영화를 관람하는 ‘DS온 마음 시네마’를 개최한다.",
-    "evidence_type": "publisher_feed_content",
-    "url": "https://news.samsung.com/kr/%ec%82%bc%ec%84%b1%ec%a0%84%ec%9e%90-ds%ec%98%a8-%eb%a7%88%ec%9d%8c-%ec%8b%9c%eb%84%a4%eb%a7%88-%ea%b0%9c%ec%b5%9c-%eb%b0%98%eb%8f%84%ec%b2%b4-%ec%83%81%ec%a3%bc-%ed%98%91%eb%a0%a5"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-22T09:46:45+00:00",
-    "source": "IT之家",
-    "tags": [
-     "Cooling"
-    ],
-    "title": "首席玩家推出“武器蜘蛛 · 成霜”水冷散热器：3.95 英寸冷头屏、解热能力 300W，649 元",
-    "summary": "IT之家 12 月 22 日消息，首席玩家（1st player）现已在京东上架“武器蜘蛛 · 成霜”水冷散热器，其冷头配备了一块 3.95 英寸 LCD 磁吸屏幕， 售价为 649 元 ，附带五年换新、漏液包赔服务。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/045/851.htm"
-   },
-   {
-    "region": "KR",
-    "published": "2026-12-22T09:37:23+00:00",
-    "source": "Samsung Newsroom Korea",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "[CES 2027 혁신상 수상작] LPDDR5X SOCAMM2: 저전력 모바일 메모리 기반 컴팩트 AI 서버용 모듈",
-    "summary": "앞서 CES 2027 혁신상 인터뷰 1편에서 엣지 AI 디바이스의 가능성을 넓힌 UFS 5.0의 주역들을 만나봤다면, 이번에는 거대한 AI 서버의 성능과 전력 효율을 한 단계 끌어올린 ‘Computer Hardware & Components’ 부문 수상작, LPDDR5X SOCAMM2의 개발진을 만났다.",
-    "evidence_type": "publisher_feed_content",
-    "url": "https://news.samsung.com/kr/ces-2027-%ed%98%81%ec%8b%a0%ec%83%81-%ec%88%98%ec%83%81%ec%9e%91-lpddr5x-socamm2-%ec%a0%80%ec%a0%84%eb%a0%a5-%eb%aa%a8%eb%b0%94%ec%9d%bc-%eb%a9%94%eb%aa%a8%eb%a6%ac-%ea%b8%b0%eb%b0%98-%ec%bb%b4"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-22T08:47:59+00:00",
-    "source": "IT之家",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "自变量发布新一代通用服务机器人“椰仔”：搭载旗舰具身模型，覆盖多元场景",
-    "summary": "IT之家 12 月 22 日消息，今日，自变量机器人（X Square Robot）发布了新一代通用服务机器人“椰仔”（XCOCOBOT）。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/045/802.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-22T08:46:08+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "华硕 a 豆智能豆叮 AI 玩偶上架：内置雷达感知系统，接入两款大模型，499 元",
-    "summary": "IT之家 12 月 22 日消息，华硕现已在京东上架 a 豆智能豆叮 AI 玩偶，该产品号称是一款“主动交互型 AI 毛绒机器人”，面向 16 岁及以上人群， 定价为 499 元 。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/045/801.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-22T08:44:38+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "Seeed 发布基于英伟达 Jetson Thor T5000 的边缘 AI 计算机",
-    "summary": "其结合了 NVIDIA（英伟达）Jetson Thor T5000 模组、reComputer J601 载板， 面向具身智能与机器人开发 。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/045/800.htm"
-   },
-   {
-    "region": "JP",
-    "published": "2026-12-22T06:30:00+00:00",
-    "source": "ITmedia",
-    "tags": [
-     "Chips"
-    ],
-    "title": "半導体市場「2兆ドル」時代 需要シグナルを正しく見抜くには",
-    "summary": "半導体市場がかつてない勢いで成長を遂げる中、次の景気サイクルに耐え得る供給ネットワークを構築することが重要だ。",
-    "evidence_type": "publisher_abstract",
-    "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/22/news089.html"
-   },
-   {
-    "region": "JP",
-    "published": "2026-12-22T02:00:00+00:00",
-    "source": "ITmedia",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "ルネサス、R-Carでヒューマノイドの「頭脳」へ ロボティクス事業を本格化",
-    "summary": "関節のモーター制御やセンシングに加え、車載SoC（System on Chip）「R-Car」を活用したヒューマノイドの中央演算部分への展開も視野に入れる。",
-    "evidence_type": "publisher_abstract",
-    "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/22/news024.html"
-   },
-   {
-    "region": "JP",
-    "published": "2026-12-22T01:30:00+00:00",
-    "source": "ITmedia",
-    "tags": [
-     "Chips"
-    ],
-    "title": "半導体市場はどこまで伸びる？ 2026年の市場予測総まとめ",
-    "summary": "AI関連需要の拡大を背景に、2026年は半導体市場の成長見通しが大きく変化した。",
-    "evidence_type": "publisher_abstract",
-    "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/22/news068.html"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-22T00:59:52+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "领英联合创始人霍夫曼：有些大学生“跟风抵制 AI”，这可是大错特错",
-    "summary": "26% 的受访者自称对 AI 有抵触情绪，只有 7% 的人称自己全力拥抱 AI。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/045/452.htm"
    }
   ]
  },
  "robotics_news": {
   "count": 15,
   "items": [
+   {
+    "region": "CN",
+    "published": "2026-12-23T10:36:26+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "宇树 G1-D 双臂人形机器人在汽配产线落地，承担多个工件上料与下料作业",
+    "summary": "IT之家 12 月 23 日消息，宇树科技今日宣布，前段时间，宇树科技成功将 G1-D 双臂人形机器人 部署到汽配工厂，承担汽车零部件生产中的 多任务多个工件上料与下料作业 。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/046/462.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-23T08:16:10+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "消息称荣耀 Robot Phone 手机二代也在做，暂定明年 Q2 登场",
+    "summary": "IT之家 12 月 23 日消息，博主 @旺仔百事通 今日发文透露， 荣耀 Robot Phone 二代也在做 ，暂定明年 Q2 登场。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/046/353.htm"
+   },
+   {
+    "region": "JP",
+    "published": "2026-12-23T02:00:00+00:00",
+    "source": "ITmedia",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "指先にはAI、関節にはGaN TIが描くヒューマノイドの技術戦略",
+    "summary": "ヒューマノイドの開発が加速する中、モーター制御やセンシングなどを担う半導体には、従来の産業用ロボットとは異なる性能が求められている。",
+    "evidence_type": "publisher_abstract",
+    "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/23/news059.html"
+   },
    {
     "region": "CN",
     "published": "2026-12-23T00:49:21+00:00",
@@ -537,148 +574,111 @@
     "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/22/news024.html"
    },
    {
-    "region": "CN",
-    "published": "2026-12-21T14:00:28+00:00",
-    "source": "IT之家",
+    "region": "Global",
+    "published": "2026-12-23T11:56:42+00:00",
+    "source": "Arise News",
     "tags": [
      "Robotics",
      "AI/DC"
     ],
-    "title": "OpenAI 推出 Voyager 项目：向少数企业开放前沿 AI 能力，首款模型 GPT-Ada 覆盖芯片设计、机器人等方向",
-    "summary": "IT之家 12 月 21 日消息，据 OpenAI 官网 12 月 21 日发布的公告，该公司推出名为 Voyager 的全新定向合作计划，面向全球经过筛选的少数企业与研究机构提供尚未广泛开放的前沿 AI 能力；计划下首个可用模型为 GPT-Ada 。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/045/391.htm"
+    "title": "Europe Leverages Industrial Expertise To Challenge US And China In AI Robotics Race",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUmJpOEl0czRvQ2drRFAzVFhXWGVCMnhyLW9yY253U0J2VXNZT2twMFpjdWo2cXJTYkg4cVY2cnFBNHRmckZHemNBNWFqZk5VTFFwZXBBMTFZVXhBdWVucFVoY0w3NkNNZFU1ZXExTUhzcUF2RWY4YmlyMl8xVllKY3JGRDgtdjBHaHdYckw1TXVSOXNhYy0yaFBCbE1SRTNGaVpZMld0OHU?oc=5"
    },
    {
-    "region": "CN",
-    "published": "2026-12-21T11:08:24+00:00",
-    "source": "IT之家",
+    "region": "Global",
+    "published": "2026-12-23T09:05:44+00:00",
+    "source": "Xinhua",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "Zhengzhou builds robotics industry ecosystem in China's Henan",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBtSnZFZVZtRlY3X2JLYmxHOXpJWDZuUnhIbzJmYTJpS1VTbG5Felc0Y2RLcVgtWC13ekhjajJVbnZrdlI1Y21ka0E1MWx4ZUo4ME5kaGczNEVVc2xaUGZJenlOVzFJRzYyU0VCQUx1c2lMeU9rNU5fT21namI?oc=5"
+   },
+   {
+    "region": "Global",
+    "published": "2026-12-23T08:57:58+00:00",
+    "source": "Reuters",
     "tags": [
      "Robotics",
      "AI/DC"
     ],
-    "title": "鸿海 52 年历史首度参加 CES，2027 年双展位秀 AI、机器人、电动交通",
-    "summary": "鸿海将在 CES 2027 上 展现该集团在 AI 和电动出行领域的垂直整合能力 ，展示 AI 如何真正落地、机器人如何在工业与医疗场域稳定运作、哪些软硬件整合应用正推动电动交通全面升级。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/045/299.htm"
+    "title": "Europe bets on factory know-how in AI robot race against US, China",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdUFtdDZUR1M1WTJlVGJNWnhWTGthenhpTE5Bc2EwazlxWHZJRW81VnNiaGJOZV9paU5vVnFXczA2TzBRQU9NaDkyTmN4U2g2ZHBVUy1qaFIzdFhfX3dkb2NZZEJtWGxFMlFPTWVHV1VKUjd4cVJna2pYMHdEc0YzYks4ak9BX21tUWk3UE5LWGNzbnJRTVo0enpMbmlxeHJqNFlNaU1vQnhDd2c?oc=5"
    },
    {
     "region": "JP",
-    "published": "2026-12-22T21:00:00+00:00",
-    "source": "西日本新聞me",
+    "published": "2026-12-23T08:50:00+00:00",
+    "source": "ITmedia",
     "tags": [
      "Robotics"
     ],
-    "title": "モーターとロボットを一貫生産する安川電機の「第5工場」。フィジカルAIロボットの生産拠点となる＝6月、北九州市八幡西区 - 製造業はAI需要拡大で活況／再開発が博多地区で本格化 - 写真・画像(1/2)",
+    "title": "人型ロボ「時計は8階にあるで」――エディオンはなぜ、“売り物ではないロボット”を置くのか【実物を見てきた】",
     "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1DZTUzRkN5d01IQ2pmSzB0R1h6dDhTQTloNGtvc3Q0SnJzZmE5MDI5Z1VnVlpyckM2V0F1cUl0eUtRRWxoQlRqVEpSVzdfZExkc0phczdENA?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5sWHVZNTh4TUFIbzNLOEJFNDJpZXZ0alVIYnc5bE9SS0hZSWxsMmdTWDhZcXRMbjFTdzJQYVFVWFNkU2VjNl92TTdHNk54S2lJYks5QVRlX1BGREpFQl9fbWRmbjMyOWRXSHliS1hEbi1SZw?oc=5"
    },
    {
     "region": "Global",
-    "published": "2026-12-22T18:37:38+00:00",
-    "source": "The Robot Report",
+    "published": "2026-12-23T08:01:31+00:00",
+    "source": "news.lavx.hu",
     "tags": [
      "Robotics"
     ],
-    "title": "Five Pillars of Successful Robotics Adoption",
+    "title": "Booster Robotics Opens Presale for BOOSTER 1 Home Companion Humanoid",
     "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRjNubXl6MW01SWNLQzlJcVpTTWplQ0RpM2ZuZl8tSUF5dXRQbzMzSktHdFpfRHR5TFhPX19BbDB3eFdtQ08wcF9KcWdyLW5YUm0xaTVJcUxCRWp2QnQ5dzM3eUpsMjk2UGIzaWFndGZGTjhVVVNlVkhCNzRnX1NjM2NR?oc=5"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-22T18:18:04+00:00",
-    "source": "AI Insider",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "Foxconn, Kawasaki Plan Joint Taiwan Robotics Venture for Factories and Hospitals",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZlpJMGNLRWszUkZRNDgxdUQxVXlVdXV4ZlVTSDhybElYai1oMkpmRkd2ZWpBR29jcGQweVlwTVZkU0d0Vk9QNTBrbzRnRFlxZzM3X1ZiUWJNNDZPcFZrZHlDeWdoeWl2VnQwQ2poZC1LTzRXQ3lGSjJwRlVIMWY1U2tzZDV1QXhPNDFvMkVNTkE4MUdkdWJvcU5xbXRMZEZiUXg5OENUazBKckpsVE1KTQ?oc=5"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-22T16:00:00+00:00",
-    "source": "Taipei Times",
-    "tags": [
-     "Robotics",
-     "AI/DC"
-    ],
-    "title": "Hon Hai, Kawasaki to establish AI robotics venture in Taiwan",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5pbGpMZ0tVM1prTHA5NUdKWFotaUhJWVVwc1VRM1hfSG5ZVFJvWE1sLWRnQ3pyUkx3UHdoQWpmYkFzdUEyN1d3bnk3dTN4d2lYTXlTZW9qSElOcWFGbmZ3S1ZMNzdkZGlvUHBnY1ZtWDI2T2FtclE?oc=5"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-22T14:03:56+00:00",
-    "source": "MLQ.ai",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "Foxconn and Kawasaki form Taiwan joint venture for semi-humanoid robots",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObVRudTR3dXVXQ0k5d2NTby1sZkU0ZVc5UnhpLW16VE5oVFhLcHl1MWdQbko0R21hYURoOU8xUDRpZnJ2RHpvUHQxajlyRnJoRkN6VFUwTTNpTWlxM3Q5NmJlUzhYV3BuZGRneURSZ2dLU3FweUdKeUJUZHNKaU5iakwxWXBRZmZDTktKcFZuTFB4ZWpkOE5F?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQUx0dkJ1WnJzNzhBa3RWbmo0SHV5c0JGY09LbXhEWndWcVFZTDYtaGpHRUNtMlNYOEM2b3hBcGhrRjVTY2FON09IbEpXSmpncHh4bmNqM2taTkhPZ0FXX0dqNU5aV1FkUVhjcHRlbnlJMkJzRWY3a0NZdmJMUG8tZVcyQ1lHYzNjWWViVFR3bGpfSXBLSFZkbm5DOU9UUQ?oc=5"
    },
    {
     "region": "JP",
-    "published": "2026-12-22T11:00:03+00:00",
-    "source": "LIMO | くらしとお金の経済メディア",
+    "published": "2026-12-23T07:25:00+00:00",
+    "source": "TradingView",
     "tags": [
      "Robotics"
     ],
-    "title": "安川電機（6506）の業績・財務｜LIMO＆ファイナンス｜専門家と実務家が発信する金融経済ニュースサイト",
+    "title": "＊ファナック－SBIが投資判断を「買い」継続、目標株価8500円→7400円",
     "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5GSnp6WUhJNXUtSW1zRUNtVUpFUHRsUVlGRVk1bDlLQTRrYXFRWE5wenI0cDFLM2pkUFF5bXVFYnJYZ0Z0ei1abnZJbDJ6Tlg2cVJ4VnFoTklIVU0zSEE?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9yRFJ5SnkwbDNmRTJ6MWRjTkZKcE5nRWVGTVMwdl8xbTZHUFdTSXBHZTczaWxXc0ZMSUQ1ckxZNE1sdFBZb1ZlV3hpTzZ6MW1BbGFzQzFNbDFxUDhoUEx1Y1ZNRTVpcEdEUGhzejBYN0E?oc=5"
    },
    {
     "region": "Global",
-    "published": "2026-12-22T10:43:56+00:00",
-    "source": "MLQ.ai",
-    "tags": [
-     "Robotics",
-     "Chips"
-    ],
-    "title": "Beijing's X-Humanoid shows robots fitting chips into its next humanoids",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQU1ZtZDh6OEdxZ3c4ZTV6bjVCbVJ5U09GU19JSTZmWkJ4eDQyR1dGQ0IxREsyYWV6MFA3NUFjbUxKOTYyN05hQ2ZUeGxXRjByaTVOdXZjSl9DSTRTbm0zdzlnU3l5M1UxVlpTZFZ5RU9rQnJnOEstT3ZUZnVLTTVnZVkyclZCcG5KV3d6LTJ4eEMzT2Nud3c?oc=5"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-22T10:20:10+00:00",
-    "source": "openPR.com",
-    "tags": [
-     "Robotics",
-     "AI/DC"
-    ],
-    "title": "Humanoid and Embodied AI Robotics Market to Witness Exceptional",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZnZGSDVfSlg5Z0MteklpSWpxZmdWTXMzR0VJSnp4V0hkVU02TE5kbnZRMDhFMjIyX3A4a3NyZTctSHlXVlU2N2pSUy0xU2dVdWQyM1RnZGNQemFLVDZjZFN0ckVwTE43QzEwaVJmQWVPSVhxSlBwQTBpaW1IaXpCSHR6clNIR2Z5dVloN016ZUIyVDRiaTFvdC1wUlNGendV?oc=5"
-   },
-   {
-    "region": "JP",
-    "published": "2026-12-22T09:33:21+00:00",
-    "source": "ニコニコニュース",
+    "published": "2026-12-23T05:04:00+00:00",
+    "source": "Interesting Engineering",
     "tags": [
      "Robotics"
     ],
-    "title": "エディオン、ヒューマノイドロボットによる店頭案内の実証実験を開始 囲碁ロボットやAI搭載テレビを試せる売場も",
+    "title": "Giant 2-ton Super Humanoid robot packs a massive 1,323-pound lifting capacity",
     "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB3cjNNVzB2RS1QLTV1RFhqYWJKVkJaclpXVTIwRDlPTW5uRXQyX1JrRzFRcTBQNWwwWWZsRXI2S2RwNzdhYl91RW1NTmRYRjh0akEyZG1nUmhaSDBiWjBiMkloZVZzU1NYa1YzTmxzdkViQ3JUNFphaTNUcw?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVkdXQkhpOGpGTXFBd214T0FGcDdNbUE2Y2tPdTJkTExiUVpmQzJfQ0VMXzByU3NfTTRKazE4YzVMemxDQmctenhsMUlzbTV0UUpzY3ltV0c0VWw4Tk1XVW80UnpnUzFjcXRXUHhPRktwcENYREI1ejRmak9MdFJTT014ZG9BM1pvdGl4bDNlSWxIeG4z?oc=5"
    },
    {
     "region": "JP",
-    "published": "2026-12-22T08:40:39+00:00",
-    "source": "Yahoo!ファイナンス",
+    "published": "2026-12-23T04:45:34+00:00",
+    "source": "Infoseek",
     "tags": [
      "Robotics"
     ],
-    "title": "ファナック(株)【FANUY】：株価・株式情報",
+    "title": "APTO、ダイドーと業務提携 ヒューマノイドロボットの現場実装に向けAI開発を担う",
     "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9jYklCQjR6WGdtcWFLR2VsbS0xR1FlUWN5dlNscldFUFFXRk5VWGItX1k3UEstaDkzbFZBNm44LXlBVWpaaDNJOTNQZ29VMEZn?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBteHU3aTJsOXdpekFmY3lYYUFTXzRzZlBMbjNzNGVwN1lzMEZNNEVyWmVUMURsQl9kUkZFV1ZvY3ZHX3Q3eXhWV3NYX1pOWF8tdUE5Ymc2VENvZlJ0NjhRRlhrNTBrbU5xaVZreUd3R1pLUQ?oc=5"
+   },
+   {
+    "region": "KR",
+    "published": "2026-12-23T04:32:48+00:00",
+    "source": "스트레이트뉴스",
+    "tags": [
+     "Space",
+     "Robotics"
+    ],
+    "title": "LG이노텍, 우주용 카메라 모듈로 지구 촬영 성공…위성·탐사 로봇 시장 공략",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1fQUtnWXNXM3dwV1RCalRMSHV2MWNYVnhQT3R4eTczYV9MVmc3ODJsVWEtNjhOS01TUWk4aXd1TEE3QkkxSmR6bTFLVTBwbjU0dTRsSTNGNmRHOWFYSGNqLWdfQ29KN1hCcDFxV3MwMlFBZUXSAXdBVV95cUxOVS1mdjREZUE0alpVcHNWOUFfeG9oY2NOSVl6N3FmaGhFYUp5WTMtYzR0STQwbk16YkNrWGxXTGt0YVgyVGVUMnBtLXBqbEhSZnE4MzF2cUxGNTZ0Q2NDQjVJN0dycXM1b1NlSmM0ZTVYSUtUM2h4WQ?oc=5"
    }
   ]
  },
  "industry_primary": {
-  "collected_utc": "2026-12-23T00:47:21+00:00",
+  "collected_utc": "2026-12-23T09:09:10+00:00",
   "items": [
    {
     "source": "CN-CNINFO",
@@ -911,12 +911,12 @@
   ]
  },
  "corp_radar": {
-  "news_date": "20261221",
-  "insider_date": "20261221",
+  "news_date": "20261222",
+  "insider_date": "20261222",
   "summary": {}
  },
  "ai_ir": {
-  "checked_utc": "2026-12-22T17:07:13+00:00",
+  "checked_utc": "2026-12-23T01:37:40+00:00",
   "status_counts": {
    "behind": 20,
    "unverified": 2
