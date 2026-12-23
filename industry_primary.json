@@ -1,10 +1,15 @@
 {
  "version": 1,
- "collected_utc": "2026-12-23T09:09:10+00:00",
+ "collected_utc": "2026-12-23T19:20:50+00:00",
  "status": {
+  "JP 2026-12-24": {
+   "state": "empty_or_unparsed",
+   "observed": 0,
+   "selected": 0
+  },
   "JP 2026-12-23": {
    "state": "ok",
-   "observed": 242,
+   "observed": 247,
    "selected": 0
   },
   "JP 2026-12-22": {
@@ -43,44 +48,24 @@
    "selected": 3
   },
   "KR 00164779": {
-   "state": "ok",
-   "observed": 19,
-   "selected": 19
-  },
-  "KR 00126371": {
-   "state": "empty_or_unparsed",
-   "observed": 0,
-   "selected": 0
-  },
-  "KR 00105961": {
-   "state": "empty_or_unparsed",
-   "observed": 0,
-   "selected": 0
-  },
-  "KR 00107613": {
-   "state": "ok",
-   "observed": 1,
-   "selected": 1
-  },
-  "KR 00161383": {
-   "state": "empty_or_unparsed",
+   "state": "ConnectTimeout",
    "observed": 0,
    "selected": 0
   },
   "CN 深南电路": {
    "state": "ok",
-   "observed": 8,
-   "selected": 8
+   "observed": 13,
+   "selected": 13
   },
   "CN 沪电股份": {
    "state": "ok",
-   "observed": 11,
-   "selected": 11
+   "observed": 12,
+   "selected": 12
   },
   "CN 胜宏科技": {
    "state": "ok",
-   "observed": 29,
-   "selected": 29
+   "observed": 30,
+   "selected": 30
   },
   "CN 生益科技": {
    "state": "ok",
@@ -104,8 +89,8 @@
   },
   "CN 华正新材": {
    "state": "ok",
-   "observed": 15,
-   "selected": 15
+   "observed": 16,
+   "selected": 16
   },
   "TW L": {
    "state": "ok",
@@ -153,9 +138,101 @@
    "selected": 3
   }
  },
- "current_matches": 339,
- "retained": 432,
+ "current_matches": 327,
+ "retained": 440,
  "items": [
+  {
+   "source": "CN-CNINFO",
+   "issuer": "深南电路",
+   "published": "2026-12-24",
+   "title": "深南电路股份有限公司向特定对象发行股票发行情况报告书",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-12-24/1225740863.PDF",
+   "category": "filing",
+   "signals": {
+    "results": 0
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "深南电路",
+   "published": "2026-12-24",
+   "title": "国泰海通证券股份有限公司、中航证券有限公司关于深南电路股份有限公司向特定对象发行股票的发行过程和认购对象合规性报告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-12-24/1225740864.PDF",
+   "category": "filing",
+   "signals": {
+    "results": 0
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "深南电路",
+   "published": "2026-12-24",
+   "title": "北京市嘉源律师事务所关于深南电路股份有限公司2026年度向特定对象发行股票发行过程和发行对象合规性的见证法律意见书",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-12-24/1225740865.PDF",
+   "category": "filing",
+   "signals": {
+    "results": 3
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "深南电路",
+   "published": "2026-12-24",
+   "title": "关于开立募集资金专户并签订四方监管协议的公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-12-24/1225740866.PDF",
+   "category": "filing",
+   "signals": {
+    "results": 1
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "深南电路",
+   "published": "2026-12-24",
+   "title": "关于向特定对象发行股票发行情况报告书披露的提示性公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-12-24/1225740867.PDF",
+   "category": "filing",
+   "signals": {
+    "results": 0
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "沪电股份",
+   "published": "2026-12-24",
+   "title": "关于在子公司之间调剂担保额度及为控股子公司提供担保的进展公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-12-24/1225740034.PDF",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "华正新材",
+   "published": "2026-12-24",
+   "title": "浙江华正新材料股份有限公司关于以集中竞价交易方式回购股份的进展公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-12-24/1225739929.PDF",
+   "category": "filing",
+   "signals": {
+    "results": 1
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "胜宏科技",
+   "published": "2026-12-23",
+   "title": "H股公告-翌日披露報表",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-12-23/1225741515.PDF",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
   {
    "source": "CN-CNINFO",
    "issuer": "南亚新材",
