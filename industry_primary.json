@@ -1,10 +1,15 @@
 {
  "version": 1,
- "collected_utc": "2026-12-24T09:26:39+00:00",
+ "collected_utc": "2026-12-24T19:15:51+00:00",
  "status": {
+  "JP 2026-12-25": {
+   "state": "empty_or_unparsed",
+   "observed": 0,
+   "selected": 0
+  },
   "JP 2026-12-24": {
    "state": "ok",
-   "observed": 266,
+   "observed": 272,
    "selected": 3
   },
   "JP 2026-12-23": {
@@ -74,8 +79,8 @@
   },
   "CN 深南电路": {
    "state": "ok",
-   "observed": 13,
-   "selected": 13
+   "observed": 10,
+   "selected": 10
   },
   "CN 沪电股份": {
    "state": "ok",
@@ -94,8 +99,8 @@
   },
   "CN 大族数控": {
    "state": "ok",
-   "observed": 30,
-   "selected": 30
+   "observed": 29,
+   "selected": 29
   },
   "CN 东山精密": {
    "state": "ok",
@@ -158,8 +163,8 @@
    "selected": 3
   }
  },
- "current_matches": 356,
- "retained": 462,
+ "current_matches": 352,
+ "retained": 463,
  "items": [
   {
    "source": "KR-DART",
@@ -169,6 +174,16 @@
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800864",
    "category": "filing",
    "signals": {}
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "胜宏科技",
+   "published": "2026-12-24",
+   "title": "H股公告-翌日披露報表",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-12-24/1225743847.PDF",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
   },
   {
    "source": "CN-CNINFO",
