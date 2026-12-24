@@ -1,17 +1,186 @@
 {
  "version": 1,
- "generated_utc": "2026-12-24T01:28:51+00:00",
+ "generated_utc": "2026-12-24T12:26:52+00:00",
  "window_hours": 40,
  "global_news": {
-  "collected_utc": "2026-12-24T01:28:19+00:00",
-  "window_total": 386,
+  "collected_utc": "2026-12-24T12:26:22+00:00",
+  "window_total": 380,
   "evidence_counts": {
-   "headline_only": 2057,
-   "article_excerpt": 349,
-   "publisher_abstract": 35,
-   "publisher_feed_content": 116
+   "headline_only": 2142,
+   "publisher_feed_content": 118,
+   "article_excerpt": 358,
+   "publisher_abstract": 38
   },
   "items": [
+   {
+    "region": "Global",
+    "published": "2026-12-24T12:00:00+00:00",
+    "source": "Tom’s Hardware",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "Utility sues 14 landowners to force high-voltage power line for Meta's $50 billion Hyperion AI data center — Entergy initially offered farmers less than $2,000 for power lines",
+    "summary": "The area is around 50 miles west of the $50 billion Meta Hyperion data center, the AP reports , and Entergy needs to build the power line to service it.",
+    "evidence_type": "publisher_feed_content",
+    "url": "https://www.tomshardware.com/tech-industry/data-centers/utility-sues-14-landowners-to-power-metas-usd50-billion-hyperion-ai-data-center-entergy-initially-offered-farmers-less-than-usd2-000-for-power-lines"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-24T11:37:13+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "瑞萨牵手日本人形机器人企业 Atom，合作开发专用芯片",
+    "summary": "IT之家 12 月 24 日消息，日本芯片制造商 Renesas（瑞萨电子）当地时间今日宣布与该国人形机器人企业 Atom 签署谅解备忘录，双方将在半导体全流程展开合作。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/047/180.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-24T11:30:37+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "红灯知道停而轮胎掉了却不知道停：特斯拉 Robotaxi 被拍到仅剩三轮行驶，一路火花带闪电",
+    "summary": "IT之家 12 月 24 日消息，据 Electrek 当地时间 12 月 23 日报道，一辆特斯拉 Robotaxi 无人出租车近日被拍到在左后轮轮胎完全脱落的情况下，仍继续行驶，裸露的金属轮毂与路面摩擦，一路火花四溅。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/047/178.htm"
+   },
+   {
+    "region": "Global",
+    "published": "2026-12-24T11:00:00+00:00",
+    "source": "Tom’s Hardware",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "Working Nvidia AI servers declared 'destroyed in a fire' smuggled to China as scrap — smugglers reportedly certify stripped hardware as e-waste scrap for a 50% markup",
+    "summary": "The chips were first said to be destroyed during a fire, but later turned up in China in working condition, where they allegedly sold for 50% more than Nvidia's products cost.",
+    "evidence_type": "publisher_feed_content",
+    "url": "https://www.tomshardware.com/tech-industry/data-centers/nvidia-servers-that-were-destroyed-in-a-fire-reportedly-turn-up-in-china-in-great-condition-smugglers-may-have-found-a-way-to-bypass-export-controls"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-24T10:54:29+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "南京大学 & 华为最新研究：让 AI 从零开发 EDA 工具，14 组测试全面超越商业流程",
+    "summary": "IT之家 12 月 24 日消息，南京大学计算机软件新技术国家重点实验室、人工智能学院与华为诺亚方舟实验室的研究人员发布论文，探索利用大语言模型（LLM）智能体从零开发电子设计自动化（EDA）工具。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/047/142.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-24T10:44:11+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "Hugging Face 再曝投毒事件：黑客上架千问 Qwen4 假冒模型，暗藏提示词诱导 AI 智能体下载恶意软件",
+    "summary": "IT之家 12 月 24 日消息，安全研究机构 JFrog 发现，Hugging Face 平台上存在一个经过恶意篡改的阿里 Qwen4 模型，利用隐藏在模型聊天模板中的提示词注入指令，诱导 AI 智能体下载并执行恶意程序。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/047/138.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-24T10:09:26+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "三星为 ChatGPT 推出 SmartThings 官方插件，用户可用 AI 操控智能家居",
+    "summary": "IT之家 12 月 24 日消息，据科技媒体 Sammobile 今天报道，三星正在为其智能家居服务 SmartThings 引入第三方 AI 聊天机器人支持，首个支持的便是 ChatGPT。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/047/071.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-24T09:48:33+00:00",
+    "source": "IT之家",
+    "tags": [
+     "PCB",
+     "Chips"
+    ],
+    "title": "消息称三星电机玻璃基板通过博通初步测试，台积电负责封装",
+    "summary": "IT之家 12 月 24 日消息，据韩媒 The Elec 今天报道，三星电机用于的玻璃基板已经通过博通首轮可靠性评估，该产品在搭载 AI 芯片和无源器件的封装成品状态下，通过了性能、电气特性及耐久性等测试， 封装和测试工作由台积电负责 。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/047/060.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-24T09:34:03+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "韩国首尔将发放“AI 成长券”：2027 年 1 月 4 日起所有居住青年均可申请，免费使用高性能模型",
+    "summary": "IT之家 12 月 24 日消息，据首尔市政府 12 月 24 日公布，面向首尔居住青年的“青年 AI 成长券”申请起始日程由原定的 2027 年 1 月 18 日提前 2 周，调整为 2027 年 1 月 4 日 起开放申请。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/047/038.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-24T08:27:18+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "我国 2027 年度新职业征集启动，聚焦数字经济、人工智能等领域",
+    "summary": "新职业征集聚焦数字经济、绿色低碳、先进制造、现代服务、康养托育，特别是人工智能等领域 。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/046/989.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-24T08:07:06+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "英伟达 H-1B 签证基本薪资曝光，部分软件工程师与 AI 研究员超 40 万美元",
+    "summary": "IT之家 12 月 24 日消息，当地时间 12 月 23 日，据 Business Insider 分析美国劳工部 H-1B 签证申报文件，英伟达披露了各岗位基本年薪区间：部分软件工程师与研究人员底薪超过 40 万美元 （IT之家注：现汇率约合 268.5 万元人民币） （约合人民币 267.28 万元）。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/046/952.htm"
+   },
+   {
+    "region": "JP",
+    "published": "2026-12-24T06:30:00+00:00",
+    "source": "ITmedia",
+    "tags": [
+     "Chips"
+    ],
+    "title": "1000億ドル超の大型買収から国内再編まで 2026年の半導体M&A動向",
+    "summary": "2026年は、AIデータセンターやフィジカルAI関連の技術獲得を目的とした大型買収が相次いだ。",
+    "evidence_type": "publisher_abstract",
+    "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/24/news075.html"
+   },
+   {
+    "region": "JP",
+    "published": "2026-12-24T03:30:00+00:00",
+    "source": "ITmedia",
+    "tags": [
+     "Chips"
+    ],
+    "title": "2026年の半導体業界を振り返る――電子版2026年12月号",
+    "summary": "EE Exclusive（電子版限定先行公開記事）は『2026年の半導体業界を振り返る』です。",
+    "evidence_type": "publisher_abstract",
+    "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/24/news028.html"
+   },
+   {
+    "region": "JP",
+    "published": "2026-12-24T02:00:00+00:00",
+    "source": "ITmedia",
+    "tags": [
+     "Chips"
+    ],
+    "title": "レゾナックの2026年を振り返る 後工程で業績躍進、パッケージ内蔵電源",
+    "summary": "コンソーシアム「JOINT2」の最終成果や「JOINT3」「US-JOINT」の進捗状況、SEMICON Japan 2026で披露した基板／インターポーザー内蔵型の電源IC「RePLIC」など、2026年の活動内容を振り返る。",
+    "evidence_type": "publisher_abstract",
+    "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/24/news060.html"
+   },
    {
     "region": "CN",
     "published": "2026-12-24T01:00:51+00:00",
@@ -326,182 +495,36 @@
     "summary": "IT之家注意到，本月 14 日，法拉第未来宣布， 计划整体出售整车业务及相关资产，正式退出 AI 整车制造业务 ，进一步聚焦机器人产业链 AI 技术和 AI 视舱平台应用及 Physical AI 投资控股业务。",
     "evidence_type": "article_excerpt",
     "url": "https://www.ithome.com/1/046/581.htm"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-23T14:00:00+00:00",
-    "source": "Tom’s Hardware",
-    "tags": [
-     "Chips"
-    ],
-    "title": "Samsung's semiconductor employees get a 100% bonus on base salary for H2 2026 alongside $340,000 payouts",
-    "summary": "Following yet another year of record-breaking AI hardware profits, Samsung Electronics' semiconductor division is preparing to pay employees an H2 2026 bonus of up to 100% of their base salary.",
-    "evidence_type": "publisher_feed_content",
-    "url": "https://www.tomshardware.com/tech-industry/semiconductors/samsungs-semiconductor-employees-get-a-100-percent-bonus-on-base-salary-for-h2-2026-alongside-usd340-000-payouts-previous-bonus-payouts-reduced-productivity-in-other-samsung-electronics-divisions"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-23T13:37:45+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "微软高管解释 XBOX 服务故障原因：云服务器数据同步问题，团队已迅速修复",
-    "summary": "这名高管表示， 事件的起因是 Xbox Live 各项服务的云服务器之间，出现了数据不同步情况 ，导致大量玩家无法正常登录账号。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/046/574.htm"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-23T13:30:00+00:00",
-    "source": "Tom’s Hardware",
-    "tags": [
-     "Chips",
-     "AI/DC"
-    ],
-    "title": "China-aligned hacking group reportedly deploys agentic AI attacks against chipmakers and government agencies in the US",
-    "summary": "The group’s first campaign, lasting for most of November, targeted semiconductor designers, foundries, hardware suppliers, semiconductor-affiliated software suppliers, rare earth mineral suppliers, an…",
-    "evidence_type": "publisher_feed_content",
-    "url": "https://www.tomshardware.com/tech-industry/cyber-security/china-aligned-hacking-group-reportedly-deploys-agentic-ai-attacks-against-chipmakers-and-government-agencies-in-the-us-artex-pentesting-tool-exploits-poor-security-policies-to-gain-access-at-a-range-of-institutions"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-23T13:18:13+00:00",
-    "source": "Tom’s Hardware",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "Latest SteamOS preview makes Nvidia GPUs workable at last",
-    "summary": "Still, the SteamOS image provided on Valve's website is the 3.8 release, so gamers desperate to run it on an Nvidia machine need to disable their GPU before running the installer, then re-enable the G…",
-    "evidence_type": "publisher_feed_content",
-    "url": "https://www.tomshardware.com/software/linux/latest-steamos-preview-makes-nvidia-gpus-workable-at-last-near-stable-support-comes-with-the-caveat-of-an-awkward-installation-process"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-23T12:30:00+00:00",
-    "source": "Tom’s Hardware",
-    "tags": [
-     "Chips"
-    ],
-    "title": "TrendForce forecasts mild NAND flash oversupply and improving DRAM supply in 2027",
-    "summary": "The memory and storage chip shortage could finally start easing next year, as server demand is estimated to fall due to tighter U.S.",
-    "evidence_type": "publisher_feed_content",
-    "url": "https://www.tomshardware.com/pc-components/ddr5/trendforce-forecasts-mild-nand-flash-oversupply-and-improving-dram-supply-in-2027-stricter-us-government-rules-against-remote-ai-gpu-access-from-china-squeeze-cloud-service-provider-revenues-tightening-spending-plans"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-23T12:09:08+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "英伟达今年投资至少 700 亿美元：被称“AI 央行”，参与 148 轮融资",
-    "summary": "IT之家 12 月 23 日消息，据 CNBC 报道，英伟达在 2026 年大幅强化了其投资策略，不仅为人工智能基础设施项目提供财务担保，还在 2026 年投入了至少 700 亿美元 （IT之家注：现汇率约合 4,698.68 亿元人民币） ，主要投向处于 AI 热潮中的企业。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/046/558.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-23T11:58:44+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "技嘉 AORUS Master 游戏本预热：搭载 AMD 锐龙 AI 500 处理器，CES 2027 正式亮相",
-    "summary": "IT之家 12 月 23 日消息，技嘉宣布将推出搭载 AMD 下一代 Ryzen AI 处理器的 AORUS Master 游戏笔记本电脑，并计划于 2027 年 1 月 5 日通过线上活动正式展示这款新品。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/046/557.htm"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-23T11:30:00+00:00",
-    "source": "Tom’s Hardware",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "Rogue dev sells unlicensed AI-slop remake of PS1 classic game that's 'buggy as hell'",
-    "summary": "These typically AI-generated tribute titles are also invariably terrible and, more than most things, deserve to be branded \"AI slop.\" A case in point revealed by YouTuber AnotherFunkingGamer (AFG) is …",
-    "evidence_type": "publisher_feed_content",
-    "url": "https://www.tomshardware.com/video-games/retro-gaming/rogue-dev-sells-unlicensed-ai-slop-remake-of-ps1-classic-game-thats-buggy-as-hell-dubious-dev-omits-ai-disclosure-ships-32-of-40-advertised-levels-and-bans-critic"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-23T10:36:26+00:00",
-    "source": "IT之家",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "宇树 G1-D 双臂人形机器人在汽配产线落地，承担多个工件上料与下料作业",
-    "summary": "IT之家 12 月 23 日消息，宇树科技今日宣布，前段时间，宇树科技成功将 G1-D 双臂人形机器人 部署到汽配工厂，承担汽车零部件生产中的 多任务多个工件上料与下料作业 。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/046/462.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-23T10:17:10+00:00",
-    "source": "IT之家",
-    "tags": [
-     "Space"
-    ],
-    "title": "SpaceX 计划 2027 年采购约 2500 亿美元英伟达芯片，占后者预期销售额约三分之一",
-    "summary": "IT之家 12 月 23 日消息，据《纽约时报》今日报道，SpaceX 计划 2027 年采购价值约 2,500 亿美元 （IT之家注：现汇率约合 1.68 万亿元人民币） 的英伟达 AI 芯片。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/046/455.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-23T10:10:57+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "我国重点行业 AI 整体渗透率突破 80%，已有 1245 款生成式人工智能服务完成备案",
-    "summary": "今年以来，我国人工智能产业延续高速增长态势， 重点行业的人工智能整体渗透率突破 80% 。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/046/453.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-23T08:41:52+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "驰为推出 Unibox AI495 Pro 迷你主机：锐龙 AI Max+ Pro 495 处理器，192GB 内存",
-    "summary": "据介绍， 这款迷你主机搭载 AMD 锐龙 AI Max+ Pro 495 处理器 ， 搭配 192GB LPDDR5X-8533 统一内存 。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/046/366.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-23T08:38:28+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "Meta 遭印度反垄断调查：涉嫌屏蔽竞争对手 AI 智能体，WhatsApp 在当地拥有超 5 亿用户",
-    "summary": "个人 AI 智能体与传统聊天机器人不同，能够代表用户执行任务，例如购物、预订旅行和发送电子邮件。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/046/365.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-23T08:30:08+00:00",
-    "source": "IT之家",
-    "tags": [
-     "PCB",
-     "AI/DC"
-    ],
-    "title": "八部门：支持民营企业主动谋划发起人工智能、集成电路、具身智能、生物制造等领域重大项目",
-    "summary": "IT之家 12 月 23 日消息，国家发展改革委官网 12 月 22 日发布公告，经国务院同意，近日，国家发展改革委、科技部、工业和信息化部、自然资源部、住房城乡建设部、交通运输部、水利部、国家能源局联合印发《 关于完善民营企业参与国家重大项目建设长效机制的实施方案 》（以下简称《实施方案》）。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/046/362.htm"
    }
   ]
  },
  "robotics_news": {
   "count": 15,
   "items": [
+   {
+    "region": "CN",
+    "published": "2026-12-24T11:37:13+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "瑞萨牵手日本人形机器人企业 Atom，合作开发专用芯片",
+    "summary": "IT之家 12 月 24 日消息，日本芯片制造商 Renesas（瑞萨电子）当地时间今日宣布与该国人形机器人企业 Atom 签署谅解备忘录，双方将在半导体全流程展开合作。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/047/180.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-24T11:30:37+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "红灯知道停而轮胎掉了却不知道停：特斯拉 Robotaxi 被拍到仅剩三轮行驶，一路火花带闪电",
+    "summary": "IT之家 12 月 24 日消息，据 Electrek 当地时间 12 月 23 日报道，一辆特斯拉 Robotaxi 无人出租车近日被拍到在左后轮轮胎完全脱落的情况下，仍继续行驶，裸露的金属轮毂与路面摩擦，一路火花四溅。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/047/178.htm"
+   },
    {
     "region": "CN",
     "published": "2026-12-24T01:00:51+00:00",
@@ -612,77 +635,65 @@
     "url": "https://www.ithome.com/1/046/038.htm"
    },
    {
-    "region": "JP",
-    "published": "2026-12-24T01:06:38+00:00",
-    "source": "Yahoo!ファイナンス",
+    "region": "Global",
+    "published": "2026-12-24T10:50:00+00:00",
+    "source": "Automotive News",
     "tags": [
      "Robotics"
     ],
-    "title": "ファナック－SBIが目標株価引き下げ 積み上がった受注の売上転換と2期連続の最高EPSに注目〔DZH 個別株情報〕(時事通信)",
+    "title": "How Europe’s auto industry fuels humanoid robot growth",
     "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNmYyNWJjUXV1djlyVUNBQW1DU3pwZnJBbF9oNi1wS2Z3MGpCWGg3VlRacjVNdWlMTy1NYVNFdk41aDJnVTM2bFlHS3BseUE3OHhSSDBlNTlMSnVVZ0Q0TktaLUtnTUNpQ2dFdVluUEs0T2hGNkJCVDVWVmxjZUJSTTdLd2w0MXc?oc=5"
-   },
-   {
-    "region": "JP",
-    "published": "2026-12-23T21:36:23+00:00",
-    "source": "au Webポータル",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "「今から先の安川電機を引っ張っていく中心人物だった」安川電機 小川昌寛元社長 「お別れの会」",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1UZURHSjJXODh6cmhnSkZBU1NtOEtSczBkNEIxdEZ1emFJaUZOMERFZzJrc0pZUHRzemdKRS1mSHpyb2lITjZTU3Q2YllKY3RqT3ZlbXE2Q014Qlh5THMyZU5jRk4zRTJGWi1OUFZn?oc=5"
-   },
-   {
-    "region": "JP",
-    "published": "2026-12-23T21:25:47+00:00",
-    "source": "西日本新聞me",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "安川電機前社長の小川昌寛氏のお別れの会で献花する参列者ら＝23日、北九州市小倉北区 - 安川電機前社長の小川昌寛氏をしのぶ お別れの会に1000人参列 - 写真・画像(1/1)",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1hZFp6V3N3V1VFZnlGMjFlVWxrc2lfNF9QdXpWZlRhaTUwRlZtYTdVMkhiejVVNkNhN01STFZ5RFdHOHRPZndKcE9vR2kwbnJ4d1lUcHh3bw?oc=5"
-   },
-   {
-    "region": "JP",
-    "published": "2026-12-23T21:00:00+00:00",
-    "source": "西日本新聞me",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "安川電機前社長の小川昌寛氏をしのぶ お別れの会に1000人参列",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBsZEFhMEZ0SzhlUEhfZmpGeTlpQk5XZG9aV2lWWnZTbEprRkd4YXlHZWxRYVZGV0dBYU1CMjcxbnNVdVNEdzNuZ0k1N0NMRG5pN1JXUlBR?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdXRHdURaQ2piaXVHU2N6MV80enM0RG9NRUpFaVNrWEVRRHJPWXYwTFRIc1pZNE9oQUc4bjJLUDU1NUpzdWVzYUJEaC1FOHFKdF80TFU0ZFBLX1BaanZXcE9GQmFsRFRpRWl3a2pnNzdGQXJOc1BnVmRrYjFHRDhXNGIyZ1FULVdZUGZVSVgxMDFMZllGbHRXT3J2LWdUdw?oc=5"
    },
    {
     "region": "Global",
-    "published": "2026-12-23T17:16:50+00:00",
-    "source": "Reuters",
-    "tags": [
-     "Robotics",
-     "AI/DC"
-    ],
-    "title": "Europe bets on factory know-how in AI robot race against US, China",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdUFtdDZUR1M1WTJlVGJNWnhWTGthenhpTE5Bc2EwazlxWHZJRW81VnNiaGJOZV9paU5vVnFXczA2TzBRQU9NaDkyTmN4U2g2ZHBVUy1qaFIzdFhfX3dkb2NZZEJtWGxFMlFPTWVHV1VKUjd4cVJna2pYMHdEc0YzYks4ak9BX21tUWk3UE5LWGNzbnJRTVo0enpMbmlxeHJqNFlNaU1vQnhDd2c?oc=5"
-   },
-   {
-    "region": "JP",
-    "published": "2026-12-23T15:32:53+00:00",
-    "source": "財経新聞",
+    "published": "2026-12-24T10:24:04+00:00",
+    "source": "Al Majalla",
     "tags": [
      "Robotics"
     ],
-    "title": "APTOとダイドーが業務提携、ヒューマノイドロボットのAI開発で連携",
+    "title": "Can the Arab world compete in the humanoid robot race?",
     "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5URE41RE1Cb21aUTE4OUpwS1BhbVAydW9oLW9telIxWlV2R2V5bHF6anBURmhRX09UaXZoNUhGME1Cd1Fkalluam9kdWdHTTZlMFloU2lpajVUS0x2RWQ3NmpJMNIBaEFVX3lxTE9mbUVtUDV6QTdId1hRMGZaRUItZWVXZ3lkMGVZU1l0ZHBYZm56WGMtNURRRG0tUkpkdU40THJScGhISjc5SjJYQ1N3SVBZV05fcDEwSk9IZTBOejJ2eTZnWmxMckdyNnUw?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRW1veUhEX2hMal9BOEFqWXZuSXBhZEtjRXNpYlBnaWdpaWJJZEdZNXprODBkMXdxTlc0bjlxVW5HR1VXM1d1cFhkdV9PSFFZT3FNVFJ2REN3d3F4ZDBLWUFaQmpIZDEtZm9zZGYtRWFTWjRDdlV4YjdkcnMtX3lmTkxXdHhVWVRPbnMxclNPZzNNdzh0Y0ZJVzdLZjU?oc=5"
+   },
+   {
+    "region": "JP",
+    "published": "2026-12-24T09:50:00+00:00",
+    "source": "au Webポータル",
+    "tags": [
+     "Robotics",
+     "Chips"
+    ],
+    "title": "ルネサス、「人型ロボット」で新興企業アトムと協業…ロボット向け半導体開発・ロボットを製造現場で活用も",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE00SnBoZWcxLUJSa0Q2QjZQcUlhU3R3ZGZpcDY4WHJzWTd4RHEtT19LZHF4Z1djTGItWWlLNnNydGZZTG1ldlRMd2I5WVhSM2JuTW96QlhPdDFZeko0VjJLRmJHXzZ2NDg0Vi1TS2d3?oc=5"
+   },
+   {
+    "region": "JP",
+    "published": "2026-12-24T09:21:11+00:00",
+    "source": "ライブドアニュース",
+    "tags": [
+     "Robotics",
+     "Chips"
+    ],
+    "title": "アトムとルネサス、ヒューマノイドロボット向け半導体の開発と、製造現場での活用に向けて協業 (2026年12月24日掲載)",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5XTkZxb090QlBwY0NoZnFJRS03aGw5Qmw2cHhPY0FzdElzMGNzZ2piUFk4TjVLTnEzRmpUWi1YOEs2U0VVWVF2UzEtVmRzdjduWkhiTFNua3Zxb0YzUWNYRkxn?oc=5"
    }
   ]
  },
  "industry_primary": {
-  "collected_utc": "2026-12-24T00:52:48+00:00",
+  "collected_utc": "2026-12-24T09:26:39+00:00",
   "items": [
+   {
+    "source": "KR-DART",
+    "region": null,
+    "company": null,
+    "date": "2026-12-24",
+    "title": "(유가)이수페타시스 - 기타경영사항(자율공시) (배당기준일 안내)",
+    "signals": {},
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800864"
+   },
    {
     "source": "CN-CNINFO",
     "region": null,
@@ -748,6 +759,27 @@
     "url": "https://static.cninfo.com.cn/finalpage/2026-12-24/1225740034.PDF"
    },
    {
+    "source": "JP-TDnet",
+    "region": null,
+    "company": null,
+    "date": "2026-12-24",
+    "title": "連結子会社の異動（持分譲渡）に関するお知らせ",
+    "signals": {
+     "capacity": 1,
+     "results": 2
+    },
+    "url": "https://www.release.tdnet.info/inbs/140120261224502344.pdf"
+   },
+   {
+    "source": "JP-TDnet",
+    "region": null,
+    "company": null,
+    "date": "2026-12-24",
+    "title": "自己株式の消却に関するお知らせ",
+    "signals": {},
+    "url": "https://www.release.tdnet.info/inbs/140120261223501203.pdf"
+   },
+   {
     "source": "CN-CNINFO",
     "region": null,
     "company": null,
@@ -759,6 +791,69 @@
     "url": "https://static.cninfo.com.cn/finalpage/2026-12-24/1225739929.PDF"
    },
    {
+    "source": "JP-TDnet",
+    "region": null,
+    "company": null,
+    "date": "2026-12-24",
+    "title": "（開示事項の経過）ベーシック＆グリーン・マテリアルズ事業及びモビリティソリューション事業の分社化に関する検討状況のお知らせ",
+    "signals": {},
+    "url": "https://www.release.tdnet.info/inbs/140120261223502003.pdf"
+   },
+   {
+    "source": "JP-IR",
+    "region": null,
+    "company": null,
+    "date": "2026-12-24",
+    "title": "2026.12.24 経営・事業 使用済み容器包装プラスチックを食品容器包装に循環する新たな挑戦",
+    "signals": {},
+    "url": "https://jp.mitsuichemicals.com/jp/release/2026/2026_1224_1/index.htm"
+   },
+   {
+    "source": "JP-IR",
+    "region": null,
+    "company": null,
+    "date": "2026-12-24",
+    "title": "2026.12.24 経営・事業 【適時開示】（開示事項の経過）ベーシック＆グリーン・マテリアルズ事業及びモビリティソリューション事業の分社化に関する検討状況のお知らせ(PDF : 122.6KB)",
+    "signals": {},
+    "url": "https://jp.mitsuichemicals.com/content/dam/mitsuichemicals/sites/mci/documents/release/2026/261224_4.pdf"
+   },
+   {
+    "source": "JP-IR",
+    "region": null,
+    "company": null,
+    "date": "2026-12-24",
+    "title": "2026.12.24 IR コーポレートガバナンス(PDF : 253.4KB)",
+    "signals": {},
+    "url": "https://jp.mitsuichemicals.com/content/dam/mitsuichemicals/sites/mci/documents/release/2026/governance_261224.pdf"
+   },
+   {
+    "source": "KR-IR",
+    "region": null,
+    "company": null,
+    "date": "2026-12-24",
+    "title": "삼성 TV 플러스, ‘호두까기 인형’·‘난타’로 전 세계 30개국에 K-퍼포먼스 선보인다",
+    "signals": {},
+    "url": "https://news.samsung.com/kr/487224-2"
+   },
+   {
+    "source": "KR-DART",
+    "region": null,
+    "company": null,
+    "date": "2026-12-24",
+    "title": "(유가)SK하이닉스 - 특수관계인과의내부거래",
+    "signals": {},
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000228"
+   },
+   {
+    "source": "KR-DART",
+    "region": null,
+    "company": null,
+    "date": "2026-12-24",
+    "title": "(유가)SK하이닉스 - 특수관계인과의내부거래",
+    "signals": {},
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000206"
+   },
+   {
     "source": "KR-DART",
     "region": null,
     "company": null,
@@ -766,6 +861,33 @@
     "title": "(유가)SK하이닉스 - 투자판단관련주요경영사항",
     "signals": {},
     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800001"
+   },
+   {
+    "source": "KR-DART",
+    "region": null,
+    "company": null,
+    "date": "2026-12-24",
+    "title": "(유가)SK하이닉스 - 동일인등출자계열회사와의상품ㆍ용역거래",
+    "signals": {},
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000239"
+   },
+   {
+    "source": "KR-DART",
+    "region": null,
+    "company": null,
+    "date": "2026-12-24",
+    "title": "(유가)SK하이닉스 - 동일인등출자계열회사와의상품ㆍ용역거래",
+    "signals": {},
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000217"
+   },
+   {
+    "source": "KR-DART",
+    "region": null,
+    "company": null,
+    "date": "2026-12-24",
+    "title": "(유가)SK하이닉스 - 동일인등출자계열회사와의상품ㆍ용역거래",
+    "signals": {},
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000202"
    },
    {
     "source": "CN-CNINFO",
@@ -802,139 +924,19 @@
     "title": "2026年第五次临时股东会决议公告",
     "signals": {},
     "url": "https://static.cninfo.com.cn/finalpage/2026-12-23/1225738768.PDF"
-   },
-   {
-    "source": "KR-IR",
-    "region": null,
-    "company": null,
-    "date": "2026-12-23",
-    "title": "삼성전자 서울 R&D 캠퍼스, 국내 최초 글로벌 스마트빌딩 인증 최고 등급 ‘플래티넘’ 획득",
-    "signals": {},
-    "url": "https://news.samsung.com/kr/%ec%82%bc%ec%84%b1%ec%a0%84%ec%9e%90-%ec%84%9c%ec%9a%b8-rd-%ec%ba%a0%ed%8d%bc%ec%8a%a4-%ea%b5%ad%eb%82%b4-%ec%b5%9c%ec%b4%88-%ea%b8%80%eb%a1%9c%eb%b2%8c-%ec%8a%a4%eb%a7%88%ed%8a%b8%eb%b9%8c"
-   },
-   {
-    "source": "KR-IR",
-    "region": null,
-    "company": null,
-    "date": "2026-12-23",
-    "title": "[인포그래픽] 스마트 TV 10여 년, 삼성전자가 여는 TV의 다음 시대",
-    "signals": {},
-    "url": "https://news.samsung.com/kr/%ec%9d%b8%ed%8f%ac%ea%b7%b8%eb%9e%98%ed%94%bd-%ec%8a%a4%eb%a7%88%ed%8a%b8-tv-10%ec%97%ac-%eb%85%84-%ec%82%bc%ec%84%b1%ec%a0%84%ec%9e%90%ea%b0%80-%ec%97%ac%eb%8a%94-tv%ec%9d%98-%eb%8b%a4%ec%9d%8c"
-   },
-   {
-    "source": "KR-DART",
-    "region": null,
-    "company": null,
-    "date": "2026-12-22",
-    "title": "(유가)이수페타시스 - 소송등의판결ㆍ결정(자율공시:일정금액미만의청구)",
-    "signals": {},
-    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800892"
-   },
-   {
-    "source": "CN-CNINFO",
-    "region": null,
-    "company": null,
-    "date": "2026-12-22",
-    "title": "H股公告-翌日披露報表",
-    "signals": {},
-    "url": "https://static.cninfo.com.cn/finalpage/2026-12-22/1225739482.PDF"
-   },
-   {
-    "source": "JP-TDnet",
-    "region": null,
-    "company": null,
-    "date": "2026-12-22",
-    "title": "臨時株主総会招集のための基準日設定に関するお知らせ",
-    "signals": {},
-    "url": "https://www.release.tdnet.info/inbs/140120261222500633.pdf"
-   },
-   {
-    "source": "CN-CNINFO",
-    "region": null,
-    "company": null,
-    "date": "2026-12-22",
-    "title": "浙江华正新材料股份有限公司2026年第一次临时股东会会议资料",
-    "signals": {
-     "results": 3,
-     "capacity": 5
-    },
-    "url": "https://static.cninfo.com.cn/finalpage/2026-12-22/1225735676.PDF"
-   },
-   {
-    "source": "KR-IR",
-    "region": null,
-    "company": null,
-    "date": "2026-12-22",
-    "title": "삼성전자, CES 2027서 3단 입체음향 사운드바 신제품 공개",
-    "signals": {},
-    "url": "https://news.samsung.com/kr/%ec%82%bc%ec%84%b1%ec%a0%84%ec%9e%90-ces-2027%ec%84%9c-3%eb%8b%a8-%ec%9e%85%ec%b2%b4%ec%9d%8c%ed%96%a5-%ec%82%ac%ec%9a%b4%eb%93%9c%eb%b0%94-%ec%8b%a0%ec%a0%9c%ed%92%88-%ea%b3%b5%ea%b0%9c"
-   },
-   {
-    "source": "KR-IR",
-    "region": null,
-    "company": null,
-    "date": "2026-12-22",
-    "title": "삼성전자 ‘DS온 마음 시네마’ 개최, 반도체 상주 협력사 임직원 가족 6만 명에 영화 선물",
-    "signals": {},
-    "url": "https://news.samsung.com/kr/%ec%82%bc%ec%84%b1%ec%a0%84%ec%9e%90-ds%ec%98%a8-%eb%a7%88%ec%9d%8c-%ec%8b%9c%eb%84%a4%eb%a7%88-%ea%b0%9c%ec%b5%9c-%eb%b0%98%eb%8f%84%ec%b2%b4-%ec%83%81%ec%a3%bc-%ed%98%91%eb%a0%a5"
-   },
-   {
-    "source": "KR-IR",
-    "region": null,
-    "company": null,
-    "date": "2026-12-22",
-    "title": "[영상] ‘더 퍼스트 룩 2027’에서 만날 새로운 경험의 시작, 비스포크 AI",
-    "signals": {},
-    "url": "https://news.samsung.com/kr/%ec%98%81%ec%83%81-%eb%8d%94-%ed%8d%bc%ec%8a%a4%ed%8a%b8-%eb%a3%a9-2027%ec%97%90%ec%84%9c-%eb%a7%8c%eb%82%a0-%ec%83%88%eb%a1%9c%ec%9a%b4-%ea%b2%bd%ed%97%98%ec%9d%98-%ec%8b%9c"
-   },
-   {
-    "source": "KR-IR",
-    "region": null,
-    "company": null,
-    "date": "2026-12-22",
-    "title": "[기고문] 삶의 진정한 동반자가 되기 위한 조건, 신뢰",
-    "signals": {},
-    "url": "https://news.samsung.com/kr/%ea%b8%b0%ea%b3%a0%eb%ac%b8-%ec%82%b6%ec%9d%98-%ec%a7%84%ec%a0%95%ed%95%9c-%eb%8f%99%eb%b0%98%ec%9e%90%ea%b0%80-%eb%90%98%ea%b8%b0-%ec%9c%84%ed%95%9c-%ec%a1%b0%ea%b1%b4-%ec%8b%a0%eb%a2%b0"
-   },
-   {
-    "source": "KR-IR",
-    "region": null,
-    "company": null,
-    "date": "2026-12-22",
-    "title": "[CES 2027 혁신상 수상작] LPDDR5X SOCAMM2: 저전력 모바일 메모리 기반 컴팩트 AI 서버용 모듈",
-    "signals": {},
-    "url": "https://news.samsung.com/kr/ces-2027-%ed%98%81%ec%8b%a0%ec%83%81-%ec%88%98%ec%83%81%ec%9e%91-lpddr5x-socamm2-%ec%a0%80%ec%a0%84%eb%a0%a5-%eb%aa%a8%eb%b0%94%ec%9d%bc-%eb%a9%94%eb%aa%a8%eb%a6%ac-%ea%b8%b0%eb%b0%98-%ec%bb%b4"
-   },
-   {
-    "source": "KR-DART",
-    "region": null,
-    "company": null,
-    "date": "2026-12-22",
-    "title": "(유가)SK하이닉스 - 특수관계인에대한증여",
-    "signals": {},
-    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000515"
-   },
-   {
-    "source": "KR-DART",
-    "region": null,
-    "company": null,
-    "date": "2026-12-22",
-    "title": "(유가)SK하이닉스 - 특수관계인에대한부동산임대",
-    "signals": {},
-    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000511"
    }
   ]
  },
  "corp_radar": {
-  "news_date": "20261222",
+  "news_date": "20261223",
   "insider_date": "20261223",
   "summary": {}
  },
  "ai_ir": {
-  "checked_utc": "2026-12-23T16:50:31+00:00",
+  "checked_utc": "2026-12-24T01:45:34+00:00",
   "status_counts": {
-   "behind": 20,
-   "unverified": 2
+   "behind": 21,
+   "unverified": 1
   }
  }
 }
