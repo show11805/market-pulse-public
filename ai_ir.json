@@ -1,7 +1,7 @@
 {
  "version": 1,
- "checked_utc": "2026-12-25T01:37:48+00:00",
- "financial_snapshot_utc": "2026-12-25T01:37:13+00:00",
+ "checked_utc": "2026-12-25T16:46:36+00:00",
+ "financial_snapshot_utc": "2026-12-25T16:46:02+00:00",
  "issuers": {
   "MSFT": {
    "index": "https://www.microsoft.com/en-us/investor/default",
@@ -17,7 +17,7 @@
     "kind": "results",
     "period_basis": "reviewed_reference",
     "documents": [],
-    "checked_utc": "2026-12-25T01:37:48+00:00"
+    "checked_utc": "2026-12-25T16:46:36+00:00"
    },
    "latest_filing_month": "2026-06",
    "latest_metric_month": "2026-06",
@@ -46,7 +46,7 @@
      "kind": "results",
      "period_basis": "reviewed_reference",
      "documents": [],
-     "checked_utc": "2026-12-25T01:37:48+00:00"
+     "checked_utc": "2026-12-25T16:46:36+00:00"
     },
     {
      "title": "Microsoft Fiscal Year 2027 First Quarter Earnings Conference Call Your Privacy Choices Opt-Out Icon Your Privacy Choices Opt-Out Icon",
@@ -72,7 +72,7 @@
     "kind": "results",
     "period_basis": "reviewed_reference",
     "documents": [],
-    "checked_utc": "2026-12-25T01:37:48+00:00"
+    "checked_utc": "2026-12-25T16:46:36+00:00"
    },
    "latest_filing_month": "2026-06",
    "latest_metric_month": "2026-06",
@@ -99,7 +99,7 @@
      "kind": "results",
      "period_basis": "reviewed_reference",
      "documents": [],
-     "checked_utc": "2026-12-25T01:37:48+00:00"
+     "checked_utc": "2026-12-25T16:46:36+00:00"
     },
     {
      "title": "Amazon.com, Inc. - Amazon.com Announces Third Quarter Results News release details",
@@ -161,7 +161,7 @@
     "documents": [
      "https://s206.q4cdn.com/479360582/files/doc_news/2026/Oct/28/attachments/2026q3-alphabet-earnings-release.pdf"
     ],
-    "checked_utc": "2026-12-25T01:37:48+00:00"
+    "checked_utc": "2026-12-25T16:46:36+00:00"
    },
    "latest_filing_month": "2026-06",
    "latest_metric_month": "2026-06",
@@ -190,7 +190,7 @@
      "documents": [
       "https://s206.q4cdn.com/479360582/files/doc_news/2026/Oct/28/attachments/2026q3-alphabet-earnings-release.pdf"
      ],
-     "checked_utc": "2026-12-25T01:37:48+00:00"
+     "checked_utc": "2026-12-25T16:46:36+00:00"
     }
    ]
   },
@@ -208,7 +208,7 @@
     "documents": [
      "https://s21.q4cdn.com/399680738/files/doc_news/Meta-Reports-Third-Quarter-2026-Results-2026.pdf"
     ],
-    "checked_utc": "2026-12-25T01:37:48+00:00"
+    "checked_utc": "2026-12-25T16:46:36+00:00"
    },
    "latest_filing_month": "2026-06",
    "latest_metric_month": "2026-06",
@@ -245,7 +245,7 @@
      "documents": [
       "https://s21.q4cdn.com/399680738/files/doc_news/Meta-Reports-Third-Quarter-2026-Results-2026.pdf"
      ],
-     "checked_utc": "2026-12-25T01:37:48+00:00"
+     "checked_utc": "2026-12-25T16:46:36+00:00"
     },
     {
      "title": "Meta - Meta Announces Quarterly Cash Dividend Learn More",
@@ -322,7 +322,7 @@
      "kind": "results",
      "period_basis": "reviewed_reference",
      "documents": [],
-     "checked_utc": "2026-12-25T01:37:48+00:00"
+     "checked_utc": "2026-12-25T16:46:36+00:00"
     },
     {
      "title": "Oracle - Oracle Announces Q1 Results Driven by Triple Digit Growth in Cloud Infrastructure Revenues News details",
@@ -362,7 +362,7 @@
     "documents": [
      "https://s205.q4cdn.com/611413639/files/doc_news/Dominion-Energy-Announces-Third-Quarter-2026-Results-2026.pdf"
     ],
-    "checked_utc": "2026-12-25T01:37:48+00:00"
+    "checked_utc": "2026-12-25T16:46:36+00:00"
    },
    "latest_filing_month": "2026-06",
    "latest_metric_month": "2026-06",
@@ -389,7 +389,7 @@
      "documents": [
       "https://s205.q4cdn.com/611413639/files/doc_news/Dominion-Energy-Announces-Third-Quarter-2026-Results-2026.pdf"
      ],
-     "checked_utc": "2026-12-25T01:37:48+00:00"
+     "checked_utc": "2026-12-25T16:46:36+00:00"
     }
    ]
   },
@@ -407,7 +407,7 @@
     "kind": "results",
     "period_basis": "reviewed_reference",
     "documents": [],
-    "checked_utc": "2026-12-25T01:37:48+00:00"
+    "checked_utc": "2026-12-25T16:46:36+00:00"
    },
    "latest_filing_month": "2026-06",
    "latest_metric_month": "2026-06",
@@ -430,7 +430,7 @@
      "kind": "results",
      "period_basis": "reviewed_reference",
      "documents": [],
-     "checked_utc": "2026-12-25T01:37:48+00:00"
+     "checked_utc": "2026-12-25T16:46:36+00:00"
     },
     {
      "title": "Duke Energy reports second-quarter 2026 financial results | Duke Energy | News Center Duke Energy reports second-quarter 2026 financial results",
@@ -466,7 +466,7 @@
     "kind": "results",
     "period_basis": "reviewed_reference",
     "documents": [],
-    "checked_utc": "2026-12-25T01:37:48+00:00"
+    "checked_utc": "2026-12-25T16:46:36+00:00"
    },
    "latest_filing_month": "2026-06",
    "latest_metric_month": "2026-06",
@@ -491,7 +491,7 @@
      "kind": "results",
      "period_basis": "reviewed_reference",
      "documents": [],
-     "checked_utc": "2026-12-25T01:37:48+00:00"
+     "checked_utc": "2026-12-25T16:46:36+00:00"
     }
    ]
   },
@@ -507,7 +507,7 @@
     "kind": "results",
     "period_basis": "reviewed_reference",
     "documents": [],
-    "checked_utc": "2026-12-25T01:37:48+00:00"
+    "checked_utc": "2026-12-25T16:46:36+00:00"
    },
    "latest_filing_month": "2026-06",
    "latest_metric_month": "2026-06",
@@ -562,7 +562,7 @@
      "kind": "results",
      "period_basis": "reviewed_reference",
      "documents": [],
-     "checked_utc": "2026-12-25T01:37:48+00:00"
+     "checked_utc": "2026-12-25T16:46:36+00:00"
     },
     {
      "title": "Vistra Reports Third Quarter 2026 Results :: Vistra Corp. (VST) Vistra Reports Third Quarter 2026 Results",
@@ -600,7 +600,7 @@
     "documents": [
      "https://investors.quantaservices.com/_assets/_98eaf7cba09136968915acefd9595c79/quantaservices/db/917/10556/operational_and_financial_commentary/PWR_09-30-2026_ER_Operational_and_Financial_Summary.pdf"
     ],
-    "checked_utc": "2026-12-25T01:37:48+00:00"
+    "checked_utc": "2026-12-25T16:46:36+00:00"
    },
    "latest_filing_month": "2026-06",
    "latest_metric_month": "2026-06",
@@ -639,7 +639,7 @@
      "documents": [
       "https://investors.quantaservices.com/_assets/_98eaf7cba09136968915acefd9595c79/quantaservices/db/917/10556/operational_and_financial_commentary/PWR_09-30-2026_ER_Operational_and_Financial_Summary.pdf"
      ],
-     "checked_utc": "2026-12-25T01:37:48+00:00"
+     "checked_utc": "2026-12-25T16:46:36+00:00"
     },
     {
      "title": "Quanta Services Announces Quarterly Cash Dividend :: Quanta Services, Inc. (PWR) Quanta Services Announces Quarterly Cash Dividend",
@@ -680,7 +680,7 @@
     "kind": "results",
     "period_basis": "reviewed_reference",
     "documents": [],
-    "checked_utc": "2026-12-25T01:37:48+00:00"
+    "checked_utc": "2026-12-25T16:46:36+00:00"
    },
    "latest_filing_month": "2026-06",
    "latest_metric_month": "2026-06",
@@ -707,7 +707,7 @@
      "kind": "results",
      "period_basis": "reviewed_reference",
      "documents": [],
-     "checked_utc": "2026-12-25T01:37:48+00:00"
+     "checked_utc": "2026-12-25T16:46:36+00:00"
     },
     {
      "title": "EMCOR Group, Inc. Sets Third Quarter 2026 Earnings Release Date And Webcast :: EMCOR Group, Inc. EMCOR Group, Inc. Sets Third Quarter 2026 Earnings Release Date And Webcast",
@@ -835,7 +835,7 @@
     "documents": [
      "https://s205.q4cdn.com/554782763/files/content_files/Vertiv-Third-Quarter-2026-Earnings-Release.pdf"
     ],
-    "checked_utc": "2026-12-25T01:37:48+00:00"
+    "checked_utc": "2026-12-25T16:46:36+00:00"
    },
    "latest_filing_month": "2026-06",
    "latest_metric_month": "2026-06",
@@ -866,7 +866,7 @@
      "documents": [
       "https://s205.q4cdn.com/554782763/files/content_files/Vertiv-Third-Quarter-2026-Earnings-Release.pdf"
      ],
-     "checked_utc": "2026-12-25T01:37:48+00:00"
+     "checked_utc": "2026-12-25T16:46:36+00:00"
     },
     {
      "title": "Vertiv Holdings Co. - Vertiv Reports Strong Third Quarter 2026 with Net Sales Growth of 61%, Organic Orders Growth over 100% and Diluted EPS Growth of 91% (Adjusted Diluted EPS Growth of 78%); Raises Full Year 2026 Guida",
@@ -1018,7 +1018,6 @@
    "index_candidates": 208,
    "errors": [
     "reference:ReadTimeout",
-    "item:ValueError",
     "item:ValueError"
    ],
    "latest_known": {
@@ -1076,7 +1075,7 @@
      "kind": "results",
      "period_basis": "issuer_text",
      "documents": [],
-     "checked_utc": "2026-12-24T01:45:34+00:00"
+     "checked_utc": "2026-12-25T16:46:36+00:00"
     },
     {
      "title": "Press releases",
@@ -1112,7 +1111,7 @@
     "kind": "results",
     "period_basis": "reviewed_reference",
     "documents": [],
-    "checked_utc": "2026-12-25T01:37:48+00:00"
+    "checked_utc": "2026-12-25T16:46:36+00:00"
    },
    "latest_filing_month": "2026-06",
    "latest_metric_month": "2026-06",
@@ -1141,7 +1140,7 @@
      "kind": "results",
      "period_basis": "reviewed_reference",
      "documents": [],
-     "checked_utc": "2026-12-25T01:37:48+00:00"
+     "checked_utc": "2026-12-25T16:46:36+00:00"
     },
     {
      "title": "Super Micro Computer, Inc. - Supermicro Announces First Quarter of Fiscal Year 2027 Financial Results News Details",
@@ -1167,7 +1166,7 @@
     "kind": "results",
     "period_basis": "reviewed_reference",
     "documents": [],
-    "checked_utc": "2026-12-25T01:37:48+00:00"
+    "checked_utc": "2026-12-25T16:46:36+00:00"
    },
    "latest_filing_month": "2026-07",
    "latest_metric_month": "2026-07",
@@ -1194,7 +1193,7 @@
      "kind": "results",
      "period_basis": "reviewed_reference",
      "documents": [],
-     "checked_utc": "2026-12-25T01:37:48+00:00"
+     "checked_utc": "2026-12-25T16:46:36+00:00"
     }
    ]
   },
@@ -1212,7 +1211,7 @@
     "documents": [
      "https://ir.amd.com/financial-information/sec-filings/content/0000002488-26-000191/0000002488-26-000191.pdf"
     ],
-    "checked_utc": "2026-12-25T01:37:48+00:00"
+    "checked_utc": "2026-12-25T16:46:36+00:00"
    },
    "latest_filing_month": "2026-06",
    "latest_metric_month": "2026-06",
@@ -1281,7 +1280,7 @@
      "documents": [
       "https://ir.amd.com/financial-information/sec-filings/content/0000002488-26-000191/0000002488-26-000191.pdf"
      ],
-     "checked_utc": "2026-12-25T01:37:48+00:00"
+     "checked_utc": "2026-12-25T16:46:36+00:00"
     },
     {
      "title": "AMD and Meta Advance Strategic Partnership to Power Meta’s Superintelligence Infrastructure :: Advanced Micro Devices, Inc. (AMD) AMD and Meta Advance Strategic Partnership to Power Meta’s Superintelligence Infrastructur",
@@ -1317,7 +1316,7 @@
     "kind": "results",
     "period_basis": "reviewed_reference",
     "documents": [],
-    "checked_utc": "2026-12-25T01:37:48+00:00"
+    "checked_utc": "2026-12-25T16:46:36+00:00"
    },
    "latest_filing_month": "2026-06",
    "latest_metric_month": "2026-06",
@@ -1342,7 +1341,7 @@
      "kind": "results",
      "period_basis": "reviewed_reference",
      "documents": [],
-     "checked_utc": "2026-12-25T01:37:48+00:00"
+     "checked_utc": "2026-12-25T16:46:36+00:00"
     },
     {
      "title": "Equinix Reports Third-Quarter Results and Raises 2026 Guidance :: Equinix, Inc. (EQIX) Press Releases Equinix Reports Third-Quarter Results and Raises 2026 Guidance Follow us on LinkedIn Follow us on Twitter Subscribe ou",
@@ -1371,7 +1370,7 @@
     "kind": "results",
     "period_basis": "issuer_backup",
     "documents": [],
-    "checked_utc": "2026-12-25T01:37:48+00:00"
+    "checked_utc": "2026-12-25T16:46:36+00:00"
    },
    "latest_filing_month": "2026-06",
    "latest_metric_month": "2026-06",
@@ -1404,7 +1403,7 @@
      "kind": "results",
      "period_basis": "issuer_backup",
      "documents": [],
-     "checked_utc": "2026-12-25T01:37:48+00:00"
+     "checked_utc": "2026-12-25T16:46:36+00:00"
     },
     {
      "title": "Digital Realty Reports Third Quarter 2026 Results | Thu, 10/29/2026 - 16:06 Release Details",
@@ -1440,7 +1439,7 @@
     "kind": "results",
     "period_basis": "reviewed_reference",
     "documents": [],
-    "checked_utc": "2026-12-25T01:37:48+00:00"
+    "checked_utc": "2026-12-25T16:46:36+00:00"
    },
    "latest_filing_month": "2026-06",
    "latest_metric_month": "2026-06",
@@ -1465,7 +1464,7 @@
      "kind": "results",
      "period_basis": "reviewed_reference",
      "documents": [],
-     "checked_utc": "2026-12-25T01:37:48+00:00"
+     "checked_utc": "2026-12-25T16:46:36+00:00"
     },
     {
      "title": "CoreWeave - CoreWeave Reports Strong Third Quarter 2026 Results News Details",
