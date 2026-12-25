@@ -1,5 +1,5 @@
 {
-  "generated_at_taipei": "2026-12-26T01:13:49+08:00",
+  "generated_at_taipei": "2026-12-26T07:38:13+08:00",
   "mode": "all",
   "yahoo": {
     "us_indices": [
@@ -922,87 +922,8 @@
     },
     "mops_watchlist": {
       "twse": {
-        "total_count": 162,
-        "watchlist_hits": [
-          {
-            "出表日期": "1151225",
-            "發言日期": "1151224",
-            "發言時間": "154049",
-            "公司代號": "3044",
-            "公司名稱": "健鼎",
-            "主旨 ": "代子公司TRIPOD VIETNAM (CHAUDUC) ELECTRONIC COMPANY LIMITED公告取得機器設備",
-            "符合條款": "第20款",
-            "事實發生日": "1151224",
-            "說明": "1.標的物之名稱及性質（如坐落台中市北區ＸＸ段ＸＸ小段土地）:\r\n供營業用之機器設備。\r\n2.事實發生日:115/12/24~115/12/24\r\n3.董事會通過日期: 不適用\r\n4.其他核決日期:\r\n核決層級:董事長\r\n民國115年12月24日\r\n5.交易單位數量（如ＸＸ平方公尺，折合ＸＸ坪）、每單位價格及交易總金額:\r\n交易數量一批。\n交易總金額折合新台幣511,741仟元。\r\n6.交易相對人及其與公司之關係（交易相對人如屬自然人，且非公司之關\r\n係人者，得免揭露其姓名）:\r\n交易相對人：廣德東威科技有限公司\n與公司之關係：無\r\n7.交易相對人為關係人者，並應公告選定關係人為交易對象之原因及前次移轉之\r\n所有人、前次移轉之所有人與公司及交易相對人間相互之關係、前次移轉日期\r\n及移轉金額:\r\n選定關係人為交易對象之原因：不適用。\n前次移轉之所有人、移轉價格及取得日期：不適用。\r\n8.交易標的最近五年內所有權人曾為公司之關係人者，尚應公告關係\r\n人之取得及處分日期、價格及交易當時與公司之關係:\r\n不適用\r\n9.預計處分利益（或損失）（取得資產者不適用）（遞延者應列表說明\r\n認列情形）:\r\n不適用\r\n10.交付或付款條件（含付款期間及金額）、契約限制條款及其他重要約定\r\n事項:\r\n依訂單條件付款。\r\n11.本次交易之決定方式（如招標、比價或議價）、價格決定之參考依據及\r\n決策單位:\r\n交易決定方式：比價或議價。\n價格決定參考依據：依市場行情。\n決策單位：依內部核決權限辦理。\r\n12.專業估價者事務所或公司名稱及其估價金額:\r\n不適用。\r\n13.專業估價師姓名:\r\n不適用。\r\n14.專業估價師開業證書字號:\r\n不適用。\r\n15.估價報告是否為限定價格、特定價格或特殊價格:否或不適用\r\n16.是否尚未取得估價報告:否或不適用\r\n17.尚未取得估價報告之原因:\r\n不適用\r\n18.估價結果有重大差異時，其差異原因及會計師意見:\r\n不適用。\r\n19.會計師事務所名稱:\r\n不適用。\r\n20.會計師姓名:\r\n不適用。\r\n21.會計師開業證書字號:\r\n不適用。\r\n22.經紀人及經紀費用:\r\n不適用。\r\n23.取得或處分之具體目的或用途:\r\n供營業使用之機器設備。\r\n24.本次交易表示異議之董事之意見:\r\n不適用。\r\n25.本次交易為關係人交易:否\r\n26.監察人承認或審計委員會同意日期:\r\n不適用(該公司未設置監察人或審計委員會)\r\n27.本次交易係向關係人取得不動產或其使用權資產:否\r\n28.依「公開發行公司取得或處分資產處理準則」第十六條規定\r\n評估之價格:不適用\r\n29.依前項評估之價格較交易價格為低者，依同準則第十七條規\r\n定評估之價格:不適用\r\n30.前已就同一件事件發布重大訊息日期: 不適用\r\n31.其他敘明事項:\r\n依115/12/22台灣銀行美金對台幣收盤中價匯率33.125計算。",
-            "SecuritiesCompanyCode": "3044",
-            "Date": null
-          },
-          {
-            "出表日期": "1151225",
-            "發言日期": "1151224",
-            "發言時間": "161121",
-            "公司代號": "6442",
-            "公司名稱": "光聖",
-            "主旨 ": "公告本公司向金融監督管理委員會\r\n申請撤銷辦理115年度海外存託憑證",
-            "符合條款": "第51款",
-            "事實發生日": "1151224",
-            "說明": "1.事實發生日:115/12/24\n2.公司名稱:光紅建聖股份有限公司\n3.與公司關係(請輸入本公司或子公司):本公司\n4.相互持股比例:不適用\n5.發生緣由:\n(1)本公司申報募集與發行115年度現金增資發行新股參與發行海外存託憑證案，業經\n金融監督管理委員會115年8月11日金管證發字第1150351373號函申報生效在案，並經\n金融監督管理委員會115年11月2日金管證發字第1150359344號核准延長募集期間至\n116年2月10日。\n(2)茲因考量國外資本市場市況波動劇烈影響、募資環境變化及維護公司股東權益，依據\n本公司115年6月3日董事會決議授權董事長全權處理相關事宜，擬向金融監督管理委員會\n提出撤銷本次現金增資發行新股參與發行海外存託憑證案，以維護本公司最大利益及股\n東權益。\n6.因應措施:變動後對公司財務業務無重大影響，其資金需求將改以自有資金或其他方式\n支應。\n7.其他應敘明事項(若事件發生或決議之主體係屬公開發行以上公司，本則重大訊息同時\n  符合證券交易法施行細則第7條第9款所定對股東權益或證券價格有重大影響之事項):\n無。",
-            "SecuritiesCompanyCode": "6442",
-            "Date": null
-          },
-          {
-            "出表日期": "1151225",
-            "發言日期": "1151224",
-            "發言時間": "182148",
-            "公司代號": "4958",
-            "公司名稱": "臻鼎-KY",
-            "主旨 ": "代子公司禮鼎半導體科技秦皇島有限公司公告資金貸與額度案",
-            "符合條款": "第23款",
-            "事實發生日": "1151224",
-            "說明": "1.事實發生日:115/12/24\r\n2.接受資金貸與之:\r\n(1)公司名稱:禮鼎半導體科技(深圳)股份有限公司\r\n(2)與資金貸與他人公司之關係:\r\n關聯企業\r\n(3)資金貸與之限額(仟元):2,971,780\r\n(4)原資金貸與之餘額(仟元):1,474,440\r\n(5)本次新增資金貸與之金額(仟元):1,474,440\r\n(6)是否為董事會授權董事長對同一貸與對象分次撥貸或循環動用之資金貸與:是\r\n(7)迄事實發生日止資金貸與餘額(仟元):2,948,880\r\n(8)本次新增資金貸與之原因:\r\n董事會通過2027年度資金貸與額度\r\n3.接受資金貸與公司所提供擔保品之:\r\n(1)內容:\r\n無\r\n(2)價值(仟元):0\r\n4.接受資金貸與公司最近期財務報表之:\r\n(1)資本(仟元):4,160,597\r\n(2)累積盈虧金額(仟元):2,161,430\r\n5.計息方式:\r\n按合約規定\r\n6.還款之:\r\n(1)條件:\r\n按合約規定\r\n(2)日期:\r\n按合約規定\r\n7.迄事實發生日為止，資金貸與餘額(仟元):\r\n2,948,880\r\n8.迄事實發生日為止，資金貸與餘額占公開發行公司最近期財務報表淨值之比率:\r\n1.76\r\n9.公司貸與他人資金之來源:\r\n子公司本身\r\n10.其他應敘明事項:\r\n(1)董事會通過2027年短期資金貸與額度CNY3億元。\r\n(2)折算匯率: CNY/TWD 4.9148。",
-            "SecuritiesCompanyCode": "4958",
-            "Date": null
-          },
-          {
-            "出表日期": "1151225",
-            "發言日期": "1151224",
-            "發言時間": "182200",
-            "公司代號": "4958",
-            "公司名稱": "臻鼎-KY",
-            "主旨 ": "代子公司慶鼎精密電子(淮安)有限公司公告取得機器設備",
-            "符合條款": "第20款",
-            "事實發生日": "1151224",
-            "說明": "1.標的物之名稱及性質（如坐落台中市北區ＸＸ段ＸＸ小段土地）:\r\n機器設備\r\n2.事實發生日:115/11/19~115/12/24\r\n3.董事會通過日期: 不適用\r\n4.其他核決日期:\r\n核決層級:總經理核決\r\n民國115年12月24日\r\n5.交易單位數量（如ＸＸ平方公尺，折合ＸＸ坪）、每單位價格及交易總金額:\r\n交易數量:一批\n交易總金額:新台幣1,233,405,904元\r\n6.交易相對人及其與公司之關係（交易相對人如屬自然人，且非公司之關\r\n係人者，得免揭露其姓名）:\r\n交易相對人:NANJING TA LIANG TECHNOLOGY CO., LTD.\n與公司之關係:無\r\n7.交易相對人為關係人者，並應公告選定關係人為交易對象之原因及前次移轉之\r\n所有人、前次移轉之所有人與公司及交易相對人間相互之關係、前次移轉日期\r\n及移轉金額:\r\n不適用\r\n8.交易標的最近五年內所有權人曾為公司之關係人者，尚應公告關係\r\n人之取得及處分日期、價格及交易當時與公司之關係:\r\n不適用\r\n9.預計處分利益（或損失）（取得資產者不適用）（遞延者應列表說明\r\n認列情形）:\r\n不適用\r\n10.交付或付款條件（含付款期間及金額）、契約限制條款及其他重要約定\r\n事項:\r\n依採購合約規定\r\n11.本次交易之決定方式（如招標、比價或議價）、價格決定之參考依據及\r\n決策單位:\r\n交易決定方式:比價及議價\n價格決定之參考依據:依市場行情\n決策單位:依公司核決權限決定\r\n12.專業估價者事務所或公司名稱及其估價金額:\r\n不適用\r\n13.專業估價師姓名:\r\n不適用\r\n14.專業估價師開業證書字號:\r\n不適用\r\n15.估價報告是否為限定價格、特定價格或特殊價格:否或不適用\r\n16.是否尚未取得估價報告:否或不適用\r\n17.尚未取得估價報告之原因:\r\n不適用\r\n18.估價結果有重大差異時，其差異原因及會計師意見:\r\n不適用\r\n19.會計師事務所名稱:\r\n不適用\r\n20.會計師姓名:\r\n不適用\r\n21.會計師開業證書字號:\r\n不適用\r\n22.經紀人及經紀費用:\r\n無\r\n23.取得或處分之具體目的或用途:\r\n供營業使用\r\n24.本次交易表示異議之董事之意見:\r\n不適用\r\n25.本次交易為關係人交易:否\r\n26.監察人承認或審計委員會同意日期:\r\n不適用\r\n27.本次交易係向關係人取得不動產或其使用權資產:否\r\n28.依「公開發行公司取得或處分資產處理準則」第十六條規定\r\n評估之價格:不適用\r\n29.依前項評估之價格較交易價格為低者，依同準則第十七條規\r\n定評估之價格:不適用\r\n30.前已就同一件事件發布重大訊息日期: 不適用\r\n31.其他敘明事項:\r\n無",
-            "SecuritiesCompanyCode": "4958",
-            "Date": null
-          },
-          {
-            "出表日期": "1151225",
-            "發言日期": "1151224",
-            "發言時間": "182231",
-            "公司代號": "4958",
-            "公司名稱": "臻鼎-KY",
-            "主旨 ": "代子公司禮鼎半導體科技(深圳)股份有限公司公告取得機器設備",
-            "符合條款": "第20款",
-            "事實發生日": "1151224",
-            "說明": "1.標的物之名稱及性質（如坐落台中市北區ＸＸ段ＸＸ小段土地）:\r\n機器設備\r\n2.事實發生日:115/12/23~115/12/24\r\n3.董事會通過日期: 不適用\r\n4.其他核決日期:\r\n核決層級:總經理核決\r\n民國115年12月24日\r\n5.交易單位數量（如ＸＸ平方公尺，折合ＸＸ坪）、每單位價格及交易總金額:\r\n交易數量:一批\n交易總金額:新台幣1,189,836,000元\r\n6.交易相對人及其與公司之關係（交易相對人如屬自然人，且非公司之關\r\n係人者，得免揭露其姓名）:\r\n交易相對人:TAKEWIN INTERNATIONAL (HK) LIMITED\n與公司之關係:無\r\n7.交易相對人為關係人者，並應公告選定關係人為交易對象之原因及前次移轉之\r\n所有人、前次移轉之所有人與公司及交易相對人間相互之關係、前次移轉日期\r\n及移轉金額:\r\n不適用\r\n8.交易標的最近五年內所有權人曾為公司之關係人者，尚應公告關係\r\n人之取得及處分日期、價格及交易當時與公司之關係:\r\n不適用\r\n9.預計處分利益（或損失）（取得資產者不適用）（遞延者應列表說明\r\n認列情形）:\r\n不適用\r\n10.交付或付款條件（含付款期間及金額）、契約限制條款及其他重要約定\r\n事項:\r\n依採購合約規定\r\n11.本次交易之決定方式（如招標、比價或議價）、價格決定之參考依據及\r\n決策單位:\r\n交易決定方式:比價及議價\n價格決定之參考依據:依市場行情\n決策單位:依公司核決權限決定\r\n12.專業估價者事務所或公司名稱及其估價金額:\r\n不適用\r\n13.專業估價師姓名:\r\n不適用\r\n14.專業估價師開業證書字號:\r\n不適用\r\n15.估價報告是否為限定價格、特定價格或特殊價格:否或不適用\r\n16.是否尚未取得估價報告:否或不適用\r\n17.尚未取得估價報告之原因:\r\n不適用\r\n18.估價結果有重大差異時，其差異原因及會計師意見:\r\n不適用\r\n19.會計師事務所名稱:\r\n不適用\r\n20.會計師姓名:\r\n不適用\r\n21.會計師開業證書字號:\r\n不適用\r\n22.經紀人及經紀費用:\r\n無\r\n23.取得或處分之具體目的或用途:\r\n供營業使用\r\n24.本次交易表示異議之董事之意見:\r\n不適用\r\n25.本次交易為關係人交易:否\r\n26.監察人承認或審計委員會同意日期:\r\n不適用\r\n27.本次交易係向關係人取得不動產或其使用權資產:否\r\n28.依「公開發行公司取得或處分資產處理準則」第十六條規定\r\n評估之價格:不適用\r\n29.依前項評估之價格較交易價格為低者，依同準則第十七條規\r\n定評估之價格:不適用\r\n30.前已就同一件事件發布重大訊息日期: 不適用\r\n31.其他敘明事項:\r\n無",
-            "SecuritiesCompanyCode": "4958",
-            "Date": null
-          },
-          {
-            "出表日期": "1151225",
-            "發言日期": "1151224",
-            "發言時間": "190427",
-            "公司代號": "3189",
-            "公司名稱": "景碩",
-            "主旨 ": "本公司訂購機器設備公告",
-            "符合條款": "第20款",
-            "事實發生日": "1151224",
-            "說明": "1.標的物之名稱及性質（如坐落台中市北區ＸＸ段ＸＸ小段土地）:\r\n機器設備\r\n2.事實發生日:115/8/25~115/12/24\r\n3.董事會通過日期: 不適用\r\n4.其他核決日期:\r\n核決層級:董事長\r\n民國115年12月24日\r\n5.交易單位數量（如ＸＸ平方公尺，折合ＸＸ坪）、每單位價格及交易總金額:\r\n一批，總計新台幣1,615,416仟元\n(依上述事實發生日期累計訂單總金額)\r\n6.交易相對人及其與公司之關係（交易相對人如屬自然人，且非公司之關\r\n係人者，得免揭露其姓名）:\r\nNikko-Materials Co., Ltd，非關係人\r\n7.交易相對人為關係人者，並應公告選定關係人為交易對象之原因及前次移轉之\r\n所有人、前次移轉之所有人與公司及交易相對人間相互之關係、前次移轉日期\r\n及移轉金額:\r\n不適用\r\n8.交易標的最近五年內所有權人曾為公司之關係人者，尚應公告關係\r\n人之取得及處分日期、價格及交易當時與公司之關係:\r\n不適用\r\n9.預計處分利益（或損失）（取得資產者不適用）（遞延者應列表說明\r\n認列情形）:\r\n不適用\r\n10.交付或付款條件（含付款期間及金額）、契約限制條款及其他重要約定\r\n事項:\r\n依合約付款條件\r\n11.本次交易之決定方式（如招標、比價或議價）、價格決定之參考依據及\r\n決策單位:\r\n比價及議價，依本公司核決權限規定辦理\r\n12.專業估價者事務所或公司名稱及其估價金額:\r\n不適用\r\n13.專業估價師姓名:\r\n不適用\r\n14.專業估價師開業證書字號:\r\n不適用\r\n15.估價報告是否為限定價格、特定價格或特殊價格:否或不適用\r\n16.是否尚未取得估價報告:是\r\n17.尚未取得估價報告之原因:\r\n不適用\r\n18.估價結果有重大差異時，其差異原因及會計師意見:\r\n不適用\r\n19.會計師事務所名稱:\r\n不適用\r\n20.會計師姓名:\r\n不適用\r\n21.會計師開業證書字號:\r\n不適用\r\n22.經紀人及經紀費用:\r\n無\r\n23.取得或處分之具體目的或用途:\r\n供生產用\r\n24.本次交易表示異議之董事之意見:\r\n不適用\r\n25.本次交易為關係人交易:否\r\n26.監察人承認或審計委員會同意日期:\r\n不適用\r\n27.本次交易係向關係人取得不動產或其使用權資產:否\r\n28.依「公開發行公司取得或處分資產處理準則」第十六條規定\r\n評估之價格:不適用\r\n29.依前項評估之價格較交易價格為低者，依同準則第十七條規\r\n定評估之價格:不適用\r\n30.前已就同一件事件發布重大訊息日期: 不適用\r\n31.其他敘明事項:\r\n無",
-            "SecuritiesCompanyCode": "3189",
-            "Date": null
-          }
-        ]
+        "total_count": 2,
+        "watchlist_hits": []
       },
       "tpex": {
         "total_count": 79,
@@ -1184,7 +1105,7 @@
     ]
   },
   "tdcc_watchlist": {
-    "error": "curl failed (28): curl: (28) Connection timed out after 45001 milliseconds"
+    "error": "curl failed (28): curl: (28) Connection timed out after 45000 milliseconds"
   },
   "sec_recent": {
     "cutoff_date": "2026-12-18",
@@ -1267,7 +1188,7 @@
       "fetch": "ok"
     },
     "mops_watchlist.twse": {
-      "as_of": "2026-12-24",
+      "as_of": "2026-12-25",
       "expected": null,
       "status": "dated",
       "retried": true,
@@ -1282,27 +1203,27 @@
     },
     "us_indices.^DJI": {
       "as_of": "2026-12-24",
-      "expected": "2026-12-24",
-      "status": "ok",
-      "retried": false
+      "expected": "2026-12-25",
+      "status": "older",
+      "retried": true
     },
     "us_indices.^GSPC": {
       "as_of": "2026-12-24",
-      "expected": "2026-12-24",
-      "status": "ok",
-      "retried": false
+      "expected": "2026-12-25",
+      "status": "older",
+      "retried": true
     },
     "us_indices.^IXIC": {
       "as_of": "2026-12-24",
-      "expected": "2026-12-24",
-      "status": "ok",
-      "retried": false
+      "expected": "2026-12-25",
+      "status": "older",
+      "retried": true
     },
     "us_indices.^SOX": {
       "as_of": "2026-12-24",
-      "expected": "2026-12-24",
-      "status": "ok",
-      "retried": false
+      "expected": "2026-12-25",
+      "status": "older",
+      "retried": true
     },
     "asia_indices.^TWII": {
       "as_of": "2026-12-24",
@@ -1324,267 +1245,267 @@
     },
     "rates_fx.^TNX": {
       "as_of": "2026-12-24",
-      "expected": "2026-12-24",
-      "status": "ok",
-      "retried": false
+      "expected": "2026-12-25",
+      "status": "older",
+      "retried": true
     },
     "rates_fx.^FVX": {
       "as_of": "2026-12-24",
-      "expected": "2026-12-24",
-      "status": "ok",
-      "retried": false
+      "expected": "2026-12-25",
+      "status": "older",
+      "retried": true
     },
     "rates_fx.DX-Y.NYB": {
       "as_of": "2026-12-24",
-      "expected": "2026-12-24",
-      "status": "ok",
-      "retried": false
+      "expected": "2026-12-25",
+      "status": "older",
+      "retried": true
     },
     "rates_fx.TWD=X": {
       "as_of": "2026-12-25",
-      "expected": "2026-12-24",
+      "expected": "2026-12-25",
       "status": "ok",
       "retried": false
     },
     "us_focus_ai_chips.TSM": {
       "as_of": "2026-12-24",
-      "expected": "2026-12-24",
-      "status": "ok",
-      "retried": false
+      "expected": "2026-12-25",
+      "status": "older",
+      "retried": true
     },
     "us_focus_ai_chips.NVDA": {
       "as_of": "2026-12-24",
-      "expected": "2026-12-24",
-      "status": "ok",
-      "retried": false
+      "expected": "2026-12-25",
+      "status": "older",
+      "retried": true
     },
     "us_focus_ai_chips.AMD": {
       "as_of": "2026-12-24",
-      "expected": "2026-12-24",
-      "status": "ok",
-      "retried": false
+      "expected": "2026-12-25",
+      "status": "older",
+      "retried": true
     },
     "us_focus_ai_chips.AVGO": {
       "as_of": "2026-12-24",
-      "expected": "2026-12-24",
-      "status": "ok",
-      "retried": false
+      "expected": "2026-12-25",
+      "status": "older",
+      "retried": true
     },
     "us_focus_ai_chips.MRVL": {
       "as_of": "2026-12-24",
-      "expected": "2026-12-24",
-      "status": "ok",
-      "retried": false
+      "expected": "2026-12-25",
+      "status": "older",
+      "retried": true
     },
     "us_focus_ai_chips.MU": {
       "as_of": "2026-12-24",
-      "expected": "2026-12-24",
-      "status": "ok",
-      "retried": false
+      "expected": "2026-12-25",
+      "status": "older",
+      "retried": true
     },
     "us_focus_ai_chips.SNDK": {
       "as_of": "2026-12-24",
-      "expected": "2026-12-24",
-      "status": "ok",
-      "retried": false
+      "expected": "2026-12-25",
+      "status": "older",
+      "retried": true
     },
     "us_focus_ai_chips.WDC": {
       "as_of": "2026-12-24",
-      "expected": "2026-12-24",
-      "status": "ok",
-      "retried": false
+      "expected": "2026-12-25",
+      "status": "older",
+      "retried": true
     },
     "us_focus_cpo_power_space.LITE": {
       "as_of": "2026-12-24",
-      "expected": "2026-12-24",
-      "status": "ok",
-      "retried": false
+      "expected": "2026-12-25",
+      "status": "older",
+      "retried": true
     },
     "us_focus_cpo_power_space.COHR": {
       "as_of": "2026-12-24",
-      "expected": "2026-12-24",
-      "status": "ok",
-      "retried": false
+      "expected": "2026-12-25",
+      "status": "older",
+      "retried": true
     },
     "us_focus_cpo_power_space.CIEN": {
       "as_of": "2026-12-24",
-      "expected": "2026-12-24",
-      "status": "ok",
-      "retried": false
+      "expected": "2026-12-25",
+      "status": "older",
+      "retried": true
     },
     "us_focus_cpo_power_space.CRDO": {
       "as_of": "2026-12-24",
-      "expected": "2026-12-24",
-      "status": "ok",
-      "retried": false
+      "expected": "2026-12-25",
+      "status": "older",
+      "retried": true
     },
     "us_focus_cpo_power_space.ALAB": {
       "as_of": "2026-12-24",
-      "expected": "2026-12-24",
-      "status": "ok",
-      "retried": false
+      "expected": "2026-12-25",
+      "status": "older",
+      "retried": true
     },
     "us_focus_cpo_power_space.ANET": {
       "as_of": "2026-12-24",
-      "expected": "2026-12-24",
-      "status": "ok",
-      "retried": false
+      "expected": "2026-12-25",
+      "status": "older",
+      "retried": true
     },
     "us_focus_cpo_power_space.VRT": {
       "as_of": "2026-12-24",
-      "expected": "2026-12-24",
-      "status": "ok",
-      "retried": false
+      "expected": "2026-12-25",
+      "status": "older",
+      "retried": true
     },
     "us_focus_cpo_power_space.GEV": {
       "as_of": "2026-12-24",
-      "expected": "2026-12-24",
-      "status": "ok",
-      "retried": false
+      "expected": "2026-12-25",
+      "status": "older",
+      "retried": true
     },
     "us_focus_cpo_power_space.BE": {
       "as_of": "2026-12-24",
-      "expected": "2026-12-24",
-      "status": "ok",
-      "retried": false
+      "expected": "2026-12-25",
+      "status": "older",
+      "retried": true
     },
     "us_focus_cpo_power_space.RKLB": {
       "as_of": "2026-12-24",
-      "expected": "2026-12-24",
-      "status": "ok",
-      "retried": false
+      "expected": "2026-12-25",
+      "status": "older",
+      "retried": true
     },
     "us_focus_cpo_power_space.ASTS": {
       "as_of": "2026-12-24",
-      "expected": "2026-12-24",
-      "status": "ok",
-      "retried": false
+      "expected": "2026-12-25",
+      "status": "older",
+      "retried": true
     },
     "sp500_sectors.XLK": {
       "as_of": "2026-12-24",
-      "expected": "2026-12-24",
-      "status": "ok",
-      "retried": false
+      "expected": "2026-12-25",
+      "status": "older",
+      "retried": true
     },
     "sp500_sectors.XLE": {
       "as_of": "2026-12-24",
-      "expected": "2026-12-24",
-      "status": "ok",
-      "retried": false
+      "expected": "2026-12-25",
+      "status": "older",
+      "retried": true
     },
     "sp500_sectors.XLF": {
       "as_of": "2026-12-24",
-      "expected": "2026-12-24",
-      "status": "ok",
-      "retried": false
+      "expected": "2026-12-25",
+      "status": "older",
+      "retried": true
     },
     "sp500_sectors.XLI": {
       "as_of": "2026-12-24",
-      "expected": "2026-12-24",
-      "status": "ok",
-      "retried": false
+      "expected": "2026-12-25",
+      "status": "older",
+      "retried": true
     },
     "sp500_sectors.XLY": {
       "as_of": "2026-12-24",
-      "expected": "2026-12-24",
-      "status": "ok",
-      "retried": false
+      "expected": "2026-12-25",
+      "status": "older",
+      "retried": true
     },
     "sp500_sectors.XLP": {
       "as_of": "2026-12-24",
-      "expected": "2026-12-24",
-      "status": "ok",
-      "retried": false
+      "expected": "2026-12-25",
+      "status": "older",
+      "retried": true
     },
     "sp500_sectors.XLV": {
       "as_of": "2026-12-24",
-      "expected": "2026-12-24",
-      "status": "ok",
-      "retried": false
+      "expected": "2026-12-25",
+      "status": "older",
+      "retried": true
     },
     "sp500_sectors.XLU": {
       "as_of": "2026-12-24",
-      "expected": "2026-12-24",
-      "status": "ok",
-      "retried": false
+      "expected": "2026-12-25",
+      "status": "older",
+      "retried": true
     },
     "sp500_sectors.XLB": {
       "as_of": "2026-12-24",
-      "expected": "2026-12-24",
-      "status": "ok",
-      "retried": false
+      "expected": "2026-12-25",
+      "status": "older",
+      "retried": true
     },
     "sp500_sectors.XLRE": {
       "as_of": "2026-12-24",
-      "expected": "2026-12-24",
-      "status": "ok",
-      "retried": false
+      "expected": "2026-12-25",
+      "status": "older",
+      "retried": true
     },
     "sp500_sectors.XLC": {
       "as_of": "2026-12-24",
-      "expected": "2026-12-24",
-      "status": "ok",
-      "retried": false
+      "expected": "2026-12-25",
+      "status": "older",
+      "retried": true
     },
     "commodities.BZ=F": {
       "as_of": "2026-12-24",
-      "expected": "2026-12-24",
-      "status": "ok",
-      "retried": false
+      "expected": "2026-12-25",
+      "status": "older",
+      "retried": true
     },
     "commodities.CL=F": {
       "as_of": "2026-12-24",
-      "expected": "2026-12-24",
-      "status": "ok",
-      "retried": false
+      "expected": "2026-12-25",
+      "status": "older",
+      "retried": true
     },
     "commodities.NG=F": {
       "as_of": "2026-12-24",
-      "expected": "2026-12-24",
-      "status": "ok",
-      "retried": false
+      "expected": "2026-12-25",
+      "status": "older",
+      "retried": true
     },
     "commodities.HG=F": {
       "as_of": "2026-12-24",
-      "expected": "2026-12-24",
-      "status": "ok",
-      "retried": false
+      "expected": "2026-12-25",
+      "status": "older",
+      "retried": true
     },
     "commodities.GC=F": {
       "as_of": "2026-12-24",
-      "expected": "2026-12-24",
-      "status": "ok",
-      "retried": false
+      "expected": "2026-12-25",
+      "status": "older",
+      "retried": true
     },
     "commodities.SI=F": {
       "as_of": "2026-12-24",
-      "expected": "2026-12-24",
-      "status": "ok",
-      "retried": false
+      "expected": "2026-12-25",
+      "status": "older",
+      "retried": true
     },
     "commodities.ALI=F": {
       "as_of": "2026-12-24",
-      "expected": "2026-12-24",
-      "status": "ok",
-      "retried": false
+      "expected": "2026-12-25",
+      "status": "older",
+      "retried": true
     },
     "commodities.ZS=F": {
       "as_of": "2026-12-24",
-      "expected": "2026-12-24",
-      "status": "ok",
-      "retried": false
+      "expected": "2026-12-25",
+      "status": "older",
+      "retried": true
     },
     "commodities.ZC=F": {
       "as_of": "2026-12-24",
-      "expected": "2026-12-24",
-      "status": "ok",
-      "retried": false
+      "expected": "2026-12-25",
+      "status": "older",
+      "retried": true
     },
     "commodities.ZW=F": {
       "as_of": "2026-12-24",
-      "expected": "2026-12-24",
-      "status": "ok",
-      "retried": false
+      "expected": "2026-12-25",
+      "status": "older",
+      "retried": true
     },
     "BAMLH0A0HYM2": {
       "as_of": "2026-12-23",
