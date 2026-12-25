@@ -1,5 +1,5 @@
 {
-  "generated_at_taipei": "2026-12-25T23:59:09+08:00",
+  "generated_at_taipei": "2026-12-26T01:13:49+08:00",
   "mode": "all",
   "yahoo": {
     "us_indices": [
@@ -144,9 +144,9 @@
         "close": 32.98,
         "prev_close": 33.05,
         "chg_1d_pct": -0.21,
-        "chg_5d_pct": -0.34,
+        "chg_5d_pct": -0.35,
         "ma20": 33.01,
-        "dev_20ma_pct": -0.08,
+        "dev_20ma_pct": -0.09,
         "market_state": null,
         "source": "yahoo"
       }
@@ -1183,36 +1183,60 @@
       }
     ]
   },
+  "tdcc_watchlist": {
+    "error": "curl failed (28): curl: (28) Connection timed out after 45001 milliseconds"
+  },
+  "sec_recent": {
+    "cutoff_date": "2026-12-18",
+    "filings": {
+      "CRDO": [
+        {
+          "form": "8-K",
+          "filingDate": "2026-12-23",
+          "description": "8-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/1807794/000162828026081123/crdo-20261217.htm"
+        }
+      ],
+      "ASTS": [
+        {
+          "form": "8-K",
+          "filingDate": "2026-12-18",
+          "description": "8-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/1780312/000149315226057290/form8-k.htm"
+        }
+      ]
+    }
+  },
   "field_checks": {
     "tx_regular": {
       "as_of": "2026-12-24",
-      "expected": "2026-12-24",
-      "status": "ok",
-      "retried": false
+      "expected": "2026-12-25",
+      "status": "older",
+      "retried": true
     },
     "tx_night": {
       "as_of": "2026-12-24",
-      "expected": "2026-12-24",
-      "status": "ok",
-      "retried": false
+      "expected": "2026-12-25",
+      "status": "older",
+      "retried": true
     },
     "tx_institutional_oi": {
       "as_of": "2026-12-24",
-      "expected": "2026-12-24",
-      "status": "ok",
-      "retried": false
+      "expected": "2026-12-25",
+      "status": "older",
+      "retried": true
     },
     "tx_large_traders": {
       "as_of": "2026-12-24",
-      "expected": "2026-12-24",
-      "status": "ok",
-      "retried": false
+      "expected": "2026-12-25",
+      "status": "older",
+      "retried": true
     },
     "fx_official_latest": {
       "as_of": "2026-12-24",
-      "expected": "2026-12-24",
-      "status": "ok",
-      "retried": false
+      "expected": "2026-12-25",
+      "status": "older",
+      "retried": true
     },
     "notice.twse": {
       "as_of": null,
@@ -1282,21 +1306,21 @@
     },
     "asia_indices.^TWII": {
       "as_of": "2026-12-24",
-      "expected": "2026-12-24",
-      "status": "ok",
-      "retried": false
+      "expected": "2026-12-25",
+      "status": "older",
+      "retried": true
     },
     "asia_indices.^N225": {
       "as_of": "2026-12-24",
-      "expected": "2026-12-24",
-      "status": "ok",
-      "retried": false
+      "expected": "2026-12-25",
+      "status": "older",
+      "retried": true
     },
     "asia_indices.^KS11": {
       "as_of": "2026-12-24",
-      "expected": "2026-12-24",
-      "status": "ok",
-      "retried": false
+      "expected": "2026-12-25",
+      "status": "older",
+      "retried": true
     },
     "rates_fx.^TNX": {
       "as_of": "2026-12-24",
