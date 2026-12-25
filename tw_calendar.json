@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-24",
-  "checked_at": "2026-12-24T09:33:33.996695+08:00",
-  "holiday": "regular",
+  "date": "2026-12-25",
+  "checked_at": "2026-12-25T09:26:52.939061+08:00",
+  "holiday": "closed",
   "taipei": "no_suspension_reported",
   "sources": [
     "https://www.twse.com.tw/rwd/zh/holidaySchedule/holidaySchedule?response=json&date=20260101",
     "https://www.dgpa.gov.tw/typh/daily/nds.html"
   ],
-  "calendar_row": "",
+  "calendar_row": "2026-12-25 行憲紀念日 依規定放假1日。",
   "taipei_row": ""
 }
