@@ -1,17 +1,127 @@
 {
  "version": 1,
- "generated_utc": "2026-12-25T12:12:51+00:00",
+ "generated_utc": "2026-12-25T19:19:27+00:00",
  "window_hours": 40,
  "global_news": {
-  "collected_utc": "2026-12-25T12:12:24+00:00",
-  "window_total": 279,
+  "collected_utc": "2026-12-25T19:19:03+00:00",
+  "window_total": 223,
   "evidence_counts": {
-   "publisher_feed_content": 133,
-   "headline_only": 2252,
-   "article_excerpt": 375,
+   "headline_only": 2279,
+   "article_excerpt": 380,
+   "publisher_feed_content": 137,
    "publisher_abstract": 42
   },
   "items": [
+   {
+    "region": "CN",
+    "published": "2026-12-25T15:25:32+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "AI 数据中心扩张引发争议：日本印西市数据中心遭居民起诉，距离公寓楼仅 11 米",
+    "summary": "此次引发争议的是英国 Colt Data Centre Services 建设的 Colt Tokyo Inzai 5 Data Centre。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/047/762.htm"
+   },
+   {
+    "region": "Global",
+    "published": "2026-12-25T14:30:00+00:00",
+    "source": "Tom’s Hardware",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "Japanese residents sue over 170-foot-tall data center in neighborhood, demand it be classified as a factory — residents complain about black smoke and heat, but gov’t leaves judgment call to developers, others",
+    "summary": "The city of Inzai, which has been dubbed “DC Ginza” because of its concentration of data centers and is the country’s equivalent of Northern Virginia , is seeing another data center project.",
+    "evidence_type": "publisher_feed_content",
+    "url": "https://www.tomshardware.com/tech-industry/data-centers/japanese-residents-sue-over-170-foot-tall-data-center-in-neighborhood-demand-it-be-classified-as-a-factory-residents-complain-about-black-smoke-and-heat-but-govt-leaves-judgment-call-to-developers-others"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-25T13:35:02+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Chips"
+    ],
+    "title": "沐曦股份孙国梁：国产算力已跨过“可用”关口，2027 年半导体供应链将“非常紧张”",
+    "summary": "孙国梁判断， 2027 年半导体供应链将“非常紧张” ，一体机除 GPU 外，CPU、网卡、交换芯片、硬盘乃至散热部件缺一不可，考验的是整体供应链能力，沐曦已做好应对准备，并有较强的国产供应链储备。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/047/741.htm"
+   },
+   {
+    "region": "Global",
+    "published": "2026-12-25T13:00:00+00:00",
+    "source": "Tom’s Hardware",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "AI lab crams an entire text-to-speech AI into a 2,795-byte QR code",
+    "summary": "Ampixa Labs, a small AI team based in Nepal, fit an entire text-to-speech (TTS) model into one QR code.",
+    "evidence_type": "publisher_feed_content",
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nepal-based-ai-lab-squeezes-a-text-to-speech-model-into-a-single-qr-code-all-2-795-bytes-load-from-the-square-itself-with-no-model-download"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-25T12:52:27+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "AI 人才争夺战升温：美国机构开出近 69 万美元年薪仍缺人，吸引力不及 OpenAI 和 Anthropic",
+    "summary": "IT之家 12 月 25 日消息，据《商业内幕》今日报道，AI 安全研究人才的争夺正在加剧。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/047/735.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-25T12:43:43+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "亚马逊被曝正与 OpenAI、Meta 洽谈 AI 智能体接入合作，谈判进展缓慢",
+    "summary": "IT之家 12 月 25 日消息，据英国《金融时报》今日报道，美国电商巨头亚马逊正与 Meta、OpenAI 讨论 AI 智能体接入合作，谈判进展缓慢；此前 12 月 21 日，亚马逊已宣布与初创公司 Instinct 达成受限合作。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/047/734.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-25T12:39:42+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "税务师考试状元被曝 AI 作弊后：韩国开启 528 项全面排查，284 万名考生中 8901 人进入核查名单",
+    "summary": "IT之家 12 月 25 日消息，据新华社今日报道，韩国政府对全国性国家资格考试开展 AI 作弊专项排查，在今年参加相关考试的 284 万名考生中，初步筛选出 8901 名需要进一步核查的人员。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/047/733.htm"
+   },
+   {
+    "region": "Global",
+    "published": "2026-12-25T12:37:27+00:00",
+    "source": "Tom’s Hardware",
+    "tags": [
+     "Chips",
+     "AI/DC"
+    ],
+    "title": "Trump to sign sweeping AI chip and tool export bill despite economic warnings",
+    "summary": "Congress just passed a sweeping bill that would impose tighter export controls on AI chips , chipmaking tools, AI technology, and more.",
+    "evidence_type": "publisher_feed_content",
+    "url": "https://www.tomshardware.com/tech-industry/policy/trump-to-sign-sweeping-ai-chip-and-tool-export-bill-despite-economic-warnings-calls-it-unnecessary-as-china-threatens-resolute-countermeasures"
+   },
+   {
+    "region": "Global",
+    "published": "2026-12-25T12:30:00+00:00",
+    "source": "Tom’s Hardware",
+    "tags": [
+     "Chips",
+     "AI/DC"
+    ],
+    "title": "World’s largest AI chip is wearing out far faster than Cerebras told investors, lawsuit alleges",
+    "summary": "A Cerebras investor has sued the company , alleging its wafer-scale AI chip, which the company calls “the world’s largest and fastest commercialized AI processor,” wears out much faster than it told p…",
+    "evidence_type": "publisher_feed_content",
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/worlds-largest-chip-is-wearing-out-far-faster-than-cerebras-told-investors-lawsuit-alleges-short-seller-pegs-real-lifespan-at-1-5-to-2-5-years-wafer-scale-system-measured-idling-at-80-percent-of-its-rated-power-versus-20-percent-for-nvidia-gpus"
+   },
    {
     "region": "Global",
     "published": "2026-12-25T12:00:00+00:00",
@@ -19,7 +129,7 @@
     "tags": [
      "Cooling"
     ],
-    "title": "Seven-year-old Radeon VII still had 'REMOVE' plastic stuck to its VRM thermal pads — eBay buyer uncovers factory blunder behind intact AMD warranty sticker",
+    "title": "Seven-year-old Radeon VII still had 'REMOVE' plastic stuck to its VRM thermal pads",
     "summary": "A Reddit user claims to have bought a used Radeon VII on eBay that was listed as “having issues.” After taking it apart, they found protective plastic printed with “REMOVE” still on the thermal pads.",
     "evidence_type": "publisher_feed_content",
     "url": "https://www.tomshardware.com/pc-components/gpus/apparent-factory-blunder-left-plastic-on-radeon-viis-thermal-pads-for-seven-years-film-printed-with-remove-was-behind-an-intact-amd-warranty-sticker"
@@ -31,7 +141,7 @@
     "tags": [
      "AI/DC"
     ],
-    "title": "Microsoft paywalls Notepad's seven AI tools and Paint's Image Creator — plans start at $9.99 per month while Generative Erase stays free",
+    "title": "Microsoft paywalls Notepad's seven AI tools and Paint's Image Creator",
     "summary": "Now, Windows Latest reports that Notepad is telling signed-in users, \"To use this feature, you need AI credits, which are included in a Microsoft 365 Personal or Family subscription.\" The change was n…",
     "evidence_type": "publisher_feed_content",
     "url": "https://www.tomshardware.com/software/windows/microsoft-paywalls-notepads-seven-ai-tools-and-paints-image-creator-plans-start-at-usd9-99-per-month-while-generative-erase-stays-free"
@@ -226,7 +336,7 @@
      "Chips",
      "AI/DC"
     ],
-    "title": "Nvidia AI chips hit glut in the wake of fresh US government restrictions — used market shocked with fewer customers to buy servers",
+    "title": "Nvidia AI chips hit glut in the wake of fresh US government restrictions",
     "summary": "These restrictions have sent the emerging market for used GPUs reeling, with several resellers stuck with chips and nowhere to export them legally.",
     "evidence_type": "publisher_feed_content",
     "url": "https://www.tomshardware.com/pc-components/gpus/nvidia-ai-chips-hit-glut-in-the-wake-of-fresh-us-government-restrictions-used-market-shocked-with-fewer-customers-to-buy-servers"
@@ -236,10 +346,9 @@
     "published": "2026-12-24T21:00:00+00:00",
     "source": "Tom’s Hardware",
     "tags": [
-     "Chips",
      "AI/DC"
     ],
-    "title": "AI tech companies now seek up to 7-year long-term memory supply agreements, report says — customers from mobile, automotive industries also locking down multi-year contracts to secure memory chips",
+    "title": "AI tech companies now seek up to 7-year long-term memory supply agreements, report says",
     "summary": "Several AI tech companies have reportedly sought out seven-year agreements or requested two-year extensions for their existing five-year contracts with chip suppliers.",
     "evidence_type": "publisher_feed_content",
     "url": "https://www.tomshardware.com/tech-industry/semiconductors/ai-tech-companies-now-seek-up-to-7-year-long-term-memory-supply-agreements-report-says-customers-from-mobile-automotive-industries-also-locking-down-multi-year-contracts-to-secure-memory-chips"
@@ -252,7 +361,7 @@
      "Cooling",
      "Chips"
     ],
-    "title": "Buyer opens used MSI GTX 1650 to find double-sided tape ‘cooling’ the VRAM chips — uneven strips sit atop leftover thermal pad material",
+    "title": "Buyer opens used MSI GTX 1650 to find double-sided tape ‘cooling’ the VRAM chips",
     "summary": "A Redditor opened a second-hand MSI GeForce GTX 1650 Ventus graphics card to replace its thermal paste and discovered double-sided tape on the VRAM, calling it a “1 in a million thing.” The shared pho…",
     "evidence_type": "publisher_feed_content",
     "url": "https://www.tomshardware.com/pc-components/gpus/used-msi-geforce-gtx-1650-teardown-uncovers-double-sided-tape-cooling-the-vram-uneven-strips-sit-atop-worn-thermal-pads"
@@ -276,7 +385,7 @@
     "tags": [
      "Chips"
     ],
-    "title": "Microsoft to bring native NVMe driver to Windows 11, dramatically improving SSD performance and reducing CPU usage — new driver ships alongside improvements for psuedo-SLC drives to Windows Insiders",
+    "title": "Microsoft to bring native NVMe driver to Windows 11, dramatically improving SSD performance and reducing CPU usage",
     "summary": "Around a year ago, Windows Server received native NVMe I/O support , cutting CPU usage by up to 47% and boosting random read performance by up to 78%.",
     "evidence_type": "publisher_feed_content",
     "url": "https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders"
@@ -388,114 +497,6 @@
     "summary": "Samsung and SK hynix shared two pathways past today’s DRAM limitations at the IEDM conference last week: one method stacks cells 16 tiers high, and the other drops the capacitor completely, being able…",
     "evidence_type": "publisher_feed_content",
     "url": "https://www.tomshardware.com/pc-components/dram/samsung-and-sk-hynix-show-two-routes-beyond-todays-dram-limitations-at-iedm-2026-16-stacked-cells-from-one-a-capacitor-less-cell-from-the-other"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-24T14:10:00+00:00",
-    "source": "Tom’s Hardware",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "Annoyed by Gigabyte's automatic OLED monitor dimming, modder fixes feature with a one-byte AI firmware mod",
-    "summary": "The modder investigated the firmware using AI (Claude Opus 5.5) and made a small modification by changing just one byte in the firmware to remove the restriction on the Static Control setting.",
-    "evidence_type": "publisher_feed_content",
-    "url": "https://www.tomshardware.com/monitors/gaming-monitors/annoyed-by-gigabytes-automatic-oled-monitor-dimming-modder-fixes-feature-with-a-one-byte-ai-firmware-mod-unlocks-static-control-though-bricking-and-burn-in-risks-remain"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-24T13:50:00+00:00",
-    "source": "Tom’s Hardware",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "AMD’s decade+ old Piledriver and Excavator CPUs get up to 6.5X performance boosts after AI uncovers code compiler optimizations",
-    "summary": "Laurent Wandrebeck posted his findings on the GCC mailing list , and his tests showed Bulldozer family CPUs with up to 6.5X performance uplifts compared to unpatched compiler results.",
-    "evidence_type": "publisher_feed_content",
-    "url": "https://www.tomshardware.com/pc-components/cpus/amds-decade-old-piledriver-and-excavator-cpus-get-up-to-6-5x-performance-boosts-after-ai-uncovers-code-compiler-optimizations-pending-ai-assisted-gcc-patches-fix-four-missed-optimizations"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-24T13:20:00+00:00",
-    "source": "Tom’s Hardware",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "Tiny 'tsundere' AI chatbot runs natively on Casio graphic calculator",
-    "summary": "The Ultra Small Tsundere Model v1 (USTM-1) was trained from scratch in native 4-bit precision (MXFP4) on an AMD Radeon 760M APU using 300 million tokens.",
-    "evidence_type": "publisher_feed_content",
-    "url": "https://www.tomshardware.com/software/programming/tiny-tsundere-ai-chatbot-runs-natively-on-casio-graphic-calculator-chats-at-1-token-per-second-and-has-no-manners-155k-parameter-model-refuses-to-do-math"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-24T13:00:00+00:00",
-    "source": "Tom’s Hardware",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "Frontier AI capabilities reach 48GB laptops in 11.2 months on average",
-    "summary": "Epoch AI, a research group that tracks AI progress, has compared the best open AI models that could conceivably run on a laptop against the best frontier options.",
-    "evidence_type": "publisher_feed_content",
-    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/a-macbook-pro-could-run-ai-as-capable-as-claude-fable-5-by-mid-2027-laptop-sized-models-are-five-to-seven-months-behind-on-coding-and-science-but-more-than-two-years-behind-on-facts"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-24T12:30:00+00:00",
-    "source": "Tom’s Hardware",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "Export control loophole lets Chinese firms rent AI GPUs inside the US",
-    "summary": "Former deputy senior director for technology and national security Chris McGuire, who helped write the export control rules that banned China from acquiring high-end Nvidia chips, explained during a 6…",
-    "evidence_type": "publisher_feed_content",
-    "url": "https://www.tomshardware.com/tech-industry/policy/export-control-loophole-lets-chinese-firms-rent-ai-gpus-inside-the-us-ex-white-house-official-warns-northern-virginia-could-become-a-chinese-ai-hub"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-24T12:00:00+00:00",
-    "source": "Tom’s Hardware",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "Utility sues 14 landowners to force high-voltage power line for Meta's $50 billion Hyperion AI data center",
-    "summary": "The area is around 50 miles west of the $50 billion Meta Hyperion data center, the AP reports , and Entergy needs to build the power line to service it.",
-    "evidence_type": "publisher_feed_content",
-    "url": "https://www.tomshardware.com/tech-industry/data-centers/utility-sues-14-landowners-to-power-metas-usd50-billion-hyperion-ai-data-center-entergy-initially-offered-farmers-less-than-usd2-000-for-power-lines"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-24T11:37:13+00:00",
-    "source": "IT之家",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "瑞萨牵手日本人形机器人企业 Atom，合作开发专用芯片",
-    "summary": "IT之家 12 月 24 日消息，日本芯片制造商 Renesas（瑞萨电子）当地时间今日宣布与该国人形机器人企业 Atom 签署谅解备忘录，双方将在半导体全流程展开合作。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/047/180.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-24T11:30:37+00:00",
-    "source": "IT之家",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "红灯知道停而轮胎掉了却不知道停：特斯拉 Robotaxi 被拍到仅剩三轮行驶，一路火花带闪电",
-    "summary": "IT之家 12 月 24 日消息，据 Electrek 当地时间 12 月 23 日报道，一辆特斯拉 Robotaxi 无人出租车近日被拍到在左后轮轮胎完全脱落的情况下，仍继续行驶，裸露的金属轮毂与路面摩擦，一路火花四溅。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/047/178.htm"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-24T11:00:00+00:00",
-    "source": "Tom’s Hardware",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "Working Nvidia AI servers declared 'destroyed in a fire' smuggled to China as scrap",
-    "summary": "The chips were first said to be destroyed during a fire, but later turned up in China in working condition, where they allegedly sold for 50% more than Nvidia's products cost.",
-    "evidence_type": "publisher_feed_content",
-    "url": "https://www.tomshardware.com/tech-industry/data-centers/nvidia-servers-that-were-destroyed-in-a-fire-reportedly-turn-up-in-china-in-great-condition-smugglers-may-have-found-a-way-to-bypass-export-controls"
    }
   ]
  },
@@ -552,41 +553,15 @@
     "url": "https://www.ithome.com/1/047/178.htm"
    },
    {
-    "region": "CN",
-    "published": "2026-12-24T01:00:51+00:00",
-    "source": "IT之家",
-    "tags": [
-     "Robotics",
-     "AI/DC"
-    ],
-    "title": "不炫技、先干活！欧洲押注工厂经验，在 AI 机器人赛道硬刚中美",
-    "summary": "” 与工业企业紧密合作、专注于实际应用，正是这家英国初创公司以及刚刚起步的欧洲 AI 机器人产业希望借以抗衡中美竞争对手的策略。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/046/643.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-24T00:40:46+00:00",
-    "source": "IT之家",
+    "region": "Global",
+    "published": "2026-12-25T12:05:10+00:00",
+    "source": "The Robot Report",
     "tags": [
      "Robotics"
     ],
-    "title": "伯克利教授、Physical Intelligence 创始人莱文：机器人有望一年内学会组装家具",
-    "summary": "投资者纷纷将物理 AI 视为科技领域的下一个前沿，数十亿美元的资金涌入机器人行业。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/046/636.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-23T23:30:46+00:00",
-    "source": "IT之家",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "特斯拉收购德国机床制造商埃马克部分资产获批，涉及人形机器人生产设备",
-    "summary": "财经资讯账号 WOLF 发帖介绍了此次收购涉及的资产，并提及特斯拉将利用德国制造技术生产人形机器人。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/046/620.htm"
+    "title": "Global Industrial introduces mobile robot to stretch wrap pallets",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOczI1RU12QmVCNXNRQkZHcy1SMkRhdm9LUU5jRzMxVUlTQVI1NGFqOTdLbF9VOTFlRFY0Nk5GVDhBMHRnZnh5LTZqaDJrRjg3Q0VrVEVzYzdpZDFvUWJCbU5SMXlBbmNUWGdnalNVYWNDbVJDclBKVEJpdktCVWs2ZFdCQ1cyTWhtaWFKRTJ2c0hFTU5YUnNTcQ?oc=5"
    },
    {
     "region": "JP",
@@ -676,11 +651,34 @@
     "title": "エディオンなんば本店にて、 ヒューマノイドロボットによる店頭案内・商品説明の実証実験を開始 ～ AI家電・ロボットが集結する体験コーナーも併せて新設",
     "evidence_type": "headline_only",
     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaC1rTHpxRm5oZzNQc0pnYnpjR0hRSjE0MUZGb2ZCeDFZdUlsVWZjVklHeFR6cFZ1X3RXUHlvV1dxSDJjZ2FTXzd6dG5fNnFtZFl5T3lhbDJ1SXpfRTdhRlVUek5qNzVaV0FMVUR1WXFvanNpSDRSOTVoTFEtRkg2NEt3M2djT3BM?oc=5"
+   },
+   {
+    "region": "JP",
+    "published": "2026-12-25T01:30:00+00:00",
+    "source": "EE Times Japan",
+    "tags": [
+     "Robotics",
+     "Chips"
+    ],
+    "title": "「ご近所」ルネサスとアトムが協業 ヒューマノイド向け半導体開発へ：開発者が「部活動のように交流」（1/2 ページ）",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE83TGdjWG9qQnhoU0MzUlc5TkVlNUtQaUZ4cWFOOENHZUdENmxVN3dEZlRJcDZIdTFjNDVuZTJ3SndpcXdEVkxRU3B5eFlIR3hrU0QyU0lDa2FMQ24teDRrY3BBRnAzVWYzQnZIRHV0TQ?oc=5"
+   },
+   {
+    "region": "Global",
+    "published": "2026-12-25T00:29:59+00:00",
+    "source": "The Robot Report",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "FANUC America to show robot arms and mobile platforms at MODEX 2026",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeFpYbVJGdlR5ZzJUdzAyTkxXTEFhYXJRQkx6WUpXd1lyeDNoRXV4TnRxcnlkaE0tV0RxZTNvNGhkbm04WTcyT2J3VHdxM29tVWVzWTUwSTBWSDZNZnZnRnNLZndlRnNMVnF0Q3M2S0lrRkItMjY2NkFQSmc1dkxsX1VaQ0VDY2ZlQkJjYXlNeGM4eGFkdzZ2eGw5aklNUGha?oc=5"
    }
   ]
  },
  "industry_primary": {
-  "collected_utc": "2026-12-25T09:32:16+00:00",
+  "collected_utc": "2026-12-25T19:03:23+00:00",
   "items": [
    {
     "source": "JP-TDnet",
@@ -943,7 +941,7 @@
   "summary": {}
  },
  "ai_ir": {
-  "checked_utc": "2026-12-25T01:37:48+00:00",
+  "checked_utc": "2026-12-25T16:46:36+00:00",
   "status_counts": {
    "behind": 21,
    "unverified": 1
