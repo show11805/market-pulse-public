@@ -1,17 +1,153 @@
 {
  "version": 1,
- "generated_utc": "2026-12-24T19:31:37+00:00",
+ "generated_utc": "2026-12-25T01:19:39+00:00",
  "window_hours": 40,
  "global_news": {
-  "collected_utc": "2026-12-24T19:31:11+00:00",
-  "window_total": 331,
+  "collected_utc": "2026-12-25T01:19:14+00:00",
+  "window_total": 305,
   "evidence_counts": {
-   "headline_only": 2179,
-   "publisher_feed_content": 127,
-   "article_excerpt": 364,
-   "publisher_abstract": 38
+   "article_excerpt": 370,
+   "publisher_abstract": 39,
+   "headline_only": 2203,
+   "publisher_feed_content": 131
   },
   "items": [
+   {
+    "region": "CN",
+    "published": "2026-12-25T00:46:39+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Space",
+     "AI/DC"
+    ],
+    "title": "马斯克砸 1640 亿美元建 4 大 AI 算力基地：SpaceX 疯狂扩张背后，全美多地居民说“不”",
+    "summary": "根据马斯克的规划，其 SpaceX 公司计划投资 1,640 亿美元 （IT之家注：现汇率约合 1.1 万亿元人民币） 在美国建设 4 个超大规模数据中心，承诺会创造 10,500 个建筑和承包商岗位。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/047/268.htm"
+   },
+   {
+    "region": "JP",
+    "published": "2026-12-25T00:30:00+00:00",
+    "source": "ITmedia",
+    "tags": [
+     "Chips"
+    ],
+    "title": "酸化ガリウムで電子が2倍「重くなる」 次世代パワー半導体に新知見",
+    "summary": "東北大学や大阪大学などからなる国際共同研究チームは、次世代パワー半導体として期待されている「酸化ガリウム（β-Ga2O3）」の表面に閉じ込められた2次元電子の振る舞いをNanoTerasu（ナノテラス）で可視化し、その基本的な性質を明らかにした。",
+    "evidence_type": "publisher_abstract",
+    "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/25/news042.html"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-25T00:14:41+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "OpenAI 筹建 AI 转型学院：年薪超 40 万美元招校长，培养“AI 落地推动者”",
+    "summary": "IT之家 12 月 25 日消息，科技媒体 Business Insider 昨日（12 月 24 日）发布博文，报道称 OpenAI 本周发布招聘启事，称正在筹建“AI 转型学院”（AI Transformation Academy），并公开招聘该学院的全球负责人。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/047/260.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-24T23:59:45+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "新加坡医疗系统遭 AI 网络攻击，约 110 万人信息泄露",
+    "summary": "新加坡卫生部长王乙康表示，调查人员认为，攻击者可能利用 AI 工具发动了此次网络攻击。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/047/257.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-24T23:58:32+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "微软公布 AI 智能体网络犯罪对话记录：看似高效低成本，实际执行却频出乌龙",
+    "summary": "IT之家 12 月 25 日消息，当地时间 23 日，微软公布了一批 AI 智能体与人类操作者之间的对话记录，揭示了 AI 参与网络犯罪时令人意外的一面：一方面，智能体能够以极低的成本迅速窃取企业数据和资金；另一方面，它们与幕后操作者之间也会出现 令人啼笑皆非的沟通问题 。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/047/256.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-24T23:06:38+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "承诺“100% 原生化”转头却用 AI 搓出 WebView2 应用：微软重构 Win11 照片应用，大部分前端代码由人工智能编写",
+    "summary": "IT之家 12 月 25 日消息，微软在博客发文，称公司团队利用 AI 智能体重构了 Windows 11 内置照片应用（Microsoft Photos）的部分功能，相应应用大部分前端代码现已由 AI 智能体编写。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/047/245.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-24T22:41:06+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "消息称三星正为 One UI 9.5 应用商店测试 AI 生成式应用摘要功能，有望伴随 Galaxy S27 系列手机推出",
+    "summary": "IT之家 12 月 25 日消息，据外媒 SamMobile 报道，三星正在为 One UI 9.5 的 Galaxy Store 应用商店测试 AI 生成式应用摘要功能， 相应功能名为 App overview，主要利用 AI 将冗长的应用介绍压缩为简短易读的摘要，帮助用户快速了解应用的主要功能 。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/047/241.htm"
+   },
+   {
+    "region": "Global",
+    "published": "2026-12-24T21:30:00+00:00",
+    "source": "Tom’s Hardware",
+    "tags": [
+     "Chips",
+     "AI/DC"
+    ],
+    "title": "Nvidia AI chips hit glut in the wake of fresh US government restrictions — used market shocked with fewer customers to buy servers",
+    "summary": "These restrictions have sent the emerging market for used GPUs reeling, with several resellers stuck with chips and nowhere to export them legally.",
+    "evidence_type": "publisher_feed_content",
+    "url": "https://www.tomshardware.com/pc-components/gpus/nvidia-ai-chips-hit-glut-in-the-wake-of-fresh-us-government-restrictions-used-market-shocked-with-fewer-customers-to-buy-servers"
+   },
+   {
+    "region": "Global",
+    "published": "2026-12-24T21:00:00+00:00",
+    "source": "Tom’s Hardware",
+    "tags": [
+     "Chips",
+     "AI/DC"
+    ],
+    "title": "AI tech companies now seek up to 7-year long-term memory supply agreements, report says — customers from mobile, automotive industries also locking down multi-year contracts to secure memory chips",
+    "summary": "Several AI tech companies have reportedly sought out seven-year agreements or requested two-year extensions for their existing five-year contracts with chip suppliers.",
+    "evidence_type": "publisher_feed_content",
+    "url": "https://www.tomshardware.com/tech-industry/semiconductors/ai-tech-companies-now-seek-up-to-7-year-long-term-memory-supply-agreements-report-says-customers-from-mobile-automotive-industries-also-locking-down-multi-year-contracts-to-secure-memory-chips"
+   },
+   {
+    "region": "Global",
+    "published": "2026-12-24T20:30:00+00:00",
+    "source": "Tom’s Hardware",
+    "tags": [
+     "Cooling",
+     "Chips"
+    ],
+    "title": "Buyer opens used MSI GTX 1650 to find double-sided tape ‘cooling’ the VRAM chips — uneven strips sit atop leftover thermal pad material",
+    "summary": "A Redditor opened a second-hand MSI GeForce GTX 1650 Ventus graphics card to replace its thermal paste and discovered double-sided tape on the VRAM, calling it a “1 in a million thing.” The shared pho…",
+    "evidence_type": "publisher_feed_content",
+    "url": "https://www.tomshardware.com/pc-components/gpus/used-msi-geforce-gtx-1650-teardown-uncovers-double-sided-tape-cooling-the-vram-uneven-strips-sit-atop-worn-thermal-pads"
+   },
+   {
+    "region": "Global",
+    "published": "2026-12-24T20:00:00+00:00",
+    "source": "Tom’s Hardware",
+    "tags": [
+     "Chips"
+    ],
+    "title": "Brand-new Android handhelds ship with up to 60% storage wear, pointing to reused flash in new devices — FlashScope flags Samsung UFS chips from 2021 and 2022",
+    "summary": "The tool reported that its 256GB Samsung UFS chip, which was manufactured in November 2022, had already consumed 40–50% of its estimated lifetime.",
+    "evidence_type": "publisher_feed_content",
+    "url": "https://www.tomshardware.com/video-games/handheld-gaming/brand-new-android-handhelds-report-up-to-60-percent-flash-wear-pointing-to-used-flash-in-new-devices-flashscope-flags-samsung-ufs-chips-from-2021-and-2022-in-anbernic-and-mangmi-devices"
+   },
    {
     "region": "Global",
     "published": "2026-12-24T16:43:48+00:00",
@@ -360,140 +496,6 @@
     "summary": "コンソーシアム「JOINT2」の最終成果や「JOINT3」「US-JOINT」の進捗状況、SEMICON Japan 2026で披露した基板／インターポーザー内蔵型の電源IC「RePLIC」など、2026年の活動内容を振り返る。",
     "evidence_type": "publisher_abstract",
     "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/24/news060.html"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-24T01:00:51+00:00",
-    "source": "IT之家",
-    "tags": [
-     "Robotics",
-     "AI/DC"
-    ],
-    "title": "不炫技、先干活！欧洲押注工厂经验，在 AI 机器人赛道硬刚中美",
-    "summary": "” 与工业企业紧密合作、专注于实际应用，正是这家英国初创公司以及刚刚起步的欧洲 AI 机器人产业希望借以抗衡中美竞争对手的策略。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/046/643.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-24T00:40:46+00:00",
-    "source": "IT之家",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "伯克利教授、Physical Intelligence 创始人莱文：机器人有望一年内学会组装家具",
-    "summary": "投资者纷纷将物理 AI 视为科技领域的下一个前沿，数十亿美元的资金涌入机器人行业。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/046/636.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-24T00:40:08+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "外媒深挖微软 Win11 新版照片应用：证实大量核心代码由 AI 生成",
-    "summary": "IT之家 12 月 24 日消息，科技媒体 Windows Latest 今天（12 月 24 日）发布博文， 报道称微软承认 Windows 11 内置照片应用中的图库（Gallery）前端主要由 AI 智能体编写。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/046/635.htm"
-   },
-   {
-    "region": "JP",
-    "published": "2026-12-24T00:30:00+00:00",
-    "source": "ITmedia",
-    "tags": [
-     "Chips"
-    ],
-    "title": "2027年のHBM出荷、Samsungが逆転首位へ シェア40％に",
-    "summary": "カウンターポイントリサーチは、「Memory（DRAM） Tracker and Forecast,Q3 2026」を発表した。",
-    "evidence_type": "publisher_abstract",
-    "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/24/news040.html"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-24T00:26:43+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "谷歌 AI Studio 负责人吐槽个人 AI 智能体：不停发通知，过日子就像上班",
-    "summary": "IT之家 12 月 24 日消息，据《商业内幕》报道，在当地时间 22 日播出的 a16z 播客节目中，谷歌 AI Studio 负责人洛根 · 基尔帕特里克表达了自己对个人 AI 智能体的看法：它们表现出色，发展却才刚刚起步。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/046/633.htm"
-   },
-   {
-    "region": "JP",
-    "published": "2026-12-24T00:00:00+00:00",
-    "source": "ITmedia",
-    "tags": [
-     "Chips"
-    ],
-    "title": "半導体の進化を支えるテスト技術の最前線 「SemiTest 2027」開催！",
-    "summary": "EE Times Japanは「SemiTest 2027 半導体テストサミット」を2027年2月2～4日にオンラインで開催いたします。",
-    "evidence_type": "publisher_abstract",
-    "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/25/news033.html"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-23T23:58:56+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "Cloudflare：AI 驱动的网络攻击激增，12 月以来安全事件求助量暴涨 3000%",
-    "summary": "IT之家 12 月 24 日消息，Cloudflare 当地时间 12 月 22 日发布报告称，过去一个月，利用 AI 发起的网络攻击大幅增加。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/046/628.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-23T23:38:39+00:00",
-    "source": "IT之家",
-    "tags": [
-     "Space"
-    ],
-    "title": "美参议员警告 Meta、谷歌、OpenAI、SpaceXSI：不得报复“吹哨人”",
-    "summary": "IT之家 12 月 24 日消息，据路透社报道，当地时间 23 日，美国康涅狄格州民主党籍联邦参议员理查德 · 布卢门撒尔透露，自己已分别致信 Meta、谷歌、OpenAI 和 SpaceXSI 的 CEO，警告四家公司 不得打击报复“吹哨人” ，也不得设法阻挠举报人配合国会调查。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/046/622.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-23T23:36:52+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "Claude Code 之父切尔尼公开最新工作流，亲授 12 项 AI 使用心得",
-    "summary": "在工作方式上，切尔尼表示其 95% 的工作在“项目”（Projects）中完成，另外 5% 通过 Slack 中的 Tag 完成。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/046/621.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-23T23:30:46+00:00",
-    "source": "IT之家",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "特斯拉收购德国机床制造商埃马克部分资产获批，涉及人形机器人生产设备",
-    "summary": "财经资讯账号 WOLF 发帖介绍了此次收购涉及的资产，并提及特斯拉将利用德国制造技术生产人形机器人。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/046/620.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-23T23:25:47+00:00",
-    "source": "IT之家",
-    "tags": [
-     "Chips",
-     "AI/DC"
-    ],
-    "title": "SK 海力士官宣超 13 万亿韩元投资计划，加码 AI 与半导体基金",
-    "summary": "IT之家 12 月 24 日消息，今天（24 日）早间，据韩媒 News1 报道，SK 海力士计划明年向“AI 与半导体基金”出资约 13.4 万亿韩元 （IT之家注：现汇率约合 673.62 亿元人民币） ，以分享 AI 产业长期增长的成果，提高投资回报。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/046/619.htm"
    }
   ]
  },
@@ -598,16 +600,37 @@
     "url": "https://www.ithome.com/1/046/462.htm"
    },
    {
-    "region": "CN",
-    "published": "2026-12-23T08:16:10+00:00",
-    "source": "IT之家",
+    "region": "Global",
+    "published": "2026-12-25T00:29:59+00:00",
+    "source": "The Robot Report",
     "tags": [
      "Robotics"
     ],
-    "title": "消息称荣耀 Robot Phone 手机二代也在做，暂定明年 Q2 登场",
-    "summary": "IT之家 12 月 23 日消息，博主 @旺仔百事通 今日发文透露， 荣耀 Robot Phone 二代也在做 ，暂定明年 Q2 登场。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/046/353.htm"
+    "title": "FANUC America to show robot arms and mobile platforms at MODEX 2026",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeFpYbVJGdlR5ZzJUdzAyTkxXTEFhYXJRQkx6WUpXd1lyeDNoRXV4TnRxcnlkaE0tV0RxZTNvNGhkbm04WTcyT2J3VHdxM29tVWVzWTUwSTBWSDZNZnZnRnNLZndlRnNMVnF0Q3M2S0lrRkItMjY2NkFQSmc1dkxsX1VaQ0VDY2ZlQkJjYXlNeGM4eGFkdzZ2eGw5aklNUGha?oc=5"
+   },
+   {
+    "region": "JP",
+    "published": "2026-12-24T22:33:38+00:00",
+    "source": "Yahoo!ファイナンス",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "ファナック(株)【6954】：株価・株式情報（夜間PTS含む）",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5QRzgyVmF5TTNTbm01TGZWblkzbHBRTGJjQl9zYVcxaW55VGlMbHFMaXNNUUVoTFlYZkcxU18tREQydUpncHR1WWFiYTA5V2RETXc?oc=5"
+   },
+   {
+    "region": "JP",
+    "published": "2026-12-24T20:18:58+00:00",
+    "source": "Yahoo!ファイナンス",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "ファナック(株)【FANUY】：株価・株式情報",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9jYklCQjR6WGdtcWFLR2VsbS0xR1FlUWN5dlNscldFUFFXRk5VWGItX1k3UEstaDkzbFZBNm44LXlBVWpaaDNJOTNQZ29VMEZn?oc=5"
    },
    {
     "region": "Global",
@@ -652,33 +675,11 @@
     "title": "人型ロボット用減速機市場調査レポート：産業分析、市場規模、成長、動向、および予測（202",
     "evidence_type": "headline_only",
     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE01QTRaN1JmUGJaRTA0cWx1TVl1WXJxX2EtT01PMEJCNlN5LWVBR04xU0lwQkRnTC1SOFRsSFN3VlFmdVRTNS11SVdR?oc=5"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-24T10:50:00+00:00",
-    "source": "Automotive News",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "How Europe’s auto industry fuels humanoid robot growth",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdXRHdURaQ2piaXVHU2N6MV80enM0RG9NRUpFaVNrWEVRRHJPWXYwTFRIc1pZNE9oQUc4bjJLUDU1NUpzdWVzYUJEaC1FOHFKdF80TFU0ZFBLX1BaanZXcE9GQmFsRFRpRWl3a2pnNzdGQXJOc1BnVmRrYjFHRDhXNGIyZ1FULVdZUGZVSVgxMDFMZllGbHRXT3J2LWdUdw?oc=5"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-24T10:45:27+00:00",
-    "source": "Al Majalla",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "Can the Arab world compete in the humanoid robot race?",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRW1veUhEX2hMal9BOEFqWXZuSXBhZEtjRXNpYlBnaWdpaWJJZEdZNXprODBkMXdxTlc0bjlxVW5HR1VXM1d1cFhkdV9PSFFZT3FNVFJ2REN3d3F4ZDBLWUFaQmpIZDEtZm9zZGYtRWFTWjRDdlV4YjdkcnMtX3lmTkxXdHhVWVRPbnMxclNPZzNNdzh0Y0ZJVzdLZjU?oc=5"
    }
   ]
  },
  "industry_primary": {
-  "collected_utc": "2026-12-24T19:15:51+00:00",
+  "collected_utc": "2026-12-25T00:49:53+00:00",
   "items": [
    {
     "source": "KR-DART",
