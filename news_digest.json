@@ -1,17 +1,138 @@
 {
  "version": 1,
- "generated_utc": "2026-12-25T01:19:39+00:00",
+ "generated_utc": "2026-12-25T12:12:51+00:00",
  "window_hours": 40,
  "global_news": {
-  "collected_utc": "2026-12-25T01:19:14+00:00",
-  "window_total": 305,
+  "collected_utc": "2026-12-25T12:12:24+00:00",
+  "window_total": 279,
   "evidence_counts": {
-   "article_excerpt": 370,
-   "publisher_abstract": 39,
-   "headline_only": 2203,
-   "publisher_feed_content": 131
+   "publisher_feed_content": 133,
+   "headline_only": 2252,
+   "article_excerpt": 375,
+   "publisher_abstract": 42
   },
   "items": [
+   {
+    "region": "Global",
+    "published": "2026-12-25T12:00:00+00:00",
+    "source": "Tom’s Hardware",
+    "tags": [
+     "Cooling"
+    ],
+    "title": "Seven-year-old Radeon VII still had 'REMOVE' plastic stuck to its VRM thermal pads — eBay buyer uncovers factory blunder behind intact AMD warranty sticker",
+    "summary": "A Reddit user claims to have bought a used Radeon VII on eBay that was listed as “having issues.” After taking it apart, they found protective plastic printed with “REMOVE” still on the thermal pads.",
+    "evidence_type": "publisher_feed_content",
+    "url": "https://www.tomshardware.com/pc-components/gpus/apparent-factory-blunder-left-plastic-on-radeon-viis-thermal-pads-for-seven-years-film-printed-with-remove-was-behind-an-intact-amd-warranty-sticker"
+   },
+   {
+    "region": "Global",
+    "published": "2026-12-25T11:30:00+00:00",
+    "source": "Tom’s Hardware",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "Microsoft paywalls Notepad's seven AI tools and Paint's Image Creator — plans start at $9.99 per month while Generative Erase stays free",
+    "summary": "Now, Windows Latest reports that Notepad is telling signed-in users, \"To use this feature, you need AI credits, which are included in a Microsoft 365 Personal or Family subscription.\" The change was n…",
+    "evidence_type": "publisher_feed_content",
+    "url": "https://www.tomshardware.com/software/windows/microsoft-paywalls-notepads-seven-ai-tools-and-paints-image-creator-plans-start-at-usd9-99-per-month-while-generative-erase-stays-free"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-25T11:13:48+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "女子用 AI 开发“任务”App 意外走红：让男友像玩《GTA 6》一样做任务，支持地图选点、爱心奖励",
+    "summary": "IT之家 12 月 25 日消息，据《商业内幕》（Business Insider）今日报道，纽约一名 25 岁女子受到《GTA 6》游戏启发，借助 AI 开发了一款专门给男友发布跑腿任务的网页 App，意外在网上走红。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/047/681.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-25T09:43:53+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "AI 录音设备公司 Plaud 回应中国区业务生变：“已全面退出中国市场”与目前事实不符",
+    "summary": "IT之家 12 月 25 日消息，针对 AI 录音设备公司 Plaud 计划撤离中国市场的传闻，Plaud 合伙人、全球销售与增长营销负责人孙驰（Raymond）向华尔街见闻 · 全天候科技回应称，公司近期对中国大陆市场的业务作了一些战略调整，以聚焦长期发展、优化资源配置； 关于“Plaud 已全面退出中国市场”的消息，与目前事实不符 。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/047/633.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-25T09:13:31+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "进入中国内地市场仅 15 个月，消息称 AI 录音设备公司 Plaud 计划退出、多部门突发裁员",
+    "summary": "2026 年 9 月，Plaud 还发布了内置 4G LTE eSIM 的 AI 纪要 TWS 耳机 Plaud One，定价 249.99 美元，限量 2000 台，音频播放续航 36 小时、连续录音续航 25 小时。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/047/610.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-25T07:59:07+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "小鹏集团副总裁于涛回应“高管减持 200 万股港股”：所得资金用于其个人参与小鹏机器人业务相关股份认购",
+    "summary": "IT之家 12 月 25 日消息，美国证券交易委员会（SEC）文件显示，小鹏汽车副董事长兼联席总裁 顾宏地于 12 月 21 日在港股市场出售了 200 万股小鹏汽车 A 类普通股 ，套现约 7,930 万港元 （IT之家注：现汇率约合 6,767.3 万元人民币） 。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/047/551.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-25T07:35:32+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Space"
+    ],
+    "title": "每周 80 小时连轴转：24 岁 SpaceX 技术员病痛中绝望轻生，家属怒告马斯克旗下公司",
+    "summary": "IT之家 12 月 25 日消息，美国 NBC 报道，一名 24 岁 SpaceX 员工因长期高强度工作， 于今年 7 月 28 日自杀身亡，其母亲已于当地时间 12 月 22 日向美国联邦法院起诉 SpaceX。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/047/515.htm"
+   },
+   {
+    "region": "JP",
+    "published": "2026-12-25T03:30:00+00:00",
+    "source": "ITmedia",
+    "tags": [
+     "PCB"
+    ],
+    "title": "セワレ防ぐ加工に成功、TOPPANがガラスコアFC-BGA基板展示",
+    "summary": "TOPPANは「SEMICON Japan 2026」で、半導体パッケージ向けとして開発中のガラスコアFC-BGA基板や、光導波路技術などを展示した。",
+    "evidence_type": "publisher_abstract",
+    "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/25/news068.html"
+   },
+   {
+    "region": "JP",
+    "published": "2026-12-25T02:00:00+00:00",
+    "source": "ITmedia",
+    "tags": [
+     "Chips"
+    ],
+    "title": "ロームの2026年を振り返る――パワー半導体再編の渦中 新たな成長軸築く",
+    "summary": "国内パワー半導体業界の再編を巡り、大きな注目を集めた2026年のローム。",
+    "evidence_type": "publisher_abstract",
+    "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/25/news030.html"
+   },
+   {
+    "region": "JP",
+    "published": "2026-12-25T01:30:00+00:00",
+    "source": "ITmedia",
+    "tags": [
+     "Robotics",
+     "Chips"
+    ],
+    "title": "「ご近所」ルネサスとアトムが協業 ヒューマノイド向け半導体開発へ",
+    "summary": "ルネサス エレクトロニクスとアトムは2026年12月24日、ヒューマノイドロボット向け半導体の開発および半導体製造現場でのヒューマノイドの活用に向けた協業に関する基本合意書（MOU）を締結したと発表した。",
+    "evidence_type": "publisher_abstract",
+    "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/25/news058.html"
+   },
    {
     "region": "CN",
     "published": "2026-12-25T00:46:39+00:00",
@@ -375,133 +496,37 @@
     "summary": "The chips were first said to be destroyed during a fire, but later turned up in China in working condition, where they allegedly sold for 50% more than Nvidia's products cost.",
     "evidence_type": "publisher_feed_content",
     "url": "https://www.tomshardware.com/tech-industry/data-centers/nvidia-servers-that-were-destroyed-in-a-fire-reportedly-turn-up-in-china-in-great-condition-smugglers-may-have-found-a-way-to-bypass-export-controls"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-24T10:54:29+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "南京大学 & 华为最新研究：让 AI 从零开发 EDA 工具，14 组测试全面超越商业流程",
-    "summary": "IT之家 12 月 24 日消息，南京大学计算机软件新技术国家重点实验室、人工智能学院与华为诺亚方舟实验室的研究人员发布论文，探索利用大语言模型（LLM）智能体从零开发电子设计自动化（EDA）工具。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/047/142.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-24T10:44:11+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "Hugging Face 再曝投毒事件：黑客上架千问 Qwen4 假冒模型，暗藏提示词诱导 AI 智能体下载恶意软件",
-    "summary": "IT之家 12 月 24 日消息，安全研究机构 JFrog 发现，Hugging Face 平台上存在一个经过恶意篡改的阿里 Qwen4 模型，利用隐藏在模型聊天模板中的提示词注入指令，诱导 AI 智能体下载并执行恶意程序。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/047/138.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-24T10:09:26+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "三星为 ChatGPT 推出 SmartThings 官方插件，用户可用 AI 操控智能家居",
-    "summary": "IT之家 12 月 24 日消息，据科技媒体 Sammobile 今天报道，三星正在为其智能家居服务 SmartThings 引入第三方 AI 聊天机器人支持，首个支持的便是 ChatGPT。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/047/071.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-24T09:48:33+00:00",
-    "source": "IT之家",
-    "tags": [
-     "PCB",
-     "Chips"
-    ],
-    "title": "消息称三星电机玻璃基板通过博通初步测试，台积电负责封装",
-    "summary": "IT之家 12 月 24 日消息，据韩媒 The Elec 今天报道，三星电机用于的玻璃基板已经通过博通首轮可靠性评估，该产品在搭载 AI 芯片和无源器件的封装成品状态下，通过了性能、电气特性及耐久性等测试， 封装和测试工作由台积电负责 。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/047/060.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-24T09:34:03+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "韩国首尔将发放“AI 成长券”：2027 年 1 月 4 日起所有居住青年均可申请，免费使用高性能模型",
-    "summary": "IT之家 12 月 24 日消息，据首尔市政府 12 月 24 日公布，面向首尔居住青年的“青年 AI 成长券”申请起始日程由原定的 2027 年 1 月 18 日提前 2 周，调整为 2027 年 1 月 4 日 起开放申请。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/047/038.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-24T08:27:18+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "我国 2027 年度新职业征集启动，聚焦数字经济、人工智能等领域",
-    "summary": "新职业征集聚焦数字经济、绿色低碳、先进制造、现代服务、康养托育，特别是人工智能等领域 。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/046/989.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-24T08:07:06+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "英伟达 H-1B 签证基本薪资曝光，部分软件工程师与 AI 研究员超 40 万美元",
-    "summary": "IT之家 12 月 24 日消息，当地时间 12 月 23 日，据 Business Insider 分析美国劳工部 H-1B 签证申报文件，英伟达披露了各岗位基本年薪区间：部分软件工程师与研究人员底薪超过 40 万美元 （IT之家注：现汇率约合 268.5 万元人民币） （约合人民币 267.28 万元）。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/046/952.htm"
-   },
-   {
-    "region": "JP",
-    "published": "2026-12-24T06:30:00+00:00",
-    "source": "ITmedia",
-    "tags": [
-     "Chips"
-    ],
-    "title": "1000億ドル超の大型買収から国内再編まで 2026年の半導体M&A動向",
-    "summary": "2026年は、AIデータセンターやフィジカルAI関連の技術獲得を目的とした大型買収が相次いだ。",
-    "evidence_type": "publisher_abstract",
-    "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/24/news075.html"
-   },
-   {
-    "region": "JP",
-    "published": "2026-12-24T03:30:00+00:00",
-    "source": "ITmedia",
-    "tags": [
-     "Chips"
-    ],
-    "title": "2026年の半導体業界を振り返る――電子版2026年12月号",
-    "summary": "EE Exclusive（電子版限定先行公開記事）は『2026年の半導体業界を振り返る』です。",
-    "evidence_type": "publisher_abstract",
-    "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/24/news028.html"
-   },
-   {
-    "region": "JP",
-    "published": "2026-12-24T02:00:00+00:00",
-    "source": "ITmedia",
-    "tags": [
-     "Chips"
-    ],
-    "title": "レゾナックの2026年を振り返る 後工程で業績躍進、パッケージ内蔵電源",
-    "summary": "コンソーシアム「JOINT2」の最終成果や「JOINT3」「US-JOINT」の進捗状況、SEMICON Japan 2026で披露した基板／インターポーザー内蔵型の電源IC「RePLIC」など、2026年の活動内容を振り返る。",
-    "evidence_type": "publisher_abstract",
-    "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/24/news060.html"
    }
   ]
  },
  "robotics_news": {
   "count": 15,
   "items": [
+   {
+    "region": "CN",
+    "published": "2026-12-25T07:59:07+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "小鹏集团副总裁于涛回应“高管减持 200 万股港股”：所得资金用于其个人参与小鹏机器人业务相关股份认购",
+    "summary": "IT之家 12 月 25 日消息，美国证券交易委员会（SEC）文件显示，小鹏汽车副董事长兼联席总裁 顾宏地于 12 月 21 日在港股市场出售了 200 万股小鹏汽车 A 类普通股 ，套现约 7,930 万港元 （IT之家注：现汇率约合 6,767.3 万元人民币） 。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/047/551.htm"
+   },
+   {
+    "region": "JP",
+    "published": "2026-12-25T01:30:00+00:00",
+    "source": "ITmedia",
+    "tags": [
+     "Robotics",
+     "Chips"
+    ],
+    "title": "「ご近所」ルネサスとアトムが協業 ヒューマノイド向け半導体開発へ",
+    "summary": "ルネサス エレクトロニクスとアトムは2026年12月24日、ヒューマノイドロボット向け半導体の開発および半導体製造現場でのヒューマノイドの活用に向けた協業に関する基本合意書（MOU）を締結したと発表した。",
+    "evidence_type": "publisher_abstract",
+    "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/25/news058.html"
+   },
    {
     "region": "CN",
     "published": "2026-12-24T11:37:13+00:00",
@@ -564,123 +589,148 @@
     "url": "https://www.ithome.com/1/046/620.htm"
    },
    {
-    "region": "CN",
-    "published": "2026-12-23T15:34:27+00:00",
-    "source": "IT之家",
+    "region": "JP",
+    "published": "2026-12-25T09:00:00+00:00",
+    "source": "ｄメニューニュース",
     "tags": [
      "Robotics"
     ],
-    "title": "摩根士丹利：预计 2050 年全球机器人硬件销售额将达 25 万亿美元",
-    "summary": "IT之家 12 月 23 日消息，摩根士丹利具身智能团队近日预计，全球机器人硬件销售额将从 2030 年的约 4,500 亿美元 （IT之家注：现汇率约合 3.02 万亿元人民币） ，增至 2040 年的 8.6 万亿美元 （现汇率约合 57.73 万亿元人民币） ， 并于 2050 年达到约 25 万亿美元 （现汇率约合 167.81 万亿元人民币） 。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/046/600.htm"
+    "title": "大阪・なんばに最新ロボットが大集合！ フロア案内や商品説明を行うロボットがエディオンなんば本店で稼働中",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9fT25uLWM1V0EwNE03a2dQNEF3SjNHNlZRVUx2UlNrQlByNXhEb04zb2NDcTVZanQxSWpmaVo1UWg3aXFNM2JDNGZSODl2Tk5rSUlTNFB5ZUVwYXl0SC1MSjF1UW5yazlzd3pqcDJlZVZWRzVFVmxwalVybk3SAYIBQVVfeXFMTVZuQ2tKRXY3MXQ2aHBxYkVDZkRIaVJPaTFWd0tkV01PN3lQM1J5VGxIQWxpVERHaVhvbGF3b3RTQVFDX2dWa1NjY2w5Z2lSTmgzczBmb09SS1JEZG4wWUlRS0M4U2ZVVTk1RWViUDBRdEs4bVlJdnJyNWRUaGtPNllQZw?oc=5"
    },
    {
-    "region": "CN",
-    "published": "2026-12-23T14:02:11+00:00",
-    "source": "IT之家",
+    "region": "JP",
+    "published": "2026-12-25T08:34:09+00:00",
+    "source": "매일경제",
     "tags": [
      "Robotics"
     ],
-    "title": "法拉第未来宣布 FFR 加州新工厂启动试生产和测试，设计产能 1 万台机器人",
-    "summary": "IT之家注意到，本月 14 日，法拉第未来宣布， 计划整体出售整车业务及相关资产，正式退出 AI 整车制造业务 ，进一步聚焦机器人产业链 AI 技术和 AI 视舱平台应用及 Physical AI 投资控股业务。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/046/581.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-23T10:36:26+00:00",
-    "source": "IT之家",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "宇树 G1-D 双臂人形机器人在汽配产线落地，承担多个工件上料与下料作业",
-    "summary": "IT之家 12 月 23 日消息，宇树科技今日宣布，前段时间，宇树科技成功将 G1-D 双臂人形机器人 部署到汽配工厂，承担汽车零部件生产中的 多任务多个工件上料与下料作业 。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/046/462.htm"
+    "title": "【独自】「K-POP特訓」を受けたサムスンのヒューマノイド、来月のCESでダンスデビュー",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5yN0ZVWmFsbU42MEJ5R25XcWszZ3prei1CalBReWkyNGc3cjNUb0RNV1V5ZjdPWTR6UmlUWEhqWWNHbEhvNHZhVTRYVQ?oc=5"
    },
    {
     "region": "Global",
-    "published": "2026-12-25T00:29:59+00:00",
-    "source": "The Robot Report",
+    "published": "2026-12-25T08:29:00+00:00",
+    "source": "Fortune",
     "tags": [
      "Robotics"
     ],
-    "title": "FANUC America to show robot arms and mobile platforms at MODEX 2026",
+    "title": "Humans prefer robots for their healthcare, Intel robotics chief says, but only if they have faces",
     "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeFpYbVJGdlR5ZzJUdzAyTkxXTEFhYXJRQkx6WUpXd1lyeDNoRXV4TnRxcnlkaE0tV0RxZTNvNGhkbm04WTcyT2J3VHdxM29tVWVzWTUwSTBWSDZNZnZnRnNLZndlRnNMVnF0Q3M2S0lrRkItMjY2NkFQSmc1dkxsX1VaQ0VDY2ZlQkJjYXlNeGM4eGFkdzZ2eGw5aklNUGha?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNc2JIVG95aUVHS3lYc1p3UmdpUzJ2VHhDUy1fRlVLUnNwRE9XQmZSSmMyaFl6SXhJUG9EenhRV01VWHpCc2ZTTmxsdDlHaVFTTmxnZmloanphdnVZWkFHenZIMW8wdDFhM0NTX2VycnlJbmNkOU52eVpvdXhVdnVUQWlGTE5zLWgxanN6a0xSWjdCd3BycUFqSDFR?oc=5"
    },
    {
     "region": "JP",
-    "published": "2026-12-24T22:33:38+00:00",
-    "source": "Yahoo!ファイナンス",
+    "published": "2026-12-25T06:30:16+00:00",
+    "source": "매일경제",
     "tags": [
      "Robotics"
     ],
-    "title": "ファナック(株)【6954】：株価・株式情報（夜間PTS含む）",
+    "title": "【独自】サムスンのヒューマノイドロボット、来月のCES 2027でK-POPアイドルのダンスを披露",
     "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5QRzgyVmF5TTNTbm01TGZWblkzbHBRTGJjQl9zYVcxaW55VGlMbHFMaXNNUUVoTFlYZkcxU18tREQydUpncHR1WWFiYTA5V2RETXc?oc=5"
-   },
-   {
-    "region": "JP",
-    "published": "2026-12-24T20:18:58+00:00",
-    "source": "Yahoo!ファイナンス",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "ファナック(株)【FANUY】：株価・株式情報",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9jYklCQjR6WGdtcWFLR2VsbS0xR1FlUWN5dlNscldFUFFXRk5VWGItX1k3UEstaDkzbFZBNm44LXlBVWpaaDNJOTNQZ29VMEZn?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9acTFLU3pBeVhhMnlyMUh2MGEtS1JVZjdFWmEzNGxaM3YxLXhYNHQxZWpCOHd3UnRDQzUzSmg1RzBMR1hHZVFqRkxDLXo4cWVjdzRR?oc=5"
    },
    {
     "region": "Global",
-    "published": "2026-12-24T17:00:19+00:00",
-    "source": "Industrial Equipment News",
+    "published": "2026-12-25T06:17:06+00:00",
+    "source": "Vietnam.vn",
     "tags": [
      "Robotics"
     ],
-    "title": "Panasonic Bets on Noble Machines' Moby Humanoid Robot That Learns on the Job",
+    "title": "Vietnamese businesses seek a place in the robotics industry value chain.",
     "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORy1fZ3VzQ00zRmxNbXlILU9sM1cxV0ZFZ0pCMEhqamdKaUIyeGtTNzlXMFJxUVNfaXpMYXRUZTJQSkdLRmhNZmUzTDRyMm55YmlQVXVaWmsxbzNXdktMWHpMekhzNmZmaVl5RjdvdkswaDFDNDZNbFZxWTRqOE5SSFQtUkp0a2xndUZYTTZEYXR3QklxeGlORlF5bnZRY1phX1doUVZyZnlHQ2pGdkFrUm0tZzhTMEZzTXRlZA?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTDJNUFR4dm9uWlNHbjFrUlY3WF9lWmhYbi0wTzNLd3ZXdVZtWFpraHBya0VZQ0JQRnZyYWhfUUJQcmJnYWJpNzcxWlo2cFlCY3JPZGFWYndsQ3hjV1piRDhMSDhTMXZtbkp1WTdrM1pFQzh4VGtkM2o0b0k0X21RaWhaVWZDOGRzYlRmeFo1Mmdkdw?oc=5"
    },
    {
     "region": "JP",
-    "published": "2026-12-24T13:48:41+00:00",
-    "source": "Yahoo!ファイナンス",
+    "published": "2026-12-25T03:25:00+00:00",
+    "source": "BigGo ファイナンス",
     "tags": [
      "Robotics"
     ],
-    "title": "(株)安川電機【YASKY】：株価・株式情報",
+    "title": "追覓科技系ヒューマノイドロボット企業マジックアトム、売却報道を否定 計画通り資金調達を推進と表明",
     "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1salBmckNfeGg0U1o3SzZkOEd3MjAyc19fakFKWWcteWlKMEprZGo5LU41QmpKbHdWYnA1NWdBWVBvcHFXV2k5eE05cEMyajV3?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9kM0tPTDN4U3hFeGM4d21XTVFIeTJYQUd2LXQzV2loUklyWldsUnl4OWlNOUhfa2cyUUpYeWpmNmxSaEZlUUM2ajNIRmRCaUtnVEFWallQWmV2T0ZfVS1ZdTl5UEJfcmpNdF9JRUd5VjJNdkpq?oc=5"
    },
    {
     "region": "Global",
-    "published": "2026-12-24T13:00:08+00:00",
-    "source": "South China Morning Post",
+    "published": "2026-12-25T03:01:31+00:00",
+    "source": "Awani International",
     "tags": [
-     "Robotics"
+     "Robotics",
+     "AI/DC"
     ],
-    "title": "China’s humanoid robot makers pivot from entertainment to manufacturing",
+    "title": "Europe bets on factory know-how in AI robot race against US, China",
     "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQTllCOW05V0dtVTdtSW5idkdLX3Jsd2wxLXd4U3dKQzdPbVFuOUtab0NOd256QUdTd29UMXRwaXBDV0pLSnRfdzM0a0VnT0JwTDZQVEJZRi1MYkZSQ29EdDhHUzBqaWItTmY5NVVLTzJqSkRWRXBYVzJxQzM2R2JNX0s5RGxIRnduNnlhTjQ3WnY0STJWSHdWZVpVQXFfWVB6VWdMLUREeVd1TTE4ZjcyUDRzb3ZLbW5PTnZYN3BKTmJDOXc4bkFyWERMMU01dml3Yy1NYdIB1AFBVV95cUxQTllCOW05V0dtVTdtSW5idkdLX3Jsd2wxLXd4U3dKQzdPbVFuOUtab0NOd256QUdTd29UMXRwaXBDV0pLSnRfdzM0a0VnT0JwTDZQVEJZRi1MYkZSQ29EdDhHUzBqaWItTmY5NVVLTzJqSkRWRXBYVzJxQzM2R2JNX0s5RGxIRnduNnlhTjQ3WnY0STJWSHdWZVpVQXFfWVB6VWdMLUREeVd1TTE4ZjcyUDRzb3ZLbW5PTnZYN3BKTmJDOXc4bkFyWERMMU01dml3Yy1NYQ?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZDdSUmF4akRMSEFtZkt6bFh2VC1haDRsVGdIQTRDcHBlSHh6d3QwZ2ZocHR0SDVTV3M1eHNyRXBILUNSSWFfcXMwUXJFR1dRSjFEZDB6aFhhcXFMTFp2a2FSd0pISXVoYlNZMGtfbXFYbVJtV2lmak4xT184MWVxOGdLRTFyWkZwTVdiczM3aW96a0dfa0U3MVpWaFExX2o4ekJmWk8wZU52N2hFZDUzVU53?oc=5"
    },
    {
     "region": "JP",
-    "published": "2026-12-24T12:09:50+00:00",
-    "source": "pando.life",
+    "published": "2026-12-25T01:49:47+00:00",
+    "source": "北海道新聞デジタル",
     "tags": [
      "Robotics"
     ],
-    "title": "人型ロボット用減速機市場調査レポート：産業分析、市場規模、成長、動向、および予測（202",
+    "title": "エディオンなんば本店にて、 ヒューマノイドロボットによる店頭案内・商品説明の実証実験を開始 ～ AI家電・ロボットが集結する体験コーナーも併せて新設",
     "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE01QTRaN1JmUGJaRTA0cWx1TVl1WXJxX2EtT01PMEJCNlN5LWVBR04xU0lwQkRnTC1SOFRsSFN3VlFmdVRTNS11SVdR?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaC1rTHpxRm5oZzNQc0pnYnpjR0hRSjE0MUZGb2ZCeDFZdUlsVWZjVklHeFR6cFZ1X3RXUHlvV1dxSDJjZ2FTXzd6dG5fNnFtZFl5T3lhbDJ1SXpfRTdhRlVUek5qNzVaV0FMVUR1WXFvanNpSDRSOTVoTFEtRkg2NEt3M2djT3BM?oc=5"
    }
   ]
  },
  "industry_primary": {
-  "collected_utc": "2026-12-25T00:49:53+00:00",
+  "collected_utc": "2026-12-25T09:32:16+00:00",
   "items": [
+   {
+    "source": "JP-TDnet",
+    "region": null,
+    "company": null,
+    "date": "2026-12-25",
+    "title": "取締役および監査役の異動に関するお知らせ",
+    "signals": {},
+    "url": "https://www.release.tdnet.info/inbs/140120261223501325.pdf"
+   },
+   {
+    "source": "JP-TDnet",
+    "region": null,
+    "company": null,
+    "date": "2026-12-25",
+    "title": "シンジケーション方式実行可能期間付タームローン契約の変更（期間延長・増額）に関するお知らせ",
+    "signals": {
+     "capacity": 1,
+     "results": 2
+    },
+    "url": "https://www.release.tdnet.info/inbs/140120261225503888.pdf"
+   },
+   {
+    "source": "JP-TDnet",
+    "region": null,
+    "company": null,
+    "date": "2026-12-25",
+    "title": "2027年8月期 第1四半期決算短信[日本基準](連結)",
+    "signals": {
+     "results": 0,
+     "price": 4,
+     "capacity": 4,
+     "orders": 4
+    },
+    "url": "https://www.release.tdnet.info/inbs/140120261225503743.pdf"
+   },
+   {
+    "source": "JP-TDnet",
+    "region": null,
+    "company": null,
+    "date": "2026-12-25",
+    "title": "2027年8月期 第1四半期決算 補足資料",
+    "signals": {
+     "results": 0,
+     "orders": 5,
+     "price": 6,
+     "capacity": 6
+    },
+    "url": "https://www.release.tdnet.info/inbs/140120261225503791.pdf"
+   },
    {
     "source": "KR-DART",
     "region": null,
@@ -884,52 +934,16 @@
     "title": "(유가)SK하이닉스 - 동일인등출자계열회사와의상품ㆍ용역거래",
     "signals": {},
     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000217"
-   },
-   {
-    "source": "KR-DART",
-    "region": null,
-    "company": null,
-    "date": "2026-12-24",
-    "title": "(유가)SK하이닉스 - 동일인등출자계열회사와의상품ㆍ용역거래",
-    "signals": {},
-    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000202"
-   },
-   {
-    "source": "CN-CNINFO",
-    "region": null,
-    "company": null,
-    "date": "2026-12-23",
-    "title": "H股公告-翌日披露報表",
-    "signals": {},
-    "url": "https://static.cninfo.com.cn/finalpage/2026-12-23/1225741515.PDF"
-   },
-   {
-    "source": "CN-CNINFO",
-    "region": null,
-    "company": null,
-    "date": "2026-12-23",
-    "title": "国浩律师（上海）事务所关于南亚新材料科技股份有限公司2026年第五次临时股东会的法律意见书",
-    "signals": {},
-    "url": "https://static.cninfo.com.cn/finalpage/2026-12-23/1225738794.PDF"
-   },
-   {
-    "source": "CN-CNINFO",
-    "region": null,
-    "company": null,
-    "date": "2026-12-23",
-    "title": "关于回购注销公司2025 年员工持股计划未解锁股份并减少公司注册资本暨通知债权人的公告",
-    "signals": {},
-    "url": "https://static.cninfo.com.cn/finalpage/2026-12-23/1225738779.PDF"
    }
   ]
  },
  "corp_radar": {
-  "news_date": "20261223",
+  "news_date": "20261224",
   "insider_date": "20261224",
   "summary": {}
  },
  "ai_ir": {
-  "checked_utc": "2026-12-24T16:45:04+00:00",
+  "checked_utc": "2026-12-25T01:37:48+00:00",
   "status_counts": {
    "behind": 21,
    "unverified": 1
