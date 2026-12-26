@@ -1,17 +1,175 @@
 {
  "version": 1,
- "generated_utc": "2026-12-26T07:16:58+00:00",
+ "generated_utc": "2026-12-26T15:41:50+00:00",
  "window_hours": 40,
  "global_news": {
-  "collected_utc": "2026-12-26T07:16:24+00:00",
-  "window_total": 166,
+  "collected_utc": "2026-12-26T15:41:20+00:00",
+  "window_total": 165,
   "evidence_counts": {
-   "article_excerpt": 403,
-   "headline_only": 2316,
-   "publisher_abstract": 43,
-   "publisher_feed_content": 137
+   "article_excerpt": 414,
+   "publisher_feed_content": 140,
+   "headline_only": 2337,
+   "publisher_abstract": 42
   },
   "items": [
+   {
+    "region": "CN",
+    "published": "2026-12-26T15:04:11+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "卡普空社长辻本春弘谈 AI：角色设计、操作手感等创意性环节应由人类完成",
+    "summary": "他表示，人工智能将主要用于检查错误等旨在提升业务效率的方面。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/047/989.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-26T14:00:34+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "韩国总统李在明发文力推全民 AI：不能把命脉交给他国民营企业",
+    "summary": "韩国副总理裴庆勋曾称，该服务性能达到海外付费 AI 的 90%。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/047/982.htm"
+   },
+   {
+    "region": "Global",
+    "published": "2026-12-26T14:00:00+00:00",
+    "source": "Tom’s Hardware",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "AI startup crams 26.4B reasoning model into 4.8GB file for fanless MacBook Air and 8GB Nvidia GPUs",
+    "summary": "Fermion Research, an AI startup, has released Neutrino-2 , a reasoning model with 26.4 billion parameters, compressed to just a 4.8GB file.",
+    "evidence_type": "publisher_feed_content",
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-startup-crams-26-4b-reasoning-model-into-4-8gb-file-for-fanless-macbook-air-and-8gb-nvidia-gpus-neutrino-2-hits-102-tokens-per-second-but-early-testers-report-endless-loops"
+   },
+   {
+    "region": "Global",
+    "published": "2026-12-26T13:30:00+00:00",
+    "source": "Tom’s Hardware",
+    "tags": [
+     "Chips"
+    ],
+    "title": "China threatens shutdowns and 10x fines for rare earth quota violators as it girds for retaliation against US chip curbs",
+    "summary": "tightening of export controls on advanced chipmaking tools, a move that is opposed by both China and the EU.",
+    "evidence_type": "publisher_feed_content",
+    "url": "https://www.tomshardware.com/tech-industry/semiconductors/china-threatens-shutdowns-and-10x-fines-for-rare-earth-quota-violators-as-it-girds-for-retaliation-against-us-chip-curbs-miit-standardizes-penalties-nationwide-to-curb-off-channel-supply"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-26T13:13:53+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "贝恩调查：美英 25% 的 PC 与主机玩家拒绝 AI 生成游戏，手游拒绝率升至 23%",
+    "summary": "在每周至少游玩一次 PC 与主机游戏的消费者中， 25% 的受访者称不会接触完全或部分由 AI 生成的游戏 ，2025 年这一比例为 18%。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/047/978.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-26T12:35:39+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Robotics",
+     "AI/DC"
+    ],
+    "title": "天马宣布 AI 机器人智面屏 CES 2027 全球首发，适配头部曲面造型",
+    "summary": "IT之家 12 月 26 日消息，据天马微电子官方微博 12 月 24 日消息，天马 AI 机器人智面屏即将全球首发，该屏为机器人专用柔性曲面 OLED 显示屏，将在 2027 年 1 月 6 日–9 日举办的 CES 2027 上亮相。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/047/975.htm"
+   },
+   {
+    "region": "Global",
+    "published": "2026-12-26T12:15:00+00:00",
+    "source": "Tom’s Hardware",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "Nvidia engineer rejects free GeForce GPU-sharing driver for the Linux kernel, calls its developer’s email ‘nonsensical LLM word salad’",
+    "summary": "Arthur Rasmusson’s driver lets multiple virtual machines (VMs) share one GeForce GPU , a licensed feature typically relegated to enterprise cards , for free.",
+    "evidence_type": "publisher_feed_content",
+    "url": "https://www.tomshardware.com/pc-components/gpu-drivers/nvidia-engineer-rejects-free-geforce-gpu-sharing-driver-for-the-linux-kernel-calls-its-developers-email-nonsensical-llm-word-salad-open-iov-dev-alleges-conflict-of-interest-is-told-to-stop-harassing-this-project"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-26T10:32:20+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "消息称三星人形机器人将在 CES 2027 跳 K-POP 舞，编舞师被邀请指导训练",
+    "summary": "IT之家 12 月 26 日消息，据韩媒每日经济新闻昨日报道，在明年 1 月于拉斯维加斯举办的全球最大 IT 及消费电子展 CES 2027 上，三星电子将展示其自主研发的人形机器人，并带来一场 K-POP 舞蹈表演。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/047/960.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-26T07:59:12+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Chips",
+     "AI/DC"
+    ],
+    "title": "四层 DRAM 与两层逻辑芯片垂直堆叠，新紫光集团智遨通全球首款 3D 近存大算力 GPGPU 芯片“天胜一号”点亮",
+    "summary": "据介绍，“天胜一号”基于自主提出的“紫弦”三维近存计算 GPGPU 芯片架构设计，具备超大数据访存带宽、大容量、高计算效率等特点， 可采用相对落后的制造工艺，且不依赖 HBM3/HBM4 ，实现等效高性能。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/047/902.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-26T07:35:54+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "英机构改进 AI 模型提升天气预报精细度，预报误差降低约 13%",
+    "summary": "IT之家 12 月 26 日消息，据新华社今日报道，英国气象局近日发布消息说，研究人员通过采用新的训练方法，使人工智能（AI）天气预报模型在具有预测大尺度大气环流形势能力的同时，能更好呈现狭窄雨带等小尺度天气现象的细节。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/047/897.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-26T07:32:54+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "华为海思发布智能穿戴 RISC-V 芯片 Hi3322V：自研仿 3D GPU、支持星闪 2.0",
+    "summary": "IT之家查询华为海思官网，附上官方规格信息如下： 模块 规格与能力 CPU RISC-V LINX 双核架构：主核 MCPU 266MHz + 连接核 BCPU 64MHz；主核可深度睡眠，连接核维持无线连接 AI 算力 内置 Nano NPU，主频 200MHz，INT8 算力 50 GOPS；支持端侧语音智能处理、多路精准拾音、降噪与智能唤醒 GPU 与显示 海思自研仿 3D GPU（2.5D…",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/047/896.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-26T07:28:06+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "国家数据局：加快支持将合法获取的数据用于 AI 训练、推理",
+    "summary": "据国家数据局负责人介绍：面向重点行业，聚焦制约数据流通利用的堵点卡点，研究形成涵盖数据产权、收益分配、安全治理等方面的细化指引；加快出台关于完善数据规则赋能人工智能创新发展的政策， 支持合法获取的数据用于人工智能训练和推理 。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/047/894.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-26T07:19:46+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "韩国约四分之一出版社曾收到疑似 AI 训练用购书大单，学术及专业类最“吃香”",
+    "summary": "IT之家从数据中获悉，收到订单的出版社中，78.6% 最终向买家供货，但只有 28.6% 在接单时意识到买家购书是为了训练 AI。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/047/892.htm"
+   },
    {
     "region": "CN",
     "published": "2026-12-26T07:11:34+00:00",
@@ -201,7 +359,7 @@
     ],
     "title": "日本智库实探深圳机器人产业链：一小时车程内配套齐全，有时当天就能拿到样品",
     "summary": "据 IDC 数据，2026 年上半年全球人形机器人出货量约 2.5 万台，中国厂商占 95% 以上，出货目的地中国占 77.9%。",
-    "evidence_type": "publisher_abstract",
+    "evidence_type": "article_excerpt",
     "url": "https://www.ithome.com/1/047/790.htm"
    },
    {
@@ -335,170 +493,37 @@
     "summary": "孙国梁判断， 2027 年半导体供应链将“非常紧张” ，一体机除 GPU 外，CPU、网卡、交换芯片、硬盘乃至散热部件缺一不可，考验的是整体供应链能力，沐曦已做好应对准备，并有较强的国产供应链储备。",
     "evidence_type": "article_excerpt",
     "url": "https://www.ithome.com/1/047/741.htm"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-25T13:00:00+00:00",
-    "source": "Tom’s Hardware",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "AI lab crams an entire text-to-speech AI into a 2,795-byte QR code",
-    "summary": "Ampixa Labs, a small AI team based in Nepal, fit an entire text-to-speech (TTS) model into one QR code.",
-    "evidence_type": "publisher_feed_content",
-    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nepal-based-ai-lab-squeezes-a-text-to-speech-model-into-a-single-qr-code-all-2-795-bytes-load-from-the-square-itself-with-no-model-download"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-25T12:52:27+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "AI 人才争夺战升温：美国机构开出近 69 万美元年薪仍缺人，吸引力不及 OpenAI 和 Anthropic",
-    "summary": "IT之家 12 月 25 日消息，据《商业内幕》今日报道，AI 安全研究人才的争夺正在加剧。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/047/735.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-25T12:43:43+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "亚马逊被曝正与 OpenAI、Meta 洽谈 AI 智能体接入合作，谈判进展缓慢",
-    "summary": "IT之家 12 月 25 日消息，据英国《金融时报》今日报道，美国电商巨头亚马逊正与 Meta、OpenAI 讨论 AI 智能体接入合作，谈判进展缓慢；此前 12 月 21 日，亚马逊已宣布与初创公司 Instinct 达成受限合作。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/047/734.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-25T12:39:42+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "税务师考试状元被曝 AI 作弊后：韩国开启 528 项全面排查，284 万名考生中 8901 人进入核查名单",
-    "summary": "IT之家 12 月 25 日消息，据新华社今日报道，韩国政府对全国性国家资格考试开展 AI 作弊专项排查，在今年参加相关考试的 284 万名考生中，初步筛选出 8901 名需要进一步核查的人员。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/047/733.htm"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-25T12:37:27+00:00",
-    "source": "Tom’s Hardware",
-    "tags": [
-     "Chips",
-     "AI/DC"
-    ],
-    "title": "Trump to sign sweeping AI chip and tool export bill despite economic warnings",
-    "summary": "Congress just passed a sweeping bill that would impose tighter export controls on AI chips , chipmaking tools, AI technology, and more.",
-    "evidence_type": "publisher_feed_content",
-    "url": "https://www.tomshardware.com/tech-industry/policy/trump-to-sign-sweeping-ai-chip-and-tool-export-bill-despite-economic-warnings-calls-it-unnecessary-as-china-threatens-resolute-countermeasures"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-25T12:30:00+00:00",
-    "source": "Tom’s Hardware",
-    "tags": [
-     "Chips",
-     "AI/DC"
-    ],
-    "title": "World’s largest AI chip is wearing out far faster than Cerebras told investors, lawsuit alleges",
-    "summary": "A Cerebras investor has sued the company , alleging its wafer-scale AI chip, which the company calls “the world’s largest and fastest commercialized AI processor,” wears out much faster than it told p…",
-    "evidence_type": "publisher_feed_content",
-    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/worlds-largest-chip-is-wearing-out-far-faster-than-cerebras-told-investors-lawsuit-alleges-short-seller-pegs-real-lifespan-at-1-5-to-2-5-years-wafer-scale-system-measured-idling-at-80-percent-of-its-rated-power-versus-20-percent-for-nvidia-gpus"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-25T12:00:00+00:00",
-    "source": "Tom’s Hardware",
-    "tags": [
-     "Cooling"
-    ],
-    "title": "Seven-year-old Radeon VII still had 'REMOVE' plastic stuck to its VRM thermal pads",
-    "summary": "A Reddit user claims to have bought a used Radeon VII on eBay that was listed as “having issues.” After taking it apart, they found protective plastic printed with “REMOVE” still on the thermal pads.",
-    "evidence_type": "publisher_feed_content",
-    "url": "https://www.tomshardware.com/pc-components/gpus/apparent-factory-blunder-left-plastic-on-radeon-viis-thermal-pads-for-seven-years-film-printed-with-remove-was-behind-an-intact-amd-warranty-sticker"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-25T11:30:00+00:00",
-    "source": "Tom’s Hardware",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "Microsoft paywalls Notepad's seven AI tools and Paint's Image Creator",
-    "summary": "Now, Windows Latest reports that Notepad is telling signed-in users, \"To use this feature, you need AI credits, which are included in a Microsoft 365 Personal or Family subscription.\" The change was n…",
-    "evidence_type": "publisher_feed_content",
-    "url": "https://www.tomshardware.com/software/windows/microsoft-paywalls-notepads-seven-ai-tools-and-paints-image-creator-plans-start-at-usd9-99-per-month-while-generative-erase-stays-free"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-25T11:13:48+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "女子用 AI 开发“任务”App 意外走红：让男友像玩《GTA 6》一样做任务，支持地图选点、爱心奖励",
-    "summary": "IT之家 12 月 25 日消息，据《商业内幕》（Business Insider）今日报道，纽约一名 25 岁女子受到《GTA 6》游戏启发，借助 AI 开发了一款专门给男友发布跑腿任务的网页 App，意外在网上走红。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/047/681.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-25T09:43:53+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "AI 录音设备公司 Plaud 回应中国区业务生变：“已全面退出中国市场”与目前事实不符",
-    "summary": "IT之家 12 月 25 日消息，针对 AI 录音设备公司 Plaud 计划撤离中国市场的传闻，Plaud 合伙人、全球销售与增长营销负责人孙驰（Raymond）向华尔街见闻 · 全天候科技回应称，公司近期对中国大陆市场的业务作了一些战略调整，以聚焦长期发展、优化资源配置； 关于“Plaud 已全面退出中国市场”的消息，与目前事实不符 。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/047/633.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-25T09:13:31+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "进入中国内地市场仅 15 个月，消息称 AI 录音设备公司 Plaud 计划退出、多部门突发裁员",
-    "summary": "2026 年 9 月，Plaud 还发布了内置 4G LTE eSIM 的 AI 纪要 TWS 耳机 Plaud One，定价 249.99 美元，限量 2000 台，音频播放续航 36 小时、连续录音续航 25 小时。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/047/610.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-25T07:59:07+00:00",
-    "source": "IT之家",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "小鹏集团副总裁于涛回应“高管减持 200 万股港股”：所得资金用于其个人参与小鹏机器人业务相关股份认购",
-    "summary": "IT之家 12 月 25 日消息，美国证券交易委员会（SEC）文件显示，小鹏汽车副董事长兼联席总裁 顾宏地于 12 月 21 日在港股市场出售了 200 万股小鹏汽车 A 类普通股 ，套现约 7,930 万港元 （IT之家注：现汇率约合 6,767.3 万元人民币） 。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/047/551.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-25T07:35:32+00:00",
-    "source": "IT之家",
-    "tags": [
-     "Space"
-    ],
-    "title": "每周 80 小时连轴转：24 岁 SpaceX 技术员病痛中绝望轻生，家属怒告马斯克旗下公司",
-    "summary": "IT之家 12 月 25 日消息，美国 NBC 报道，一名 24 岁 SpaceX 员工因长期高强度工作， 于今年 7 月 28 日自杀身亡，其母亲已于当地时间 12 月 22 日向美国联邦法院起诉 SpaceX。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/047/515.htm"
    }
   ]
  },
  "robotics_news": {
   "count": 15,
   "items": [
+   {
+    "region": "CN",
+    "published": "2026-12-26T12:35:39+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Robotics",
+     "AI/DC"
+    ],
+    "title": "天马宣布 AI 机器人智面屏 CES 2027 全球首发，适配头部曲面造型",
+    "summary": "IT之家 12 月 26 日消息，据天马微电子官方微博 12 月 24 日消息，天马 AI 机器人智面屏即将全球首发，该屏为机器人专用柔性曲面 OLED 显示屏，将在 2027 年 1 月 6 日–9 日举办的 CES 2027 上亮相。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/047/975.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-26T10:32:20+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "消息称三星人形机器人将在 CES 2027 跳 K-POP 舞，编舞师被邀请指导训练",
+    "summary": "IT之家 12 月 26 日消息，据韩媒每日经济新闻昨日报道，在明年 1 月于拉斯维加斯举办的全球最大 IT 及消费电子展 CES 2027 上，三星电子将展示其自主研发的人形机器人，并带来一场 K-POP 舞蹈表演。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/047/960.htm"
+   },
    {
     "region": "CN",
     "published": "2026-12-26T06:02:19+00:00",
@@ -520,7 +545,7 @@
     ],
     "title": "日本智库实探深圳机器人产业链：一小时车程内配套齐全，有时当天就能拿到样品",
     "summary": "据 IDC 数据，2026 年上半年全球人形机器人出货量约 2.5 万台，中国厂商占 95% 以上，出货目的地中国占 77.9%。",
-    "evidence_type": "publisher_abstract",
+    "evidence_type": "article_excerpt",
     "url": "https://www.ithome.com/1/047/790.htm"
    },
    {
@@ -561,6 +586,39 @@
     "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/25/news058.html"
    },
    {
+    "region": "JP",
+    "published": "2026-12-26T08:35:00+00:00",
+    "source": "BigGo ファイナンス",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "年明け相場の焦点は安川電機決算、米雇用統計、CESの三つ",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA3LV9waFAxRVFGVUJxaXc1LTVZN1BnQlZkWFBldTNON2FfQVpYZXhYN3M0bjdCckxDeGd5QUhkd1JILWItS2hwUXN3VHMxcnFrT083WkROM3A4WVNDeFdnM0ZTTGtXOHBBYWwya3UzcHpJX1Jx?oc=5"
+   },
+   {
+    "region": "JP",
+    "published": "2026-12-26T06:49:17+00:00",
+    "source": "Yahoo!ファイナンス",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "ファナック(株)【FANUY】：株価・株式情報",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9jYklCQjR6WGdtcWFLR2VsbS0xR1FlUWN5dlNscldFUFFXRk5VWGItX1k3UEstaDkzbFZBNm44LXlBVWpaaDNJOTNQZ29VMEZn?oc=5"
+   },
+   {
+    "region": "Global",
+    "published": "2026-12-25T22:01:38+00:00",
+    "source": "Tech Edition",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "Samsung’s first humanoid robot to make its debut with a K-pop dance at CES 2027",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWTg2bTgxNUdSYTJSWlpMa01CaE9TSF9obnQ5dEs3RWN5djA0YzdJTzRCeGdjSTBIcklGcFhCSlh5WElVbmdXZE1lU3BKWV85SFZ6TEJHdHJUM2F6OE03cjVRRG1WUW13M2ExQUt1djdGbjdZRHdiVjhmbk13Q3UzdlNXenA4d0R2OU1qdDBmbTUydUVfNFUyTUNFNFpFLTRxdS1KTQ?oc=5"
+   },
+   {
     "region": "Global",
     "published": "2026-12-25T12:05:10+00:00",
     "source": "The Robot Report",
@@ -573,14 +631,14 @@
    },
    {
     "region": "JP",
-    "published": "2026-12-25T09:00:00+00:00",
-    "source": "BCN Retail",
+    "published": "2026-12-25T09:00:27+00:00",
+    "source": "ニコニコニュース",
     "tags": [
      "Robotics"
     ],
     "title": "大阪・なんばに最新ロボットが大集合！ フロア案内や商品説明を行うロボットがエディオンなんば本店で稼働中",
     "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBUaVNFXzVuMWxVNXY4d0J3WHRuYlI5M2dtN0lMQS1aVU5veHh2cmh4dUN0NWFrS2h2OUhYczN1bEUtbVZFM2llNklvd2JlNTFqRGtfOVZySWZhVEI1OURHV2NtR0lOYWFLclE?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBqVWtlYXFRZjdFeFhaZG8tYlBtU2Q5QmZpUnRfRzB6T056Z1FPbl9QN2hZYzZCcVV2NGlIZGJoZGpqcEt4Z0Z1NmVqQnZMN2VhUklhcEhSMkNmajlqekdfSHBWT0hYeWtfMnFYcXFtV1VNVE5nN1lnSkF0Yw?oc=5"
    },
    {
     "region": "JP",
@@ -614,67 +672,11 @@
     "title": "【独自】サムスンのヒューマノイドロボット、来月のCES 2027でK-POPアイドルのダンスを披露",
     "evidence_type": "headline_only",
     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9acTFLU3pBeVhhMnlyMUh2MGEtS1JVZjdFWmEzNGxaM3YxLXhYNHQxZWpCOHd3UnRDQzUzSmg1RzBMR1hHZVFqRkxDLXo4cWVjdzRR?oc=5"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-25T06:17:06+00:00",
-    "source": "Vietnam.vn",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "Vietnamese businesses seek a place in the robotics industry value chain.",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTDJNUFR4dm9uWlNHbjFrUlY3WF9lWmhYbi0wTzNLd3ZXdVZtWFpraHBya0VZQ0JQRnZyYWhfUUJQcmJnYWJpNzcxWlo2cFlCY3JPZGFWYndsQ3hjV1piRDhMSDhTMXZtbkp1WTdrM1pFQzh4VGtkM2o0b0k0X21RaWhaVWZDOGRzYlRmeFo1Mmdkdw?oc=5"
-   },
-   {
-    "region": "JP",
-    "published": "2026-12-25T05:34:22+00:00",
-    "source": "VOCO News",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "ルネサス、東京のスタートアップAtomと提携しヒューマノイドロボット専用チップを開発",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9oWnRCRDhWR1p1TmdiNkc0eFJsaFVITXVEM1hOUTZYclRfb0c1TnpWOFIxNmgwS0lZWEZLdzBybFctYnJuYUZ4SG5GYTVuakctWFNDTEo2Wm9BeGwyLUNsZkNaX0JWeHFjVVF3dDkzMGJNanhlTjdCTmprYw?oc=5"
-   },
-   {
-    "region": "JP",
-    "published": "2026-12-25T03:25:00+00:00",
-    "source": "BigGo ファイナンス",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "追覓科技系ヒューマノイドロボット企業マジックアトム、売却報道を否定 計画通り資金調達を推進と表明",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9kM0tPTDN4U3hFeGM4d21XTVFIeTJYQUd2LXQzV2loUklyWldsUnl4OWlNOUhfa2cyUUpYeWpmNmxSaEZlUUM2ajNIRmRCaUtnVEFWallQWmV2T0ZfVS1ZdTl5UEJfcmpNdF9JRUd5VjJNdkpq?oc=5"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-25T03:01:31+00:00",
-    "source": "Awani International",
-    "tags": [
-     "Robotics",
-     "AI/DC"
-    ],
-    "title": "Europe bets on factory know-how in AI robot race against US, China",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZDdSUmF4akRMSEFtZkt6bFh2VC1haDRsVGdIQTRDcHBlSHh6d3QwZ2ZocHR0SDVTV3M1eHNyRXBILUNSSWFfcXMwUXJFR1dRSjFEZDB6aFhhcXFMTFp2a2FSd0pISXVoYlNZMGtfbXFYbVJtV2lmak4xT184MWVxOGdLRTFyWkZwTVdiczM3aW96a0dfa0U3MVpWaFExX2o4ekJmWk8wZU52N2hFZDUzVU53?oc=5"
-   },
-   {
-    "region": "JP",
-    "published": "2026-12-25T01:49:47+00:00",
-    "source": "北海道新聞デジタル",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "エディオンなんば本店にて、 ヒューマノイドロボットによる店頭案内・商品説明の実証実験を開始 ～ AI家電・ロボットが集結する体験コーナーも併せて新設",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaC1rTHpxRm5oZzNQc0pnYnpjR0hRSjE0MUZGb2ZCeDFZdUlsVWZjVklHeFR6cFZ1X3RXUHlvV1dxSDJjZ2FTXzd6dG5fNnFtZFl5T3lhbDJ1SXpfRTdhRlVUek5qNzVaV0FMVUR1WXFvanNpSDRSOTVoTFEtRkg2NEt3M2djT3BM?oc=5"
    }
   ]
  },
  "industry_primary": {
-  "collected_utc": "2026-12-26T00:37:22+00:00",
+  "collected_utc": "2026-12-26T09:07:16+00:00",
   "items": [
    {
     "source": "JP-TDnet",
