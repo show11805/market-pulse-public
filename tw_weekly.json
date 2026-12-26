@@ -1,87 +1,74 @@
 {
-  "generated_at_taipei": "2026-12-19T12:20:56.162606+08:00",
-  "week_start": "2026-12-14",
-  "week_end": "2026-12-18",
+  "generated_at_taipei": "2026-12-26T12:27:16.681951+08:00",
+  "week_start": "2026-12-21",
+  "week_end": "2026-12-25",
   "previous_session": {
-    "date": "2026-12-11",
-    "close": "36814.39",
-    "turnover_twd": 619678527784,
+    "date": "2026-12-18",
+    "close": "38437.38",
+    "turnover_twd": 1059704025774,
     "market_source": "https://www.twse.com.tw/rwd/zh/afterTrading/FMTQIK?date=20261201&response=json"
   },
   "sessions": [
     {
-      "date": "2026-12-14",
-      "close": "37028.17",
-      "turnover_twd": 639077314929,
+      "date": "2026-12-21",
+      "close": "39520.69",
+      "turnover_twd": 753652950258,
       "market_source": "https://www.twse.com.tw/rwd/zh/afterTrading/FMTQIK?date=20261201&response=json",
       "institutional_net_twd": {
-        "foreign": 24907277963,
-        "trust": -2083249737,
-        "dealers": 154847357,
-        "total": 22978875583
+        "foreign": 50558666200,
+        "trust": 4180039564,
+        "dealers": 9781972811,
+        "total": 64520678575
       },
-      "institutional_source": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261214&type=day&response=json"
+      "institutional_source": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261221&type=day&response=json"
     },
     {
-      "date": "2026-12-15",
-      "close": "36102.06",
-      "turnover_twd": 628025862366,
+      "date": "2026-12-22",
+      "close": "38667.49",
+      "turnover_twd": 731393447275,
       "market_source": "https://www.twse.com.tw/rwd/zh/afterTrading/FMTQIK?date=20261201&response=json",
       "institutional_net_twd": {
-        "foreign": -8976774451,
-        "trust": -19870215438,
-        "dealers": 533154576,
-        "total": -28313835313
+        "foreign": -15810879436,
+        "trust": -2060027274,
+        "dealers": 11549298,
+        "total": -17859357412
       },
-      "institutional_source": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261215&type=day&response=json"
+      "institutional_source": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261222&type=day&response=json"
     },
     {
-      "date": "2026-12-16",
-      "close": "36866.52",
-      "turnover_twd": 895544782252,
+      "date": "2026-12-23",
+      "close": "37271.13",
+      "turnover_twd": 732987265306,
       "market_source": "https://www.twse.com.tw/rwd/zh/afterTrading/FMTQIK?date=20261201&response=json",
       "institutional_net_twd": {
-        "foreign": 55664051,
-        "trust": 1182201225,
-        "dealers": 3374744213,
-        "total": 4612609489
+        "foreign": 10437493070,
+        "trust": -9511529290,
+        "dealers": -5874529345,
+        "total": -4948565565
       },
-      "institutional_source": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261216&type=day&response=json"
+      "institutional_source": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261223&type=day&response=json"
     },
     {
-      "date": "2026-12-17",
-      "close": "38267.23",
-      "turnover_twd": 764865442642,
+      "date": "2026-12-24",
+      "close": "38040.02",
+      "turnover_twd": 588294518817,
       "market_source": "https://www.twse.com.tw/rwd/zh/afterTrading/FMTQIK?date=20261201&response=json",
       "institutional_net_twd": {
-        "foreign": -9622156445,
-        "trust": 19512394699,
-        "dealers": 5694245811,
-        "total": 15584484065
+        "foreign": 25299859370,
+        "trust": -4989672547,
+        "dealers": 2068883781,
+        "total": 22379070604
       },
-      "institutional_source": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261217&type=day&response=json"
-    },
-    {
-      "date": "2026-12-18",
-      "close": "38437.38",
-      "turnover_twd": 1059704025774,
-      "market_source": "https://www.twse.com.tw/rwd/zh/afterTrading/FMTQIK?date=20261201&response=json",
-      "institutional_net_twd": {
-        "foreign": 20770858207,
-        "trust": -1082472535,
-        "dealers": 1781352428,
-        "total": 21469738100
-      },
-      "institutional_source": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261218&type=day&response=json"
+      "institutional_source": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261224&type=day&response=json"
     }
   ],
-  "weekly_points": "1622.99",
-  "weekly_percent": "4.4086",
+  "weekly_points": "-397.36",
+  "weekly_percent": "-1.0338",
   "missing": [],
   "weekly_institutional_net_twd": {
-    "foreign": 27134869325,
-    "trust": -2341341786,
-    "dealers": 11538344385,
-    "total": 36331871924
+    "foreign": 70485139204,
+    "trust": -12381189547,
+    "dealers": 5987876545,
+    "total": 64091826202
   }
 }
