@@ -1,5 +1,5 @@
 {
-  "generated_at_taipei": "2026-12-26T07:38:13+08:00",
+  "generated_at_taipei": "2026-12-26T10:35:58+08:00",
   "mode": "all",
   "yahoo": {
     "us_indices": [
@@ -73,13 +73,13 @@
       {
         "symbol": "^N225",
         "name": "日經225",
-        "date": "2026-12-24",
-        "close": 60615.39,
-        "prev_close": 60196.63,
-        "chg_1d_pct": 0.7,
-        "chg_5d_pct": 1.42,
-        "ma20": 59806.1,
-        "dev_20ma_pct": 1.35,
+        "date": "2026-12-25",
+        "close": 60245.04,
+        "prev_close": 60615.39,
+        "chg_1d_pct": -0.61,
+        "chg_5d_pct": -0.39,
+        "ma20": 59882.79,
+        "dev_20ma_pct": 0.6,
         "market_state": null,
         "source": "yahoo"
       },
@@ -140,13 +140,13 @@
       {
         "symbol": "TWD=X",
         "name": "美元兌新台幣",
-        "date": "2026-12-25",
-        "close": 32.98,
-        "prev_close": 33.05,
-        "chg_1d_pct": -0.21,
-        "chg_5d_pct": -0.35,
+        "date": "2026-12-24",
+        "close": 33.05,
+        "prev_close": 33.08,
+        "chg_1d_pct": -0.07,
+        "chg_5d_pct": -0.04,
         "ma20": 33.01,
-        "dev_20ma_pct": -0.09,
+        "dev_20ma_pct": 0.14,
         "market_state": null,
         "source": "yahoo"
       }
@@ -1108,7 +1108,7 @@
     "error": "curl failed (28): curl: (28) Connection timed out after 45000 milliseconds"
   },
   "sec_recent": {
-    "cutoff_date": "2026-12-18",
+    "cutoff_date": "2026-12-19",
     "filings": {
       "CRDO": [
         {
@@ -1116,14 +1116,6 @@
           "filingDate": "2026-12-23",
           "description": "8-K",
           "url": "https://www.sec.gov/Archives/edgar/data/1807794/000162828026081123/crdo-20261217.htm"
-        }
-      ],
-      "ASTS": [
-        {
-          "form": "8-K",
-          "filingDate": "2026-12-18",
-          "description": "8-K",
-          "url": "https://www.sec.gov/Archives/edgar/data/1780312/000149315226057290/form8-k.htm"
         }
       ]
     }
@@ -1232,10 +1224,10 @@
       "retried": true
     },
     "asia_indices.^N225": {
-      "as_of": "2026-12-24",
+      "as_of": "2026-12-25",
       "expected": "2026-12-25",
-      "status": "older",
-      "retried": true
+      "status": "ok",
+      "retried": false
     },
     "asia_indices.^KS11": {
       "as_of": "2026-12-24",
@@ -1262,10 +1254,10 @@
       "retried": true
     },
     "rates_fx.TWD=X": {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-24",
       "expected": "2026-12-25",
-      "status": "ok",
-      "retried": false
+      "status": "older",
+      "retried": true
     },
     "us_focus_ai_chips.TSM": {
       "as_of": "2026-12-24",
