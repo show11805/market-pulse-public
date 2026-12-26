@@ -1,17 +1,113 @@
 {
  "version": 1,
- "generated_utc": "2026-12-25T19:19:27+00:00",
+ "generated_utc": "2026-12-26T01:10:33+00:00",
  "window_hours": 40,
  "global_news": {
-  "collected_utc": "2026-12-25T19:19:03+00:00",
-  "window_total": 223,
+  "collected_utc": "2026-12-26T01:10:07+00:00",
+  "window_total": 180,
   "evidence_counts": {
-   "headline_only": 2279,
-   "article_excerpt": 380,
+   "headline_only": 2296,
+   "article_excerpt": 388,
    "publisher_feed_content": 137,
    "publisher_abstract": 42
   },
   "items": [
+   {
+    "region": "CN",
+    "published": "2026-12-26T00:12:00+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "英国国王查尔斯圣诞致辞谈 AI：技术之火绝不能盖过人性之光",
+    "summary": "据IT之家了解，今年 12 月，他召集 OpenAI、Anthropic 和英伟达等公司的代表，共同公布了负责任地开发 AI 的十项原则。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/047/780.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-25T23:54:37+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "“全球最大、最快商用 AI 芯片”陷入寿命争议，Cerebras 遭投资者集体诉讼",
+    "summary": "IT之家援引博文介绍，Cerebras 打造的晶圆级人工智能芯片号称“全球最大、速度最快的商用人工智能处理器”，诉讼文件称公司将数据中心设备成本按 3 到 5 年分摊，但做空机构估计其真实寿命仅为 1.5 至 2.5 年，因此认定芯片的实际使用寿命与这一区间不符，导致利润率被夸大。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/047/776.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-25T23:45:18+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "细节拉满：英伟达开源新 AI 智能体，可用代码生成可编辑的 3D 场景",
+    "summary": "研究员所在团队将这套智能体框架结合 GPT-6.3 Astra 模型使用，展示了一段拉力赛车演示视频，多个 AI 智能体在 Blender 中从底盘开始搭建整辆赛车，模拟了轮胎物理特性，还呈现了擦拭挡风玻璃上泥水的细节。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/047/775.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-25T23:40:43+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "研究称 AI 问诊经不起患者反复质疑：首次回答安全率 96%，遭反对后超八成却改口",
+    "summary": "医生警告，患者一旦提出异议，AI 聊天机器人往往就会 放弃原本安全的医疗建议 ，哪怕患者面临生命危险。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/047/774.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-25T23:28:10+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "IT早报 1226：雷军称小米 10 年内不造摩托车暂无造火箭计划；苹果 iPhone 20 Pro 四曲面盖板曝光；2026 国内十大科技新闻揭晓；柯洁谈 AI 焦虑...",
+    "summary": ">> 查看详情 @棋士柯洁 12 月 24 日发布微博，分享了 AI 时代的一些思考，并称“技术能一日千里，生活还得一天天过”。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/047/773.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-25T23:24:27+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "OpenAI AI 额度二次重置最迟北京时间明日 8 时落地",
+    "summary": "加入 OpenAI 前，他曾在 Google DeepMind 从事 AI / ML 工作流基础设施相关工作，并担任 Gemini 的人类数据团队负责人。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/047/771.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-25T23:20:57+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "每天必须干 16 小时活，英初创公司 Humanoid 人形机器人将到德国“进厂打工”",
+    "summary": "英伟达芯片负责 AI 计算，舍弗勒供应驱动机器人关节的执行器，博世负责代工。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/047/770.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-25T22:59:49+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "马斯克：22 万张 GB300 齐上阵，约 20 天训完 3.6T 循环 Grok AI 模型",
+    "summary": "IT之家 12 月 26 日消息，全球首富埃隆 · 马斯克（Elon Musk）今天（12 月 26 日）在 X 平台发布推文，表示 SpaceX 如今只需约 20 天， 就能在 22 万块 GB300 上训练出 3.6T 参数的循环模型。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/047/767.htm"
+   },
    {
     "region": "CN",
     "published": "2026-12-25T15:25:32+00:00",
@@ -31,7 +127,7 @@
     "tags": [
      "AI/DC"
     ],
-    "title": "Japanese residents sue over 170-foot-tall data center in neighborhood, demand it be classified as a factory — residents complain about black smoke and heat, but gov’t leaves judgment call to developers, others",
+    "title": "Japanese residents sue over 170-foot-tall data center in neighborhood, demand it be classified as a factory",
     "summary": "The city of Inzai, which has been dubbed “DC Ginza” because of its concentration of data centers and is the country’s equivalent of Northern Virginia , is seeing another data center project.",
     "evidence_type": "publisher_feed_content",
     "url": "https://www.tomshardware.com/tech-industry/data-centers/japanese-residents-sue-over-170-foot-tall-data-center-in-neighborhood-demand-it-be-classified-as-a-factory-residents-complain-about-black-smoke-and-heat-but-govt-leaves-judgment-call-to-developers-others"
@@ -401,108 +497,24 @@
     "summary": "经查，这段内容是视频发布者鲁某为博取网络流量，使用 AI 软件合成伪造的， 其虚构了在淮安高架快速路飙车、车速一度高达每小时 189 公里的情节 。",
     "evidence_type": "article_excerpt",
     "url": "https://www.ithome.com/1/047/239.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-24T15:55:10+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "华为计算：潞晨科技 Colossal-AI 基于昇腾打通世界模型训练到评测全链路",
-    "summary": "据介绍， 该方案已支持 Cosmos3-Edge、CloudRobo-WM 1.2 等世界模型 ，在保障训练精度的同时，实现端到端训练算效达到海外主流算力平台官方框架的 1.48 倍， 单样本算力租赁成本降低约 65% ，可为具身智能及物理 AI 领域提供高效、稳定、低成本、可复用的国内算力训练方案。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/047/237.htm"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-24T15:50:00+00:00",
-    "source": "Tom’s Hardware",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "120-year-old Xerox's shares rocket 110% as printed documents expected to protect against AI-powered cyberattacks",
-    "summary": "Photocopying trailblazer Xerox, whose name has become synonymous with the act of photocopying documents, saw its shares climb by more than 110% as investors are betting on printers and copiers to help…",
-    "evidence_type": "publisher_feed_content",
-    "url": "https://www.tomshardware.com/tech-industry/cyber-security/120-year-old-xeroxs-shares-rocket-110-percent-as-printed-documents-expected-to-protect-against-ai-powered-cyberattacks-investors-turn-to-offline-paper-and-kodaks-500-year-microfilm-as-digital-security-hedges"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-24T15:42:21+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "联想高管反驳 AI 时代“大睡理论”：终身学习可能是我们最后的一个技能",
-    "summary": "据IT之家此前报道，当地时间 12 月 15 日，Anthropic 联合创始人克拉克在接受专访时就曾表示， 2027 年人工智能的发展节奏与带来的体感冲击将是 2026 年的十倍 ， 并预计 AI 将像颠覆编程领域一样，对科学研究与机器人领域带来变革性影响 。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/047/236.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-24T15:23:41+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "三星 Galaxy S24 系列国行版手机推送 One UI 9.0 大版本：盖乐世 AI 升级，三星健康换新",
-    "summary": "IT之家 12 月 24 日消息，三星 Galaxy S24 系列国行版 12 月 23 日迎来 One UI 9.0 大版本更新，覆盖中国内地地区在售机型，更新说明显示，本次升级涵盖盖乐世 AI、快捷面板、隐私安全、三星健康、Bixby、辅助功能等板块。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/047/232.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-24T14:58:54+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "OpenAI 更新 AI 研究加速报告，模型能力提升步伐加快",
-    "summary": "截至 11 月 22 日的四周内，活跃研究人员人均开展的实验数量达到 2025 年基准水平的 2.83 倍。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/047/226.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-24T14:44:58+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "米哈游联创蔡浩宇主导 AI 游戏《星之低语》上线 16 个月停服，开放全额退款",
-    "summary": "IT之家 12 月 24 日消息，米哈游联合创始人蔡浩宇创立的 AI 公司 Anuttacon 旗下游戏《Whispers from the Star》（《星之低语》）今日正式停服，12 月 23 日为最后运营日。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/047/223.htm"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-24T14:30:00+00:00",
-    "source": "Tom’s Hardware",
-    "tags": [
-     "Chips"
-    ],
-    "title": "China's chipmaking equipment imports hit a record $31.5 billion",
-    "summary": "China imported an unprecedented $31.5 billion worth of semiconductor production equipment in the first 11 months of 2026, according to SemiAnalysis .",
-    "evidence_type": "publisher_feed_content",
-    "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinas-chipmaking-equipment-imports-hit-a-record-usd31-5-billion-us-suppliers-pivot-to-southeast-asia-as-tight-asml-supply-limits-lithography-buys"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-24T14:20:00+00:00",
-    "source": "Tom’s Hardware",
-    "tags": [
-     "Chips"
-    ],
-    "title": "Samsung and SK hynix show two routes beyond today’s DRAM limitations",
-    "summary": "Samsung and SK hynix shared two pathways past today’s DRAM limitations at the IEDM conference last week: one method stacks cells 16 tiers high, and the other drops the capacitor completely, being able…",
-    "evidence_type": "publisher_feed_content",
-    "url": "https://www.tomshardware.com/pc-components/dram/samsung-and-sk-hynix-show-two-routes-beyond-todays-dram-limitations-at-iedm-2026-16-stacked-cells-from-one-a-capacitor-less-cell-from-the-other"
    }
   ]
  },
  "robotics_news": {
   "count": 15,
   "items": [
+   {
+    "region": "CN",
+    "published": "2026-12-25T23:20:57+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "每天必须干 16 小时活，英初创公司 Humanoid 人形机器人将到德国“进厂打工”",
+    "summary": "英伟达芯片负责 AI 计算，舍弗勒供应驱动机器人关节的执行器，博世负责代工。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/047/770.htm"
+   },
    {
     "region": "CN",
     "published": "2026-12-25T07:59:07+00:00",
@@ -663,22 +675,11 @@
     "title": "「ご近所」ルネサスとアトムが協業 ヒューマノイド向け半導体開発へ：開発者が「部活動のように交流」（1/2 ページ）",
     "evidence_type": "headline_only",
     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE83TGdjWG9qQnhoU0MzUlc5TkVlNUtQaUZ4cWFOOENHZUdENmxVN3dEZlRJcDZIdTFjNDVuZTJ3SndpcXdEVkxRU3B5eFlIR3hrU0QyU0lDa2FMQ24teDRrY3BBRnAzVWYzQnZIRHV0TQ?oc=5"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-25T00:29:59+00:00",
-    "source": "The Robot Report",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "FANUC America to show robot arms and mobile platforms at MODEX 2026",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeFpYbVJGdlR5ZzJUdzAyTkxXTEFhYXJRQkx6WUpXd1lyeDNoRXV4TnRxcnlkaE0tV0RxZTNvNGhkbm04WTcyT2J3VHdxM29tVWVzWTUwSTBWSDZNZnZnRnNLZndlRnNMVnF0Q3M2S0lrRkItMjY2NkFQSmc1dkxsX1VaQ0VDY2ZlQkJjYXlNeGM4eGFkdzZ2eGw5aklNUGha?oc=5"
    }
   ]
  },
  "industry_primary": {
-  "collected_utc": "2026-12-25T19:03:23+00:00",
+  "collected_utc": "2026-12-26T00:37:22+00:00",
   "items": [
    {
     "source": "JP-TDnet",
