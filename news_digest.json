@@ -1,17 +1,209 @@
 {
  "version": 1,
- "generated_utc": "2026-12-26T01:10:33+00:00",
+ "generated_utc": "2026-12-26T07:16:58+00:00",
  "window_hours": 40,
  "global_news": {
-  "collected_utc": "2026-12-26T01:10:07+00:00",
-  "window_total": 180,
+  "collected_utc": "2026-12-26T07:16:24+00:00",
+  "window_total": 166,
   "evidence_counts": {
-   "headline_only": 2296,
-   "article_excerpt": 388,
-   "publisher_feed_content": 137,
-   "publisher_abstract": 42
+   "article_excerpt": 403,
+   "headline_only": 2316,
+   "publisher_abstract": 43,
+   "publisher_feed_content": 137
   },
   "items": [
+   {
+    "region": "CN",
+    "published": "2026-12-26T07:11:34+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "蚂蚁百灵开源 Ling-3.3-flash：幻觉率下降 40%，升级 AI 开发 / 设计 / 办公能力",
+    "summary": "IT之家 12 月 26 日消息，“百灵大模型”公众号今天（12 月 26 日）发布博文，宣布正式发布并开源 Ling-3.3-flash 多模态语言模型， 原生支持 100 万词元（Token）上下文，主要面向复杂智能体任务。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/047/889.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-26T07:04:49+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "AI 能无限自我进化吗？谷歌等机构实测 DeepSeek 等模型发现连续改进面临瓶颈，30 轮实验陷入停滞",
+    "summary": "IT之家 12 月 26 日消息，目前 Anthropic 内部几乎全部代码已由 AI 生成，所以很多人提出疑问 ——AI 智能体能否通过不断自我改进的工作方式持续升级？",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/047/888.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-26T06:58:42+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "抖音发布同质化 AI 剧治理公告：严重雷同账号当月限额上传",
+    "summary": "IT之家 12 月 26 日消息，据新浪科技今日报道，抖音集团短剧创作者中心发布“同质化 AI 剧治理公告”，将根据 AI 剧内容的同质化程度及其对平台生态的影响，对相关内容和发布账号实施治理，并动态监控供给变化。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/047/886.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-26T06:35:12+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "利民 GPU BRACKET LCD 4.58 显卡支架国行发售：集成 LCD 副屏，249 元",
+    "summary": "IT之家 12 月 26 日消息，Thermalright（利民 / 索摩乐）旗下 PC 配件 GPU BRACKET LCD 4.58 国行现已在京东发售。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/047/879.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-26T06:02:19+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "2026 年我国人形机器人出货量占全球九成以上，产量再创新高",
+    "summary": "产品出口方面，今年前 9 个月， 智能仿生机器人出口近 1.7 万台，价值 14.17 亿元 。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/047/869.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-26T04:05:51+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "AI 生成的租房广告横行，纽约市长马姆达尼誓言严厉打击“租房骗局”",
+    "summary": "IT之家 12 月 26 日消息，纽约市长佐赫兰 · 马姆达尼将禁止房东和房产经纪人在房源信息及租房广告中使用 AI 生成的内容。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/047/824.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-26T02:42:54+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "未发布游戏被 Claude AI 约 20 分钟复刻，开发者称“非常沮丧和焦虑”",
+    "summary": "IT之家 12 月 26 日消息，Kick 平台主播 Félix“xQc”Lengyel 在 12 月 21 日的直播中，使用 Claude 模型， 在大约 20 分钟时间里，就复刻了一款尚未发布的独立游戏《Basement to the Sky》。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/047/811.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-26T02:25:00+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "坦言是噱头：AI 语音模型被塞入二维码，支持中文、扫一扫就能朗读",
+    "summary": "IT之家 12 月 26 日消息，科技媒体 Tom's Hardware 昨日（12 月 25 日）发布博文，报道称尼泊尔 AI 团队 Ampixa Labs 展示了一项极限压缩实验， 在单个二维码中塞入完整文本转语音（TTS）模型。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/047/808.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-26T02:18:46+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "UNITCOM 饭山 PC 集成折叠支架游戏本配置上新，换装 AMD 锐龙 AI 7 450 处理器",
+    "summary": "这一型号 搭载 AMD 锐龙 AI 7 450 处理器 ，独立显卡为 NVIDIA（英伟达）GeForce RTX 5060 笔记本电脑 GPU。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/047/806.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-26T02:13:55+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "科技业高管、专家谈求职：AI 时代下，员工要具备批判思维、创造力、判断力",
+    "summary": "IT之家从数据中获悉，其中，53% 的雇主 将 AI 素养列为核心技能 ，其次是 AI、自动化和数据应用能力（52%），敏捷性、灵活性和韧性（46%），分析思维和系统思维（45%），以及创造性思维（42%）。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/047/805.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-26T01:59:18+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "为玩《流放之路 2》游戏时更亮，开发者借 AI 解开技嘉显示器亮度锁",
+    "summary": "IT之家 12 月 26 日消息，科技媒体 Wccftech 昨日（12 月 25 日）发布博文，报道称开发者为了玩《流放之路 2》游戏时能获得更好、更亮的视觉体验， 调用 Claude Opus 5.5 模型为技嘉 MO27Q28G 显示器自制固件，解锁了原本被锁定的“静态控制”开关。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/047/801.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-26T01:45:35+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "微软预告 PowerPoint 下月解锁 AI 新功能，PPT 秒变带解说的视频",
+    "summary": "IT之家 12 月 26 日消息，科技媒体 NeoWin 今天（12 月 26 日）发布博文，报道称微软正酝酿升级 PowerPoint 的 AI 体验，通过 Copilot 和 Clipchamp 辅助， 把现有幻灯片转换为带旁白的视频。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/047/798.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-26T01:37:54+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "年初还痛骂 AI 编程：《我的世界》之父 Notch 火速“真香”，推出旗下首款应用 Vibe Coding 的游戏《santasfactory》",
+    "summary": "IT之家 12 月 26 日消息，《Minecraft（我的世界）》之父 Notch（Markus Persson）领衔的 Bitshift Entertainment 宣布推出一款免费网页游戏《santasfactory》，本作大部分程序代码利用 Vibe Coding（氛围编程）完成，这也是 Notch 对 AI 技术态度转变后，团队首次公开推出的游戏作品。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/047/796.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-26T01:26:41+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "被指偷删科学数据！研究员怒斥 Claude AI：拒绝干活可以，暗改数据不行",
+    "summary": "IT之家发稿前，该推文浏览量达到 311.8 万次，有 1151 条评论，其中不少评论也反馈“深受其害”，指出 Claude Opus 模型存在不当行为。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/047/794.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-26T01:15:53+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "Hololive 母公司 COVER 所用云服务 Notion AI 遭黑客入侵，784 条个人信息记录外泄",
+    "summary": "IT之家 12 月 26 日消息，VTuber 女团 Hololive 母公司 COVER 于 12 月 23 日发布公告，披露公司业务使用的云服务 Notion 所提供的 AI 功能“Notion AI”发生数据安全事件。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/047/791.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-26T01:14:31+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "日本智库实探深圳机器人产业链：一小时车程内配套齐全，有时当天就能拿到样品",
+    "summary": "据 IDC 数据，2026 年上半年全球人形机器人出货量约 2.5 万台，中国厂商占 95% 以上，出货目的地中国占 77.9%。",
+    "evidence_type": "publisher_abstract",
+    "url": "https://www.ithome.com/1/047/790.htm"
+   },
    {
     "region": "CN",
     "published": "2026-12-26T00:12:00+00:00",
@@ -301,208 +493,36 @@
     "summary": "IT之家 12 月 25 日消息，美国 NBC 报道，一名 24 岁 SpaceX 员工因长期高强度工作， 于今年 7 月 28 日自杀身亡，其母亲已于当地时间 12 月 22 日向美国联邦法院起诉 SpaceX。",
     "evidence_type": "article_excerpt",
     "url": "https://www.ithome.com/1/047/515.htm"
-   },
-   {
-    "region": "JP",
-    "published": "2026-12-25T03:30:00+00:00",
-    "source": "ITmedia",
-    "tags": [
-     "PCB"
-    ],
-    "title": "セワレ防ぐ加工に成功、TOPPANがガラスコアFC-BGA基板展示",
-    "summary": "TOPPANは「SEMICON Japan 2026」で、半導体パッケージ向けとして開発中のガラスコアFC-BGA基板や、光導波路技術などを展示した。",
-    "evidence_type": "publisher_abstract",
-    "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/25/news068.html"
-   },
-   {
-    "region": "JP",
-    "published": "2026-12-25T02:00:00+00:00",
-    "source": "ITmedia",
-    "tags": [
-     "Chips"
-    ],
-    "title": "ロームの2026年を振り返る――パワー半導体再編の渦中 新たな成長軸築く",
-    "summary": "国内パワー半導体業界の再編を巡り、大きな注目を集めた2026年のローム。",
-    "evidence_type": "publisher_abstract",
-    "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/25/news030.html"
-   },
-   {
-    "region": "JP",
-    "published": "2026-12-25T01:30:00+00:00",
-    "source": "ITmedia",
-    "tags": [
-     "Robotics",
-     "Chips"
-    ],
-    "title": "「ご近所」ルネサスとアトムが協業 ヒューマノイド向け半導体開発へ",
-    "summary": "ルネサス エレクトロニクスとアトムは2026年12月24日、ヒューマノイドロボット向け半導体の開発および半導体製造現場でのヒューマノイドの活用に向けた協業に関する基本合意書（MOU）を締結したと発表した。",
-    "evidence_type": "publisher_abstract",
-    "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/25/news058.html"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-25T00:46:39+00:00",
-    "source": "IT之家",
-    "tags": [
-     "Space",
-     "AI/DC"
-    ],
-    "title": "马斯克砸 1640 亿美元建 4 大 AI 算力基地：SpaceX 疯狂扩张背后，全美多地居民说“不”",
-    "summary": "根据马斯克的规划，其 SpaceX 公司计划投资 1,640 亿美元 （IT之家注：现汇率约合 1.1 万亿元人民币） 在美国建设 4 个超大规模数据中心，承诺会创造 10,500 个建筑和承包商岗位。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/047/268.htm"
-   },
-   {
-    "region": "JP",
-    "published": "2026-12-25T00:30:00+00:00",
-    "source": "ITmedia",
-    "tags": [
-     "Chips"
-    ],
-    "title": "酸化ガリウムで電子が2倍「重くなる」 次世代パワー半導体に新知見",
-    "summary": "東北大学や大阪大学などからなる国際共同研究チームは、次世代パワー半導体として期待されている「酸化ガリウム（β-Ga2O3）」の表面に閉じ込められた2次元電子の振る舞いをNanoTerasu（ナノテラス）で可視化し、その基本的な性質を明らかにした。",
-    "evidence_type": "publisher_abstract",
-    "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/25/news042.html"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-25T00:14:41+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "OpenAI 筹建 AI 转型学院：年薪超 40 万美元招校长，培养“AI 落地推动者”",
-    "summary": "IT之家 12 月 25 日消息，科技媒体 Business Insider 昨日（12 月 24 日）发布博文，报道称 OpenAI 本周发布招聘启事，称正在筹建“AI 转型学院”（AI Transformation Academy），并公开招聘该学院的全球负责人。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/047/260.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-24T23:59:45+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "新加坡医疗系统遭 AI 网络攻击，约 110 万人信息泄露",
-    "summary": "新加坡卫生部长王乙康表示，调查人员认为，攻击者可能利用 AI 工具发动了此次网络攻击。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/047/257.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-24T23:58:32+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "微软公布 AI 智能体网络犯罪对话记录：看似高效低成本，实际执行却频出乌龙",
-    "summary": "IT之家 12 月 25 日消息，当地时间 23 日，微软公布了一批 AI 智能体与人类操作者之间的对话记录，揭示了 AI 参与网络犯罪时令人意外的一面：一方面，智能体能够以极低的成本迅速窃取企业数据和资金；另一方面，它们与幕后操作者之间也会出现 令人啼笑皆非的沟通问题 。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/047/256.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-24T23:06:38+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "承诺“100% 原生化”转头却用 AI 搓出 WebView2 应用：微软重构 Win11 照片应用，大部分前端代码由人工智能编写",
-    "summary": "IT之家 12 月 25 日消息，微软在博客发文，称公司团队利用 AI 智能体重构了 Windows 11 内置照片应用（Microsoft Photos）的部分功能，相应应用大部分前端代码现已由 AI 智能体编写。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/047/245.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-24T22:41:06+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "消息称三星正为 One UI 9.5 应用商店测试 AI 生成式应用摘要功能，有望伴随 Galaxy S27 系列手机推出",
-    "summary": "IT之家 12 月 25 日消息，据外媒 SamMobile 报道，三星正在为 One UI 9.5 的 Galaxy Store 应用商店测试 AI 生成式应用摘要功能， 相应功能名为 App overview，主要利用 AI 将冗长的应用介绍压缩为简短易读的摘要，帮助用户快速了解应用的主要功能 。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/047/241.htm"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-24T21:30:00+00:00",
-    "source": "Tom’s Hardware",
-    "tags": [
-     "Chips",
-     "AI/DC"
-    ],
-    "title": "Nvidia AI chips hit glut in the wake of fresh US government restrictions",
-    "summary": "These restrictions have sent the emerging market for used GPUs reeling, with several resellers stuck with chips and nowhere to export them legally.",
-    "evidence_type": "publisher_feed_content",
-    "url": "https://www.tomshardware.com/pc-components/gpus/nvidia-ai-chips-hit-glut-in-the-wake-of-fresh-us-government-restrictions-used-market-shocked-with-fewer-customers-to-buy-servers"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-24T21:00:00+00:00",
-    "source": "Tom’s Hardware",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "AI tech companies now seek up to 7-year long-term memory supply agreements, report says",
-    "summary": "Several AI tech companies have reportedly sought out seven-year agreements or requested two-year extensions for their existing five-year contracts with chip suppliers.",
-    "evidence_type": "publisher_feed_content",
-    "url": "https://www.tomshardware.com/tech-industry/semiconductors/ai-tech-companies-now-seek-up-to-7-year-long-term-memory-supply-agreements-report-says-customers-from-mobile-automotive-industries-also-locking-down-multi-year-contracts-to-secure-memory-chips"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-24T20:30:00+00:00",
-    "source": "Tom’s Hardware",
-    "tags": [
-     "Cooling",
-     "Chips"
-    ],
-    "title": "Buyer opens used MSI GTX 1650 to find double-sided tape ‘cooling’ the VRAM chips",
-    "summary": "A Redditor opened a second-hand MSI GeForce GTX 1650 Ventus graphics card to replace its thermal paste and discovered double-sided tape on the VRAM, calling it a “1 in a million thing.” The shared pho…",
-    "evidence_type": "publisher_feed_content",
-    "url": "https://www.tomshardware.com/pc-components/gpus/used-msi-geforce-gtx-1650-teardown-uncovers-double-sided-tape-cooling-the-vram-uneven-strips-sit-atop-worn-thermal-pads"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-24T20:00:00+00:00",
-    "source": "Tom’s Hardware",
-    "tags": [
-     "Chips"
-    ],
-    "title": "Brand-new Android handhelds ship with up to 60% storage wear, pointing to reused flash in new devices — FlashScope flags Samsung UFS chips from 2021 and 2022",
-    "summary": "The tool reported that its 256GB Samsung UFS chip, which was manufactured in November 2022, had already consumed 40–50% of its estimated lifetime.",
-    "evidence_type": "publisher_feed_content",
-    "url": "https://www.tomshardware.com/video-games/handheld-gaming/brand-new-android-handhelds-report-up-to-60-percent-flash-wear-pointing-to-used-flash-in-new-devices-flashscope-flags-samsung-ufs-chips-from-2021-and-2022-in-anbernic-and-mangmi-devices"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-24T16:43:48+00:00",
-    "source": "Tom’s Hardware",
-    "tags": [
-     "Chips"
-    ],
-    "title": "Microsoft to bring native NVMe driver to Windows 11, dramatically improving SSD performance and reducing CPU usage",
-    "summary": "Around a year ago, Windows Server received native NVMe I/O support , cutting CPU usage by up to 47% and boosting random read performance by up to 78%.",
-    "evidence_type": "publisher_feed_content",
-    "url": "https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-24T16:17:04+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "高架飙车 189km/h？一男子为博流量使用 AI 合成视频被查",
-    "summary": "经查，这段内容是视频发布者鲁某为博取网络流量，使用 AI 软件合成伪造的， 其虚构了在淮安高架快速路飙车、车速一度高达每小时 189 公里的情节 。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/047/239.htm"
    }
   ]
  },
  "robotics_news": {
   "count": 15,
   "items": [
+   {
+    "region": "CN",
+    "published": "2026-12-26T06:02:19+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "2026 年我国人形机器人出货量占全球九成以上，产量再创新高",
+    "summary": "产品出口方面，今年前 9 个月， 智能仿生机器人出口近 1.7 万台，价值 14.17 亿元 。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/047/869.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-26T01:14:31+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "日本智库实探深圳机器人产业链：一小时车程内配套齐全，有时当天就能拿到样品",
+    "summary": "据 IDC 数据，2026 年上半年全球人形机器人出货量约 2.5 万台，中国厂商占 95% 以上，出货目的地中国占 77.9%。",
+    "evidence_type": "publisher_abstract",
+    "url": "https://www.ithome.com/1/047/790.htm"
+   },
    {
     "region": "CN",
     "published": "2026-12-25T23:20:57+00:00",
@@ -541,30 +561,6 @@
     "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/25/news058.html"
    },
    {
-    "region": "CN",
-    "published": "2026-12-24T11:37:13+00:00",
-    "source": "IT之家",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "瑞萨牵手日本人形机器人企业 Atom，合作开发专用芯片",
-    "summary": "IT之家 12 月 24 日消息，日本芯片制造商 Renesas（瑞萨电子）当地时间今日宣布与该国人形机器人企业 Atom 签署谅解备忘录，双方将在半导体全流程展开合作。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/047/180.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-24T11:30:37+00:00",
-    "source": "IT之家",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "红灯知道停而轮胎掉了却不知道停：特斯拉 Robotaxi 被拍到仅剩三轮行驶，一路火花带闪电",
-    "summary": "IT之家 12 月 24 日消息，据 Electrek 当地时间 12 月 23 日报道，一辆特斯拉 Robotaxi 无人出租车近日被拍到在左后轮轮胎完全脱落的情况下，仍继续行驶，裸露的金属轮毂与路面摩擦，一路火花四溅。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/047/178.htm"
-   },
-   {
     "region": "Global",
     "published": "2026-12-25T12:05:10+00:00",
     "source": "The Robot Report",
@@ -578,13 +574,13 @@
    {
     "region": "JP",
     "published": "2026-12-25T09:00:00+00:00",
-    "source": "ｄメニューニュース",
+    "source": "BCN Retail",
     "tags": [
      "Robotics"
     ],
     "title": "大阪・なんばに最新ロボットが大集合！ フロア案内や商品説明を行うロボットがエディオンなんば本店で稼働中",
     "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9fT25uLWM1V0EwNE03a2dQNEF3SjNHNlZRVUx2UlNrQlByNXhEb04zb2NDcTVZanQxSWpmaVo1UWg3aXFNM2JDNGZSODl2Tk5rSUlTNFB5ZUVwYXl0SC1MSjF1UW5yazlzd3pqcDJlZVZWRzVFVmxwalVybk3SAYIBQVVfeXFMTVZuQ2tKRXY3MXQ2aHBxYkVDZkRIaVJPaTFWd0tkV01PN3lQM1J5VGxIQWxpVERHaVhvbGF3b3RTQVFDX2dWa1NjY2w5Z2lSTmgzczBmb09SS1JEZG4wWUlRS0M4U2ZVVTk1RWViUDBRdEs4bVlJdnJyNWRUaGtPNllQZw?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBUaVNFXzVuMWxVNXY4d0J3WHRuYlI5M2dtN0lMQS1aVU5veHh2cmh4dUN0NWFrS2h2OUhYczN1bEUtbVZFM2llNklvd2JlNTFqRGtfOVZySWZhVEI1OURHV2NtR0lOYWFLclE?oc=5"
    },
    {
     "region": "JP",
@@ -632,6 +628,17 @@
    },
    {
     "region": "JP",
+    "published": "2026-12-25T05:34:22+00:00",
+    "source": "VOCO News",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "ルネサス、東京のスタートアップAtomと提携しヒューマノイドロボット専用チップを開発",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9oWnRCRDhWR1p1TmdiNkc0eFJsaFVITXVEM1hOUTZYclRfb0c1TnpWOFIxNmgwS0lZWEZLdzBybFctYnJuYUZ4SG5GYTVuakctWFNDTEo2Wm9BeGwyLUNsZkNaX0JWeHFjVVF3dDkzMGJNanhlTjdCTmprYw?oc=5"
+   },
+   {
+    "region": "JP",
     "published": "2026-12-25T03:25:00+00:00",
     "source": "BigGo ファイナンス",
     "tags": [
@@ -663,18 +670,6 @@
     "title": "エディオンなんば本店にて、 ヒューマノイドロボットによる店頭案内・商品説明の実証実験を開始 ～ AI家電・ロボットが集結する体験コーナーも併せて新設",
     "evidence_type": "headline_only",
     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaC1rTHpxRm5oZzNQc0pnYnpjR0hRSjE0MUZGb2ZCeDFZdUlsVWZjVklHeFR6cFZ1X3RXUHlvV1dxSDJjZ2FTXzd6dG5fNnFtZFl5T3lhbDJ1SXpfRTdhRlVUek5qNzVaV0FMVUR1WXFvanNpSDRSOTVoTFEtRkg2NEt3M2djT3BM?oc=5"
-   },
-   {
-    "region": "JP",
-    "published": "2026-12-25T01:30:00+00:00",
-    "source": "EE Times Japan",
-    "tags": [
-     "Robotics",
-     "Chips"
-    ],
-    "title": "「ご近所」ルネサスとアトムが協業 ヒューマノイド向け半導体開発へ：開発者が「部活動のように交流」（1/2 ページ）",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE83TGdjWG9qQnhoU0MzUlc5TkVlNUtQaUZ4cWFOOENHZUdENmxVN3dEZlRJcDZIdTFjNDVuZTJ3SndpcXdEVkxRU3B5eFlIR3hrU0QyU0lDa2FMQ24teDRrY3BBRnAzVWYzQnZIRHV0TQ?oc=5"
    }
   ]
  },
@@ -942,7 +937,7 @@
   "summary": {}
  },
  "ai_ir": {
-  "checked_utc": "2026-12-25T16:46:36+00:00",
+  "checked_utc": "2026-12-26T01:31:15+00:00",
   "status_counts": {
    "behind": 21,
    "unverified": 1
