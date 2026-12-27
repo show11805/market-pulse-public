@@ -1,17 +1,77 @@
 {
  "version": 1,
- "generated_utc": "2026-12-26T20:52:46+00:00",
+ "generated_utc": "2026-12-27T00:45:41+00:00",
  "window_hours": 40,
  "global_news": {
-  "collected_utc": "2026-12-26T20:52:30+00:00",
-  "window_total": 140,
+  "collected_utc": "2026-12-27T00:45:18+00:00",
+  "window_total": 133,
   "evidence_counts": {
-   "headline_only": 2346,
-   "publisher_feed_content": 141,
-   "article_excerpt": 414,
+   "headline_only": 2368,
+   "article_excerpt": 418,
+   "publisher_feed_content": 142,
    "publisher_abstract": 42
   },
   "items": [
+   {
+    "region": "CN",
+    "published": "2026-12-27T00:13:02+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Chips"
+    ],
+    "title": "SK 海力士宣布完成 HBM4E 研发，正式进入量产",
+    "summary": "其单引脚数据传输速率超过 16Gbps，达到行业领先水平，能效提升超过 20%，能够满足不同 AI 系统环境下的严苛需求。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/048/009.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-26T23:51:55+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "微软工程师为 Linux 7.5 内核引入优化补丁：消除二次复杂度冗余遍历，令多核心服务器启动更快",
+    "summary": "IT之家 12 月 27 日消息，据 Phoronix 报道，微软工程师 Saurabh Sengar 现已为 Linux 内核启动流程带来一项优化，在多核服务器及虚拟机环境中减少 CPU 初始化耗时。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/048/004.htm"
+   },
+   {
+    "region": "KR",
+    "published": "2026-12-26T23:30:44+00:00",
+    "source": "SK hynix Newsroom",
+    "tags": [
+     "Chips"
+    ],
+    "title": "SK hynix Completes Development and Begins Mass Production of ‘HBM4E’",
+    "summary": "Early mass production of 8-High HBM4E based on 32Gb DRAM to proactively address shifting customer demand Delivers industry-leading speeds exceeding 16Gbps per pin and improves power efficiency by more…",
+    "evidence_type": "publisher_feed_content",
+    "url": "https://news.skhynix.com/en/mass-production-hbm4e/"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-26T23:13:02+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "华擎推出 RBK-100 物理 AI 开发套件：自带 NUC BOX-358H 迷你主机、两条机械臂",
+    "summary": "IT之家 12 月 27 日消息，华擎近日推出 RBK-100 物理 AI 开发套件，这款产品主打开箱即用，可简化机械臂操作流程，帮助企业用户降低机器人开发门槛。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/047/999.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-26T22:44:39+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "微软确认 OneDrive 和 SharePoint 开发已引入 AI 智能体编程，此前公司部分项目已有超 20% 代码为自动生成",
+    "summary": "IT之家 12 月 27 日消息，微软应用与智能体业务执行副总裁 Jeff Teper 于 12 月 24 日在 X 平台发文，确认 OneDrive 和 SharePoint 团队正在借助 AI 智能体进行软件开发，以提升服务的安全性、可靠性和运行速度，同时为桌面端、网页端和移动端带来更好的使用体验。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/047/993.htm"
+   },
    {
     "region": "Global",
     "published": "2026-12-26T17:30:00+00:00",
@@ -434,71 +494,11 @@
     "summary": ">> 查看详情 @棋士柯洁 12 月 24 日发布微博，分享了 AI 时代的一些思考，并称“技术能一日千里，生活还得一天天过”。",
     "evidence_type": "article_excerpt",
     "url": "https://www.ithome.com/1/047/773.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-25T23:24:27+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "OpenAI AI 额度二次重置最迟北京时间明日 8 时落地",
-    "summary": "加入 OpenAI 前，他曾在 Google DeepMind 从事 AI / ML 工作流基础设施相关工作，并担任 Gemini 的人类数据团队负责人。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/047/771.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-25T23:20:57+00:00",
-    "source": "IT之家",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "每天必须干 16 小时活，英初创公司 Humanoid 人形机器人将到德国“进厂打工”",
-    "summary": "英伟达芯片负责 AI 计算，舍弗勒供应驱动机器人关节的执行器，博世负责代工。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/047/770.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-25T22:59:49+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "马斯克：22 万张 GB300 齐上阵，约 20 天训完 3.6T 循环 Grok AI 模型",
-    "summary": "IT之家 12 月 26 日消息，全球首富埃隆 · 马斯克（Elon Musk）今天（12 月 26 日）在 X 平台发布推文，表示 SpaceX 如今只需约 20 天， 就能在 22 万块 GB300 上训练出 3.6T 参数的循环模型。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/047/767.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-25T15:25:32+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "AI 数据中心扩张引发争议：日本印西市数据中心遭居民起诉，距离公寓楼仅 11 米",
-    "summary": "此次引发争议的是英国 Colt Data Centre Services 建设的 Colt Tokyo Inzai 5 Data Centre。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/047/762.htm"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-25T14:30:00+00:00",
-    "source": "Tom’s Hardware",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "Japanese residents sue over 170-foot-tall data center in neighborhood, demand it be classified as a factory",
-    "summary": "The city of Inzai, which has been dubbed “DC Ginza” because of its concentration of data centers and is the country’s equivalent of Northern Virginia , is seeing another data center project.",
-    "evidence_type": "publisher_feed_content",
-    "url": "https://www.tomshardware.com/tech-industry/data-centers/japanese-residents-sue-over-170-foot-tall-data-center-in-neighborhood-demand-it-be-classified-as-a-factory-residents-complain-about-black-smoke-and-heat-but-govt-leaves-judgment-call-to-developers-others"
    }
   ]
  },
  "robotics_news": {
-  "count": 15,
+  "count": 11,
   "items": [
    {
     "region": "CN",
@@ -560,18 +560,6 @@
     "summary": "英伟达芯片负责 AI 计算，舍弗勒供应驱动机器人关节的执行器，博世负责代工。",
     "evidence_type": "article_excerpt",
     "url": "https://www.ithome.com/1/047/770.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-25T07:59:07+00:00",
-    "source": "IT之家",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "小鹏集团副总裁于涛回应“高管减持 200 万股港股”：所得资金用于其个人参与小鹏机器人业务相关股份认购",
-    "summary": "IT之家 12 月 25 日消息，美国证券交易委员会（SEC）文件显示，小鹏汽车副董事长兼联席总裁 顾宏地于 12 月 21 日在港股市场出售了 200 万股小鹏汽车 A 类普通股 ，套现约 7,930 万港元 （IT之家注：现汇率约合 6,767.3 万元人民币） 。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/047/551.htm"
    },
    {
     "region": "JP",
@@ -638,45 +626,21 @@
     "title": "大阪・なんばに最新ロボットが大集合！ フロア案内や商品説明を行うロボットがエディオンなんば本店で稼働中",
     "evidence_type": "headline_only",
     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBqVWtlYXFRZjdFeFhaZG8tYlBtU2Q5QmZpUnRfRzB6T056Z1FPbl9QN2hZYzZCcVV2NGlIZGJoZGpqcEt4Z0Z1NmVqQnZMN2VhUklhcEhSMkNmajlqekdfSHBWT0hYeWtfMnFYcXFtV1VNVE5nN1lnSkF0Yw?oc=5"
-   },
-   {
-    "region": "JP",
-    "published": "2026-12-25T08:34:09+00:00",
-    "source": "매일경제",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "【独自】「K-POP特訓」を受けたサムスンのヒューマノイド、来月のCESでダンスデビュー",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5yN0ZVWmFsbU42MEJ5R25XcWszZ3prei1CalBReWkyNGc3cjNUb0RNV1V5ZjdPWTR6UmlUWEhqWWNHbEhvNHZhVTRYVQ?oc=5"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-25T08:29:00+00:00",
-    "source": "Fortune",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "Humans prefer robots for their healthcare, Intel robotics chief says, but only if they have faces",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNc2JIVG95aUVHS3lYc1p3UmdpUzJ2VHhDUy1fRlVLUnNwRE9XQmZSSmMyaFl6SXhJUG9EenhRV01VWHpCc2ZTTmxsdDlHaVFTTmxnZmloanphdnVZWkFHenZIMW8wdDFhM0NTX2VycnlJbmNkOU52eVpvdXhVdnVUQWlGTE5zLWgxanN6a0xSWjdCd3BycUFqSDFR?oc=5"
-   },
-   {
-    "region": "JP",
-    "published": "2026-12-25T06:30:16+00:00",
-    "source": "매일경제",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "【独自】サムスンのヒューマノイドロボット、来月のCES 2027でK-POPアイドルのダンスを披露",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9acTFLU3pBeVhhMnlyMUh2MGEtS1JVZjdFWmEzNGxaM3YxLXhYNHQxZWpCOHd3UnRDQzUzSmg1RzBMR1hHZVFqRkxDLXo4cWVjdzRR?oc=5"
    }
   ]
  },
  "industry_primary": {
-  "collected_utc": "2026-12-26T17:51:30+00:00",
+  "collected_utc": "2026-12-27T00:07:20+00:00",
   "items": [
+   {
+    "source": "KR-IR",
+    "region": null,
+    "company": null,
+    "date": "2026-12-27",
+    "title": "SK hynix Completes Development and Begins Mass Production of ‘HBM4E’",
+    "signals": {},
+    "url": "https://news.skhynix.com/en/mass-production-hbm4e/"
+   },
    {
     "source": "JP-TDnet",
     "region": null,
@@ -920,15 +884,6 @@
     "title": "(유가)SK하이닉스 - 동일인등출자계열회사와의상품ㆍ용역거래",
     "signals": {},
     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000239"
-   },
-   {
-    "source": "KR-DART",
-    "region": null,
-    "company": null,
-    "date": "2026-12-24",
-    "title": "(유가)SK하이닉스 - 동일인등출자계열회사와의상품ㆍ용역거래",
-    "signals": {},
-    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000217"
    }
   ]
  },
