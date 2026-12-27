@@ -1,13 +1,13 @@
 {
  "version": 1,
- "generated_utc": "2026-12-27T16:10:01+00:00",
+ "generated_utc": "2026-12-27T21:27:03+00:00",
  "window_hours": 40,
  "global_news": {
-  "collected_utc": "2026-12-27T16:09:27+00:00",
-  "window_total": 197,
+  "collected_utc": "2026-12-27T21:26:44+00:00",
+  "window_total": 191,
   "evidence_counts": {
+   "headline_only": 2509,
    "publisher_feed_content": 146,
-   "headline_only": 2481,
    "article_excerpt": 442,
    "publisher_abstract": 42
   },
@@ -19,7 +19,7 @@
     "tags": [
      "AI/DC"
     ],
-    "title": "Japan’s word of the year is slang for someone who lost their job because of AI — ‘Gyurareru’ recognized by country’s largest dictionary, we hope no readers get gyurareru’d in 2027",
+    "title": "Japan’s word of the year is slang for someone who lost their job because of AI",
     "summary": "In essence it is internet slang that describes a person who has been made redundant by AI .",
     "evidence_type": "publisher_feed_content",
     "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/japans-word-of-the-year-is-slang-for-someone-who-lost-their-job-because-of-ai-gyurareru-recognized-by-countrys-largest-dictionary-we-hope-no-readers-get-gyurarerud-in-2027"
@@ -43,7 +43,7 @@
     "tags": [
      "AI/DC"
     ],
-    "title": "Asus server motherboard ditches onboard PCIe slots entirely for copper cables — AMD EPYC 'Venice' server uses MCIO and MXIO to route 192 PCIe 6.0 lanes instead",
+    "title": "Asus server motherboard ditches onboard PCIe slots entirely for copper cables",
     "summary": "In a world where a server's I/O capabilities sometimes matter more than its ultimate single-thread performance, Asus is among the first server makers to use both MCIO and MXIO connectors to distribute…",
     "evidence_type": "publisher_feed_content",
     "url": "https://www.tomshardware.com/pc-components/motherboards/asus-server-motherboard-ditches-onboard-pcie-slots-entirely-for-copper-cables-amd-epyc-venice-server-uses-mcio-and-mxio-to-route-192-pcie-6-0-lanes-instead"
@@ -575,16 +575,37 @@
     "url": "https://www.ithome.com/1/047/869.htm"
    },
    {
-    "region": "CN",
-    "published": "2026-12-26T01:14:31+00:00",
-    "source": "IT之家",
+    "region": "JP",
+    "published": "2026-12-27T21:00:00+00:00",
+    "source": "西日本新聞me",
     "tags": [
      "Robotics"
     ],
-    "title": "日本智库实探深圳机器人产业链：一小时车程内配套齐全，有时当天就能拿到样品",
-    "summary": "据 IDC 数据，2026 年上半年全球人形机器人出货量约 2.5 万台，中国厂商占 95% 以上，出货目的地中国占 77.9%。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/047/790.htm"
+    "title": "【回顧2026北九州】安川電機前社長が死去 経験に勝る学びなし",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1YOTJIRTI3TC1QNW4zbXhQTEZST2NoSWdfOTl6bzhObDhGd1BnclI4X0cxd1VJSnktSy05UU9qSHhNSmhBZXYwcHMwSXhwN0dDWnRPNXNB?oc=5"
+   },
+   {
+    "region": "JP",
+    "published": "2026-12-27T17:47:14+00:00",
+    "source": "Yahoo!ファイナンス",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "ファナック(株)【FANUY】：株価・株式情報",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9jYklCQjR6WGdtcWFLR2VsbS0xR1FlUWN5dlNscldFUFFXRk5VWGItX1k3UEstaDkzbFZBNm44LXlBVWpaaDNJOTNQZ29VMEZn?oc=5"
+   },
+   {
+    "region": "Global",
+    "published": "2026-12-27T13:40:00+00:00",
+    "source": "Korea IT Times",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "ROBOTIS Builds the Industrial Foundations of Agentic Robotics",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1yVFotOHlsUlpVb2Nlbmt0MGhraDFCNjZtbVlaWXFPRjBJUEk2U0hLYTJ3MzB2YV90YTdCZlJSWHhfZHZnZzZ2SVNhazJyeWRnTjFDdG9XZ1NPTk81bWRoWE5DSlgyYlBoMGtwNkpKYmE?oc=5"
    },
    {
     "region": "JP",
@@ -651,35 +672,34 @@
     "title": "年明け相場の焦点は安川電機決算、米雇用統計、CESの三つ",
     "evidence_type": "headline_only",
     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA3LV9waFAxRVFGVUJxaXc1LTVZN1BnQlZkWFBldTNON2FfQVpYZXhYN3M0bjdCckxDeGd5QUhkd1JILWItS2hwUXN3VHMxcnFrT083WkROM3A4WVNDeFdnM0ZTTGtXOHBBYWwya3UzcHpJX1Jx?oc=5"
-   },
-   {
-    "region": "JP",
-    "published": "2026-12-26T08:07:00+00:00",
-    "source": "innovaTopia",
-    "tags": [
-     "Robotics",
-     "Chips"
-    ],
-    "title": "ルネサスとアトムが人型ロボ向け半導体で基本合意 ドーナッツは月25万円リース、GMOはロボットの手",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA2d08xRURmSllxeXRhWVhqY2xsWDVpWDFxVmxDeHFNNW1iNjcyczFNUnRJTVliN0pMVVpWU3VYV1l5NVAybGkxU0w4UklyRkV2SUk5My1KZ01SbnM?oc=5"
-   },
-   {
-    "region": "JP",
-    "published": "2026-12-26T06:49:17+00:00",
-    "source": "Yahoo!ファイナンス",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "ファナック(株)【FANUY】：株価・株式情報",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9jYklCQjR6WGdtcWFLR2VsbS0xR1FlUWN5dlNscldFUFFXRk5VWGItX1k3UEstaDkzbFZBNm44LXlBVWpaaDNJOTNQZ29VMEZn?oc=5"
    }
   ]
  },
  "industry_primary": {
-  "collected_utc": "2026-12-27T09:28:22+00:00",
+  "collected_utc": "2026-12-27T18:15:22+00:00",
   "items": [
+   {
+    "source": "CN-CNINFO",
+    "region": null,
+    "company": null,
+    "date": "2026-12-28",
+    "title": "生益科技2026年前三季度权益分派实施公告",
+    "signals": {
+     "results": 4
+    },
+    "url": "https://static.cninfo.com.cn/finalpage/2026-12-28/1225747876.PDF"
+   },
+   {
+    "source": "CN-CNINFO",
+    "region": null,
+    "company": null,
+    "date": "2026-12-28",
+    "title": "北京市康达（广州）律师事务所关于生益科技差异化分红的法律意见书",
+    "signals": {
+     "results": 1
+    },
+    "url": "https://static.cninfo.com.cn/finalpage/2026-12-28/1225747877.PDF"
+   },
    {
     "source": "KR-IR",
     "region": null,
@@ -914,24 +934,6 @@
     "title": "삼성 TV 플러스, ‘호두까기 인형’·‘난타’로 전 세계 30개국에 K-퍼포먼스 선보인다",
     "signals": {},
     "url": "https://news.samsung.com/kr/487224-2"
-   },
-   {
-    "source": "KR-DART",
-    "region": null,
-    "company": null,
-    "date": "2026-12-24",
-    "title": "(유가)SK하이닉스 - 특수관계인과의내부거래",
-    "signals": {},
-    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000228"
-   },
-   {
-    "source": "KR-DART",
-    "region": null,
-    "company": null,
-    "date": "2026-12-24",
-    "title": "(유가)SK하이닉스 - 특수관계인과의내부거래",
-    "signals": {},
-    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000206"
    }
   ]
  },
@@ -941,7 +943,7 @@
   "summary": {}
  },
  "ai_ir": {
-  "checked_utc": "2026-12-27T01:00:31+00:00",
+  "checked_utc": "2026-12-27T16:30:44+00:00",
   "status_counts": {
    "behind": 21,
    "unverified": 1
