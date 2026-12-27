@@ -1,17 +1,161 @@
 {
  "version": 1,
- "generated_utc": "2026-12-27T00:45:41+00:00",
+ "generated_utc": "2026-12-27T07:12:43+00:00",
  "window_hours": 40,
  "global_news": {
-  "collected_utc": "2026-12-27T00:45:18+00:00",
-  "window_total": 133,
+  "collected_utc": "2026-12-27T07:12:10+00:00",
+  "window_total": 156,
   "evidence_counts": {
-   "headline_only": 2368,
-   "article_excerpt": 418,
+   "headline_only": 2415,
+   "article_excerpt": 430,
    "publisher_feed_content": 142,
    "publisher_abstract": 42
   },
   "items": [
+   {
+    "region": "CN",
+    "published": "2026-12-27T06:38:02+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Chips"
+    ],
+    "title": "Omdia：2027 年 HBM 供应价格预计将比今年高出 50% 至 90%，英伟达市场份额预计降至 43%",
+    "summary": "IT之家 12 月 27 日消息，市场研究机构 Omdia 近日发布报告称，英伟达在全球 HBM 总需求的占比将从去年的 71% 降至今年的 57%，明年进一步降至 43%，两年间占比下降 28 个百分点。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/048/124.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-27T06:36:35+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "今年前 10 个月全国上线微短剧近 55 万部：是去年全年近 17 倍，AI 剧超 94%",
+    "summary": "IT之家 12 月 27 日消息，据央视财经今日报道，国家广播电视总局数据显示，今年前 10 个月， 全国上线微短剧近 55 万部 ，是去年全年的近 17 倍（同比增幅约 1600%），其中 AI 剧超过 94%。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/048/119.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-27T04:08:08+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Space"
+    ],
+    "title": "吉利星座一期规划 72 颗卫星全部部署完成，有能力向全球用户提供通信服务",
+    "summary": "IT之家 12 月 27 日消息，北京时间 2026 年 12 月 27 日 8 时 51 分，我国太原卫星发射中心在山东海阳附近海域使用捷龙三号运载火箭， 成功将吉利星座 07 组卫星发射升空 ，卫星顺利进入预定轨道，发射任务取得圆满成功。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/048/098.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-27T04:01:00+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "优必选工业人形机器人累计下线破 5000 台：从第 1000 台到第 5000 台，恰好一年",
+    "summary": "IT之家 12 月 27 日消息，优必选工业人形机器人昨日累计下线突破 5000 台。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/048/097.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-27T02:58:58+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "吸干流量却零分成：Meta 版权诉讼案法庭文件解封，内部员工坦言 AI 正截留出版商流量",
+    "summary": "文件还引用了一项内部测试结果，显示 Meta AI 回答中引用外部链接的比例仅为 0.24%。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/048/036.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-27T02:28:07+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "曝黑客借 AI 攻击国内支付机构结算账户，有企业被盗划数百万元",
+    "summary": "IT之家 12 月 27 日消息，据财新昨日报道，多位支付行业人士称，50 多家第三方支付机构的银企直连业务端口的结算账户遭到黑客借助 AI 工具发起的入侵，个别企业账户资金被盗划数百万元，最近的一波攻击发生在 12 月 24 日夜间。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/048/031.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-27T02:09:05+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "博主万字帖文造谣上市公司：刻意隐瞒文章由 AI 生成，法院判赔 1 万元、赔礼道歉",
+    "summary": "AI 经过 7 次深度思考、联网搜索不同信息来源后，产出一篇大约 1.5 万字的文章，标题为《某集团公司某高管的 3.2 亿犯罪细节曝光》。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/048/027.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-27T01:38:37+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "AI 网络攻击引发恐慌却带火传统打印技术：施乐股价一度大涨 42.7%，但仍难改公司长期颓势",
+    "summary": "IT之家 12 月 27 日消息，随着 AI 辅助网络攻击威胁日益加剧，部分企业开始重新审视如何在重大数字系统中断期间保护重要业务信息。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/048/023.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-27T01:24:09+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Space"
+    ],
+    "title": "一箭 12 星：我国成功发射吉利星座 07 组卫星",
+    "summary": "IT之家 12 月 27 日消息，据央视新闻报道，北京时间 2026 年 12 月 27 日 8 时 51 分， 吉利星座 07 组卫星发射成功 。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/048/020.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-27T01:07:00+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "索尼 PlayStation 更新隐私政策：可使用玩家个人信息训练 AI，未提供退出选项",
+    "summary": "IT之家 12 月 27 日消息，索尼近日通过邮件通知用户更新 PlayStation 隐私政策，明确表示可能使用玩家个人信息训练 AI 和机器学习模型。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/048/017.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-27T01:03:04+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "微软确认 WinXP 经典壁纸“Bliss”现代化致敬版本全程没用 AI，由团队成员利用业余时间手工打造",
+    "summary": "IT之家 12 月 27 日消息，微软设计副总裁 Diego Baca 发文，披露 微软 Windows XP 经典壁纸“Bliss”的现代化致敬版本 制作过程并没有使用 AI，完全是由团队成员利用业余时间手工制作。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/048/015.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-27T00:53:11+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "第三方团队将索尼 PS2 赛车游戏《Jak X: Combat Racing》手工反编译移植至 PC 平台，另有爱好者利用 AI 辅助为项目加入多人模式",
+    "summary": "不过 Project Reborn 团队坦言， 相应多人模式开发过程中使用了 AI 辅助编写代码 ，但每个版本都会由成员手动审查和测试。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/048/014.htm"
+   },
    {
     "region": "CN",
     "published": "2026-12-27T00:13:02+00:00",
@@ -350,156 +494,24 @@
     "summary": "这一型号 搭载 AMD 锐龙 AI 7 450 处理器 ，独立显卡为 NVIDIA（英伟达）GeForce RTX 5060 笔记本电脑 GPU。",
     "evidence_type": "article_excerpt",
     "url": "https://www.ithome.com/1/047/806.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-26T02:13:55+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "科技业高管、专家谈求职：AI 时代下，员工要具备批判思维、创造力、判断力",
-    "summary": "IT之家从数据中获悉，其中，53% 的雇主 将 AI 素养列为核心技能 ，其次是 AI、自动化和数据应用能力（52%），敏捷性、灵活性和韧性（46%），分析思维和系统思维（45%），以及创造性思维（42%）。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/047/805.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-26T01:59:18+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "为玩《流放之路 2》游戏时更亮，开发者借 AI 解开技嘉显示器亮度锁",
-    "summary": "IT之家 12 月 26 日消息，科技媒体 Wccftech 昨日（12 月 25 日）发布博文，报道称开发者为了玩《流放之路 2》游戏时能获得更好、更亮的视觉体验， 调用 Claude Opus 5.5 模型为技嘉 MO27Q28G 显示器自制固件，解锁了原本被锁定的“静态控制”开关。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/047/801.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-26T01:45:35+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "微软预告 PowerPoint 下月解锁 AI 新功能，PPT 秒变带解说的视频",
-    "summary": "IT之家 12 月 26 日消息，科技媒体 NeoWin 今天（12 月 26 日）发布博文，报道称微软正酝酿升级 PowerPoint 的 AI 体验，通过 Copilot 和 Clipchamp 辅助， 把现有幻灯片转换为带旁白的视频。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/047/798.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-26T01:37:54+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "年初还痛骂 AI 编程：《我的世界》之父 Notch 火速“真香”，推出旗下首款应用 Vibe Coding 的游戏《santasfactory》",
-    "summary": "IT之家 12 月 26 日消息，《Minecraft（我的世界）》之父 Notch（Markus Persson）领衔的 Bitshift Entertainment 宣布推出一款免费网页游戏《santasfactory》，本作大部分程序代码利用 Vibe Coding（氛围编程）完成，这也是 Notch 对 AI 技术态度转变后，团队首次公开推出的游戏作品。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/047/796.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-26T01:26:41+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "被指偷删科学数据！研究员怒斥 Claude AI：拒绝干活可以，暗改数据不行",
-    "summary": "IT之家发稿前，该推文浏览量达到 311.8 万次，有 1151 条评论，其中不少评论也反馈“深受其害”，指出 Claude Opus 模型存在不当行为。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/047/794.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-26T01:15:53+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "Hololive 母公司 COVER 所用云服务 Notion AI 遭黑客入侵，784 条个人信息记录外泄",
-    "summary": "IT之家 12 月 26 日消息，VTuber 女团 Hololive 母公司 COVER 于 12 月 23 日发布公告，披露公司业务使用的云服务 Notion 所提供的 AI 功能“Notion AI”发生数据安全事件。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/047/791.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-26T01:14:31+00:00",
-    "source": "IT之家",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "日本智库实探深圳机器人产业链：一小时车程内配套齐全，有时当天就能拿到样品",
-    "summary": "据 IDC 数据，2026 年上半年全球人形机器人出货量约 2.5 万台，中国厂商占 95% 以上，出货目的地中国占 77.9%。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/047/790.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-26T00:12:00+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "英国国王查尔斯圣诞致辞谈 AI：技术之火绝不能盖过人性之光",
-    "summary": "据IT之家了解，今年 12 月，他召集 OpenAI、Anthropic 和英伟达等公司的代表，共同公布了负责任地开发 AI 的十项原则。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/047/780.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-25T23:54:37+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "“全球最大、最快商用 AI 芯片”陷入寿命争议，Cerebras 遭投资者集体诉讼",
-    "summary": "IT之家援引博文介绍，Cerebras 打造的晶圆级人工智能芯片号称“全球最大、速度最快的商用人工智能处理器”，诉讼文件称公司将数据中心设备成本按 3 到 5 年分摊，但做空机构估计其真实寿命仅为 1.5 至 2.5 年，因此认定芯片的实际使用寿命与这一区间不符，导致利润率被夸大。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/047/776.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-25T23:45:18+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "细节拉满：英伟达开源新 AI 智能体，可用代码生成可编辑的 3D 场景",
-    "summary": "研究员所在团队将这套智能体框架结合 GPT-6.3 Astra 模型使用，展示了一段拉力赛车演示视频，多个 AI 智能体在 Blender 中从底盘开始搭建整辆赛车，模拟了轮胎物理特性，还呈现了擦拭挡风玻璃上泥水的细节。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/047/775.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-25T23:40:43+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "研究称 AI 问诊经不起患者反复质疑：首次回答安全率 96%，遭反对后超八成却改口",
-    "summary": "医生警告，患者一旦提出异议，AI 聊天机器人往往就会 放弃原本安全的医疗建议 ，哪怕患者面临生命危险。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/047/774.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-25T23:28:10+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "IT早报 1226：雷军称小米 10 年内不造摩托车暂无造火箭计划；苹果 iPhone 20 Pro 四曲面盖板曝光；2026 国内十大科技新闻揭晓；柯洁谈 AI 焦虑...",
-    "summary": ">> 查看详情 @棋士柯洁 12 月 24 日发布微博，分享了 AI 时代的一些思考，并称“技术能一日千里，生活还得一天天过”。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/047/773.htm"
    }
   ]
  },
  "robotics_news": {
   "count": 11,
   "items": [
+   {
+    "region": "CN",
+    "published": "2026-12-27T04:01:00+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "优必选工业人形机器人累计下线破 5000 台：从第 1000 台到第 5000 台，恰好一年",
+    "summary": "IT之家 12 月 27 日消息，优必选工业人形机器人昨日累计下线突破 5000 台。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/048/097.htm"
+   },
    {
     "region": "CN",
     "published": "2026-12-26T12:35:39+00:00",
@@ -563,6 +575,17 @@
    },
    {
     "region": "JP",
+    "published": "2026-12-26T23:39:56+00:00",
+    "source": "Yahoo!ファイナンス",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "(株)安川電機【YASKY】：株価・株式情報",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1salBmckNfeGg0U1o3SzZkOEd3MjAyc19fakFKWWcteWlKMEprZGo5LU41QmpKbHdWYnA1NWdBWVBvcHFXV2k5eE05cEMyajV3?oc=5"
+   },
+   {
+    "region": "JP",
     "published": "2026-12-26T08:35:00+00:00",
     "source": "BigGo ファイナンス",
     "tags": [
@@ -604,28 +627,6 @@
     "title": "Samsung’s first humanoid robot to make its debut with a K-pop dance at CES 2027",
     "evidence_type": "headline_only",
     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWTg2bTgxNUdSYTJSWlpMa01CaE9TSF9obnQ5dEs3RWN5djA0YzdJTzRCeGdjSTBIcklGcFhCSlh5WElVbmdXZE1lU3BKWV85SFZ6TEJHdHJUM2F6OE03cjVRRG1WUW13M2ExQUt1djdGbjdZRHdiVjhmbk13Q3UzdlNXenA4d0R2OU1qdDBmbTUydUVfNFUyTUNFNFpFLTRxdS1KTQ?oc=5"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-25T12:05:10+00:00",
-    "source": "The Robot Report",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "Global Industrial introduces mobile robot to stretch wrap pallets",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOczI1RU12QmVCNXNRQkZHcy1SMkRhdm9LUU5jRzMxVUlTQVI1NGFqOTdLbF9VOTFlRFY0Nk5GVDhBMHRnZnh5LTZqaDJrRjg3Q0VrVEVzYzdpZDFvUWJCbU5SMXlBbmNUWGdnalNVYWNDbVJDclBKVEJpdktCVWs2ZFdCQ1cyTWhtaWFKRTJ2c0hFTU5YUnNTcQ?oc=5"
-   },
-   {
-    "region": "JP",
-    "published": "2026-12-25T09:00:27+00:00",
-    "source": "ニコニコニュース",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "大阪・なんばに最新ロボットが大集合！ フロア案内や商品説明を行うロボットがエディオンなんば本店で稼働中",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBqVWtlYXFRZjdFeFhaZG8tYlBtU2Q5QmZpUnRfRzB6T056Z1FPbl9QN2hZYzZCcVV2NGlIZGJoZGpqcEt4Z0Z1NmVqQnZMN2VhUklhcEhSMkNmajlqekdfSHBWT0hYeWtfMnFYcXFtV1VNVE5nN1lnSkF0Yw?oc=5"
    }
   ]
  },
@@ -893,7 +894,7 @@
   "summary": {}
  },
  "ai_ir": {
-  "checked_utc": "2026-12-26T15:50:42+00:00",
+  "checked_utc": "2026-12-27T01:00:31+00:00",
   "status_counts": {
    "behind": 21,
    "unverified": 1
