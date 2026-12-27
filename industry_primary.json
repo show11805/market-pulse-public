@@ -1,6 +1,6 @@
 {
  "version": 1,
- "collected_utc": "2026-12-26T17:51:30+00:00",
+ "collected_utc": "2026-12-27T00:07:20+00:00",
  "status": {
   "JP 2026-12-25": {
    "state": "ok",
@@ -154,8 +154,17 @@
   }
  },
  "current_matches": 344,
- "retained": 467,
+ "retained": 468,
  "items": [
+  {
+   "source": "KR-IR",
+   "issuer": "SK hynix",
+   "published": "2026-12-27",
+   "title": "SK hynix Completes Development and Begins Mass Production of ‘HBM4E’",
+   "url": "https://news.skhynix.com/en/mass-production-hbm4e/",
+   "category": "company_release",
+   "signals": {}
+  },
   {
    "source": "JP-TDnet",
    "issuer": "日電硝",
