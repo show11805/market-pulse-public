@@ -1,6 +1,6 @@
 # AI 資料中心｜企業財報新鮮度
 
-檢查時間（台灣）2026-12-29 04:17　｜　財務快照（UTC）2026-12-28T20:16:43+00:00
+檢查時間（台灣）2026-12-29 05:38　｜　財務快照（UTC）2026-12-28T21:37:14+00:00
 
 以公司公告的報表截止月份比對申報和財務指標。僅比較現有資料，單一指標已到期不代表全部已到期。
 歷史基準連結供核對，無法即時讀取時不視為本次下載成功。
@@ -18,7 +18,7 @@
 | [VST](https://investor.vistracorp.com/news) | [原文 2026-11-06](https://investor.vistracorp.com/2026-11-06-Vistra-Reports-Third-Quarter-2026-Results) | 2026-09 | 2026-06 | 2026-06 | 已公告未完整入庫 | 官網原文 · 1 筆 · 需補查 |
 | [PWR](https://investors.quantaservices.com/news-events/press-releases) | [原文 2026-10-29](https://investors.quantaservices.com/news-events/press-releases/detail/407/quanta-services-reports-third-quarter-2026-results) | 2026-09 | 2026-06 | 2026-06 | 已公告未完整入庫 | 官網原文 · 1 筆 · 需補查 |
 | [EME](https://emcorgroup.com/investor-relations/press-releases) | [原文 2026-10-29](https://emcorgroup.com/application/files/4217/9321/1316/Final_Press_Release_-_09.30.26.pdf) | 2026-09 | 2026-06 | 2026-06 | 已公告未完整入庫 | 官網原文 · 1 筆 · 需補查 |
-| [FIX](https://investors.comfortsystemsusa.com/news-releases) | [原文 2026-10-22](https://investors.comfortsystemsusa.com/news-releases/news-release-details/comfort-systems-usa-reports-third-quarter-2026-results) | 2026-09 | 2026-06 | 2026-06 | 已公告未完整入庫 | 上次紀錄 · 0 筆 · 需補查 |
+| [FIX](https://investors.comfortsystemsusa.com/news-releases) | [原文 2026-10-22](https://investors.comfortsystemsusa.com/news-releases/news-release-details/comfort-systems-usa-reports-third-quarter-2026-results) | 2026-09 | 2026-06 | 2026-06 | 已公告未完整入庫 | 官網原文 · 4 筆 · 需補查 |
 | [VRT](https://investors.vertiv.com/financials/quarterly-results/default.aspx) | [原文 2026-10-28](https://investors.vertiv.com/news/news-details/2026/Vertiv-Reports-Strong-Third-Quarter-2026-with-Net-Sales-Growth-of-61-Organic-Orders-Growth-over-100-and-Diluted-EPS-Growth-of-91-Adjusted-Diluted-EPS-Growth-of-78-Raises-Full-Year-2026-Guidance-Across-All-Key-Metrics/) | 2026-09 | 2026-06 | 2026-06 | 已公告未完整入庫 | 官網原文 · 1 筆 · 需補查 |
 | [ETN](https://www.eaton.com/us/en-us/company/investor-relations.html) | [原文 2026-11-03](https://www.eaton.com/us/en-us/company/news-insights/news-releases/2026/eaton-reports-record-third-quarter-2026-results.html) | 2026-09 | 2026-06 | 2026-06 | 待核實 | 僅歷史基準 · 0 筆 · 需補查 |
 | [DELL](https://investors.delltechnologies.com/financial-information/financial-results) | [原文 2026-11-24](https://investors.delltechnologies.com/news-events/press-releases/detail/1665/dell-technologies-delivers-third-quarter-fiscal-2027-financial-results) | 2026-10 | 2026-07 | 2026-07 | 已公告未完整入庫 | 上次紀錄 · 0 筆 · 需補查 |
@@ -27,5 +27,5 @@
 | [NVDA](https://investor.nvidia.com/financial-info/financial-reports/) | [原文 2026-11-17](https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx) | 2026-10 | 2026-07 | 2026-07 | 已公告未完整入庫 | 官網原文 · 1 筆 · 需補查 |
 | [AMD](https://ir.amd.com/news-events/press-releases) | [原文 2026-11-03](https://ir.amd.com/news-events/press-releases/detail/1303/amd-reports-third-quarter-2026-financial-results) | 2026-09 | 2026-06 | 2026-06 | 已公告未完整入庫 | 官網原文 · 1 筆 · 需補查 |
 | [EQIX](https://investor.equinix.com/financial-information) | [原文 2026-10-28](https://investor.equinix.com/sec-filings/all-sec-filings/content/0001101239-26-000178/a991eqix-q326xpr.htm) | 2026-09 | 2026-06 | 2026-06 | 已公告未完整入庫 | 官網原文 · 1 筆 · 需補查 |
-| [DLR](https://investor.digitalrealty.com/financials/quarterly-results) | [原文 2026-10-29](https://www.digitalrealty.com/about/newsroom/press-releases/3391849/digital-realty-reports-third-quarter-2026-results) | 2026-09 | 2026-06 | 2026-06 | 已公告未完整入庫 | 官網備援 · 1 筆 · 需補查 |
+| [DLR](https://investor.digitalrealty.com/financials/quarterly-results) | [原文 2026-10-29](https://investor.digitalrealty.com/news-releases/news-release-details/digital-realty-reports-third-quarter-2026-results) | 2026-09 | 2026-06 | 2026-06 | 已公告未完整入庫 | 官網原文 · 1 筆 · 需補查 |
 | [CRWV](https://investors.coreweave.com/financials/quarterly-results/) | [原文 2026-11-10](https://investors.coreweave.com/news/news-details/2026/CoreWeave-Reports-Strong-Third-Quarter-2026-Results/) | 2026-09 | 2026-06 | 2026-06 | 已公告未完整入庫 | 官網原文 · 1 筆 · 需補查 |
