@@ -1,17 +1,55 @@
 {
  "version": 1,
- "generated_utc": "2026-12-28T17:18:38+00:00",
+ "generated_utc": "2026-12-28T21:18:25+00:00",
  "window_hours": 40,
  "global_news": {
-  "collected_utc": "2026-12-28T17:18:07+00:00",
-  "window_total": 285,
+  "collected_utc": "2026-12-28T21:18:07+00:00",
+  "window_total": 258,
   "evidence_counts": {
-   "publisher_feed_content": 158,
-   "headline_only": 2651,
+   "publisher_feed_content": 161,
+   "headline_only": 2665,
    "article_excerpt": 460,
    "publisher_abstract": 44
   },
   "items": [
+   {
+    "region": "Global",
+    "published": "2026-12-28T20:00:00+00:00",
+    "source": "Tom’s Hardware",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "AI-powered traffic lights cause gridlock in Montréal suburb during holiday shopping rush — city officials claim traffic volume overwhelmed system undergoing pilot program",
+    "summary": "Some of the city's newly AI-powered traffic lights, under the control of a system called NoTraffic, went haywire and caused a nasty gridlock at the key intersection of Grand-Héron Boulevard and Valmon…",
+    "evidence_type": "publisher_feed_content",
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-powered-traffic-lights-cause-gridlock-in-montreal-suburb-during-holiday-shopping-rush-city-officials-claim-traffic-volume-overwhelmed-system-undergoing-pilot-program"
+   },
+   {
+    "region": "Global",
+    "published": "2026-12-28T18:38:36+00:00",
+    "source": "Tom’s Hardware",
+    "tags": [
+     "Chips",
+     "AI/DC"
+    ],
+    "title": "Donald Trump says he won’t sign or veto new AI chip restrictions on China, but it’s set to become law anyway",
+    "summary": "President Donald Trump said on Sunday that he would neither sign nor veto the Export Controls Modernization Act of 2026, which introduces new restrictions on shipments of AI processors and chipmaking …",
+    "evidence_type": "publisher_feed_content",
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/donald-trump-says-he-wont-sign-or-veto-new-ai-chip-restrictions-on-china-but-its-set-to-become-law-anyway-bundled-ai-legislation-will-pass-in-2027-with-veto-proof-majority"
+   },
+   {
+    "region": "Global",
+    "published": "2026-12-28T17:35:00+00:00",
+    "source": "Tom’s Hardware",
+    "tags": [
+     "Chips",
+     "AI/DC"
+    ],
+    "title": "U.S.-sanctioned Irish Kinahan cartel allegedly bribed senior Nvidia employee for AI chips for Middle Eastern supply chain",
+    "summary": "AI chipmaker Nvidia is investigating whether its Middle Eastern supply chain operations have been infiltrated by the Irish Kinahan cartel, an organized crime group with links across the United Kingdom…",
+    "evidence_type": "publisher_feed_content",
+    "url": "https://www.tomshardware.com/tech-industry/big-tech/u-s-sanctioned-irish-kinahan-cartel-allegedly-bribed-senior-nvidia-employee-for-ai-chips-for-middle-eastern-supply-chain-report-cites-usd100-000-cash-payment-perks-and-fixer-photo"
+   },
    {
     "region": "Global",
     "published": "2026-12-28T17:15:00+00:00",
@@ -19,7 +57,7 @@
     "tags": [
      "Chips"
     ],
-    "title": "US removes ban from China’s premiere memory chip maker to allow more DRAM to flow to federal contractors — CXMT removed from list of barred Chinese military companies",
+    "title": "US removes ban from China’s premiere memory chip maker to allow more DRAM to flow to federal contractors",
     "summary": "Go deeper with TH Premium: Taiwan, trade, and tariffs (Image credit: tsmc) The state of China's decade-long semiconductor push China's CXMT targets 30% DRAM memory market share by 2030 with sixth mega…",
     "evidence_type": "publisher_feed_content",
     "url": "https://www.tomshardware.com/pc-components/dram/us-removes-ban-from-chinas-premiere-memory-chip-maker-to-allow-more-dram-to-flow-to-federal-contractors-cxmt-removed-from-list-of-barred-chinese-military-companies"
@@ -81,7 +119,7 @@
     "tags": [
      "Chips"
     ],
-    "title": "Huawei's patent suggests a sanctions-swerving path to 1.4nm-class chip interconnects without EUV — even dry DUV scanners could theoretically do the job, though overlay limits and yields loom large",
+    "title": "Huawei's patent suggests a sanctions-swerving path to 1.4nm-class chip interconnects without EUV",
     "summary": "Being unable to get EUV lithography tools from ASML or develop its own EUV scanner in the foreseeable future, the Chinese semiconductor industry must rely on unconventional techniques to develop more …",
     "evidence_type": "publisher_feed_content",
     "url": "https://www.tomshardware.com/tech-industry/semiconductors/huaweis-patent-suggests-a-sanctions-swerving-path-to-1-4nm-class-chip-interconnects-without-euv-even-dry-duv-scanners-could-theoretically-do-the-job-though-overlay-limits-and-yields-loom-large"
@@ -141,10 +179,9 @@
     "published": "2026-12-28T13:10:00+00:00",
     "source": "Tom’s Hardware",
     "tags": [
-     "Chips",
-     "AI/DC"
+     "Chips"
     ],
-    "title": "SK hynix starts HBM4E mass production months ahead of Samsung’s reported March target — 32GB stacks use eight DRAM dies instead of 12 as AI chipmakers chase supply",
+    "title": "SK hynix starts HBM4E mass production months ahead of Samsung’s reported March target",
     "summary": "HBM4E is the next generation of high-bandwidth memory, or DRAM dies stacked on top of each other, which is packaged next to an AI GPU to handle data at high speeds.",
     "evidence_type": "publisher_feed_content",
     "url": "https://www.tomshardware.com/pc-components/dram/sk-hynix-starts-hbm4e-mass-production-months-ahead-of-samsungs-reported-march-target-32gb-stacks-use-eight-dram-dies-instead-of-12-as-ai-chipmakers-chase-supply"
@@ -461,43 +498,6 @@
     "summary": "\"We are frontier not just in language, we are frontier in physical AI, robotics technology, biology, transportation.\" A frontier AI model company While Nvidia has developed its own AI models for years…",
     "evidence_type": "publisher_feed_content",
     "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-27T13:40:26+00:00",
-    "source": "IT之家",
-    "tags": [
-     "Chips"
-    ],
-    "title": "华为何刚谈麒麟芯片回归，透露在 2023 年 Mate 60 上市的时间点才有了自主可控的半导体芯片",
-    "summary": "华为是 2023 年 Mate 60 上市的那个点上，有了自主可控的半导体芯片，才又有了 Mate 60 的上市。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/048/252.htm"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-27T12:40:00+00:00",
-    "source": "Tom’s Hardware",
-    "tags": [
-     "Chips",
-     "AI/DC"
-    ],
-    "title": "Chinese MiniMax AI model designed a 55nm AI accelerator with China-made chip software",
-    "summary": "MiniMax, a Chinese AI lab, says its M4 AI model took an AI accelerator from a written spec to a finished chip layout using seven Chinese-made design tools.",
-    "evidence_type": "publisher_feed_content",
-    "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinese-minimax-ai-model-designed-a-55nm-ai-accelerator-with-china-made-chip-software-claims-up-to-7-86-times-the-energy-efficiency-of-nvidias-rtx-pro-6000-though-it-has-only-run-on-fpgas"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-27T12:11:40+00:00",
-    "source": "IT之家",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "智元机器人 12 月 29 日首发超拟人智能机器人 NORA，号称“全球首个具身偶像”",
-    "summary": "IT之家 12 月 27 日消息，智元机器人今日发布预告，宣布将于 12 月 29 日 14:30 首发超拟人高阶智能机器人 NORA，官方称其为“全球首个具身偶像”。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/048/237.htm"
    }
   ]
  },
@@ -555,16 +555,26 @@
     "url": "https://www.ithome.com/1/048/206.htm"
    },
    {
-    "region": "CN",
-    "published": "2026-12-27T04:01:00+00:00",
-    "source": "IT之家",
+    "region": "JP",
+    "published": "2026-12-28T18:35:00+00:00",
+    "source": "BigGo ファイナンス",
     "tags": [
      "Robotics"
     ],
-    "title": "优必选工业人形机器人累计下线破 5000 台：从第 1000 台到第 5000 台，恰好一年",
-    "summary": "IT之家 12 月 27 日消息，优必选工业人形机器人昨日累计下线突破 5000 台。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/048/097.htm"
+    "title": "マスク氏、ヒューマノイドロボットはFSDと同じ道をたどると発言 テスラのOptimus評価はその賭けに懸かる",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5FSC1LSEZsblh4RGMtMHlTQ1NxZ2NjUnVqSTNLbXZudEtBNHhFZ1FfbTRCQVd3Q0FobDg0WVJvSXp5RXVWN3YyWXZTdmtpYU43TDU5ODJyNmlRMlBIUk9rOEJ0ZmFHNF9YVnk2bWpSbXFJWUpv?oc=5"
+   },
+   {
+    "region": "JP",
+    "published": "2026-12-28T17:44:58+00:00",
+    "source": "Yahoo!ファイナンス",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "(株)安川電機【YASKY】：株価・株式情報",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1salBmckNfeGg0U1o3SzZkOEd3MjAyc19fakFKWWcteWlKMEprZGo5LU41QmpKbHdWYnA1NWdBWVBvcHFXV2k5eE05cEMyajV3?oc=5"
    },
    {
     "region": "Global",
@@ -587,6 +597,18 @@
     "title": "米国企業Figure AIは、400台のヒューマノイドロボットが同時に家事を学習し、その技能を迅速に転送するセンターを開設した",
     "evidence_type": "headline_only",
     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOFVDRUpsYS0wNDNkRGkzSXhrUEpTRDg3N0dnWnBSempJLTc2Tnl3V2dQYTVXTGNuR0E0VWJPUlpSQjJCbG1VeHFVaUtLWHpEb0g3WHZnSlBYZXNfVEluSTBNWG5NR1hLZE1QVml5UVdRVnFNaXBVUnJJMHpneDNnX1FrQzRza1lRSHo0VzBpaFdDZmtUa0c2V0tESHVmVUE?oc=5"
+   },
+   {
+    "region": "Global",
+    "published": "2026-12-28T12:59:35+00:00",
+    "source": "TNGlobal",
+    "tags": [
+     "Robotics",
+     "AI/DC"
+    ],
+    "title": "China puts industrial AI, robotics and 6G on its 2027 agenda",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1TNEJIY2FJQjg0cEp2cEQ2OVI5aXJ0VEJxem81bmRQdl8xTTl6eloyU09Kd18tNE5BaFlzM3FzcnFrVi1ZU1RLN0E1M2ZBM2lGRlFyNDVXQnhGSlhtUjVNVWpfRDUwWWJqLUw2RG1TdmlzWGFReWhVaDVLbHY?oc=5"
    },
    {
     "region": "JP",
@@ -652,36 +674,40 @@
     ],
     "title": "ヒューマノイドロボット用全方向移動シャーシの世界市場（2026年～2032年）、市場規模（車輪式シャーシ、履帯式シャーシ、その他）・分析レポートを発表",
     "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1pOENzRkhSRVFWSjMyVXhvS0g0Vkd3UkNXTDd4MzJUYzV3cHp2NGxKTEpvRmxiLS14QlhJNE1MWEZrcXhxdEVxREZhb2JKUDQ?oc=5"
-   },
-   {
-    "region": "JP",
-    "published": "2026-12-28T08:00:21+00:00",
-    "source": "ニコニコニュース",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "人型ロボットはどこまで使える？ 「フィジカルAI実装戦略展」で見えた実用化の現在地",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBMYzFRa1FoZHJxZ1Nkd01EN0poYnpIMnliNVNydDlxcG1zZ0pPaXpBcHo4am1TZXlzM3RGSzFWSGItb1JBTUdUVjRkdTBSTFh5TzFqVEMxcTNiczFOSVduT1RtSzdoaERoSkY0N1VhMnZNeEI0NFcxeDJIQQ?oc=5"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-28T07:45:43+00:00",
-    "source": "TrendForce",
-    "tags": [
-     "Robotics",
-     "AI/DC"
-    ],
-    "title": "[News] CES 2027 Preview: NVIDIA May Outline Server Rental Plans, AMD, Intel CPU Updates, Samsung Humanoid Debut",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPa2lUTVdvSDExZUdjRGJsZDVYRExUTFlEdUZVei1sRHpzYnE1WE5TeDVfOHBpUU1hVVl3WG8yYU1ESkQ5X3lRSVBIa2F1dkRGVlQ2M1F0Y2F3TjNIN1AtalpxblN0eUJzclhVelJRU2Nwd0pWWDN1azdaUF9LWWtsSklwMDNvOEZsYldHU05UbUpsZUtCMDk5Q0RaM1AzQ2FGdDdmMUhCSlYzZHRuazViUFdsakJsaUxvZHJZLVNBU1lRZ3M3S1NPdnV6Rm1aaTFBZjBqbEtaMDR4LWVGamRjZlhraw?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1NY2s2eXNLeEU2TUl6N0JYOXNaR0FqbHdlVVk4Q0lBY3VJTFBDc0gzOXhOOHRQXzB5cU4wdXd4R0xNN3RzT29oSFl5d0JXZw?oc=5"
    }
   ]
  },
  "industry_primary": {
-  "collected_utc": "2026-12-28T10:26:04+00:00",
+  "collected_utc": "2026-12-28T20:44:20+00:00",
   "items": [
+   {
+    "source": "CN-CNINFO",
+    "region": null,
+    "company": null,
+    "date": "2026-12-29",
+    "title": "浙江天册律师事务所关于浙江华正新材料股份有限公司2026年第一次临时股东会的法律意见书",
+    "signals": {},
+    "url": "https://static.cninfo.com.cn/finalpage/2026-12-29/1225749102.PDF"
+   },
+   {
+    "source": "CN-CNINFO",
+    "region": null,
+    "company": null,
+    "date": "2026-12-29",
+    "title": "浙江华正新材料股份有限公司2026年第一次临时股东会决议公告",
+    "signals": {},
+    "url": "https://static.cninfo.com.cn/finalpage/2026-12-29/1225749085.PDF"
+   },
+   {
+    "source": "KR-DART",
+    "region": null,
+    "company": null,
+    "date": "2026-12-28",
+    "title": "(유가)한미반도체 - 기업설명회(IR)개최(안내공시)",
+    "signals": {},
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800075"
+   },
    {
     "source": "JP-TDnet",
     "region": null,
@@ -906,48 +932,16 @@
      "results": 1
     },
     "url": "https://static.cninfo.com.cn/finalpage/2026-12-24/1225740866.PDF"
-   },
-   {
-    "source": "CN-CNINFO",
-    "region": null,
-    "company": null,
-    "date": "2026-12-24",
-    "title": "关于向特定对象发行股票发行情况报告书披露的提示性公告",
-    "signals": {
-     "results": 0
-    },
-    "url": "https://static.cninfo.com.cn/finalpage/2026-12-24/1225740867.PDF"
-   },
-   {
-    "source": "CN-CNINFO",
-    "region": null,
-    "company": null,
-    "date": "2026-12-24",
-    "title": "关于在子公司之间调剂担保额度及为控股子公司提供担保的进展公告",
-    "signals": {},
-    "url": "https://static.cninfo.com.cn/finalpage/2026-12-24/1225740034.PDF"
-   },
-   {
-    "source": "JP-TDnet",
-    "region": null,
-    "company": null,
-    "date": "2026-12-24",
-    "title": "連結子会社の異動（持分譲渡）に関するお知らせ",
-    "signals": {
-     "capacity": 1,
-     "results": 2
-    },
-    "url": "https://www.release.tdnet.info/inbs/140120261224502344.pdf"
    }
   ]
  },
  "corp_radar": {
   "news_date": "20261227",
-  "insider_date": "20261224",
+  "insider_date": "20261228",
   "summary": {}
  },
  "ai_ir": {
-  "checked_utc": "2026-12-28T01:32:28+00:00",
+  "checked_utc": "2026-12-28T20:17:20+00:00",
   "status_counts": {
    "behind": 21,
    "unverified": 1
