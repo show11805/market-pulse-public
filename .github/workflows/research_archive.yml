@@ -1,6 +1,12 @@
 name: Market research archive
+run-name: ${{ inputs.cf_slot || github.workflow }}
 on:
   workflow_dispatch:
+    inputs:
+      cf_slot:
+        description: Cloudflare UTC slot (leave empty for manual runs)
+        required: false
+        type: string
   workflow_run:
     workflows: [Taiwan Double Hundred Daily, Taiwan Biweekly Rankings, TWSE Weekly Snapshot, Market Pulse Snapshot, Export insider monthly source data, Update monthly revenue history]
     types: [completed]
@@ -13,8 +19,42 @@ concurrency:
   group: market-research-archive
   cancel-in-progress: false
 jobs:
+  clock_guard:
+    if: github.event_name == 'schedule'
+    permissions:
+      actions: read
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    outputs:
+      covered: ${{ steps.check.outputs.covered }}
+    steps:
+      - id: check
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+          CRON: ${{ github.event.schedule }}
+        shell: python
+        run: |
+          import datetime as dt, json, os, subprocess
+          def api(path):
+              return json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/actions/'+path],timeout=25))
+          def matches(f,v):
+              return any(p=='*' or int(p.split('-')[0])<=v<=int(p.split('-')[-1]) for p in f.split(','))
+          def slot(t):
+              for m in range(1440):
+                  d=t-dt.timedelta(minutes=m)
+                  if all(matches(f,v) for f,v in zip(os.environ['CRON'].split(),[d.minute,d.hour,d.day,d.month,d.isoweekday()%7])):
+                      return d.strftime('CF %Y-%m-%dT%H:%MZ')
+          created=api('runs/'+os.environ['GITHUB_RUN_ID'])['created_at']
+          key=slot(dt.datetime.fromisoformat(created.replace('Z','+00:00')))
+          runs=api('workflows/research_archive.yml/runs?event=workflow_dispatch&branch=main&per_page=50')['workflow_runs']
+          if key and any(r['display_title']==key and r['conclusion']=='success' for r in runs):
+              print('Primary succeeded:',key)
+              with open(os.environ['GITHUB_OUTPUT'],'a') as f: print('covered=yes',file=f)
   archive:
-    if: github.ref == 'refs/heads/main' && (github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success')
+    needs: clock_guard
+    if: >-
+      !cancelled() && needs.clock_guard.outputs.covered != 'yes' && (github.ref == 'refs/heads/main' && (github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'))
     runs-on: ubuntu-latest
     timeout-minutes: 12
     steps:
