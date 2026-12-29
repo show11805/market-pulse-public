@@ -24,7 +24,7 @@ TW = 'https://www.twse.com.tw/rwd/zh/'
 OTC = 'https://www.tpex.org.tw/www/zh-tw/'
 NOW = datetime.now(TZ)
 T = date.fromisoformat(os.environ['TARGET_DATE']) if os.environ.get('TARGET_DATE') else NOW.date()
-OUT = Path('tw_double100.json')
+OUT = Path('tw_double100_core.json')
 STATUS = Path('tw_double100_status.json')
 CACHE = Path('.rank-quotes')
 CACHE.mkdir(exist_ok=True)
@@ -195,10 +195,36 @@ def breadth_block(sessions, hist, uni, taiex_row):
     return br.build(sessions, hist, uni, idx, inst=inst_totals())
 
 
+def ranking(today, tw_change, industry):
+    # 6. 當日樣本與排名
+    uni = []
+    for code, r in today.items():
+        mkt, name, o, h, l, c, vol, amt, chg = r
+        chg = tw_change.get(code) if mkt == 'TWSE' else chg
+        if chg is None or name.endswith('-DR'):
+            continue
+        prev = c - chg
+        if prev <= 0:
+            continue
+        uni.append(dict(k=code, n=name, m='市' if mkt == 'TWSE' else '櫃', i=industry.get(code, '其他'),
+                        o=o, h=h, l=l, c=c, chg=round(chg, 4), pct=round(chg / prev * 100, 2),
+                        vol=round(vol / 1000), amt=round(amt / 1e8, 2), amt_raw=amt))
+    if sum(u['m'] == '市' for u in uni) < 800 or sum(u['m'] == '櫃' for u in uni) < 600:
+        raise ValueError(f'樣本不足：{len(uni)}')
+    up = sorted(uni, key=lambda u: (-u['pct'], u['k']))[:100]
+    dn = sorted(uni, key=lambda u: (u['pct'], u['k']))[:100]
+    return uni, up, dn
+
+
 def main():
     if T.weekday() >= 5:
         status('weekend', '週末不出刊')
         return 0
+    saved = Path(f'{T}.inputs')
+    if saved.exists() and os.getenv('REUSE_RANK'):
+        listed, otc_json = json.loads(saved.read_text())
+        saved.unlink()
+        return compute(listed, otc_json)
     # 1. 當日上市行情（休市判斷）
     listed = fetch(f'{TW}afterTrading/MI_INDEX?date={T:%Y%m%d}&type=ALLBUT0999&response=json')
     lt = twse_table(listed, '每日收盤行情')
@@ -223,12 +249,28 @@ def main():
             print(f'[第 {i + 1}/9 次] {otc_err}，5 分鐘後重試', flush=True)
         if otc_json.get('tables') and len(otc_json['tables'][0].get('data') or []) > 500:
             break
-        if i == 8:
+        if os.getenv('RANK_ONLY') or i == 8:
             raise RuntimeError(otc_err or '櫃買中心當日行情 40 分鐘內仍未公布')
         time.sleep(300)
+    return compute(listed, otc_json)
+
+
+def compute(listed, otc_json):
     today, tw_change = parse_quotes(T, listed, otc_json)
     with gzip.open(CACHE / f'{T}.json.gz', 'wt', encoding='utf-8') as out:
         json.dump(today, out, ensure_ascii=False, separators=(',', ':'))
+
+    if os.getenv('RANK_ONLY'):
+        if listed.get('date') != T.strftime('%Y%m%d') or otc_json['tables'][0].get('date') != f'{T.year-1911}/{T:%m/%d}':
+            raise ValueError('行情日期不符')
+        _, up, dn = ranking(today, tw_change, {})
+        rows = [dict(u, side=side, rank=i) for side, items in [('up', up), ('dn', dn)] for i,u in enumerate(items,1)]
+        assert len({r['k'] for r in rows}) == 200
+        for r in rows:
+            del r['amt_raw'], r['i']
+        Path(f'{T}.inputs').write_text(json.dumps([listed, otc_json]))
+        Path('tw_rank_fast.json').write_text(json.dumps(dict(date=str(T), S=rows), ensure_ascii=False, allow_nan=False))
+        return 0
 
     # 3. 大盤數字（原始表格保留給雲端驗證）
     idx_tbl = next((t for t in listed['tables'] if any(r and '發行量加權股價指數' in str(r[0]) for r in t.get('data') or [])), None)
@@ -270,23 +312,7 @@ def main():
         hist[d] = today if d == T else quotes(d)
     chart_days = sessions[-BARS:]
 
-    # 6. 當日樣本與排名
-    uni = []
-    for code, r in today.items():
-        mkt, name, o, h, l, c, vol, amt, chg = r
-        chg = tw_change.get(code) if mkt == 'TWSE' else chg
-        if chg is None or name.endswith('-DR'):
-            continue
-        prev = c - chg
-        if prev <= 0:
-            continue
-        uni.append(dict(k=code, n=name, m='市' if mkt == 'TWSE' else '櫃', i=industry.get(code, '其他'),
-                        o=o, h=h, l=l, c=c, chg=round(chg, 4), pct=round(chg / prev * 100, 2),
-                        vol=round(vol / 1000), amt=round(amt / 1e8, 2), amt_raw=amt))
-    if sum(u['m'] == '市' for u in uni) < 800 or sum(u['m'] == '櫃' for u in uni) < 600:
-        raise ValueError(f'樣本不足：{len(uni)}')
-    up = sorted(uni, key=lambda u: (-u['pct'], u['k']))[:100]
-    dn = sorted(uni, key=lambda u: (u['pct'], u['k']))[:100]
+    uni, up, dn = ranking(today, tw_change, industry)
     picks = [('up', i + 1, u) for i, u in enumerate(up)] + [('dn', i + 1, u) for i, u in enumerate(dn)]
 
     # 7. 資金流向 F
@@ -411,48 +437,11 @@ def main():
                  off_high=round((s['c'] / all_high - 1) * 100, 2), all_high=all_high,
                  high_basis=(src + '歷年最高＋日線') if monthly else '僅近 370 個交易日（歷年最高價未取得）')
 
-    # 10. 新聞（谷歌新聞 RSS 原始標題，雲端再判讀）
-    def rss(q):
-        url = f'https://news.google.com/rss/search?q={quote(q)}&hl=zh-TW&gl=TW&ceid=TW:zh-Hant'
-        try:
-            xml = fetch(url, kind='text', gap=0.4, tries=2)
-        except RuntimeError:
-            return None
-        items = []
-        for it in re.findall(r'<item>(.*?)</item>', xml, re.S):
-            title = re.search(r'<title>(.*?)</title>', it, re.S)
-            pub = re.search(r'<pubDate>(.*?)</pubDate>', it, re.S)
-            src = re.search(r'<source[^>]*>(.*?)</source>', it, re.S)
-            link = re.search(r'<link>(.*?)</link>', it, re.S)
-            try:
-                pd = parsedate_to_datetime(pub.group(1)).astimezone(TZ)
-            except Exception:
-                continue
-            if pd.date() < T - timedelta(days=8):
-                continue
-            t = re.sub(r'<!\[CDATA\[|\]\]>', '', title.group(1)).strip() if title else ''
-            t = t.replace('&amp;', '&').replace('&quot;', '"').replace('&#39;', "'")
-            items.append(dict(t=t, src=(src.group(1).strip() if src else ''), at=pd.isoformat(timespec='minutes'),
-                              url=(link.group(1).strip() if link else '')))
-        items.sort(key=lambda x: x['at'], reverse=True)
-        return items[:10]
-
-    news, news_fail = {}, 0
-    for s in S:
-        q = re.sub(r'-KY|-創|\*', '', s['n']).strip() + ' ' + s['k']
-        got = rss(q)
-        if got is None:
-            news_fail += 1
-            got = []
-        news[s['k']] = got
-    md = f'{T.month}月{T.day}日'
-    market_news = {q: rss(q) or [] for q in [f'台股 {md} 收盤', f'台股 今日 {md}', f'櫃買 {md} 收盤', '台股 盤後 族群']}
-
     payload = dict(generated_at_taipei=datetime.now(TZ).isoformat(timespec='seconds'), date=T.isoformat(),
-                   market=market, S=S, D=D, CH=CH, F=F, B=B, news=news, market_news=market_news,
+                   market=market, S=S, D=D, CH=CH, F=F, B=B, 
                    universe=[{k: v for k, v in u.items() if k != 'amt_raw'} for u in uni],
                    counts=dict(twse=sum(u['m'] == '市' for u in uni), tpex=sum(u['m'] == '櫃' for u in uni),
-                               news_fail=news_fail, high_full_history=sum(not s['high_basis'].startswith('僅') for s in S)))
+                               high_full_history=sum(not s['high_basis'].startswith('僅') for s in S)))
     OUT.write_text(json.dumps(payload, ensure_ascii=False, separators=(',', ':'), allow_nan=False), encoding='utf-8')
     status('ok', '資料完整', **payload['counts'])
     print(json.dumps(payload['counts'], ensure_ascii=False))

@@ -79,7 +79,7 @@ jobs:
           sys.path.insert(0, 'scripts')
           from double100_fetch import quotes, fetch, TW, OTC
 
-          src = json.loads(Path('tw_double100.json').read_text())
+          src = json.loads((Path('tw_double100_core.json') if Path('tw_double100_core.json').exists() else Path('tw_double100.json')).read_text())
           dates = [datetime.strptime(x,'%y%m%d').date() for x in src['D'][-60:]]
           assert len(dates)==60 and dates==sorted(set(dates)) and str(dates[-1])==src['date']
           universe = {r['k']:r for r in src['universe']}
@@ -121,13 +121,19 @@ jobs:
               assert len(res)>500
               return url,res
 
+          cache = Path('tw_early_flows.json')
+          early = json.loads(cache.read_text()) if cache.exists() else {}
           sources=[]
           tables={}
           for m in ('市','櫃'):
               for d in dates[-3:]:
                   for attempt in range(3):
                       try:
-                          url,data=flows(d,m)
+                          data=early.get(str(d),{}).get(m)
+                          if data:
+                              url='tw_early_flows.json#'+str(d)+m
+                          else:
+                              url,data=flows(d,m)
                           print(d,m,len(data),flush=True)
                           tables[m,d]=data
                           sources.append([str(d),m,url,len(data)])
@@ -178,7 +184,7 @@ jobs:
           git commit -m 'Update public moving averages and institutional net shares'
           for i in 1 2 3; do
             git pull --rebase origin main
-            python3 -c 'import json; assert json.load(open("tw_double100.json"))["date"]==json.load(open("tw_signals.json"))["date"]'
+            python3 -c 'import json; assert json.load(open("tw_double100_core.json" if __import__("os").path.exists("tw_double100_core.json") else "tw_double100.json"))["date"]==json.load(open("tw_signals.json"))["date"]'
             git push origin HEAD:main && exit 0
             sleep 5
           done
