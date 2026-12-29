@@ -1,17 +1,42 @@
 {
  "version": 1,
- "generated_utc": "2026-12-29T17:18:35+00:00",
+ "generated_utc": "2026-12-29T21:18:24+00:00",
  "window_hours": 40,
  "global_news": {
-  "collected_utc": "2026-12-29T17:18:08+00:00",
-  "window_total": 380,
+  "collected_utc": "2026-12-29T21:18:06+00:00",
+  "window_total": 358,
   "evidence_counts": {
-   "publisher_feed_content": 168,
+   "publisher_feed_content": 170,
+   "headline_only": 2855,
    "article_excerpt": 516,
-   "headline_only": 2839,
    "publisher_abstract": 44
   },
   "items": [
+   {
+    "region": "Global",
+    "published": "2026-12-29T20:49:42+00:00",
+    "source": "Tom’s Hardware",
+    "tags": [
+     "Space",
+     "AI/DC"
+    ],
+    "title": "Elon Musk denies that SpaceXSI gets discounts from Nvidia on AI hardware — ‘We’re paying the same price as everyone else’, says CEO, but doesn't address other possible perks",
+    "summary": "Even though Musk said that SpaceXSI is not getting a discount on Nvidia AI chips, pricing isn’t the only advantage that Nvidia could offer, as the New York Times article notes.",
+    "evidence_type": "publisher_feed_content",
+    "url": "https://www.tomshardware.com/tech-industry/data-centers/elon-musk-denies-that-spacexsi-gets-discounts-from-nvidia-on-ai-hardware-were-paying-the-same-price-as-everyone-else-says-ceo-but-doesnt-address-other-possible-perks"
+   },
+   {
+    "region": "Global",
+    "published": "2026-12-29T19:59:46+00:00",
+    "source": "Tom’s Hardware",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "Moore Threads S180 graphics card touts RTX 5080-class performance with 96GB of VRAM — new high-end Chinese GPU promises to do it all for gaming and local AI",
+    "summary": "It pairs a 96GB of VRAM, the most available from a consumer graphics card, with a multi-die GPU built on the company’s Huagang architecture, and its theoretical performance takes aim at Nvidia’s GeFor…",
+    "evidence_type": "publisher_feed_content",
+    "url": "https://www.tomshardware.com/pc-components/gpus/moore-threads-s180-graphics-card-touts-rtx-5080-class-performance-with-96gb-of-vram-new-high-end-chinese-gpu-promises-to-do-it-all-for-gaming-and-local-ai"
+   },
    {
     "region": "Global",
     "published": "2026-12-29T16:06:35+00:00",
@@ -19,7 +44,7 @@
     "tags": [
      "AI/DC"
     ],
-    "title": "Soaring PC hardware prices fuel workplace GPU, RAM, and SSD hardware theft in South Korea — $128,000 SK hynix RAM heist, stolen battery-plant SSDs, and warehouse GPU theft detailed",
+    "title": "Soaring PC hardware prices fuel workplace GPU, RAM, and SSD hardware theft in South Korea",
     "summary": "Thieves in South Korea are increasingly targeting used PC components , and even stealing SSDs, GPUs, and memory from machines on the factory floor, reports DigiTimes .",
     "evidence_type": "publisher_feed_content",
     "url": "https://www.tomshardware.com/pc-components/ram/soaring-pc-hardware-prices-fuel-workplace-gpu-ram-and-ssd-hardware-theft-in-south-korea-usd128-000-sk-hynix-ram-heist-stolen-battery-plant-ssds-and-warehouse-gpu-theft-detailed"
@@ -79,7 +104,7 @@
     "tags": [
      "AI/DC"
     ],
-    "title": "Big Tech offers up to $295,000 a year salaries for community managers to win over residents near data centers — Anthropic, OpenAI, and Meta ramp up local outreach amid over 500 bans and moratoriums",
+    "title": "Big Tech offers up to $295,000 a year salaries for community managers to win over residents near data centers",
     "summary": "Meta is looking for a Data Center Content Manager with a top offer of $232,000 per year plus bonus, equity, and benefits; Google Careers also lists Community Development Manager, Google Data Centers, …",
     "evidence_type": "publisher_feed_content",
     "url": "https://www.tomshardware.com/tech-industry/data-centers/big-tech-offers-up-to-usd295-000-a-year-salaries-for-community-managers-to-win-over-residents-near-data-centers-anthropic-openai-and-meta-ramp-up-local-outreach-amid-over-500-bans-and-moratoriums"
@@ -471,30 +496,6 @@
     "summary": "IT之家 12 月 29 日消息，据韩媒 Etnews 今天报道，三星电子近日为设备体验（DX）部门员工部署办公 AI 智能体“角宿一”（Spica）。",
     "evidence_type": "article_excerpt",
     "url": "https://www.ithome.com/1/049/099.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-29T06:40:25+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "AI 讲段子拼不过人类：盲测 141 幅漫画配文，74% 回合惨败",
-    "summary": "该研究让 GPT-6.2 Astra 与《纽约客》漫画配文大赛的真实获奖作品对决， 结果 AI 有 74% 的概率输给顶尖人类选手。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/049/087.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-29T06:29:13+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "AI 时代越努力越吃亏？360 周鸿祎谈“大睡理论”",
-    "summary": "IT之家 12 月 29 日消息，360 集团创始人、董事长周鸿祎今天（12 月 29 日）发布微博， 谈到近期流行的“大睡理论”，指出 AI 越进化，越要避开“贬值的努力”。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/049/071.htm"
    }
   ]
  },
@@ -685,7 +686,7 @@
   ]
  },
  "industry_primary": {
-  "collected_utc": "2026-12-29T12:44:42+00:00",
+  "collected_utc": "2026-12-29T20:44:39+00:00",
   "items": [
    {
     "source": "KR-IR",
@@ -939,7 +940,7 @@
   "summary": {}
  },
  "ai_ir": {
-  "checked_utc": "2026-12-29T09:37:52+00:00",
+  "checked_utc": "2026-12-29T17:29:13+00:00",
   "status_counts": {
    "behind": 21,
    "unverified": 1
