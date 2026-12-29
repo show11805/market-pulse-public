@@ -1,17 +1,212 @@
 {
  "version": 1,
- "generated_utc": "2026-12-29T09:18:35+00:00",
+ "generated_utc": "2026-12-29T13:18:39+00:00",
  "window_hours": 40,
  "global_news": {
-  "collected_utc": "2026-12-29T09:18:04+00:00",
-  "window_total": 329,
+  "collected_utc": "2026-12-29T13:18:06+00:00",
+  "window_total": 364,
   "evidence_counts": {
-   "headline_only": 2782,
-   "article_excerpt": 494,
-   "publisher_abstract": 47,
-   "publisher_feed_content": 161
+   "publisher_feed_content": 165,
+   "article_excerpt": 509,
+   "headline_only": 2813,
+   "publisher_abstract": 44
   },
   "items": [
+   {
+    "region": "Global",
+    "published": "2026-12-29T13:00:00+00:00",
+    "source": "Tom’s Hardware",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "Free tool unlocks disabled CUDA cores on RTX 40-series GPUs without a VBIOS flash — RTX 4080 hits RTX 4080 Super core count while RTX 4050 laptop gains 20% more cores",
+    "summary": "An RTX 4050 laptop GPU saw the largest relative gain, going from 2,560 to 3,072 cores, or 20% more, while scoring 13% higher in one graphics benchmark.",
+    "evidence_type": "publisher_feed_content",
+    "url": "https://www.tomshardware.com/pc-components/gpus/free-tool-unlocks-disabled-cuda-cores-on-rtx-40-series-gpus-without-a-vbios-flash-rtx-4080-hits-rtx-4080-super-core-count-while-rtx-4050-laptop-gains-20-percent-more-cores"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-29T12:59:32+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Chips"
+    ],
+    "title": "韩国半导体供应商“美国梦”受挫：建厂成本翻倍，客户需求增长不及预期",
+    "summary": "一家已进军美国市场的韩国半导体材料企业相关人士表示：“与四五年前规划美国工厂时相比，建厂成本至少上涨了 70% 至 100%，甚至更高。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/049/401.htm"
+   },
+   {
+    "region": "Global",
+    "published": "2026-12-29T12:30:00+00:00",
+    "source": "Tom’s Hardware",
+    "tags": [
+     "Chips",
+     "AI/DC"
+    ],
+    "title": "Researchers stand 48 DRAM dies on edge, aim to put 336GB of memory directly atop a GPU — rivals HBM4E without TSVs, targets 84GB and 3.1 TB/s per stack at less than half the energy",
+    "summary": "Researchers from the University of Tokyo have demonstrated a new method to stack 48 DRAM dies vertically without through-silicon vias (TSVs) that enables them to place 84GB of DRAM with a bandwidth of…",
+    "evidence_type": "publisher_feed_content",
+    "url": "https://www.tomshardware.com/pc-components/dram/researchers-stand-48-dram-dies-on-edge-aim-to-put-336gb-of-memory-directly-atop-a-gpu-rivals-hbm4e-without-tsvs-targets-84gb-and-3-1-tb-s-per-stack-at-less-than-half-the-energy"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-29T12:10:47+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "美国 AI 随时可能断供，多家欧洲企业转向 Mistral 及中国开源模型",
+    "summary": "IT之家 12 月 29 日消息，据《商业内幕》（Business Insider）美国东部时间 12 月 29 日报道，在美国政府今年夏天实施 AI 模型访问限制后，多家欧洲企业开始重新评估对美国闭源 AI 提供商的依赖，转而将工作流迁移至法国 Mistral 以及中国开源权重模型等非美方案。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/049/389.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-29T12:00:12+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Space"
+    ],
+    "title": "马斯克 SpaceX 申请部署 288 颗月球卫星、317 颗地月卫星，为月表和星舰提供通信服务",
+    "summary": "IT之家 12 月 29 日消息，马斯克旗下 SpaceX 于当地时间 12 月 28 日向美国联邦通信委员会（FCC）提交申请文件，透露其计划建设名为“Lunarlink”的月球卫星通信系统，为月球表面以及往返地球和月球的航天器提供通信服务。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/049/385.htm"
+   },
+   {
+    "region": "Global",
+    "published": "2026-12-29T12:00:00+00:00",
+    "source": "Tom’s Hardware",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "South Korea emerges as a new route for RTX 5090 smuggling into China, triples prices to $12,000 — GPUs reportedly surface with Korean-market warranty stickers",
+    "summary": "While it lacks high-bandwidth memory (HBM) and support for the NVLink interconnect found on dedicated accelerators such as the B200, its compute performance makes it a suitable option for Chinese busi…",
+    "evidence_type": "publisher_feed_content",
+    "url": "https://www.tomshardware.com/pc-components/gpus/south-korea-emerges-as-a-new-route-for-rtx-5090-smuggling-into-china-gpus-reportedly-surface-with-korean-market-warranty-stickers"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-29T11:44:41+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "影驰同德 XTR Station 395 (PLUS) 桌面 AI 工作站上市，13999 元起",
+    "summary": "IT之家 12 月 29 日消息，影驰 (GALAX) 今日宣布两款基于 AMD 锐龙 AI Max+ 395 处理器的同德 (Palit) 桌面 AI 工作站上市。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/049/372.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-29T11:41:20+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "腾讯推出个人 AI 助手“小元”：一句话点外卖、叫车、订餐厅，已上架苹果 App Store 及安卓应用商店",
+    "summary": "IT之家 12 月 29 日消息，腾讯元宝团队打造的个人 AI 助手“小元”已于 12 月 25 日上架苹果 App Store，支持 iPhone 、 iPad 免费下载。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/049/362.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-29T11:29:11+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "英国最大招聘公司掌门人：AI 正“吞噬”就业岗位，毕业生岗位四年暴跌近八成",
+    "summary": "IT之家 12 月 29 日消息，据英国《卫报》当地时间 12 月 29 日报道，英国最大招聘公司 Reed 掌门人警告称，随着人工智能（AI）颠覆劳动力市场，英国的就业岗位正被这项技术“吞噬”。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/049/359.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-29T11:19:12+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "联想 ThinkBook 六合一 AI PC 概念笔记本曝光：双屏双铰链，可拆卸键盘",
+    "summary": "IT之家 12 月 29 日消息，科技媒体 Windows Latest 今日独家曝光了联想 ThinkBook 6-in-1 AI PC 概念笔记本。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/049/356.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-29T11:03:24+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Chips"
+    ],
+    "title": "SK 海力士加速推进 sHBM 技术：英特尔、台积电为潜在合作方，Coral Rapids、Iron Rapids 至强处理器有望采用 3D 堆叠 DRAM",
+    "summary": "这一动向引发外界对双方未来合作的关注：英特尔后续服务器处理器 Coral Rapids、Iron Rapids 不排除采用将 DRAM 直接堆叠在逻辑芯片上方的设计。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/049/348.htm"
+   },
+   {
+    "region": "Global",
+    "published": "2026-12-29T11:00:00+00:00",
+    "source": "Tom’s Hardware",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "RTX 3090 compiles 1.46 million lines of Linux kernel code 49x faster than an AMD EPYC CPU — experimental gpucc hits 61x in SQLite, with major performance catches",
+    "summary": "Developer Kristian Klemon must have been fed up with waiting, too, as he developed gpucc .",
+    "evidence_type": "publisher_feed_content",
+    "url": "https://www.tomshardware.com/software/programming/gpu-accelerated-c-compiler-produces-a-linux-kernel-49x-faster-than-an-epyc-cpu-with-only-an-rtx-3090-experimental-effort-yields-impressive-results-but-currently-produces-in-slower-binaries"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-29T10:52:11+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "2027 年“两新”政策“上新”：消费品以旧换新明确支持三个类别，家庭清洁机器人首次纳入支持",
+    "summary": "2027 年政策在总体延续 2026 年支持内容的基础上，进一步优化支持领域，其中消费品以旧换新将重点支持新能源乘用车和新能源皮卡车、家庭安全节能及适老化改造、家庭清洁机器人购置，以及北方地区清洁取暖“煤改气”用户更换燃气壁挂炉。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/049/343.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-29T10:12:01+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Optics"
+    ],
+    "title": "全球首次：中国电信联合中兴完成面向 6G 的 50Gb/s 前传光模块试验，零丢包",
+    "summary": "其一是 U6G 频段端到端业务承载能力：400MHz 载波带宽的空口业务经 50Gb/s 前传光模块承载后，单个测试终端下行速率超过 10Gb/s（对应 8 层空分复用），上行速率超过 1.4Gb/s（对应 4 层空分复用），端到端业务运行稳定。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/049/328.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-29T10:11:25+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Robotics",
+     "AI/DC"
+    ],
+    "title": "刘强东内部启动“涅槃计划”：在 AI、机器人浪潮下力保京东一线员工岗位",
+    "summary": "京东集团 SEC 副主席、京东集团 CEO 许冉现场表示，京东创始人刘强东今年在京东内部启动了“涅槃计划”， 根本目的是在 AI、机器人的浪潮中，尽最大努力保住员工，尤其是一线员工的就业岗位 。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/049/324.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-29T10:03:03+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Robotics",
+     "AI/DC"
+    ],
+    "title": "韩国首个 AI 除雪机器人项目开启试点：首批两台落地首尔江西区，支持行人识别与语音交互",
+    "summary": "IT之家 12 月 29 日消息，据韩媒 ETNews 报道，韩国宣布在首尔江西区启动全国首个基于 AI 的除雪机器人试点项目，在麻谷站附近的人行道部署了两台除雪机器人，以保障行人出行安全。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/049/297.htm"
+   },
    {
     "region": "CN",
     "published": "2026-12-29T08:43:38+00:00",
@@ -202,7 +397,7 @@
     ],
     "title": "高盛：预计明年 AI 投资支出将达 1.4 万亿美元",
     "summary": "IT之家 12 月 29 日消息，雅虎财经今天（29 日）凌晨报道称，高盛发布的最新报告预计，明年 AI 投资将再增 5,000 亿美元 （IT之家注：现汇率约合 3.35 万亿元人民币） ，到 2027 年底，年化支出将 达到 1.4 万亿美元 （现汇率约合 9.37 万亿元人民币） 。",
-    "evidence_type": "publisher_abstract",
+    "evidence_type": "article_excerpt",
     "url": "https://www.ithome.com/1/049/060.htm"
    },
    {
@@ -214,7 +409,7 @@
     ],
     "title": "“最不对齐模型”：7 名 AI 研究员宣誓作证曝光 OpenAI、Anthropic 安全问题",
     "summary": "IT之家 12 月 29 日消息，路透社昨日（12 月 28 日）发布博文，一批来自大型人工智能（AI）公司的研究人员，近日通过法庭文件首次较为具体地披露了公司内部的安全隐患。",
-    "evidence_type": "publisher_abstract",
+    "evidence_type": "article_excerpt",
     "url": "https://www.ithome.com/1/049/045.htm"
    },
    {
@@ -226,7 +421,7 @@
     ],
     "title": "普及率超全球水平两倍，今年 Q3 韩国每卖出 10 部智能机就有 9 部支持生成式 AI",
     "summary": "当地时间 29 日，市场研究机构 Counterpoint Research 公布的数据显示，今年第三季度， 生成式 AI 手机占韩国智能手机销量的 90% ，较去年同期的 75% 提高 15 个百分点。",
-    "evidence_type": "publisher_abstract",
+    "evidence_type": "article_excerpt",
     "url": "https://www.ithome.com/1/049/042.htm"
    },
    {
@@ -300,206 +495,50 @@
     "summary": "IT之家 12 月 29 日现场消息，在今日的摩尔线程 MUSA 开发者大会 · 2026（MDC 2026）中， 摩尔线程 MTT T1000 数据中心级 AI 推理 GPU 正式发布。",
     "evidence_type": "article_excerpt",
     "url": "https://www.ithome.com/1/048/915.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-29T02:51:36+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "定位驱动 AI 基础设施核心算力的旗舰级 GPU，摩尔线程 MTT S6000 发布",
-    "summary": "摩尔线程同步发布基于 S6000 打造的服务器 MTT SGX6000H、超节点 C256，夸娥（KUAE）3.0 十万卡级智算集群方案也迎来登场，全面冲刺十万亿参数大模型训练。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/048/908.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-29T02:49:59+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "摩尔线程第一台 AI 智算服务器 MTT SGX6000H 发布，号称单台性能强于“国际旗舰 BXXX”",
-    "summary": "IT之家 12 月 29 日现场消息，摩尔线程今日发布其首台 AI 智算服务器 MTT SGX6000H。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/048/902.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-29T02:35:44+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "摩尔线程夸娥 3.0 十万卡超级智算集群发布，支持 10 万亿参数 AI 训练",
-    "summary": "据摩尔线程官方介绍，夸娥 3.0 是一个十万卡级的超级计算机， 支持 10 万亿参数以上的超大规模 AI 训练 ，采用十万卡单体液冷超节点集群设计，AI 算力可达 240 EFLOPS，系统内存达 25PB，存储容量达 350PB。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/048/893.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-29T02:33:03+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "三呆科技（Sand.ai）开源 MAGI-2 视频生成模型，支持多场景生成与多硬件适配",
-    "summary": "IT之家 12 月 29 日消息，三呆科技（ Sand.ai ）今日宣布开源 MAGI-2 视频生成模型。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/048/891.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-29T02:27:54+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "曝马斯克的 Grok 4.8 智能指数将超越 Gemini 4 Neon，有望跻身全球第四 AI",
-    "summary": "消息源称 SpaceXSI（前身为 xAI）的新一代模型 Grok 4.8 将于本周二发布，在 Artificial Analysis 智能指数上的得分约为 60 分。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/048/890.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-29T02:11:15+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "马斯克反驳“赢家通吃”论，称光速限制将催生海量 AI 超级智能",
-    "summary": "IT之家 12 月 29 日消息，全球首富埃隆 · 马斯克（Elon Musk）昨日（12 月 28 日）在 X 平台发布推文 ，反驳投资人纳瓦尔 · 拉维坎特（Naval Ravikant）关于 AI 的“赢家通吃”理论。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/048/873.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-29T01:47:56+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "AI 冲击音乐人“饭碗”，过半韩国音乐表演者预计将导致表演收入减少",
-    "summary": "结果显示，41.0% 的受访者对 AI 音乐普及 持负面态度 ，高于持正面态度的 25.7%。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/048/867.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-29T01:45:11+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "一段手机视频，GPT-6.3 Astra AI 还原出可漫步的 3D 卧室",
-    "summary": "IT之家 12 月 29 日消息，科技媒体 XDA-Developers 昨日（12 月 28 日）发布博文， 报道称 GPT-6.3 Astra 仅凭一段手机视频，就生成了可以“走进去”的卧室 3D 模型。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/048/865.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-29T01:05:37+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "英国监管机构提醒消费者：别把你的银行密码交给 AI 智能体",
-    "summary": "英国金融行为监管局公布的一项调查显示，八分之一的受访成年人 愿意拿出 100 英镑（IT之家注：现汇率约合 854.4 元人民币）交给 AI 智能体投资，不必每笔交易都经本人批准 。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/048/841.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-29T00:36:31+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "三星首款“安卓本”新线索浮出水面，Bixby 代码暗示 AI 键唤醒、文本拖放等功能",
-    "summary": "新版 Bixby 应用透露了三星语音助手在电脑上的部分使用方式：或支持 通过 AI 按键唤醒 Bixby 。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/048/836.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-29T00:36:08+00:00",
-    "source": "IT之家",
-    "tags": [
-     "Space"
-    ],
-    "title": "三星 Galaxy A18 5G 手机曝光：续航提升约 17%，国际版将支持卫星连接",
-    "summary": "IT之家 12 月 29 日消息，科技媒体 sammyguru 昨日（12 月 28 日）发布博文，报道称三星 Galaxy A18 5G 手机再获多项认证，续航有望提升 17%，国际版加入卫星连接支持。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/048/835.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-28T23:53:31+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "《幻兽帕鲁》开发商 Pocketpair 高管认为 Steam 不应封禁 AI 游戏，交给评价机制自然淘汰即可",
-    "summary": "IT之家 12 月 29 日消息，《幻兽帕鲁》开发商 Pocketpair 传播与发行负责人约翰・巴克利近日接受 GamesRadar 采访，他认为V社不应该禁止 AI 游戏上架 Steam，只需要让平台的评价机制自然淘汰那些垃圾作品就好。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/048/827.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-28T23:26:55+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "IT早报 1229：特朗普称拒签署芯片管制法案；王传福要求比亚迪高管只能夸同行；DeepSeek 刘胜与称 AI 明年底强到难以想象；零跑成首个年销百万辆新势力...",
-    "summary": "“IT早报”时间，大家好，现在是 2026 年 12 月 29 日星期二，今天的重要科技资讯有： 特朗普在 X 平台发文明确表示不会签署该法案，理由是法案“没有必要”且会严重损害中美关系。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/048/822.htm"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-28T20:00:00+00:00",
-    "source": "Tom’s Hardware",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "AI-powered traffic lights cause gridlock in Montréal suburb during holiday shopping rush — city officials claim traffic volume overwhelmed system undergoing pilot program",
-    "summary": "Some of the city's newly AI-powered traffic lights, under the control of a system called NoTraffic, went haywire and caused a nasty gridlock at the key intersection of Grand-Héron Boulevard and Valmon…",
-    "evidence_type": "publisher_feed_content",
-    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-powered-traffic-lights-cause-gridlock-in-montreal-suburb-during-holiday-shopping-rush-city-officials-claim-traffic-volume-overwhelmed-system-undergoing-pilot-program"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-28T18:38:36+00:00",
-    "source": "Tom’s Hardware",
-    "tags": [
-     "Chips",
-     "AI/DC"
-    ],
-    "title": "Donald Trump says he won’t sign or veto new AI chip restrictions on China, but it’s set to become law anyway",
-    "summary": "President Donald Trump said on Sunday that he would neither sign nor veto the Export Controls Modernization Act of 2026, which introduces new restrictions on shipments of AI processors and chipmaking …",
-    "evidence_type": "publisher_feed_content",
-    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/donald-trump-says-he-wont-sign-or-veto-new-ai-chip-restrictions-on-china-but-its-set-to-become-law-anyway-bundled-ai-legislation-will-pass-in-2027-with-veto-proof-majority"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-28T17:35:00+00:00",
-    "source": "Tom’s Hardware",
-    "tags": [
-     "Chips",
-     "AI/DC"
-    ],
-    "title": "U.S.-sanctioned Irish Kinahan cartel allegedly bribed senior Nvidia employee for AI chips for Middle Eastern supply chain",
-    "summary": "AI chipmaker Nvidia is investigating whether its Middle Eastern supply chain operations have been infiltrated by the Irish Kinahan cartel, an organized crime group with links across the United Kingdom…",
-    "evidence_type": "publisher_feed_content",
-    "url": "https://www.tomshardware.com/tech-industry/big-tech/u-s-sanctioned-irish-kinahan-cartel-allegedly-bribed-senior-nvidia-employee-for-ai-chips-for-middle-eastern-supply-chain-report-cites-usd100-000-cash-payment-perks-and-fixer-photo"
    }
   ]
  },
  "robotics_news": {
   "count": 15,
   "items": [
+   {
+    "region": "CN",
+    "published": "2026-12-29T10:52:11+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "2027 年“两新”政策“上新”：消费品以旧换新明确支持三个类别，家庭清洁机器人首次纳入支持",
+    "summary": "2027 年政策在总体延续 2026 年支持内容的基础上，进一步优化支持领域，其中消费品以旧换新将重点支持新能源乘用车和新能源皮卡车、家庭安全节能及适老化改造、家庭清洁机器人购置，以及北方地区清洁取暖“煤改气”用户更换燃气壁挂炉。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/049/343.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-29T10:11:25+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Robotics",
+     "AI/DC"
+    ],
+    "title": "刘强东内部启动“涅槃计划”：在 AI、机器人浪潮下力保京东一线员工岗位",
+    "summary": "京东集团 SEC 副主席、京东集团 CEO 许冉现场表示，京东创始人刘强东今年在京东内部启动了“涅槃计划”， 根本目的是在 AI、机器人的浪潮中，尽最大努力保住员工，尤其是一线员工的就业岗位 。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/049/324.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-29T10:03:03+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Robotics",
+     "AI/DC"
+    ],
+    "title": "韩国首个 AI 除雪机器人项目开启试点：首批两台落地首尔江西区，支持行人识别与语音交互",
+    "summary": "IT之家 12 月 29 日消息，据韩媒 ETNews 报道，韩国宣布在首尔江西区启动全国首个基于 AI 的除雪机器人试点项目，在麻谷站附近的人行道部署了两台除雪机器人，以保障行人出行安全。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/049/297.htm"
+   },
    {
     "region": "CN",
     "published": "2026-12-29T07:30:06+00:00",
@@ -576,6 +615,18 @@
    },
    {
     "region": "Global",
+    "published": "2026-12-29T10:38:06+00:00",
+    "source": "openPR.com",
+    "tags": [
+     "Robotics",
+     "AI/DC"
+    ],
+    "title": "Japan/United States Humanoid and Embodied AI Robotics Market |",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOc0pncG1ZQlpUdWZyQmxvbzl1cWQyRW5EbjdIdTVpSUpOMVA3NUVXQVNrUFdGdmxSaFpzWHY1U0NsY09GeEN2RGhxeUZUVFpwSnRFcS1zUUdfbFpxRWZVN2ptX3Vvb1hvNGxXelM4Sk1DSVJNb0RVczczZUYtU1VRdFUwakZfeVlYZ2JxNV83V2J3bVM4MFpqamdSYWw?oc=5"
+   },
+   {
+    "region": "Global",
     "published": "2026-12-29T08:33:00+00:00",
     "source": "Foreign Policy Journal",
     "tags": [
@@ -599,6 +650,17 @@
    {
     "region": "JP",
     "published": "2026-12-29T08:00:00+00:00",
+    "source": "Newscast.jp",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "ヒューマノイドロボット用ビジョンセンサーモジュールの世界市場（2026年～2032年）、市場規模（RGBビジョンセンサーモジュール、深度ビジョンセンサーモジュール、ステレオビジョンセンサーモジュール）・分析レポートを発表",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE00Q1pZT3I3QnY3RjRyRnpBbzRjZ204SmdoMi13Tjg2cG51M2dFNXR0ZzNWZEFUSDdBNTVSLWNLRU1tbkRpX2lV?oc=5"
+   },
+   {
+    "region": "JP",
+    "published": "2026-12-29T08:00:00+00:00",
     "source": "アットプレス",
     "tags": [
      "Robotics"
@@ -617,67 +679,21 @@
     "title": "国際安全規格に先駆け「ヒューマノイドロボット安全ガイド」を策定…基準を満たせば柵なしでロボットと勤務",
     "evidence_type": "headline_only",
     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE02clRHR3VldHI0QmpwTk9qVVZCLTJoMTdoSWtmcVlCZTlMQ1BpMFIxZXFCcUp3UFhKZ2FFVDVtU1pTMmNZVlUxY1lOSQ?oc=5"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-29T05:00:18+00:00",
-    "source": "TechnoSports Media Group",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "Doosan To Unveil Nvidia-Powered Sanding Robot at CES 2027",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQTFLa1MzVEowMkhqVUUzTklBLVNtQU1sOFh5ZE1NRWNfRkJMQU9yOTh4SjNNRHhsSkUxYS1zT1FwV0ZoWVkzRHdXVWdidTNvUjRwRW1pWk9PNGptTDRzMzFfQy02eUlsZEo1M184RHl2OHhmTWpnaUVvVkRTdkJPOQ?oc=5"
-   },
-   {
-    "region": "JP",
-    "published": "2026-12-29T04:22:00+00:00",
-    "source": "innovaTopia",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "人型ロボットは工場に要るか 川崎重工が考える専用機と人型の使い分け",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE16dmdFcTFXc0VxR1JsU1lxVmZLb0NLQVRfT3NCM09BV1JoMlRCWlJOYnZhRHJnRzFsTWVzYVBEM3hxd1J4M0dzaUx3Q1F0UEZUTTJQZENQcVJjR3M?oc=5"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-29T04:00:57+00:00",
-    "source": "Gasgoo",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "UBTECH's Cumulative Industrial Humanoid Robot Production Surpasses 5,000 Units",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPa3BHVk5FbDJKSi1wSndONkxIMEdmTlRuTTRXUjZnSXFjN2l4QTA0RElrRmZWS1JhYVAtclFKY3IwUWxESkRfWjk5SThlVGIyeDk3bVlmSm5yM25OUHpjMjNKaXlWSlE1VDcxTVlabFhzNzhBWHdsNzJRdFVXby1YOVBaSUtGVDdXMFpkSjJPdWZjRm10WlZuTU9Ud1NDRGw4a21tOWY3elQ5enBhVjVBeFRLMUVrcnFDZ2lPLWxEdTRUOEdCekY3bHJDc1hjLTRpc1VFSw?oc=5"
-   },
-   {
-    "region": "JP",
-    "published": "2026-12-29T03:30:03+00:00",
-    "source": "レスポンス（Response.jp）",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "2026年の自動車ロボティクスを振り返る…ヒョンデとBMWのヒューマノイド 4枚目の写真・画像",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5hY25VUE92Q3lLRUJ6WmQxb1RmYndPOWhFb2xnTVJpLXNrT09pQlFJYmdfd04wMC0xQzdwSXZzRW1zVDA3RE5qS0k2Yzl0QWVnS0dGWnYtRlB2X0NyTHIyTWFfTFNWR2d1bDNxdVl6VUxUQQ?oc=5"
-   },
-   {
-    "region": "JP",
-    "published": "2026-12-29T03:30:03+00:00",
-    "source": "レスポンス（Response.jp）",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "2026年の自動車ロボティクスを振り返る…ヒョンデとBMWのヒューマノイド 5枚目の写真・画像",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBsMDRoblZaWms1MnlSUHFvUXRNYzlDazd3NW9YM25ZMUtjM281S1VaVkN4T3hLZEI1TXd3MGgtWTJtVWNQNjcyR3FtVF9pWVR4Y1J2MWRlT0ZORzM2SFlpcGUzYlJCcWdhLUFlb2ZLWjBxUQ?oc=5"
    }
   ]
  },
  "industry_primary": {
-  "collected_utc": "2026-12-29T08:44:15+00:00",
+  "collected_utc": "2026-12-29T12:44:42+00:00",
   "items": [
+   {
+    "source": "KR-IR",
+    "region": null,
+    "company": null,
+    "date": "2026-12-30",
+    "title": "SSAFY 15기 수료… 누적 취업자 1만명 돌파",
+    "signals": {},
+    "url": "https://news.samsung.com/kr/ssafy-15%ea%b8%b0-%ec%88%98%eb%a3%8c-%eb%88%84%ec%a0%81-%ec%b7%a8%ec%97%85%ec%9e%90-1%eb%a7%8c%eb%aa%85-%eb%8f%8c%ed%8c%8c"
+   },
    {
     "source": "KR-DART",
     "region": null,
@@ -912,17 +928,6 @@
     "title": "H股公告-翌日披露報表",
     "signals": {},
     "url": "https://static.cninfo.com.cn/finalpage/2026-12-24/1225743847.PDF"
-   },
-   {
-    "source": "CN-CNINFO",
-    "region": null,
-    "company": null,
-    "date": "2026-12-24",
-    "title": "深南电路股份有限公司向特定对象发行股票发行情况报告书",
-    "signals": {
-     "results": 0
-    },
-    "url": "https://static.cninfo.com.cn/finalpage/2026-12-24/1225740863.PDF"
    }
   ]
  },
@@ -932,7 +937,7 @@
   "summary": {}
  },
  "ai_ir": {
-  "checked_utc": "2026-12-29T03:55:29+00:00",
+  "checked_utc": "2026-12-29T09:37:52+00:00",
   "status_counts": {
    "behind": 21,
    "unverified": 1
