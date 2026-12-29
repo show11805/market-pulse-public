@@ -1,17 +1,137 @@
 {
  "version": 1,
- "generated_utc": "2026-12-29T13:18:39+00:00",
+ "generated_utc": "2026-12-29T17:18:35+00:00",
  "window_hours": 40,
  "global_news": {
-  "collected_utc": "2026-12-29T13:18:06+00:00",
-  "window_total": 364,
+  "collected_utc": "2026-12-29T17:18:08+00:00",
+  "window_total": 380,
   "evidence_counts": {
-   "publisher_feed_content": 165,
-   "article_excerpt": 509,
-   "headline_only": 2813,
+   "publisher_feed_content": 168,
+   "article_excerpt": 516,
+   "headline_only": 2839,
    "publisher_abstract": 44
   },
   "items": [
+   {
+    "region": "Global",
+    "published": "2026-12-29T16:06:35+00:00",
+    "source": "Tom’s Hardware",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "Soaring PC hardware prices fuel workplace GPU, RAM, and SSD hardware theft in South Korea — $128,000 SK hynix RAM heist, stolen battery-plant SSDs, and warehouse GPU theft detailed",
+    "summary": "Thieves in South Korea are increasingly targeting used PC components , and even stealing SSDs, GPUs, and memory from machines on the factory floor, reports DigiTimes .",
+    "evidence_type": "publisher_feed_content",
+    "url": "https://www.tomshardware.com/pc-components/ram/soaring-pc-hardware-prices-fuel-workplace-gpu-ram-and-ssd-hardware-theft-in-south-korea-usd128-000-sk-hynix-ram-heist-stolen-battery-plant-ssds-and-warehouse-gpu-theft-detailed"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-29T15:59:42+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "华为 MatePad Pro 13.2 2023 等平板获 HarmonyOS 7.0.0.130 升级，实装 AI 快捷栏等功能",
+    "summary": "IT之家 12 月 29 日消息，华为 MatePad Pro 13.2 2023 等旧款平板现已开启 鸿蒙 HarmonyOS 7.0.0.130 SP6 版本升级，带来了 AI 快捷栏，同时还新增小艺帮记跨端同步、笔记胶带、文件标签、轮班制闹钟等功能。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/049/437.htm"
+   },
+   {
+    "region": "Global",
+    "published": "2026-12-29T15:30:19+00:00",
+    "source": "Tom’s Hardware",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "Premium Build: Atlas’ Eyrie – building a boutique home server with consumer components",
+    "summary": "You’ve probably heard the term ‘servers are like utilities,’ and in a way, that’s entirely true – whack together a bunch of parts, find the cheapest fans possible, and shove it in a place where you…",
+    "evidence_type": "publisher_feed_content",
+    "url": "https://www.tomshardware.com/desktops/pc-building/premium-build-atlas-eyrie-building-a-boutique-home-server-with-consumer-components"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-29T14:56:05+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "元点机器人官宣达成全球首个 5000 台消费级人形机器人量产交付",
+    "summary": "该机器人高度约 38.1cm，起售价 2,899 美元 （IT之家注：现汇率约合 19,399 元人民币；国内 M1 家庭版现价 10,999 元） ，定位为家庭陪伴设备。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/049/430.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-29T14:43:03+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "韩国警方破获利用 AI 参与美国大学入学考试作弊案，30 人被移送检方",
+    "summary": "IT之家 12 月 29 日消息，据韩国《朝鲜日报》（Chosun Ilbo）当地时间 12 月 29 日报道，韩国警方已逮捕并将 30 名涉嫌在美国大学入学考试中进行有组织作弊的人员移送检方，涉案人员包括留学机构院长、中间人、考生及家长。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/049/427.htm"
+   },
+   {
+    "region": "Global",
+    "published": "2026-12-29T14:15:49+00:00",
+    "source": "Tom’s Hardware",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "Big Tech offers up to $295,000 a year salaries for community managers to win over residents near data centers — Anthropic, OpenAI, and Meta ramp up local outreach amid over 500 bans and moratoriums",
+    "summary": "Meta is looking for a Data Center Content Manager with a top offer of $232,000 per year plus bonus, equity, and benefits; Google Careers also lists Community Development Manager, Google Data Centers, …",
+    "evidence_type": "publisher_feed_content",
+    "url": "https://www.tomshardware.com/tech-industry/data-centers/big-tech-offers-up-to-usd295-000-a-year-salaries-for-community-managers-to-win-over-residents-near-data-centers-anthropic-openai-and-meta-ramp-up-local-outreach-amid-over-500-bans-and-moratoriums"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-29T14:12:28+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "瑞莎推出 2499 元 mcDuck 开源双足机器人开发套件：ZERO 3W 主控、15 颗 TTL 舵机，同步推出五款配件",
+    "summary": "据介绍，mcDuck 是一套 15 自由度的双足机器人开发套件，主控采用瑞莎 ZERO 3W 主板，搭载瑞芯微 RK3566 四核 Cortex-A55 处理器，集成 0.8 TOPS NPU，板载 Wi-Fi 6 与蓝牙 5.4。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/049/419.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-29T14:06:48+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "华为 Mate X8 大折旗舰机获鸿蒙 HarmonyOS 7.0.0.136 升级，小艺伴随式 AI 等功能上线",
+    "summary": "IT之家 12 月 29 日消息，华为最新大折叠旗舰手机 —— Mate X8 今日开启了 鸿蒙 HarmonyOS 7.0.0.136 SP15 版本升级，包体大小约 8.11GB。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/049/417.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-29T14:00:21+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "狂揽数百万播放量：UP 主耗时 5 天用 AI 打造 103 分钟《鬼灭之刃》电影，最终还是撞上版权红线",
+    "summary": "根据 UP 主描述，这部 AI 生成作品改编自《鬼灭之刃》漫画最终决战篇章，整个项目由该 UP 主自己独立完成， 前后耗时约 5 天，使用了可灵 4.5、Antigravity、Claude 以及 AI 音乐生成工具 Suno 等产品打造 。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/049/416.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-29T13:15:25+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "AI 开核：英伟达 RTX 40 系列显卡现可解锁隐藏 SM，4090 核心数从 16384 个增至 16896 个",
+    "summary": "IT之家 12 月 29 日消息，据 VideoCardz，开源工具 nv-uefi-unlocker 最初用于解除英伟达 GeForce RTX 20、30 和 40 系列显卡部分 AI 算力限制，现在可以启用 Ada Lovelace 架构 GPU 上原本被屏蔽的流式多处理器（SM），使部分用户获得更多 CUDA 核心。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/049/406.htm"
+   },
    {
     "region": "Global",
     "published": "2026-12-29T13:00:00+00:00",
@@ -19,7 +139,7 @@
     "tags": [
      "AI/DC"
     ],
-    "title": "Free tool unlocks disabled CUDA cores on RTX 40-series GPUs without a VBIOS flash — RTX 4080 hits RTX 4080 Super core count while RTX 4050 laptop gains 20% more cores",
+    "title": "Free tool unlocks disabled CUDA cores on RTX 40-series GPUs without a VBIOS flash",
     "summary": "An RTX 4050 laptop GPU saw the largest relative gain, going from 2,560 to 3,072 cores, or 20% more, while scoring 13% higher in one graphics benchmark.",
     "evidence_type": "publisher_feed_content",
     "url": "https://www.tomshardware.com/pc-components/gpus/free-tool-unlocks-disabled-cuda-cores-on-rtx-40-series-gpus-without-a-vbios-flash-rtx-4080-hits-rtx-4080-super-core-count-while-rtx-4050-laptop-gains-20-percent-more-cores"
@@ -44,7 +164,7 @@
      "Chips",
      "AI/DC"
     ],
-    "title": "Researchers stand 48 DRAM dies on edge, aim to put 336GB of memory directly atop a GPU — rivals HBM4E without TSVs, targets 84GB and 3.1 TB/s per stack at less than half the energy",
+    "title": "Researchers stand 48 DRAM dies on edge, aim to put 336GB of memory directly atop a GPU",
     "summary": "Researchers from the University of Tokyo have demonstrated a new method to stack 48 DRAM dies vertically without through-silicon vias (TSVs) that enables them to place 84GB of DRAM with a bandwidth of…",
     "evidence_type": "publisher_feed_content",
     "url": "https://www.tomshardware.com/pc-components/dram/researchers-stand-48-dram-dies-on-edge-aim-to-put-336gb-of-memory-directly-atop-a-gpu-rivals-hbm4e-without-tsvs-targets-84gb-and-3-1-tb-s-per-stack-at-less-than-half-the-energy"
@@ -375,132 +495,36 @@
     "summary": "IT之家 12 月 29 日消息，360 集团创始人、董事长周鸿祎今天（12 月 29 日）发布微博， 谈到近期流行的“大睡理论”，指出 AI 越进化，越要避开“贬值的努力”。",
     "evidence_type": "article_excerpt",
     "url": "https://www.ithome.com/1/049/071.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-29T06:22:54+00:00",
-    "source": "IT之家",
-    "tags": [
-     "Space"
-    ],
-    "title": "马斯克否认 SpaceX 享英伟达芯片特殊折扣：我们和其他客户价格一样",
-    "summary": "值得注意的是，SpaceX 向美国证券交易委员会（SEC）提交的第三季度财报显示，该公司今年前九个月因采购服务器及网络设备获得了 13.72 亿美元 （现汇率约合 91.81 亿元人民币） 的产品返利，但未披露相关供应商的身份。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/049/067.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-29T06:21:07+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "高盛：预计明年 AI 投资支出将达 1.4 万亿美元",
-    "summary": "IT之家 12 月 29 日消息，雅虎财经今天（29 日）凌晨报道称，高盛发布的最新报告预计，明年 AI 投资将再增 5,000 亿美元 （IT之家注：现汇率约合 3.35 万亿元人民币） ，到 2027 年底，年化支出将 达到 1.4 万亿美元 （现汇率约合 9.37 万亿元人民币） 。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/049/060.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-29T06:14:01+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "“最不对齐模型”：7 名 AI 研究员宣誓作证曝光 OpenAI、Anthropic 安全问题",
-    "summary": "IT之家 12 月 29 日消息，路透社昨日（12 月 28 日）发布博文，一批来自大型人工智能（AI）公司的研究人员，近日通过法庭文件首次较为具体地披露了公司内部的安全隐患。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/049/045.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-29T06:11:40+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "普及率超全球水平两倍，今年 Q3 韩国每卖出 10 部智能机就有 9 部支持生成式 AI",
-    "summary": "当地时间 29 日，市场研究机构 Counterpoint Research 公布的数据显示，今年第三季度， 生成式 AI 手机占韩国智能手机销量的 90% ，较去年同期的 75% 提高 15 个百分点。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/049/042.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-29T04:32:02+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "腾讯 AI 原生语音助手 Chatterfly 鸿蒙版上线，登陆华为应用市场",
-    "summary": "IT之家 12 月 29 日消息， HarmonyOS 开发者今天在微博宣布， 腾讯 AI 原生语音助手 Chatterfly 鸿蒙 版现已登陆华为应用市场 ，这款应用已在此前推出 Windows、macOS、 Android 和 iOS 版本。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/049/009.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-29T04:25:17+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "英国前内阁大臣用 AI 开发“末日应用”，指导民众应对突发事件如何做好准备",
-    "summary": "曾任英国前首相基尔 · 斯塔默首席秘书的琼斯介绍，自己借助 AI 工具， 只花了几个小时 就开发出这款应用，帮助民众列购物清单、逐项完成准备工作，以应对自然灾害、网络攻击或停电。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/049/006.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-29T04:13:43+00:00",
-    "source": "IT之家",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "MTT E300 装入人形机器人，摩尔线程推出具身智能全栈平台 MT LambdaX",
-    "summary": "发布会现场， 搭载 MTT E300 AI 模组 的人形机器人登台互动。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/049/001.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-29T03:58:09+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "“令人失望”：曝三星 Galaxy S27 Ultra 手机 3 倍变焦 AI 味太重",
-    "summary": "细节部分处理痕迹较重，纹理近乎“AI 生成”，整体观感不自然。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/048/977.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-29T03:09:46+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "AI 工厂算力底座：摩尔线程发布 MTT C256 超节点，算力可达 610 PFLOPS",
-    "summary": "此外，该产品配备 90% 液冷散热 + 三总线盲插高精度对准，支持 L11 整机柜交付，支持多柜二层互联，扩展大规模集群建设。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/048/933.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-29T02:54:52+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "摩尔线程 MTT T1000 数据中心级 AI 推理 GPU 发布：192GB 显存，还有 32 卡互联超节点",
-    "summary": "IT之家 12 月 29 日现场消息，在今日的摩尔线程 MUSA 开发者大会 · 2026（MDC 2026）中， 摩尔线程 MTT T1000 数据中心级 AI 推理 GPU 正式发布。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/048/915.htm"
    }
   ]
  },
  "robotics_news": {
   "count": 15,
   "items": [
+   {
+    "region": "CN",
+    "published": "2026-12-29T14:56:05+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "元点机器人官宣达成全球首个 5000 台消费级人形机器人量产交付",
+    "summary": "该机器人高度约 38.1cm，起售价 2,899 美元 （IT之家注：现汇率约合 19,399 元人民币；国内 M1 家庭版现价 10,999 元） ，定位为家庭陪伴设备。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/049/430.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-29T14:12:28+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "瑞莎推出 2499 元 mcDuck 开源双足机器人开发套件：ZERO 3W 主控、15 颗 TTL 舵机，同步推出五款配件",
+    "summary": "据介绍，mcDuck 是一套 15 自由度的双足机器人开发套件，主控采用瑞莎 ZERO 3W 主板，搭载瑞芯微 RK3566 四核 Cortex-A55 处理器，集成 0.8 TOPS NPU，板载 Wi-Fi 6 与蓝牙 5.4。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/049/419.htm"
+   },
    {
     "region": "CN",
     "published": "2026-12-29T10:52:11+00:00",
@@ -614,6 +638,39 @@
     "url": "https://www.ithome.com/1/048/787.htm"
    },
    {
+    "region": "JP",
+    "published": "2026-12-29T15:32:00+00:00",
+    "source": "조선일보",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "出荷を待つロボット…韓国政府、ヒューマノイドロボット安全ガイド策定",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRmtHSnE2WVZGWUVQRW83blJSZGd6YmtHZjB6ZEVRUGQ0UDFtU3JoZFJQMWxYYnhoM05Ud2Vwa1JaUFQxNms2ZllZX1F1OGh6dWNiUVozSUtwdnotd2pOV01yQldaRDA0aFJwaHNxNExPTU5kRjRyQUhPOUxxVkVvaQ?oc=5"
+   },
+   {
+    "region": "JP",
+    "published": "2026-12-29T14:55:00+00:00",
+    "source": "BigGo ファイナンス",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "サムスンのヒューマノイドロボット、CES 2027で初公開か 身長約175センチ",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5MallZVHBIRG9vZkJoTlhuVzE0eWF1ejdJYnJkV1ZZWlZCZGFZNHZwN014TWpnV0phSC13UVBYVUZ1dzNJSUFjUEQzbzJhQWkzZFdBTUlUSnNTQ0lTSkdERVE5SVdPeWU3RUdRLXhvcjdvVzBR?oc=5"
+   },
+   {
+    "region": "Global",
+    "published": "2026-12-29T13:53:39+00:00",
+    "source": "Safety+Health Magazine",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "New open access book explores ergonomics in robotics",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZkQ3NnE0aFBjQkxVUFdyQTI0alJSQ2ZKeGVDdXNvWXdBY2JMaldvWmhCMVZMc3BjSUtJaDc5Tk9kVVBXemZISURFaHY4M3Z0MDBhQ1NIb2Y3cERBNGUzZmZCWW1lWTVETzNaQ0NUZ1hnWi04QkZiVWFFNUFPQ2RLcVRPakdfcGJSWGZ1UFNLVFlCUnJHbHRaRw?oc=5"
+   },
+   {
     "region": "Global",
     "published": "2026-12-29T10:38:06+00:00",
     "source": "openPR.com",
@@ -624,61 +681,6 @@
     "title": "Japan/United States Humanoid and Embodied AI Robotics Market |",
     "evidence_type": "headline_only",
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOc0pncG1ZQlpUdWZyQmxvbzl1cWQyRW5EbjdIdTVpSUpOMVA3NUVXQVNrUFdGdmxSaFpzWHY1U0NsY09GeEN2RGhxeUZUVFpwSnRFcS1zUUdfbFpxRWZVN2ptX3Vvb1hvNGxXelM4Sk1DSVJNb0RVczczZUYtU1VRdFUwakZfeVlYZ2JxNV83V2J3bVM4MFpqamdSYWw?oc=5"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-29T08:33:00+00:00",
-    "source": "Foreign Policy Journal",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "China Ships 50,000 Humanoid Robots But Bubble Fears Mount As Tesla (NASDAQ: TSLA) Optimus Remains Years From Public Sales",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOWXJ6UlRHamptODVzVk9jaTZSblJKQjA3RzhmRUEyQVNoek00ejFwQWljQUhQc3FUMnZSS3Q5aUxWNmF6bnRndENaWVlZQlNLUExOT3FIYVBHbzJuREZTYkZJVS04TW1MR05lUm94WFQ5bFp4VjRiNnNkMVpYdWdVOFFfNzVlRHFuSmFuZHlUeThTYVg4RDhhVjZRbEFFVDZsZXlLdHRWaXgxT0NsWjNhamhBN3Z0emQwd0pyRDdMN1R2YlpRcGNteXZwSWdLTTNnSnVfTDB1d1UtTWNHa2tlWGZCX3IyeWNSSnhlSTR5T240VjNlaUxLS3d3?oc=5"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-29T08:22:37+00:00",
-    "source": "International Business Times",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "Beijing Doubles Humanoid Robot Shipments, Targets Annual Production of 200,000 Units",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9RVXd3M29xZnVXalJQRkdfbWo3ZFJzYWFFbTUxV045akRrR1h4MzJsME5KWnVIUTNmS21xZ3BnM2NRUEZMRUs4ODlBUXRnVVdKS0QtR3JOUGJUZUlITkxISjBqcktoVm5HWkFSbnhB?oc=5"
-   },
-   {
-    "region": "JP",
-    "published": "2026-12-29T08:00:00+00:00",
-    "source": "Newscast.jp",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "ヒューマノイドロボット用ビジョンセンサーモジュールの世界市場（2026年～2032年）、市場規模（RGBビジョンセンサーモジュール、深度ビジョンセンサーモジュール、ステレオビジョンセンサーモジュール）・分析レポートを発表",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE00Q1pZT3I3QnY3RjRyRnpBbzRjZ204SmdoMi13Tjg2cG51M2dFNXR0ZzNWZEFUSDdBNTVSLWNLRU1tbkRpX2lV?oc=5"
-   },
-   {
-    "region": "JP",
-    "published": "2026-12-29T08:00:00+00:00",
-    "source": "アットプレス",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "ヒューマノイドロボット用ビジョンセンサーモジュールの世界市場（2026年～2032年）、市場規模（RGBビジョンセンサーモジュール、深度ビジョンセンサーモジュール、ステレ...",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1IMkFna2dFbDBvZmdYZEJmb3lWUkFkZnJBSzFRVDBMNXBPSjBMNzBBOUF6T3UtOXZkX0FyRkEzRHdETUVnNm9oeFpWRmJpVGM?oc=5"
-   },
-   {
-    "region": "JP",
-    "published": "2026-12-29T06:17:48+00:00",
-    "source": "매일경제",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "国際安全規格に先駆け「ヒューマノイドロボット安全ガイド」を策定…基準を満たせば柵なしでロボットと勤務",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE02clRHR3VldHI0QmpwTk9qVVZCLTJoMTdoSWtmcVlCZTlMQ1BpMFIxZXFCcUp3UFhKZ2FFVDVtU1pTMmNZVlUxY1lOSQ?oc=5"
    }
   ]
  },
