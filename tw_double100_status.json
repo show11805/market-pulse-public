@@ -1,8 +1,10 @@
 {
  "date": "2026-12-29",
- "state": "holiday",
- "message": "證交所當日無收盤行情（休市或尚未公布）",
- "generated_at_taipei": "2026-12-29T02:18:32+08:00",
- "twse_stat": "很抱歉，沒有符合條件的資料!",
- "holiday_hit": []
+ "state": "ok",
+ "message": "資料完整",
+ "generated_at_taipei": "2026-12-29T16:47:24+08:00",
+ "twse": 1083,
+ "tpex": 875,
+ "news_fail": 0,
+ "high_full_history": 191
 }
