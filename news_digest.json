@@ -1,17 +1,185 @@
 {
  "version": 1,
- "generated_utc": "2026-12-29T01:18:31+00:00",
+ "generated_utc": "2026-12-29T05:18:51+00:00",
  "window_hours": 40,
  "global_news": {
-  "collected_utc": "2026-12-29T01:18:05+00:00",
-  "window_total": 252,
+  "collected_utc": "2026-12-29T05:18:14+00:00",
+  "window_total": 276,
   "evidence_counts": {
-   "article_excerpt": 465,
-   "headline_only": 2694,
+   "headline_only": 2733,
+   "article_excerpt": 479,
    "publisher_feed_content": 161,
    "publisher_abstract": 44
   },
   "items": [
+   {
+    "region": "CN",
+    "published": "2026-12-29T04:32:02+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "腾讯 AI 原生语音助手 Chatterfly 鸿蒙版上线，登陆华为应用市场",
+    "summary": "IT之家 12 月 29 日消息， HarmonyOS 开发者今天在微博宣布， 腾讯 AI 原生语音助手 Chatterfly 鸿蒙 版现已登陆华为应用市场 ，这款应用已在此前推出 Windows、macOS、 Android 和 iOS 版本。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/049/009.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-29T04:25:17+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "英国前内阁大臣用 AI 开发“末日应用”，指导民众应对突发事件如何做好准备",
+    "summary": "曾任英国前首相基尔 · 斯塔默首席秘书的琼斯介绍，自己借助 AI 工具， 只花了几个小时 就开发出这款应用，帮助民众列购物清单、逐项完成准备工作，以应对自然灾害、网络攻击或停电。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/049/006.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-29T04:13:43+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "MTT E300 装入人形机器人，摩尔线程推出具身智能全栈平台 MT LambdaX",
+    "summary": "发布会现场， 搭载 MTT E300 AI 模组 的人形机器人登台互动。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/049/001.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-29T03:58:09+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "“令人失望”：曝三星 Galaxy S27 Ultra 手机 3 倍变焦 AI 味太重",
+    "summary": "细节部分处理痕迹较重，纹理近乎“AI 生成”，整体观感不自然。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/048/977.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-29T03:09:46+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "AI 工厂算力底座：摩尔线程发布 MTT C256 超节点，算力可达 610 PFLOPS",
+    "summary": "此外，该产品配备 90% 液冷散热 + 三总线盲插高精度对准，支持 L11 整机柜交付，支持多柜二层互联，扩展大规模集群建设。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/048/933.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-29T02:54:52+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "摩尔线程 MTT T1000 数据中心级 AI 推理 GPU 发布：192GB 显存，还有 32 卡互联超节点",
+    "summary": "IT之家 12 月 29 日现场消息，在今日的摩尔线程 MUSA 开发者大会 · 2026（MDC 2026）中， 摩尔线程 MTT T1000 数据中心级 AI 推理 GPU 正式发布。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/048/915.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-29T02:51:36+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "定位驱动 AI 基础设施核心算力的旗舰级 GPU，摩尔线程 MTT S6000 发布",
+    "summary": "摩尔线程同步发布基于 S6000 打造的服务器 MTT SGX6000H、超节点 C256，夸娥（KUAE）3.0 十万卡级智算集群方案也迎来登场，全面冲刺十万亿参数大模型训练。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/048/908.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-29T02:49:59+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "摩尔线程第一台 AI 智算服务器 MTT SGX6000H 发布，号称单台性能强于“国际旗舰 BXXX”",
+    "summary": "IT之家 12 月 29 日现场消息，摩尔线程今日发布其首台 AI 智算服务器 MTT SGX6000H。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/048/902.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-29T02:35:44+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "摩尔线程夸娥 3.0 十万卡超级智算集群发布，支持 10 万亿参数 AI 训练",
+    "summary": "据摩尔线程官方介绍，夸娥 3.0 是一个十万卡级的超级计算机， 支持 10 万亿参数以上的超大规模 AI 训练 ，采用十万卡单体液冷超节点集群设计，AI 算力可达 240 EFLOPS，系统内存达 25PB，存储容量达 350PB。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/048/893.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-29T02:33:03+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "三呆科技（Sand.ai）开源 MAGI-2 视频生成模型，支持多场景生成与多硬件适配",
+    "summary": "IT之家 12 月 29 日消息，三呆科技（ Sand.ai ）今日宣布开源 MAGI-2 视频生成模型。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/048/891.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-29T02:27:54+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "曝马斯克的 Grok 4.8 智能指数将超越 Gemini 4 Neon，有望跻身全球第四 AI",
+    "summary": "消息源称 SpaceXSI（前身为 xAI）的新一代模型 Grok 4.8 将于本周二发布，在 Artificial Analysis 智能指数上的得分约为 60 分。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/048/890.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-29T02:11:15+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "马斯克反驳“赢家通吃”论，称光速限制将催生海量 AI 超级智能",
+    "summary": "IT之家 12 月 29 日消息，全球首富埃隆 · 马斯克（Elon Musk）昨日（12 月 28 日）在 X 平台发布推文 ，反驳投资人纳瓦尔 · 拉维坎特（Naval Ravikant）关于 AI 的“赢家通吃”理论。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/048/873.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-29T01:47:56+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "AI 冲击音乐人“饭碗”，过半韩国音乐表演者预计将导致表演收入减少",
+    "summary": "结果显示，41.0% 的受访者对 AI 音乐普及 持负面态度 ，高于持正面态度的 25.7%。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/048/867.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-29T01:45:11+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "一段手机视频，GPT-6.3 Astra AI 还原出可漫步的 3D 卧室",
+    "summary": "IT之家 12 月 29 日消息，科技媒体 XDA-Developers 昨日（12 月 28 日）发布博文， 报道称 GPT-6.3 Astra 仅凭一段手机视频，就生成了可以“走进去”的卧室 3D 模型。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/048/865.htm"
+   },
    {
     "region": "CN",
     "published": "2026-12-29T01:05:37+00:00",
@@ -329,180 +497,24 @@
     "summary": "额度用尽后，用户需选择 Rabbit 提供的月付订阅方案（分为 20 美元 （现汇率约合 133.7 元人民币） 、99 美元 （现汇率约合 661.9 元人民币） 和 199 美元 （现汇率约合 1,330 元人民币） 三档），或通过接入谷歌、OpenAI 等受支持供应商的自有 API 密钥、以及连接电脑本地运行的 AI 模型来继续使用。",
     "evidence_type": "article_excerpt",
     "url": "https://www.ithome.com/1/048/713.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-28T10:31:06+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "消息称英伟达重组 AI 芯片测试部门，以应对 GPU 设计复杂度不断提升",
-    "summary": "IT之家 12 月 28 日消息，据 Business Insider 今日援引知情人士消息报道，随着 AI 芯片设计日益复杂， 英伟达已于本月早些时候宣布重组其系统级测试部门 （IT之家注：System Level Test，简称 SLT），以优化部门管理。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/048/709.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-28T09:33:02+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "国办印发科学素质实施方案：2030 年公民具备科学素质比例达 22%，加强中小学 AI 教育",
-    "summary": "IT之家从方案获悉， 到 2030 年，我国公民具备科学素质比例达到 22% ，各地区、各人群科学素质发展不均衡状况进一步改善，科普服务体系不断完善。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/048/615.htm"
-   },
-   {
-    "region": "KR",
-    "published": "2026-12-28T08:00:00+00:00",
-    "source": "Samsung Newsroom Korea",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "[기고문] 에이전틱 AI 시대, TV의 새로운 역할",
-    "summary": "그러나 인공지능(AI)이 인간과 기술의 관계에 근본적인 변화를 이끌어내고 있는 지금, 우리는 TV의 미래에 대해 한층 본질적인 질문을 던지게 됩니다.",
-    "evidence_type": "publisher_feed_content",
-    "url": "https://news.samsung.com/kr/%ea%b8%b0%ea%b3%a0%eb%ac%b8-%ec%97%90%ec%9d%b4%ec%a0%84%ed%8b%b1-ai-%ec%8b%9c%eb%8c%80-tv%ec%9d%98-%ec%83%88%eb%a1%9c%ec%9a%b4-%ec%97%ad%ed%95%a0"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-28T07:28:00+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "三星 Galaxy S23 Ultra 国行版推送 One UI 9.0 版本：盖乐世 AI 升级，三星健康焕新",
-    "summary": "IT之家 12 月 28 日消息，三星 Galaxy S23 系列国行版今日迎来 One UI 9.0 大版本更新，覆盖中国内地地区在售机型，更新说明显示，本次升级涵盖盖乐世 AI、快捷面板、隐私安全、三星健康、Bixby、辅助功能等板块。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/048/466.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-28T07:21:57+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "魅族 AI 小方块定位“手机之外的第二随身设备”：4 英寸四边等宽小方屏，背面 Unibody 一体式设计",
-    "summary": "IT之家 12 月 28 日消息，魅族 AI 小方块现已开启预约，新机将于 1 月 6 日 14:30 发布。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/048/462.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-28T07:04:58+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "AI 芯片涨价催生“内鬼”盗窃潮，SK 海力士合作商员工偷走 1.7 亿韩元存储卡获刑后已上诉",
-    "summary": "IT之家 12 月 28 日消息，韩国媒体 ChosunBiz 于韩国时间 12 月 28 日报道称，随着人工智能（AI）产业带动存储芯片价格飙升，韩国企业内部正面临日益严峻的半导体零部件盗窃风险。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/048/457.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-28T06:59:45+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "小米预告手机专属设备：支持三挡 AI 降噪录音，多路音频同步接收",
-    "summary": "IT之家从海报获悉，该产品单机重量约 10g，最大声压级达 130dB， 支持三挡 AI 降噪 ，采用“两发射四接收”方案，支持多路音频同步接收，预计可满足多人收音、多机位拍摄等场景的需求。",
-    "evidence_type": "publisher_abstract",
-    "url": "https://www.ithome.com/1/048/454.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-28T06:36:33+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "魅族 AI 小方块开启预约，1 月 6 日发布",
-    "summary": "IT之家 12 月 28 日消息，魅族 AI 小方块现已在京东开启预约，定价暂未公布，新机将于 1 月 6 日 14:30 发布。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/048/428.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-28T06:33:04+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "AI 当阅卷老师：韩国首尔拟于 2030 年在全市学校普及 AI 主观题评阅系统",
-    "summary": "规划明确了六大核心课题： 创意与共情的未来型全人教育 保障所有人学习的责任教育 可持续的民主市民教育 共享的教育福利 安全和平的教育共同体 以教育活动为中心的学校环境 在 AI 教育与评估改革方面，首尔市教育厅将升级“채움AI”功能，使其学校使用率从 2027 年的 20% 提升至 2030 年的 100%， 持续强化能够评估学生思考过程的主观题与论述题题型 。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/048/427.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-28T05:05:12+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "“把才华埋葬在昨天”的 DeepSeek 研究员刘胜与再发声：AI 明年底强大到难以想象，我还不能“大睡”，今年来了很多华为卡",
-    "summary": "刘胜与在文中感叹道： 在上半年，我的算子编写水平已经几近顶峰，在负责公司内英伟达平台上的 Core Attention 算子的同时，我编写的华为平台上的 Attention 算子更是把（张量单元的）利用率打到了一个无法想象的高度（98%+）。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/048/403.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-28T03:41:59+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "我国境内发现针对人工智能开发环境的木马病毒：会恶意“挖矿”，还意图窃取用户浏览器登录凭据等",
-    "summary": "IT之家 12 月 28 日消息，近日，国家计算机病毒应急处理中心和计算机病毒防治技术国家工程实验室依托国家计算机病毒协同分析平台（ https://virus.cverc.org.cn ） 在我国境内发现针对 Windows 平台人工智能开发环境的木马病毒 。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/048/361.htm"
-   },
-   {
-    "region": "JP",
-    "published": "2026-12-28T03:30:00+00:00",
-    "source": "ITmedia",
-    "tags": [
-     "Chips"
-    ],
-    "title": "数年後に「半導体氷河期」到来？ テラファブは装置・材料メーカーの救世主となるのか",
-    "summary": "筆者は2028年～2029年ごろに、半導体世界市場が深刻な不況に陥る「半導体氷河期」が来ると見ている。",
-    "evidence_type": "publisher_abstract",
-    "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/28/news037.html"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-28T03:26:43+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "《Science》最新发现：被患者不断反驳后，AI 大概率会放弃正确医疗建议",
-    "summary": "论文称，目前约三分之一的美国成年人使用 AI 聊天机器人获取健康信息，每周有超过 3 亿人向 ChatGPT 提出与健康相关的问题。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/048/355.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-28T03:09:24+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "科大讯飞 AI 陪伴台灯 LL‑20Pro 上架：支持智能坐姿引导、AI 学伴智能问答，1499 元",
-    "summary": "IT之家 12 月 28 日消息，科大讯飞现已在京东上架“科大讯飞 AI 陪伴台灯 LL‑20Pro”，该产品主打“AI 智能坐姿引导”及“AI 学伴智能问答”功能， 定价为 1499 元 。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/048/344.htm"
    }
   ]
  },
  "robotics_news": {
   "count": 15,
   "items": [
+   {
+    "region": "CN",
+    "published": "2026-12-29T04:13:43+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "MTT E300 装入人形机器人，摩尔线程推出具身智能全栈平台 MT LambdaX",
+    "summary": "发布会现场， 搭载 MTT E300 AI 模组 的人形机器人登台互动。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/049/001.htm"
+   },
    {
     "region": "CN",
     "published": "2026-12-28T15:15:48+00:00",
@@ -530,155 +542,143 @@
     "url": "https://www.ithome.com/1/048/787.htm"
    },
    {
-    "region": "CN",
-    "published": "2026-12-27T12:11:40+00:00",
-    "source": "IT之家",
+    "region": "Global",
+    "published": "2026-12-29T05:00:18+00:00",
+    "source": "TechnoSports Media Group",
     "tags": [
      "Robotics"
     ],
-    "title": "智元机器人 12 月 29 日首发超拟人智能机器人 NORA，号称“全球首个具身偶像”",
-    "summary": "IT之家 12 月 27 日消息，智元机器人今日发布预告，宣布将于 12 月 29 日 14:30 首发超拟人高阶智能机器人 NORA，官方称其为“全球首个具身偶像”。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/048/237.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-27T09:23:33+00:00",
-    "source": "IT之家",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "川崎重工 CEO 桥本康彦：人形机器人难胜任工厂量产工作，非人形机器人更有潜力",
-    "summary": "他认为，中美企业竞相开发用于工厂大规模生产的人形机器人， 这种竞争“几乎毫无意义” ；他还对这一人工智能投资热门领域背后的商业逻辑提出了质疑。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/048/206.htm"
+    "title": "Doosan To Unveil Nvidia-Powered Sanding Robot at CES 2027",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQTFLa1MzVEowMkhqVUUzTklBLVNtQU1sOFh5ZE1NRWNfRkJMQU9yOTh4SjNNRHhsSkUxYS1zT1FwV0ZoWVkzRHdXVWdidTNvUjRwRW1pWk9PNGptTDRzMzFfQy02eUlsZEo1M184RHl2OHhmTWpnaUVvVkRTdkJPOQ?oc=5"
    },
    {
     "region": "Global",
-    "published": "2026-12-28T21:00:00+00:00",
-    "source": "Chosunbiz",
+    "published": "2026-12-29T04:00:57+00:00",
+    "source": "Gasgoo",
     "tags": [
      "Robotics"
     ],
-    "title": "Wheeled humanoid robots gain traction as safer option for industry",
+    "title": "UBTECH's Cumulative Industrial Humanoid Robot Production Surpasses 5,000 Units",
     "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSHZRU2FIc01qeFNVZnV4ajUwTEdndXpHWUd1cW9LQVp2WjN0RFN5a1RlVm9Ca1lKQzVPdmhQcnNuaE5iRTNUaEJMNEhaUDY4dmlfN2h2S0xhV05QRGdpaDdtNnl4V3gzVTFRZGFqV2JhcUszcVlCMkp6S0xsRjlJV9IBlAFBVV95cUxNZm9UQVMtQThZRlNPaGZlRWExaVFkbmhwc242SnZqRE9RMEVVR2NHMVdyNzZzUVczMXh0blJLczZWM3VENGhyVk5jdU45V05MdjVqMTNzOVhpMDNVbmNzTld1SVpkdE11di1tZ1lmaE5RcWY1Rlp0YkJUelQ2R2VJNTFqRVlEVjJucF9lRDU1cm05Z1Az?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPa3BHVk5FbDJKSi1wSndONkxIMEdmTlRuTTRXUjZnSXFjN2l4QTA0RElrRmZWS1JhYVAtclFKY3IwUWxESkRfWjk5SThlVGIyeDk3bVlmSm5yM25OUHpjMjNKaXlWSlE1VDcxTVlabFhzNzhBWHdsNzJRdFVXby1YOVBaSUtGVDdXMFpkSjJPdWZjRm10WlZuTU9Ud1NDRGw4a21tOWY3elQ5enBhVjVBeFRLMUVrcnFDZ2lPLWxEdTRUOEdCekY3bHJDc1hjLTRpc1VFSw?oc=5"
    },
    {
     "region": "JP",
-    "published": "2026-12-28T18:35:00+00:00",
-    "source": "BigGo ファイナンス",
+    "published": "2026-12-29T03:30:03+00:00",
+    "source": "レスポンス（Response.jp）",
     "tags": [
      "Robotics"
     ],
-    "title": "マスク氏、ヒューマノイドロボットはFSDと同じ道をたどると発言 テスラのOptimus評価はその賭けに懸かる",
+    "title": "2026年の自動車ロボティクスを振り返る…ヒョンデとBMWのヒューマノイド 7枚目の写真・画像",
     "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5FSC1LSEZsblh4RGMtMHlTQ1NxZ2NjUnVqSTNLbXZudEtBNHhFZ1FfbTRCQVd3Q0FobDg0WVJvSXp5RXVWN3YyWXZTdmtpYU43TDU5ODJyNmlRMlBIUk9rOEJ0ZmFHNF9YVnk2bWpSbXFJWUpv?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbWdKOFdFRnlrcFVtckNHWDJGMU9LSk53V0ZnQTJvcU9CQ1lYWHlyMTdkcHFQOHBEREdoTVQwNl9TVWRiQXVpU0w1QU55UzZ3VE4wanQ3cE80UUdiRUFTVk5oV19rOUIyT1FxWHZzSEpwTk9ucVRzNjU3SEhDT2QzbmstdE1SSzFPQWEzbjdMYw?oc=5"
    },
    {
     "region": "JP",
-    "published": "2026-12-28T17:44:58+00:00",
-    "source": "Yahoo!ファイナンス",
+    "published": "2026-12-29T03:30:03+00:00",
+    "source": "レスポンス（Response.jp）",
     "tags": [
      "Robotics"
     ],
-    "title": "(株)安川電機【YASKY】：株価・株式情報",
+    "title": "2026年の自動車ロボティクスを振り返る…ヒョンデとBMWのヒューマノイド 4枚目の写真・画像",
     "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1salBmckNfeGg0U1o3SzZkOEd3MjAyc19fakFKWWcteWlKMEprZGo5LU41QmpKbHdWYnA1NWdBWVBvcHFXV2k5eE05cEMyajV3?oc=5"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-28T15:07:39+00:00",
-    "source": "Embedded Computing Design",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "Industrial Perspectives: Realizing the Potential of Robotic Automation | Episode 2: Engineering Challenges and Platform Considerations",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxNWXhpVlVKc011U0hNUnBBcHlUZGQ2NWZMWllyMjR1WE1uUDNuTlEtOXBQMW1HZXNlQ3VNak9aOE1lRnQ5TE9HQUdKcnQzTlh5Mk5YZGYtd0dVM3V0aFZhSzVpN2hBLU1NY2dHeVh4WEZMT2JuSi0wdjNKR01HczB0U0M0ajRwSXRjc055dDAtVHkzcTVnX0RWUmdyV1lRdXhJb1hVUVJ5Z2hXY3ZTNzhlQ1NMZl96UmRvYmJKbjRVNXNnajllQjJuWTNha25SYklxOVpnd1dCQXhGNmxjZ0lRdnpCU2MwcHpULUpocUZBUDk2NGZJUWhaR3gwZng2UklvQVdJeFBQQjNCNlFUY2dZdWpkZ0FNdVdzTmtvUEhIUko1YlVYR3ZEMFdIaw?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORkRjUHlBM3JRQWZIRmVldmNlS2VQbmFMNEtObVhtQk5hT2xYM1BwRGtKUllUN291VzZUU0xfRUo4YUlXNWF2aTJBMEhfQmVTaVQycEN5cWlDeHVGb3JtUnFENWZERnVDMG52Mm9hdmxxZlV5NlEyalhrV0NaaFd4X2QzNDRZQlZzRGJ2WFcwbw?oc=5"
    },
    {
     "region": "JP",
-    "published": "2026-12-28T14:53:45+00:00",
-    "source": "Informat.ro",
+    "published": "2026-12-29T03:30:03+00:00",
+    "source": "レスポンス（Response.jp）",
     "tags": [
      "Robotics"
     ],
-    "title": "米国企業Figure AIは、400台のヒューマノイドロボットが同時に家事を学習し、その技能を迅速に転送するセンターを開設した",
+    "title": "2026年の自動車ロボティクスを振り返る…ヒョンデとBMWのヒューマノイド 3枚目の写真・画像",
     "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOFVDRUpsYS0wNDNkRGkzSXhrUEpTRDg3N0dnWnBSempJLTc2Tnl3V2dQYTVXTGNuR0E0VWJPUlpSQjJCbG1VeHFVaUtLWHpEb0g3WHZnSlBYZXNfVEluSTBNWG5NR1hLZE1QVml5UVdRVnFNaXBVUnJJMHpneDNnX1FrQzRza1lRSHo0VzBpaFdDZmtUa0c2V0tESHVmVUE?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5pVTBpSnBLeFdfR1d0RzBvQzNrWEhVUlNyazFVdlJSZVJNWlNVckdyUmdKdmxCWm5abFJxemRfeWMzUzR1Y3p4XzdtRksxdnQtem1xd1dPX0FlNDhVR2tFeW1lRHZ6amlqMlhCZE44Njl2dw?oc=5"
    },
    {
-    "region": "Global",
-    "published": "2026-12-28T12:59:35+00:00",
-    "source": "TNGlobal",
+    "region": "JP",
+    "published": "2026-12-29T03:30:03+00:00",
+    "source": "レスポンス（Response.jp）",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "2026年の自動車ロボティクスを振り返る…ヒョンデとBMWのヒューマノイド 1枚目の写真・画像",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9pRl9YUE1La3BXcTM3bUQ4dF81dTZUdDFhX09FOFBza3h4TGFEakdISzNnLUN1Y25nSVVRaEhEZ1lhVXJrUXQ4dHBrQncyaXRKLXdCRzBBNXNhRXRQLVFJQk5DZmFLMTcxOHhSTUJQbHJQZw?oc=5"
+   },
+   {
+    "region": "JP",
+    "published": "2026-12-29T03:30:03+00:00",
+    "source": "レスポンス（Response.jp）",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "2026年の自動車ロボティクスを振り返る…ヒョンデとBMWのヒューマノイド 2枚目の写真・画像",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWThWOTJ6aHA1ZmdvRXNlOWwxMExQVXpiaEdYSEdOUWItMGxVN2w2YlBBemo4ZExkRDJYcUNiWmMtOHp5VFJ0Z0FVazRyaGJFOEtLU0JuNTBqYWk2VnNTRDZsa1Z4UFpWOENZT1dFU2tQMU1rYk5GdkRQSU9aRUdvaG1Haks3SUF3TnpvSmVNQQ?oc=5"
+   },
+   {
+    "region": "JP",
+    "published": "2026-12-29T03:30:00+00:00",
+    "source": "アットプレス",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "ヒューマノイドロボット用ベアリングの世界市場（2026年～2032年）、市場規模（深溝玉軸受、4点接触軸受、アンギュラ玉軸受、交差ローラー軸受、フレキシブル軸受、その他）...",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9OVGxHVzZoalRpYVl0eldycjkxN3pLcEpRRERjTUZJWDM4T2xGM1lId3U0eFFSb1oyeUpZZzdZdkVSdktHSTVwUElQR0VHdWM?oc=5"
+   },
+   {
+    "region": "JP",
+    "published": "2026-12-29T01:45:03+00:00",
+    "source": "レスポンス（Response.jp）",
     "tags": [
      "Robotics",
-     "AI/DC"
+     "Chips"
     ],
-    "title": "China puts industrial AI, robotics and 6G on its 2027 agenda",
+    "title": "ルネサスとアトム、ヒューマノイドロボット向け半導体の開発で基本合意…実機搭載や量産も視野に",
     "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1TNEJIY2FJQjg0cEp2cEQ2OVI5aXJ0VEJxem81bmRQdl8xTTl6eloyU09Kd18tNE5BaFlzM3FzcnFrVi1ZU1RLN0E1M2ZBM2lGRlFyNDVXQnhGSlhtUjVNVWpfRDUwWWJqLUw2RG1TdmlzWGFReWhVaDVLbHY?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8tUnB1SWhfVmVnYkdiM2k4TlFyanJaS2QxbUJvc2pSc1ZyMVFJejBDMm5sTFpSazIxLTI1TE9GV09HNC1nR3VRcEJRQkhDbWwtMC1iNEpxT19nRFRRNjVB?oc=5"
    },
    {
     "region": "JP",
-    "published": "2026-12-28T12:35:00+00:00",
-    "source": "BigGo ファイナンス",
+    "published": "2026-12-29T01:45:03+00:00",
+    "source": "レスポンス（Response.jp）",
     "tags": [
-     "Robotics"
+     "Robotics",
+     "Chips"
     ],
-    "title": "中国のヒューマノイドロボット出荷台数5万台、テスラの「Optimus」を大きく上回る モルガン・スタンレーは2050年に25兆ドル市場と予測",
+    "title": "ルネサスとアトム、ヒューマノイドロボット向け半導体の開発で基本合意…実機搭載や量産も視野に 1枚目の写真・画像",
     "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE80UTJ3RkN2dVhZVUhUTnNqY1NBUjN1b2JyY0FNRVFUVUJ5SnVhN2tXZ1VsNUpZbmxDbk5kS2NYcnZkMzFNeWd3eGluZlF1U3BEMWNvWi1uNTVTRWR6TUFlMlVqMS1aUkF3ZDBCWUJOQ2MyR3JM?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9YS3R3VTZRckpuVEphQ2lHWllJZjNiZEJwM05CbF81UkRvODNCdk1ReVplVU82eHY2QndxakJJcVo4V0FDOGhvaG4zLUhRNTY3dXZLc0ZIOWkzTHBXV20xU3c1VS1iR2EyTTdCaWt3cDBtUQ?oc=5"
    },
    {
     "region": "JP",
-    "published": "2026-12-28T11:54:42+00:00",
-    "source": "Pasquale Pillitteri",
+    "published": "2026-12-29T00:19:35+00:00",
+    "source": "千葉テレビ放送株式会社",
     "tags": [
      "Robotics"
     ],
-    "title": "手術室のヒューマノイドロボット、韓国初の生体実験",
+    "title": "サムスンの新型ヒューマノイドロボット、自らバッテリー交換で24時間稼働",
     "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRXg5R24yMjlCNDVUZjRkdnBIMXI2Y0hTelFnSTJ4S0l2aC1oM0ZyNDV6YmFCMmhHWEhkT1M3Y0lISURoVmVZVnRObTQ1WFZzX0lDZE15UVpZNE9FNjJob3l4WDFBOWRjbWVDM0tfeEFIS05XZGVCcU9ueWJ3eXJ4NVJVQW5IU2lkOXRCdnRoZUN3RUw3NzBkaDVuX19LQXlNclZF?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBNb0V5X3h6b2RkclVfeTN6d0RoaHhVbEpyd0h2b1JwTUV6ZnRfU09lUm13Y2FKMGJIeERnRHlMZWM0QzEzNHZpU2dNNkNuNnVqUXM5eU8yMUlvT21wOGhN?oc=5"
    },
    {
     "region": "JP",
-    "published": "2026-12-28T10:40:00+00:00",
-    "source": "GIGAZINE",
+    "published": "2026-12-28T23:00:00+00:00",
+    "source": "ダイヤモンド・オンライン",
     "tags": [
      "Robotics"
     ],
-    "title": "川崎重工の橋本社長が汎用ロボットは特化型ハードウェアに及ばず人型ロボット開発競争を「ほぼ無意味」と指摘",
+    "title": "【日本株】2027年･新春の｢おすすめ大型株｣2銘柄！ 株価下落で割安になったフィジカルAIの本命株｢ファナック｣、ゲーム事業が好調な｢ソニーグループ｣に注目！",
     "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0wU1VSRGptN291NzIyREhOMmJLRlZnWl9QYVRJYUN2ajJwTVRtQnRMRzJTSEZjTUJ3MGllUk5ENzk3SldjbUhNMXMyczV3TkpSS1VEQU1hMmRhc2k2QVczV3JSLU82aElHc1E?oc=5"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-28T09:45:17+00:00",
-    "source": "CGTN",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "The world wants robots and China has the supply chain",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQ0NqOVZ1SUxKVXM3Ml8tNW45OEx4cFpsMjg4dEFKSVBtOEEyU0dGNm0yMFNnRXN4TS1mX2RmWTk2aXdVclhzRVNRZHFkSXpqWUNoclB3eFI0ZWROek5pb0UyZVMxeUJsWE14TDdwU3B0bktOWEg5cHBJLTVQdXpUbVlWeEItSWRfekthNF9kbFBBV0hIUy1VOVp4eHpTamdzYlliVjQ3T3BVYVZ3QmxB?oc=5"
-   },
-   {
-    "region": "JP",
-    "published": "2026-12-28T08:38:00+00:00",
-    "source": "GIGAZINE",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "中国の人型ロボット産業にバブルの兆候、過去2年間で30社近くが廃業",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1hZEc2WEVVSTBZazdtNTdzNy1tZ21tQ0YzWmljcWxfNWhibjFCeVZHaHFyU0tZX1A3VmU4VTJkU0RabmV6ZmttM1ZzOFY4MnRfeTNWRVBqYVlkYWlWT0c5NUtldl9reEg1bkgzVUtjNG4?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9WOW1LQ3g5LU00Qlg4YmlpeGhhd3NqYjJzZDJtSUxKLWFhQzJKWUNkN0ZkSTlDRjQ3d3p4MFBsLTIzdFR6Nm1RSGhNNDFYeDJadEZr?oc=5"
    }
   ]
  },
  "industry_primary": {
-  "collected_utc": "2026-12-28T20:44:20+00:00",
+  "collected_utc": "2026-12-29T02:44:13+00:00",
   "items": [
    {
     "source": "CN-CNINFO",
@@ -697,6 +697,15 @@
     "title": "浙江华正新材料股份有限公司2026年第一次临时股东会决议公告",
     "signals": {},
     "url": "https://static.cninfo.com.cn/finalpage/2026-12-29/1225749085.PDF"
+   },
+   {
+    "source": "KR-IR",
+    "region": null,
+    "company": null,
+    "date": "2026-12-29",
+    "title": "삼성전자, ‘CES 2027’에 ‘C랩 전시관’ 마련… C랩 스타트업, 글로벌 성장 기회 모색",
+    "signals": {},
+    "url": "https://news.samsung.com/kr/%ec%82%bc%ec%84%b1%ec%a0%84%ec%9e%90-ces-2027%ec%97%90-c%eb%9e%a9-%ec%a0%84%ec%8b%9c%ea%b4%80-%eb%a7%88%eb%a0%a8-c%eb%9e%a9-%ec%8a%a4%ed%83%80%ed%8a%b8%ec%97%85-%ea%b8%80%eb%a1%9c"
    },
    {
     "source": "KR-DART",
@@ -920,17 +929,6 @@
      "results": 3
     },
     "url": "https://static.cninfo.com.cn/finalpage/2026-12-24/1225740865.PDF"
-   },
-   {
-    "source": "CN-CNINFO",
-    "region": null,
-    "company": null,
-    "date": "2026-12-24",
-    "title": "关于开立募集资金专户并签订四方监管协议的公告",
-    "signals": {
-     "results": 1
-    },
-    "url": "https://static.cninfo.com.cn/finalpage/2026-12-24/1225740866.PDF"
    }
   ]
  },
@@ -940,7 +938,7 @@
   "summary": {}
  },
  "ai_ir": {
-  "checked_utc": "2026-12-28T21:38:19+00:00",
+  "checked_utc": "2026-12-29T03:55:29+00:00",
   "status_counts": {
    "behind": 21,
    "unverified": 1
