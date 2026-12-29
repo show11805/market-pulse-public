@@ -1,17 +1,77 @@
 {
  "version": 1,
- "generated_utc": "2026-12-28T21:18:25+00:00",
+ "generated_utc": "2026-12-29T01:18:31+00:00",
  "window_hours": 40,
  "global_news": {
-  "collected_utc": "2026-12-28T21:18:07+00:00",
-  "window_total": 258,
+  "collected_utc": "2026-12-29T01:18:05+00:00",
+  "window_total": 252,
   "evidence_counts": {
+   "article_excerpt": 465,
+   "headline_only": 2694,
    "publisher_feed_content": 161,
-   "headline_only": 2665,
-   "article_excerpt": 460,
    "publisher_abstract": 44
   },
   "items": [
+   {
+    "region": "CN",
+    "published": "2026-12-29T01:05:37+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "英国监管机构提醒消费者：别把你的银行密码交给 AI 智能体",
+    "summary": "英国金融行为监管局公布的一项调查显示，八分之一的受访成年人 愿意拿出 100 英镑（IT之家注：现汇率约合 854.4 元人民币）交给 AI 智能体投资，不必每笔交易都经本人批准 。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/048/841.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-29T00:36:31+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "三星首款“安卓本”新线索浮出水面，Bixby 代码暗示 AI 键唤醒、文本拖放等功能",
+    "summary": "新版 Bixby 应用透露了三星语音助手在电脑上的部分使用方式：或支持 通过 AI 按键唤醒 Bixby 。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/048/836.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-29T00:36:08+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Space"
+    ],
+    "title": "三星 Galaxy A18 5G 手机曝光：续航提升约 17%，国际版将支持卫星连接",
+    "summary": "IT之家 12 月 29 日消息，科技媒体 sammyguru 昨日（12 月 28 日）发布博文，报道称三星 Galaxy A18 5G 手机再获多项认证，续航有望提升 17%，国际版加入卫星连接支持。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/048/835.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-28T23:53:31+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "《幻兽帕鲁》开发商 Pocketpair 高管认为 Steam 不应封禁 AI 游戏，交给评价机制自然淘汰即可",
+    "summary": "IT之家 12 月 29 日消息，《幻兽帕鲁》开发商 Pocketpair 传播与发行负责人约翰・巴克利近日接受 GamesRadar 采访，他认为V社不应该禁止 AI 游戏上架 Steam，只需要让平台的评价机制自然淘汰那些垃圾作品就好。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/048/827.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-28T23:26:55+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "IT早报 1229：特朗普称拒签署芯片管制法案；王传福要求比亚迪高管只能夸同行；DeepSeek 刘胜与称 AI 明年底强到难以想象；零跑成首个年销百万辆新势力...",
+    "summary": "“IT早报”时间，大家好，现在是 2026 年 12 月 29 日星期二，今天的重要科技资讯有： 特朗普在 X 平台发文明确表示不会签署该法案，理由是法案“没有必要”且会严重损害中美关系。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/048/822.htm"
+   },
    {
     "region": "Global",
     "published": "2026-12-28T20:00:00+00:00",
@@ -437,67 +497,6 @@
     "summary": "IT之家 12 月 28 日消息，科大讯飞现已在京东上架“科大讯飞 AI 陪伴台灯 LL‑20Pro”，该产品主打“AI 智能坐姿引导”及“AI 学伴智能问答”功能， 定价为 1499 元 。",
     "evidence_type": "article_excerpt",
     "url": "https://www.ithome.com/1/048/344.htm"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-27T23:20:28+00:00",
-    "source": "Tom’s Hardware",
-    "tags": [
-     "Chips"
-    ],
-    "title": "Trump warns new chip export bands could spur China to invade Taiwan, trigger World War III",
-    "summary": "The president also explicitly described Taiwan as part of China, revealed that Beijing was prepared to purchase American chips other than Nvidia's Blackwell GPUs, and requested an emergency meeting wi…",
-    "evidence_type": "publisher_feed_content",
-    "url": "https://www.tomshardware.com/tech-industry/semiconductors/trump-warns-new-chip-export-restrictions-could-spur-china-to-invade-taiwan-trigger-world-war-iii-says-taiwan-is-china-demands-emergency-meeting-with-congress"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-27T16:05:00+00:00",
-    "source": "Tom’s Hardware",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "Japan’s word of the year is slang for someone who lost their job because of AI",
-    "summary": "In essence it is internet slang that describes a person who has been made redundant by AI .",
-    "evidence_type": "publisher_feed_content",
-    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/japans-word-of-the-year-is-slang-for-someone-who-lost-their-job-because-of-ai-gyurareru-recognized-by-countrys-largest-dictionary-we-hope-no-readers-get-gyurarerud-in-2027"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-27T15:20:24+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "多家支付机构银企直联端口遭 AI 入侵？有机构回应称近期确实受到攻击",
-    "summary": "IT之家 12 月 27 日消息，据财新昨日报道，多位支付行业人士称，50 多家第三方支付机构的银企直连业务端口的结算账户遭到黑客借助 AI 工具发起的入侵，个别企业账户资金被盗划数百万元，最近的一波攻击发生在 12 月 24 日夜间。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/048/264.htm"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-27T15:20:00+00:00",
-    "source": "Tom’s Hardware",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "Asus server motherboard ditches onboard PCIe slots entirely for copper cables",
-    "summary": "In a world where a server's I/O capabilities sometimes matter more than its ultimate single-thread performance, Asus is among the first server makers to use both MCIO and MXIO connectors to distribute…",
-    "evidence_type": "publisher_feed_content",
-    "url": "https://www.tomshardware.com/pc-components/motherboards/asus-server-motherboard-ditches-onboard-pcie-slots-entirely-for-copper-cables-amd-epyc-venice-server-uses-mcio-and-mxio-to-route-192-pcie-6-0-lanes-instead"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-27T14:00:00+00:00",
-    "source": "Tom’s Hardware",
-    "tags": [
-     "Chips",
-     "AI/DC"
-    ],
-    "title": "Nvidia plans to become a frontier model company, will rent out AI hardware and monitor chips for decades",
-    "summary": "\"We are frontier not just in language, we are frontier in physical AI, robotics technology, biology, transportation.\" A frontier AI model company While Nvidia has developed its own AI models for years…",
-    "evidence_type": "publisher_feed_content",
-    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers"
    }
   ]
  },
@@ -553,6 +552,17 @@
     "summary": "他认为，中美企业竞相开发用于工厂大规模生产的人形机器人， 这种竞争“几乎毫无意义” ；他还对这一人工智能投资热门领域背后的商业逻辑提出了质疑。",
     "evidence_type": "article_excerpt",
     "url": "https://www.ithome.com/1/048/206.htm"
+   },
+   {
+    "region": "Global",
+    "published": "2026-12-28T21:00:00+00:00",
+    "source": "Chosunbiz",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "Wheeled humanoid robots gain traction as safer option for industry",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSHZRU2FIc01qeFNVZnV4ajUwTEdndXpHWUd1cW9LQVp2WjN0RFN5a1RlVm9Ca1lKQzVPdmhQcnNuaE5iRTNUaEJMNEhaUDY4dmlfN2h2S0xhV05QRGdpaDdtNnl4V3gzVTFRZGFqV2JhcUszcVlCMkp6S0xsRjlJV9IBlAFBVV95cUxNZm9UQVMtQThZRlNPaGZlRWExaVFkbmhwc242SnZqRE9RMEVVR2NHMVdyNzZzUVczMXh0blJLczZWM3VENGhyVk5jdU45V05MdjVqMTNzOVhpMDNVbmNzTld1SVpkdE11di1tZ1lmaE5RcWY1Rlp0YkJUelQ2R2VJNTFqRVlEVjJucF9lRDU1cm05Z1Az?oc=5"
    },
    {
     "region": "JP",
@@ -664,17 +674,6 @@
     "title": "中国の人型ロボット産業にバブルの兆候、過去2年間で30社近くが廃業",
     "evidence_type": "headline_only",
     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1hZEc2WEVVSTBZazdtNTdzNy1tZ21tQ0YzWmljcWxfNWhibjFCeVZHaHFyU0tZX1A3VmU4VTJkU0RabmV6ZmttM1ZzOFY4MnRfeTNWRVBqYVlkYWlWT0c5NUtldl9reEg1bkgzVUtjNG4?oc=5"
-   },
-   {
-    "region": "JP",
-    "published": "2026-12-28T08:30:00+00:00",
-    "source": "アットプレス",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "ヒューマノイドロボット用全方向移動シャーシの世界市場（2026年～2032年）、市場規模（車輪式シャーシ、履帯式シャーシ、その他）・分析レポートを発表",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1NY2s2eXNLeEU2TUl6N0JYOXNaR0FqbHdlVVk4Q0lBY3VJTFBDc0gzOXhOOHRQXzB5cU4wdXd4R0xNN3RzT29oSFl5d0JXZw?oc=5"
    }
   ]
  },
@@ -936,12 +935,12 @@
   ]
  },
  "corp_radar": {
-  "news_date": "20261227",
+  "news_date": "20261228",
   "insider_date": "20261228",
   "summary": {}
  },
  "ai_ir": {
-  "checked_utc": "2026-12-28T20:17:20+00:00",
+  "checked_utc": "2026-12-28T21:38:19+00:00",
   "status_counts": {
    "behind": 21,
    "unverified": 1
