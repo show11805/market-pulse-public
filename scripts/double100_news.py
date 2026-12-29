@@ -44,7 +44,7 @@ def enrich(payload):
 
     if news_fail == len(S):
         raise RuntimeError('RSS unavailable')
-    payload.update(news=news, market_news=market_news)
+    payload.update(news=news, market_news=market_news, news_status='manual')
     payload['counts']['news_fail'] = news_fail
     return payload
 

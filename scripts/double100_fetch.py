@@ -24,7 +24,7 @@ TW = 'https://www.twse.com.tw/rwd/zh/'
 OTC = 'https://www.tpex.org.tw/www/zh-tw/'
 NOW = datetime.now(TZ)
 T = date.fromisoformat(os.environ['TARGET_DATE']) if os.environ.get('TARGET_DATE') else NOW.date()
-OUT = Path('tw_double100_core.json')
+OUT = Path('tw_double100.json')
 STATUS = Path('tw_double100_status.json')
 CACHE = Path('.rank-quotes')
 CACHE.mkdir(exist_ok=True)
@@ -438,10 +438,19 @@ def compute(listed, otc_json):
                  high_basis=(src + '歷年最高＋日線') if monthly else '僅近 370 個交易日（歷年最高價未取得）')
 
     payload = dict(generated_at_taipei=datetime.now(TZ).isoformat(timespec='seconds'), date=T.isoformat(),
-                   market=market, S=S, D=D, CH=CH, F=F, B=B, 
+                   market=market, S=S, D=D, CH=CH, F=F, B=B,
                    universe=[{k: v for k, v in u.items() if k != 'amt_raw'} for u in uni],
                    counts=dict(twse=sum(u['m'] == '市' for u in uni), tpex=sum(u['m'] == '櫃' for u in uni),
                                high_full_history=sum(not s['high_basis'].startswith('僅') for s in S)))
+    payload.update(news={}, market_news={}, news_status='paused')
+    payload['counts']['news_fail'] = 0
+    if OUT.exists():
+        previous = json.loads(OUT.read_text())
+        if previous.get('date') == str(T) and previous.get('news'):
+            for key in ('news', 'market_news'):
+                payload[key] = previous.get(key, {})
+            payload['news_status'] = 'retained'
+            payload['counts']['news_fail'] = previous.get('counts', {}).get('news_fail', 0)
     OUT.write_text(json.dumps(payload, ensure_ascii=False, separators=(',', ':'), allow_nan=False), encoding='utf-8')
     status('ok', '資料完整', **payload['counts'])
     print(json.dumps(payload['counts'], ensure_ascii=False))
