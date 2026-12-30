@@ -52,7 +52,10 @@ jobs:
                       return d.strftime('CF %Y-%m-%dT%H:%MZ')
           created=api('runs/'+os.environ['GITHUB_RUN_ID'])['created_at']
           key=slot(dt.datetime.fromisoformat(created.replace('Z','+00:00')))
-          runs=api('workflows/tw_double100.yml/runs?event=workflow_dispatch&branch=main&per_page=50')['workflow_runs']
+          # Only successful dispatches since this UTC slot can cover the fallback.
+          if not key: raise SystemExit(0)
+          since=key[3:-1]+':00Z'
+          runs=api('workflows/tw_double100.yml/runs?event=workflow_dispatch&branch=main&status=success&exclude_pull_requests=true&per_page=50&created=%3E%3D'+since)['workflow_runs']
           if key and any(r['display_title']==key and r['conclusion']=='success' for r in runs):
               print('Primary succeeded:',key)
               with open(os.environ['GITHUB_OUTPUT'],'a') as f: print('covered=yes',file=f)
@@ -66,11 +69,13 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: main
-      - uses: actions/cache@v4
+      - uses: actions/cache/restore@v4
         with:
           path: .rank-quotes
           key: rank-quotes-v1-${{ github.run_id }}
           restore-keys: rank-quotes-v1-
+      - id: rank_before
+        run: echo "digest=${{ hashFiles('.rank-quotes/**') }}" >> "$GITHUB_OUTPUT"
       - name: Rank without waiting for historical highs
         continue-on-error: true
         env:
@@ -111,3 +116,10 @@ jobs:
             sleep $((i * 10))
           done
           exit 1
+      - name: Cache changed rankings only
+        if: hashFiles('.rank-quotes/**') != '' && steps.rank_before.outputs.digest != hashFiles('.rank-quotes/**')
+        continue-on-error: true
+        uses: actions/cache/save@v4
+        with:
+          path: .rank-quotes
+          key: rank-quotes-v1-${{ github.run_id }}-${{ github.run_attempt }}
