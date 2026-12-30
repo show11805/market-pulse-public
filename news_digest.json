@@ -1,17 +1,114 @@
 {
  "version": 1,
- "generated_utc": "2026-12-29T21:18:24+00:00",
+ "generated_utc": "2026-12-30T01:18:34+00:00",
  "window_hours": 40,
  "global_news": {
-  "collected_utc": "2026-12-29T21:18:06+00:00",
-  "window_total": 358,
+  "collected_utc": "2026-12-30T01:18:06+00:00",
+  "window_total": 335,
   "evidence_counts": {
+   "article_excerpt": 524,
+   "headline_only": 2881,
    "publisher_feed_content": 170,
-   "headline_only": 2855,
-   "article_excerpt": 516,
    "publisher_abstract": 44
   },
   "items": [
+   {
+    "region": "CN",
+    "published": "2026-12-30T00:55:54+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "本地 AI 算力暴涨 492.31%：英特尔 Nova Lake 迎史诗级 NPU 升级，支持 50MHz 逐级超频微调",
+    "summary": "IT之家援引推文介绍，NPU 6 配备 4 个计算单元，多数单元的运行频率为 2.35 GHz，INT8 算力最高可达 77 TOPS。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/049/461.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-30T00:05:15+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "三星打破子公司 20 年铁饭碗，首次引入外部强援研发超级“内存挑拣机器人”",
+    "summary": "IT之家注：内存测试分选机（Memory Test Handler）是半导体后道测试环节的自动化设备，负责搬运封装好的内存芯片，并把芯片连接到测试机上，再按测试结果分拣。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/049/456.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-29T23:34:02+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "谷歌承认旗下两款最强 Gemini 4 AI 模型被盗，曝 FBI 介入调查",
+    "summary": "越来越多的不法分子盯上 AI 模型开发商，试图攻入内部系统， 获取尚未发布的模型 。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/049/450.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-29T23:31:46+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "马斯克、奥尔特曼、阿莫迪等五大 AI 巨头掌门人明年 2 月赴美国国会，就 AI 安全问题作证",
+    "summary": "IT之家 12 月 30 日消息，据彭博社报道，OpenAI、Anthropic、Alphabet、Meta 和 SpaceX 五家科技与 AI 企业的 CEO，将在 2027 年 2 月 9 日出席美国众议院听证会， 就 AI 技术安全问题作证 。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/049/449.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-29T23:29:26+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Chips",
+     "AI/DC"
+    ],
+    "title": "IT早报 1230：2027 国补政策公布家电手机燃油车退出；96GB 显存摩尔线程 MTT S180 显卡发布；日媒称中国 AI 向华为半导体集结；美国涉军名单移除长鑫存储...",
+    "summary": ">> 查看详情 《日经中文网》12 月 29 日发布，报道称 DeepSeek 等中国 AI 企业正围绕华为半导体深化合作，通过技术共享等方式抱团，以应对美国管制。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/049/448.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-29T23:22:37+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "何小鹏：三到四年后，小鹏人形机器人业务将比汽车更赚钱",
+    "summary": "何小鹏以导航、避障和 AI 计算等能力为例说：“实际上， 75% 的汽车技术都能用在人形机器人上。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/049/446.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-29T23:19:29+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "Meta 首席 AI 官汪滔被曝私下称“人类太蠢了”，本人回应称部分言论遭断章取义",
+    "summary": "IT之家 12 月 30 日消息，据《纽约时报》今日报道，Meta 首席 AI 官汪滔最近在美国加州出席一场闭门大会，部分言论引发争议。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/049/445.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-29T23:03:39+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "谷歌 AI 芯片产量明年或将追平英伟达，消息称 Meta 已同意大笔 TPU 算力订单",
+    "summary": "IT之家 12 月 30 日消息，据路透社今天报道，两名知情人士透露，谷歌正扩大自研 AI 芯片的对外销售规模，不再局限于自家数据中心。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/049/442.htm"
+   },
    {
     "region": "Global",
     "published": "2026-12-29T20:49:42+00:00",
@@ -399,109 +496,36 @@
     "summary": "IT之家 12 月 29 日消息，据韩联社于韩国标准时间 12 月 29 日报道，韩国国家情报院于 29 日发布《2026 年网络威胁评估与明年五大威胁展望》，警告称明年在无需人工介入的情况下自主发起攻击的“自主黑客 AI”将进一步扩散， 甚至连日常家电都可能沦为网络攻击目标 。",
     "evidence_type": "article_excerpt",
     "url": "https://www.ithome.com/1/049/156.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-29T07:30:06+00:00",
-    "source": "IT之家",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "京东四大全球运控中心落地宿迁，包括智能体、机器人、无人车等",
-    "summary": "IT之家注意到，京东集团创始人、董事局主席刘强东此前已在内部启动“涅槃计划”，旨在降低人工智能和机器人技术普及对一线员工就业的冲击。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/049/134.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-29T07:17:37+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "AI 重塑美国就业：初级程序员招聘暴跌，老员工反而更抢手",
-    "summary": "IT之家 12 月 29 日消息，《华尔街日报》昨日（12 月 28 日）发布博文， 梳理了 2026 年 AI 对劳动力市场的实际影响，并展望 2027 年的走向。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/049/111.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-29T07:15:19+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "曝英特尔计划 2028 年推出 Xe5 数据中心推理 GPU，采用 Intel 18A-P 工艺",
-    "summary": "IT之家 12 月 29 日消息，爆料者 @jaykihn0 最近两日在 X 平台爆料称， Intel（ 英特尔）计划在 2028 年推出代号 \"Explorer Island\" 的新一代 AI 芯片 。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/049/107.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-29T07:07:06+00:00",
-    "source": "IT之家",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "韩国发布人形机器人安全指南：满足条件可不设围栏与工人同空间协作",
-    "summary": "IT之家 12 月 29 日消息，据韩联社于韩国标准时间 12 月 29 日报道，在国际安全标准尚未正式出台之际，韩国政府已率先推出人形机器人相关安全规范。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/049/105.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-29T07:04:09+00:00",
-    "source": "IT之家",
-    "tags": [
-     "Chips"
-    ],
-    "title": "集邦咨询：预估明年 Q1 DRAM 合约价涨势放缓，NAND Flash 转跌",
-    "summary": "在 DRAM 领域，原厂将扩大生产 HBM 以消化产能，由于整体 DRAM 需求增速放慢，而且部分价格受长约（LTA）限制，预计 2027 年第一季常规 DRAM 合约价季度同比增幅 将收敛至 3%~8% 。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/049/104.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-29T07:01:19+00:00",
-    "source": "IT之家",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "智元超拟人高阶智能机器人 NORA 首秀：能跳舞下腰，超 30 种微表情",
-    "summary": "IT之家 12 月 29 日消息，智元超拟人高阶智能机器人 NORA 今日正式发布，概念版首次亮相， 商用版预计 2027 年推出 。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/049/102.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-29T06:59:24+00:00",
-    "source": "IT之家",
-    "tags": [
-     "Chips",
-     "AI/DC"
-    ],
-    "title": "日媒称中国 AI 向华为半导体集结：昇腾代工厂开工率达 97%，明年出货目标超 200 万颗",
-    "summary": "IT之家 12 月 29 日消息，《日经中文网》今天（12 月 29 日）发布， 报道称 DeepSeek 等中国 AI 企业正围绕华为半导体深化合作，通过技术共享等方式抱团，以应对美国管制。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/049/101.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-29T06:55:43+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "三星电子设备体验部门引入办公 AI 智能体“角宿一”，旨在提高生产力",
-    "summary": "IT之家 12 月 29 日消息，据韩媒 Etnews 今天报道，三星电子近日为设备体验（DX）部门员工部署办公 AI 智能体“角宿一”（Spica）。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/049/099.htm"
    }
   ]
  },
  "robotics_news": {
   "count": 15,
   "items": [
+   {
+    "region": "CN",
+    "published": "2026-12-30T00:05:15+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "三星打破子公司 20 年铁饭碗，首次引入外部强援研发超级“内存挑拣机器人”",
+    "summary": "IT之家注：内存测试分选机（Memory Test Handler）是半导体后道测试环节的自动化设备，负责搬运封装好的内存芯片，并把芯片连接到测试机上，再按测试结果分拣。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/049/456.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-29T23:22:37+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "何小鹏：三到四年后，小鹏人形机器人业务将比汽车更赚钱",
+    "summary": "何小鹏以导航、避障和 AI 计算等能力为例说：“实际上， 75% 的汽车技术都能用在人形机器人上。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/049/446.htm"
+   },
    {
     "region": "CN",
     "published": "2026-12-29T14:56:05+00:00",
@@ -639,6 +663,18 @@
     "url": "https://www.ithome.com/1/048/787.htm"
    },
    {
+    "region": "Global",
+    "published": "2026-12-29T21:30:06+00:00",
+    "source": "KarloBag.eu",
+    "tags": [
+     "Robotics",
+     "AI/DC"
+    ],
+    "title": "Samsung humanoid robots at CES 2027: AI and robotics",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVzBvZTQzMVg2OHlyVWQwMFhpVUhUTUVmUGdtMlVzdzBVTXQ3RWc0azJERkExOHhiSXdNdW9TaTdNcW0tUExXcU4zczM4TmVUenVlX1NDZm1jRDRtS0RXMmZLQmU2SngtWjhCWm05NktyUlVDLUItNmpCdl9YMGJSTUU0MndFQV9SZ1NkZjRxb0h3bjVFTmJsZHZZWUdDeFZrMndMWjlTMTJFU2dNRFBUZktsTTM1bmJNbEp3eWp3?oc=5"
+   },
+   {
     "region": "JP",
     "published": "2026-12-29T15:32:00+00:00",
     "source": "조선일보",
@@ -648,40 +684,6 @@
     "title": "出荷を待つロボット…韓国政府、ヒューマノイドロボット安全ガイド策定",
     "evidence_type": "headline_only",
     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRmtHSnE2WVZGWUVQRW83blJSZGd6YmtHZjB6ZEVRUGQ0UDFtU3JoZFJQMWxYYnhoM05Ud2Vwa1JaUFQxNms2ZllZX1F1OGh6dWNiUVozSUtwdnotd2pOV01yQldaRDA0aFJwaHNxNExPTU5kRjRyQUhPOUxxVkVvaQ?oc=5"
-   },
-   {
-    "region": "JP",
-    "published": "2026-12-29T14:55:00+00:00",
-    "source": "BigGo ファイナンス",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "サムスンのヒューマノイドロボット、CES 2027で初公開か 身長約175センチ",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5MallZVHBIRG9vZkJoTlhuVzE0eWF1ejdJYnJkV1ZZWlZCZGFZNHZwN014TWpnV0phSC13UVBYVUZ1dzNJSUFjUEQzbzJhQWkzZFdBTUlUSnNTQ0lTSkdERVE5SVdPeWU3RUdRLXhvcjdvVzBR?oc=5"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-29T13:53:39+00:00",
-    "source": "Safety+Health Magazine",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "New open access book explores ergonomics in robotics",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZkQ3NnE0aFBjQkxVUFdyQTI0alJSQ2ZKeGVDdXNvWXdBY2JMaldvWmhCMVZMc3BjSUtJaDc5Tk9kVVBXemZISURFaHY4M3Z0MDBhQ1NIb2Y3cERBNGUzZmZCWW1lWTVETzNaQ0NUZ1hnWi04QkZiVWFFNUFPQ2RLcVRPakdfcGJSWGZ1UFNLVFlCUnJHbHRaRw?oc=5"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-29T10:38:06+00:00",
-    "source": "openPR.com",
-    "tags": [
-     "Robotics",
-     "AI/DC"
-    ],
-    "title": "Japan/United States Humanoid and Embodied AI Robotics Market |",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOc0pncG1ZQlpUdWZyQmxvbzl1cWQyRW5EbjdIdTVpSUpOMVA3NUVXQVNrUFdGdmxSaFpzWHY1U0NsY09GeEN2RGhxeUZUVFpwSnRFcS1zUUdfbFpxRWZVN2ptX3Vvb1hvNGxXelM4Sk1DSVJNb0RVczczZUYtU1VRdFUwakZfeVlYZ2JxNV83V2J3bVM4MFpqamdSYWw?oc=5"
    }
   ]
  },
@@ -935,12 +937,12 @@
   ]
  },
  "corp_radar": {
-  "news_date": "20261228",
-  "insider_date": "20261228",
+  "news_date": "20261229",
+  "insider_date": "20261229",
   "summary": {}
  },
  "ai_ir": {
-  "checked_utc": "2026-12-29T17:29:13+00:00",
+  "checked_utc": "2026-12-29T21:38:22+00:00",
   "status_counts": {
    "behind": 21,
    "unverified": 1
