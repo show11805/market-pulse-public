@@ -1,17 +1,173 @@
 {
  "version": 1,
- "generated_utc": "2026-12-30T05:18:36+00:00",
+ "generated_utc": "2026-12-30T09:18:35+00:00",
  "window_hours": 40,
  "global_news": {
-  "collected_utc": "2026-12-30T05:18:05+00:00",
-  "window_total": 343,
+  "collected_utc": "2026-12-30T09:18:03+00:00",
+  "window_total": 369,
   "evidence_counts": {
-   "article_excerpt": 536,
-   "headline_only": 2917,
+   "headline_only": 2956,
+   "article_excerpt": 549,
    "publisher_feed_content": 170,
    "publisher_abstract": 44
   },
   "items": [
+   {
+    "region": "CN",
+    "published": "2026-12-30T08:34:55+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Chips"
+    ],
+    "title": "宣布入局仅 3 年，消息称三星电子拟退出 GaN 功率半导体代工业务",
+    "summary": "产能数据方面，三星电子 GaN 功率半导体生产线的产能约为每月 1500 片（以 8 英寸晶圆计），而 DB HiTek 目前的 GaN 功率半导体产能约为每月 800 片；若后者收购并投产三星的制造设备，其月产能可提升至 2300 片，约为现有的 2.9 倍。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/049/829.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-30T08:29:43+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Space"
+    ],
+    "title": "上海：适时启动 6G 商用，到 2030 年本市企业运营在轨卫星力争超 3000 颗",
+    "summary": "争取星地互联中心（上海）落地，支持卫星互联网企业与通信运营商共建共享地面段设施。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/049/826.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-30T08:13:32+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "安卓版 Skydive？谷歌 Gemini Live 新功能曝光：让 AI 直接操控安卓应用",
+    "summary": "IT之家 12 月 30 日消息，科技媒体 Android Authority 今日发文，报道称其在拆解 安卓 版 Google App 17.88 版本后，发现谷歌可能在给 Gemini Live 谋划新功能， 让 AI 能够直接操控安卓应用 ，听起来似乎有些像 OpenAI 的 Skydive。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/049/817.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-30T08:09:50+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "美国 AI 数据中心与居民争水：100MW 设施日耗水约 200 万升可抵 6500 户家庭用量，微软赞助人工海狸水坝推进生态修复",
+    "summary": "IT之家 12 月 30 日消息，据《金融时报》今日报道，美国 AI 数据中心扩张正在加剧当地水资源竞争。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/049/816.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-30T08:03:47+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "微软 CEO 纳德拉长文谈 AI：只有能够掌握自己命运的人，才会觉得自己身处黄金时代",
+    "summary": "IT之家 12 月 30 日消息，读完艾达 · 帕尔默的历史著作《发明文艺复兴：黄金时代的神话》后，微软 CEO 萨提亚 · 纳德拉开始思考两个更大的问题：AI 究竟会把世界带向何方？",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/049/814.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-30T07:45:37+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "“AI 黑客”威胁日益严峻，曝印度央行下令要求各银行开展网络攻防演练",
+    "summary": "全球金融机构正面临黑客利用先进 AI 工具发动攻击的威胁。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/049/805.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-30T07:44:00+00:00",
+    "source": "IT之家",
+    "tags": [
+     "PCB"
+    ],
+    "title": "宇树王兴兴新公司“长昇科技”成立，涉生物医学及集成电路业务",
+    "summary": "上海长昇科技有限公司 于 12 月 29 日成立，法定代表人为闻均飞，经营范围包含：生物医学工程技术服务；细胞技术研发和应用；集成电路设计；集成电路销售；集成电路芯片及产品销售；人工智能基础软件开发等。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/049/803.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-30T07:14:34+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "樟宜机场、银行、博彩公司接连中招，新加坡遭遇大规模 AI 辅助网络攻击",
+    "summary": "IT之家 12 月 30 日消息，据彭博社当地时间 12 月 30 日报道，新加坡正遭遇一波波网络攻击浪潮，导致数百万人的个人数据遭到泄露，暴露出这一全球数字化程度最高经济体之一的薄弱环节，也让这座国际金融中心面临在 AI 辅助威胁下加固防线的巨大压力。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/049/748.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-30T06:45:49+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "韩国砸钱力推青年从事 AI 行业：雇主每招一人两年最高可领 5400 万韩元",
+    "summary": "IT之家查询韩国雇佣劳动部官网公告获悉，该“青年 AI 第一份工作职业支持”试点项目由该部门联合韩国产业人力公团共同推进，除最高 225 万韩元 （现汇率约合 11,248 元人民币） 的人力成本补贴外，政府还将按每名入职青年每月额外提供 10 万韩元 （现汇率约合 499.9 元人民币） 的导师指导费；参与企业可灵活选择 1 年、“1+1 年”或 2 年的劳动合同期限，但须自行承担四大社会保险等…",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/049/701.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-30T06:38:49+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "Sand.ai 发布视频模型 MAGI-2.5：参考素材从 20 增至 70 个，价格不变",
+    "summary": "IT之家 12 月 30 日消息，三呆科技 Sand.ai 今日发布 MAGI-2.5 视频生成模型。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/049/695.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-30T06:28:51+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "全球最大对冲基金桥水创始人达利欧警告 AI 就像“新物种”，担忧人类会被取代",
+    "summary": "IT之家 12 月 30 日消息，即将迈入 2027 年，亿万富翁、全球最大对冲基金桥水基金创始人瑞 · 达利欧对 AI 的疑虑又深了几分。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/049/690.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-30T06:25:59+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "魅族 AI 小方块核心配置曝光：工程版搭载紫光展锐 8 核 5G 处理器、后置 5000 万像素镜头",
+    "summary": "IT之家 12 月 30 日消息，博主 @数码闲聊站 今日发文，爆料了“打赢复活赛”的魅族 AI 小方块核心配置信息。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/049/689.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-30T06:18:54+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "国内首个“真实场景开箱即用”的具身模型：小米发布 Xiaomi-Robotics-2，汽车产线连续打工 20 小时，还能自己叠衣服",
+    "summary": "评测结果显示，Xiaomi-Robotics-2 在这些开放任务上的平均任务进度达到 78.1%，任务成功率达到 54.2%。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/049/685.htm"
+   },
    {
     "region": "CN",
     "published": "2026-12-30T04:20:19+00:00",
@@ -337,169 +493,24 @@
     "summary": "IT之家 12 月 29 日消息，据韩国《朝鲜日报》（Chosun Ilbo）当地时间 12 月 29 日报道，韩国警方已逮捕并将 30 名涉嫌在美国大学入学考试中进行有组织作弊的人员移送检方，涉案人员包括留学机构院长、中间人、考生及家长。",
     "evidence_type": "article_excerpt",
     "url": "https://www.ithome.com/1/049/427.htm"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-29T14:15:49+00:00",
-    "source": "Tom’s Hardware",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "Big Tech offers up to $295,000 a year salaries for community managers to win over residents near data centers",
-    "summary": "Meta is looking for a Data Center Content Manager with a top offer of $232,000 per year plus bonus, equity, and benefits; Google Careers also lists Community Development Manager, Google Data Centers, …",
-    "evidence_type": "publisher_feed_content",
-    "url": "https://www.tomshardware.com/tech-industry/data-centers/big-tech-offers-up-to-usd295-000-a-year-salaries-for-community-managers-to-win-over-residents-near-data-centers-anthropic-openai-and-meta-ramp-up-local-outreach-amid-over-500-bans-and-moratoriums"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-29T14:12:28+00:00",
-    "source": "IT之家",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "瑞莎推出 2499 元 mcDuck 开源双足机器人开发套件：ZERO 3W 主控、15 颗 TTL 舵机，同步推出五款配件",
-    "summary": "据介绍，mcDuck 是一套 15 自由度的双足机器人开发套件，主控采用瑞莎 ZERO 3W 主板，搭载瑞芯微 RK3566 四核 Cortex-A55 处理器，集成 0.8 TOPS NPU，板载 Wi-Fi 6 与蓝牙 5.4。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/049/419.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-29T14:06:48+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "华为 Mate X8 大折旗舰机获鸿蒙 HarmonyOS 7.0.0.136 升级，小艺伴随式 AI 等功能上线",
-    "summary": "IT之家 12 月 29 日消息，华为最新大折叠旗舰手机 —— Mate X8 今日开启了 鸿蒙 HarmonyOS 7.0.0.136 SP15 版本升级，包体大小约 8.11GB。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/049/417.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-29T14:00:21+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "狂揽数百万播放量：UP 主耗时 5 天用 AI 打造 103 分钟《鬼灭之刃》电影，最终还是撞上版权红线",
-    "summary": "根据 UP 主描述，这部 AI 生成作品改编自《鬼灭之刃》漫画最终决战篇章，整个项目由该 UP 主自己独立完成， 前后耗时约 5 天，使用了可灵 4.5、Antigravity、Claude 以及 AI 音乐生成工具 Suno 等产品打造 。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/049/416.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-29T13:15:25+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "AI 开核：英伟达 RTX 40 系列显卡现可解锁隐藏 SM，4090 核心数从 16384 个增至 16896 个",
-    "summary": "IT之家 12 月 29 日消息，据 VideoCardz，开源工具 nv-uefi-unlocker 最初用于解除英伟达 GeForce RTX 20、30 和 40 系列显卡部分 AI 算力限制，现在可以启用 Ada Lovelace 架构 GPU 上原本被屏蔽的流式多处理器（SM），使部分用户获得更多 CUDA 核心。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/049/406.htm"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-29T13:00:00+00:00",
-    "source": "Tom’s Hardware",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "Free tool unlocks disabled CUDA cores on RTX 40-series GPUs without a VBIOS flash",
-    "summary": "An RTX 4050 laptop GPU saw the largest relative gain, going from 2,560 to 3,072 cores, or 20% more, while scoring 13% higher in one graphics benchmark.",
-    "evidence_type": "publisher_feed_content",
-    "url": "https://www.tomshardware.com/pc-components/gpus/free-tool-unlocks-disabled-cuda-cores-on-rtx-40-series-gpus-without-a-vbios-flash-rtx-4080-hits-rtx-4080-super-core-count-while-rtx-4050-laptop-gains-20-percent-more-cores"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-29T12:59:32+00:00",
-    "source": "IT之家",
-    "tags": [
-     "Chips"
-    ],
-    "title": "韩国半导体供应商“美国梦”受挫：建厂成本翻倍，客户需求增长不及预期",
-    "summary": "一家已进军美国市场的韩国半导体材料企业相关人士表示：“与四五年前规划美国工厂时相比，建厂成本至少上涨了 70% 至 100%，甚至更高。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/049/401.htm"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-29T12:30:00+00:00",
-    "source": "Tom’s Hardware",
-    "tags": [
-     "Chips",
-     "AI/DC"
-    ],
-    "title": "Researchers stand 48 DRAM dies on edge, aim to put 336GB of memory directly atop a GPU",
-    "summary": "Researchers from the University of Tokyo have demonstrated a new method to stack 48 DRAM dies vertically without through-silicon vias (TSVs) that enables them to place 84GB of DRAM with a bandwidth of…",
-    "evidence_type": "publisher_feed_content",
-    "url": "https://www.tomshardware.com/pc-components/dram/researchers-stand-48-dram-dies-on-edge-aim-to-put-336gb-of-memory-directly-atop-a-gpu-rivals-hbm4e-without-tsvs-targets-84gb-and-3-1-tb-s-per-stack-at-less-than-half-the-energy"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-29T12:10:47+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "美国 AI 随时可能断供，多家欧洲企业转向 Mistral 及中国开源模型",
-    "summary": "IT之家 12 月 29 日消息，据《商业内幕》（Business Insider）美国东部时间 12 月 29 日报道，在美国政府今年夏天实施 AI 模型访问限制后，多家欧洲企业开始重新评估对美国闭源 AI 提供商的依赖，转而将工作流迁移至法国 Mistral 以及中国开源权重模型等非美方案。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/049/389.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-29T12:00:12+00:00",
-    "source": "IT之家",
-    "tags": [
-     "Space"
-    ],
-    "title": "马斯克 SpaceX 申请部署 288 颗月球卫星、317 颗地月卫星，为月表和星舰提供通信服务",
-    "summary": "IT之家 12 月 29 日消息，马斯克旗下 SpaceX 于当地时间 12 月 28 日向美国联邦通信委员会（FCC）提交申请文件，透露其计划建设名为“Lunarlink”的月球卫星通信系统，为月球表面以及往返地球和月球的航天器提供通信服务。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/049/385.htm"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-29T12:00:00+00:00",
-    "source": "Tom’s Hardware",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "South Korea emerges as a new route for RTX 5090 smuggling into China, triples prices to $12,000 — GPUs reportedly surface with Korean-market warranty stickers",
-    "summary": "While it lacks high-bandwidth memory (HBM) and support for the NVLink interconnect found on dedicated accelerators such as the B200, its compute performance makes it a suitable option for Chinese busi…",
-    "evidence_type": "publisher_feed_content",
-    "url": "https://www.tomshardware.com/pc-components/gpus/south-korea-emerges-as-a-new-route-for-rtx-5090-smuggling-into-china-gpus-reportedly-surface-with-korean-market-warranty-stickers"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-29T11:44:41+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "影驰同德 XTR Station 395 (PLUS) 桌面 AI 工作站上市，13999 元起",
-    "summary": "IT之家 12 月 29 日消息，影驰 (GALAX) 今日宣布两款基于 AMD 锐龙 AI Max+ 395 处理器的同德 (Palit) 桌面 AI 工作站上市。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/049/372.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-29T11:41:20+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "腾讯推出个人 AI 助手“小元”：一句话点外卖、叫车、订餐厅，已上架苹果 App Store 及安卓应用商店",
-    "summary": "IT之家 12 月 29 日消息，腾讯元宝团队打造的个人 AI 助手“小元”已于 12 月 25 日上架苹果 App Store，支持 iPhone 、 iPad 免费下载。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/049/362.htm"
    }
   ]
  },
  "robotics_news": {
   "count": 15,
   "items": [
+   {
+    "region": "CN",
+    "published": "2026-12-30T06:18:54+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "国内首个“真实场景开箱即用”的具身模型：小米发布 Xiaomi-Robotics-2，汽车产线连续打工 20 小时，还能自己叠衣服",
+    "summary": "评测结果显示，Xiaomi-Robotics-2 在这些开放任务上的平均任务进度达到 78.1%，任务成功率达到 54.2%。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/049/685.htm"
+   },
    {
     "region": "CN",
     "published": "2026-12-30T00:05:15+00:00",
@@ -635,60 +646,65 @@
     "url": "https://www.ithome.com/1/049/001.htm"
    },
    {
-    "region": "CN",
-    "published": "2026-12-28T15:15:48+00:00",
-    "source": "IT之家",
+    "region": "Global",
+    "published": "2026-12-30T08:41:00+00:00",
+    "source": "Global Times",
     "tags": [
-     "Robotics",
-     "AI/DC"
+     "Robotics"
     ],
-    "title": "LG Innotek 将在 CES 2027 展出约 40 款物理 AI 产品，含人形机器人掌心镜头",
-    "summary": "IT之家 12 月 28 日消息，据美通社（PR Newswire）于美国东部时间 12 月 28 日发布的官方新闻稿，LG Innotek CEO 文赫洙（Moon Hyuksoo）当天宣布将参加 CES 2027 消费电子展，发布多款面向物理 AI（Physical AI）时代的机器人与自动驾驶创新解决方案。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/048/808.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-28T14:47:01+00:00",
-    "source": "IT之家",
-    "tags": [
-     "Robotics",
-     "AI/DC"
-    ],
-    "title": "腾讯混元发布物理世界智能体 Hypa，让通用 AI 智能体也能操控机器人",
-    "summary": "IT之家 12 月 28 日消息，腾讯混元今日公布了物理世界智能体研究成果 Hypa（Hunyuan Physical Agent），探索将通用 AI 智能体从数字世界拓展至物理世界的方法，并基于 Hy4 基座模型训练出了专门面向机器人操作的 Hy4-Hypa 模型。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/048/787.htm"
+    "title": "Chinese consumer-grade humanoid robot hits 5,000-unit production milestone",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAzT3hjd3BvRE8wTC1Bb2sxanBoVVhzTVRkTUtVeE5oQVBqUTdSU2gtREg0dFNxejJLaVlFbHdKMEk5SXpQY0dCNFZkcWR2VEgzbms0bzIwTWdvVjRsM3RGd19B?oc=5"
    },
    {
     "region": "Global",
-    "published": "2026-12-30T04:18:20+00:00",
-    "source": "아시아경제",
+    "published": "2026-12-30T07:41:31+00:00",
+    "source": "Instagram",
     "tags": [
-     "Robotics",
-     "AI/DC"
+     "Robotics"
     ],
-    "title": "IEL Robotics: \"AGIBOT to Unveil World's First AI Idol 'NORA'... Targeting K-Entertainment Market\"",
+    "title": "Kerala-based robotics startup iHub Robotics has deployed its DAKSHA Gen-2 industrial humanoid robot at a manufacturing multinational in Germany, marking a step towards taking its India-developed robotics technology to international factory floors. The start",
     "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBHM0w3YlBFbWRFRTFEdWk0Q19jT2dMYmIyWGxQWmZ0WUtTcl9lYjh0OUtmVTlJRVVMUW52cVJiMENyTm10Q01JLWRpNkxqMUlEV3hxN05wVXoySnpKUkRkMC1PNVpDMmdzbTZpb1p3ZGlGRnRHSnBJQXZmbw?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5EdFROeHpaWGV2dU1nVWwzS3JsUUFvclZ6NG9YQWRvNi1WLUZSRWxSa3JvQ3I1WUMwWjNxWklsV2pBMDdYSEYyX0dhak5yV0llTmRobWlB?oc=5"
    },
    {
-    "region": "Global",
-    "published": "2026-12-30T02:35:00+00:00",
-    "source": "BigGo Finance",
+    "region": "JP",
+    "published": "2026-12-30T06:43:04+00:00",
+    "source": "Korea.net",
     "tags": [
-     "Robotics",
-     "AI/DC"
+     "Robotics"
     ],
-    "title": "South Korea's IL Robotics Targets Domestic Robot Entertainment Market with AGIBOT's \"Physical AI Idol\" NORA",
+    "title": "政府、ヒューマノイドロボットの安全指針を策定",
     "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1RSU8yUHh3RXNtNW1HU0hMazdSS1Brd3lPTXhYVVpSNnZJQ0RjcjJYb2FONHAyLTVXMmc2bkdZVy1tbHFkMVV6UGU1SmFJYjliM3hhWUxBZnB3RXliRjZDMzAtb1o0V2VHUExxNHdabldObUVzTHc?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE41LWgzLURDVWJIWEQ1d3NsREp5RDY1al9uc0VtT1lIc2dURm10R19ncVVDcXFQOTF0OTBjdUQtWVd0ekFoTWRmWkIxZnJMZzZzSTByVnpWUEdKMGdrcWF4aWhGdDdPb2NGS194YXJMWHl3WU13QVE?oc=5"
    }
   ]
  },
  "industry_primary": {
-  "collected_utc": "2026-12-30T02:44:15+00:00",
+  "collected_utc": "2026-12-30T08:44:16+00:00",
   "items": [
+   {
+    "source": "KR-DART",
+    "region": null,
+    "company": null,
+    "date": "2026-12-30",
+    "title": "(유가)한미반도체 - 주요사항보고서(자기주식처분결정)",
+    "signals": {
+     "results": 0
+    },
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000740"
+   },
+   {
+    "source": "KR-DART",
+    "region": null,
+    "company": null,
+    "date": "2026-12-30",
+    "title": "(유가)한미반도체 - [기재정정]단일판매ㆍ공급계약체결(자율공시)",
+    "signals": {
+     "orders": 0
+    },
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230800811"
+   },
    {
     "source": "KR-IR",
     "region": null,
@@ -715,6 +731,26 @@
     "title": "AI로 해법을 찾는 실무형 개발자로의 성장… SSAFY 15기 수료생들을 만나다",
     "signals": {},
     "url": "https://news.samsung.com/kr/ai%eb%a1%9c-%ed%95%b4%eb%b2%95%ec%9d%84-%ec%b0%be%eb%8a%94-%ec%8b%a4%eb%ac%b4%ed%98%95-%ea%b0%9c%eb%b0%9c%ec%9e%90%eb%a1%9c%ec%9d%98-%ec%84%b1%ec%9e%a5-ssafy-15%ea%b8%b0-%ec%88%98%eb%a3%8c"
+   },
+   {
+    "source": "KR-DART",
+    "region": null,
+    "company": null,
+    "date": "2026-12-30",
+    "title": "(유가)SK하이닉스 - 임원ㆍ주요주주특정증권등소유상황보고서",
+    "signals": {
+     "results": 0
+    },
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000787"
+   },
+   {
+    "source": "KR-DART",
+    "region": null,
+    "company": null,
+    "date": "2026-12-30",
+    "title": "(유가)SK하이닉스 - 유형자산취득결정",
+    "signals": {},
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230801171"
    },
    {
     "source": "KR-DART",
@@ -883,55 +919,6 @@
     "title": "SK hynix Completes Development and Begins Mass Production of ‘HBM4E’",
     "signals": {},
     "url": "https://news.skhynix.com/en/mass-production-hbm4e-1/"
-   },
-   {
-    "source": "JP-TDnet",
-    "region": null,
-    "company": null,
-    "date": "2026-12-25",
-    "title": "取締役および監査役の異動に関するお知らせ",
-    "signals": {},
-    "url": "https://www.release.tdnet.info/inbs/140120261223501325.pdf"
-   },
-   {
-    "source": "JP-TDnet",
-    "region": null,
-    "company": null,
-    "date": "2026-12-25",
-    "title": "シンジケーション方式実行可能期間付タームローン契約の変更（期間延長・増額）に関するお知らせ",
-    "signals": {
-     "capacity": 1,
-     "results": 2
-    },
-    "url": "https://www.release.tdnet.info/inbs/140120261225503888.pdf"
-   },
-   {
-    "source": "JP-TDnet",
-    "region": null,
-    "company": null,
-    "date": "2026-12-25",
-    "title": "2027年8月期 第1四半期決算短信[日本基準](連結)",
-    "signals": {
-     "results": 0,
-     "price": 4,
-     "capacity": 4,
-     "orders": 4
-    },
-    "url": "https://www.release.tdnet.info/inbs/140120261225503743.pdf"
-   },
-   {
-    "source": "JP-TDnet",
-    "region": null,
-    "company": null,
-    "date": "2026-12-25",
-    "title": "2027年8月期 第1四半期決算 補足資料",
-    "signals": {
-     "results": 0,
-     "orders": 5,
-     "price": 6,
-     "capacity": 6
-    },
-    "url": "https://www.release.tdnet.info/inbs/140120261225503791.pdf"
    }
   ]
  },
