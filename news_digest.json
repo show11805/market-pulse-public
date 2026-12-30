@@ -1,17 +1,126 @@
 {
  "version": 1,
- "generated_utc": "2026-12-30T13:18:41+00:00",
+ "generated_utc": "2026-12-30T17:18:33+00:00",
  "window_hours": 40,
  "global_news": {
-  "collected_utc": "2026-12-30T13:18:08+00:00",
-  "window_total": 400,
+  "collected_utc": "2026-12-30T17:18:07+00:00",
+  "window_total": 407,
   "evidence_counts": {
-   "headline_only": 2986,
-   "article_excerpt": 564,
-   "publisher_feed_content": 173,
+   "publisher_feed_content": 177,
+   "headline_only": 3009,
+   "article_excerpt": 569,
    "publisher_abstract": 44
   },
   "items": [
+   {
+    "region": "Global",
+    "published": "2026-12-30T17:09:48+00:00",
+    "source": "Tom’s Hardware",
+    "tags": [
+     "PCB"
+    ],
+    "title": "Australian engineer takes 451 MPH drone speed world record with 3D-printed, bullet-shaped quadcopter — acclaimed drone pilot teamed up with Bambu Lab to secure the printers and funding needed to realize his winning design",
+    "summary": "Aerospace engineer Ben Biggs won the event with his drone achieving a top speed of 727.4 km/h (451 mph) in a two-way average race without crashing.",
+    "evidence_type": "publisher_feed_content",
+    "url": "https://www.tomshardware.com/tech-industry/drones/australian-engineer-takes-451-mph-drone-speed-world-record-with-3d-printed-bullet-shaped-quadcopter-acclaimed-drone-pilot-teamed-up-with-bambu-lab-to-secure-the-printers-and-funding-needed-to-realize-his-winning-design"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-30T15:58:41+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Space"
+    ],
+    "title": "马斯克被曝利用 Anthropic 模型训练 Grok 遭封禁，SpaceX 相关员工被永久切断访问权限",
+    "summary": "IT之家 12 月 30 日消息，据《纽约时报》报道，马斯克旗下 SpaceX 工程师秘密利用 Anthropic 的人工智能模型训练自家 Grok 聊天机器人，被 Anthropic 发现后，相关访问权限遭到切断， 涉及数百名参与数据标注和模型训练的员工 。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/050/061.htm"
+   },
+   {
+    "region": "Global",
+    "published": "2026-12-30T15:45:11+00:00",
+    "source": "Tom’s Hardware",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "Handheld enthusiast taps the NPU for frame generation on the ROG Xbox Ally X — Ally FrameGen reduces FPS losses and input lag compared to GPU-based frame generation on Ryzen AI Z2 Extreme",
+    "summary": "A handheld gaming enthusiast has developed frame generation software for the ASUS ROG Xbox Ally X using the XDNA 2 NPU built into its AMD Ryzen AI Z2 Extreme APU.",
+    "evidence_type": "publisher_feed_content",
+    "url": "https://www.tomshardware.com/video-games/handheld-gaming/handheld-enthusiast-taps-the-npu-for-frame-generation-on-the-rog-xbox-ally-x-ally-framegen-reduces-fps-losses-and-input-lag-compared-to-gpu-based-frame-generation-on-ryzen-ai-z2-extreme"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-30T15:39:26+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "AI 用 4 分钟破解马航 MH370 坠毁之谜？真相令人失望，模拟扫描被包装成真实发现",
+    "summary": "@ayro0x 称，GPT-6.3 Astra 分析了 MH370 与国际海事卫星组织（Inmarsat）卫星之间的 7 次握手数据，利用留尼汪岛发现的飞机襟副翼残骸上附着的藤壶壳体温度信息，反向推演长达 3700 公里的残骸漂流路径，并结合水下声学信号和无线电传播异常数据进行交叉分析。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/050/058.htm"
+   },
+   {
+    "region": "Global",
+    "published": "2026-12-30T15:08:53+00:00",
+    "source": "Tom’s Hardware",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "AI researcher claims to have ‘completely solved’ the KV cache problem with 10x savings",
+    "summary": "Model designers already find ways to get the KV cache to store far less than the baseline because high-bandwidth memory (HBM), the stacked memory beside an AI GPU, is scarce and expensive.",
+    "evidence_type": "publisher_feed_content",
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-researcher-claims-to-have-completely-solved-the-kv-cache-problem-with-10x-savings-lastkvs-memory-cut-is-conditionally-valid-but-the-post-follows-a-trend-of-hype"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-30T13:34:09+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "最高法：人工智能系统不能作为专利法意义上的发明人",
+    "summary": "IT之家 12 月 30 日消息，最高人民法院知识产权法庭今日发文，称人工智能系统不能作为专利法意义上的发明人。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/050/031.htm"
+   },
+   {
+    "region": "Global",
+    "published": "2026-12-30T13:20:00+00:00",
+    "source": "Tom’s Hardware",
+    "tags": [
+     "Chips"
+    ],
+    "title": "China's Innosilicon demos shipping DRAM-on-Logic chip with 32 TB/s of bandwidth, matches 16 stacks of HBM4 — mystery client and application kept under wraps",
+    "summary": "And indeed, Innosilicon, a China-based developer of semiconductor IP and various processors, demonstrated what appears to be one of the industry's first commercial implementations of DRAM-on-Logic (Do…",
+    "evidence_type": "publisher_feed_content",
+    "url": "https://www.tomshardware.com/pc-components/dram/chinas-innosilicon-demos-shipping-dram-on-logic-chip-with-32-tb-s-of-bandwidth-matches-16-stacks-of-hbm4-mystery-client-and-application-kept-under-wraps"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-30T13:14:12+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Robotics",
+     "AI/DC"
+    ],
+    "title": "微软 AI 掌舵者苏莱曼预测超级智能有望在 2027 年底前出现、明年有超 10 万台人形机器人出货，大多数在中国制造",
+    "summary": "IT之家 12 月 30 日消息，微软 AI 负责人穆斯塔法 · 苏莱曼（Mustafa Suleyman）今日发文，阐述了他对于 2027 年人工智能发展的 15 项预测。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/050/027.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-30T13:10:28+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Chips"
+    ],
+    "title": "消息称三星向苹果提出移动 DRAM 涨价约 30%，对方已接受",
+    "summary": "群智咨询解释称：“随着存储厂商集中扩产服务器 DRAM，移动 DRAM 供应日趋紧张， 据悉三星电子已向苹果提出约 30% 的供货涨价要求，苹果亦已接受 。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/050/025.htm"
+   },
    {
     "region": "CN",
     "published": "2026-12-30T12:53:14+00:00",
@@ -56,7 +165,7 @@
      "Chips",
      "AI/DC"
     ],
-    "title": "Broadcom's upcoming AI chip packages to consume 3,000W — AI XPUs pack 6,000 mm² of stacked silicon and 12 HBM stacks, Frore's multistage LiquidJet coldplates step in to cool extreme hotspots",
+    "title": "Broadcom's upcoming AI chip packages to consume 3,000W",
     "summary": "However, such accelerators require exotic cooling, so Broadcom teamed up with Frore Systems to develop custom LiquidJet coldplates that are designed to remove up to 3,000W of heat from Broadcom's next…",
     "evidence_type": "publisher_feed_content",
     "url": "https://www.tomshardware.com/pc-components/liquid-cooling/broadcoms-upcoming-ai-chip-packages-to-consume-3-000w-ai-xpus-pack-6-000-mm2-of-stacked-silicon-and-12-hbm-stacks-frores-multistage-liquidjet-coldplates-step-in-to-cool-extreme-hotspots"
@@ -141,7 +250,7 @@
     "tags": [
      "AI/DC"
     ],
-    "title": "Residents sue Vantage Data Centers under federal racketeering laws over noisy onsite gas turbines — 59-page complaint alleges firm hid 40+ diesel generators and eight gas turbines",
+    "title": "Residents sue Vantage Data Centers under federal racketeering laws over noisy onsite gas turbines",
     "summary": "Following OpenAI and Georgia county leaders being hit with a RICO lawsuit, another data center is facing a potential class-action case that invokes the same statute.",
     "evidence_type": "publisher_feed_content",
     "url": "https://www.tomshardware.com/tech-industry/data-centers/residents-of-virginia-suburb-sue-vantage-data-centers-for-noisy-gas-turbines-plaintiffs-invoke-federal-rico-laws-claim-pattern-of-deception"
@@ -385,120 +494,25 @@
     "summary": "评测结果显示，Xiaomi-Robotics-2 在这些开放任务上的平均任务进度达到 78.1%，任务成功率达到 54.2%。",
     "evidence_type": "article_excerpt",
     "url": "https://www.ithome.com/1/049/685.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-30T04:20:19+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "用自研真武 810 练出世界最强音：阿里 Qwen-Audio-4-TTS 模型登顶权威 AI 榜单双第一",
-    "summary": "费用方面，三款模型均已通过千问 AI 平台提供 API 服务，其中 Live 模型每分钟低至 0.18 元。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/049/656.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-30T03:42:49+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "Counterpoint：2035 年全球物理 AI 设备出货量将超 3500 万台",
-    "summary": "据 Counterpoint Research 物理 AI 研究数据，全球物理 AI 设备出货量预计将从 2025 年的 280 万台 增长至 2035 年的 3500 万台以上 ，年复合增长率达 29% 。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/049/598.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-30T03:40:44+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "deepin 27 正式版发布：时尚任务栏回归，小 U 同学升级桌面级 AI 能力",
-    "summary": "IT之家 12 月 30 日消息，deepin 27 正式版今日发布，该版本回归三段式悬浮“时尚模式”任务栏、将内置 AI 助手“小 U 同学”升级为桌面级 Agent 形态，同时带来离线语音输入、截图表格识别等能力，系统底层覆盖 X86_64、ARM64、Loong64、RISC-V 64 四大架构。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/049/594.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-30T03:34:12+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "中国支付清算协会回应“黑客借 AI 攻击银企直连账户”：仅企业端财务系统遭零星攻击",
-    "summary": "IT之家 12 月 30 日消息，据央视新闻今天（30 日）上午报道，近日“黑客借助 AI 攻击多家银企直连账户”引发关注，对此，中国支付清算协会表示， 初步核实，目前主要是与银行机构和支付机构直连的企业端的财务系统遭到零星攻击。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/049/579.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-30T03:28:49+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "实验室排错能力反超 Claude Opus 5.5：月之暗面发布 Kimi 生命科学套件，用 AI 帮科学家破局研发",
-    "summary": "全球约 1.5 万个疾病相关靶点中，已有获批药物覆盖的还不到 1000 个。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/049/575.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-30T03:09:48+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "Gemini 代码被盗和 AI 监管加码致美股科技股承压，标普 500 现“死亡交叉”",
-    "summary": "IT之家 12 月 30 日消息，彭博社昨日（12 月 29 日）发布博文， 受谷歌 Gemini 两款模型代码遭窃影响 ，叠加美国可能加强 AI 监管等消息，美股周二下跌，债券收益率上升。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/049/568.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-30T02:36:33+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "25 年苹果资深开发者哀叹：GPT-6 等 AI 正瓦解传统软件护城河，明年恐不再手敲代码",
-    "summary": "IT之家 12 月 30 日消息，苹果开发者史蒂文 · 特劳顿-史密斯（Steve Troughton-Smith）于 12 月 24 日发布《一个时代的终结》文章， 称 AI 冲击传统软件行业，“软件时代”正走向终结。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/049/498.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-30T02:16:55+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "微软新研究让 AI 学会自己“招兵买马”，147 个智能体狂肝 3 小时写赢世界冠军方案",
-    "summary": "IT之家 12 月 30 日消息，微软亚洲研究院携手华中科技大学、复旦大学的研究人员，于 12 月 21 日在 arXiv 发布论文， 提出一种名为 SMAT（自管理智能体团队）的多智能体协作框架。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/049/480.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-30T01:54:43+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "Claude 陷“间谍软件”风波，OpenAI 顺势补刀并连送两天 AI 额度重置",
-    "summary": "IT之家 12 月 30 日消息，科技媒体 XDA-Developers 昨日（12 月 29 日）发布博文， 在 Anthropic 因 Claude Desktop 的隐私争议陷入舆论风波之际 ，OpenAI 选择公开“补刀”。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/049/476.htm"
    }
   ]
  },
  "robotics_news": {
   "count": 15,
   "items": [
+   {
+    "region": "CN",
+    "published": "2026-12-30T13:14:12+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Robotics",
+     "AI/DC"
+    ],
+    "title": "微软 AI 掌舵者苏莱曼预测超级智能有望在 2027 年底前出现、明年有超 10 万台人形机器人出货，大多数在中国制造",
+    "summary": "IT之家 12 月 30 日消息，微软 AI 负责人穆斯塔法 · 苏莱曼（Mustafa Suleyman）今日发文，阐述了他对于 2027 年人工智能发展的 15 项预测。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/050/027.htm"
+   },
    {
     "region": "CN",
     "published": "2026-12-30T12:47:40+00:00",
@@ -669,18 +683,6 @@
     "summary": "IT之家注意到，京东集团创始人、董事局主席刘强东此前已在内部启动“涅槃计划”，旨在降低人工智能和机器人技术普及对一线员工就业的冲击。",
     "evidence_type": "article_excerpt",
     "url": "https://www.ithome.com/1/049/134.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-29T07:07:06+00:00",
-    "source": "IT之家",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "韩国发布人形机器人安全指南：满足条件可不设围栏与工人同空间协作",
-    "summary": "IT之家 12 月 29 日消息，据韩联社于韩国标准时间 12 月 29 日报道，在国际安全标准尚未正式出台之际，韩国政府已率先推出人形机器人相关安全规范。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/049/105.htm"
    }
   ]
  },
@@ -932,7 +934,7 @@
   "summary": {}
  },
  "ai_ir": {
-  "checked_utc": "2026-12-30T09:37:45+00:00",
+  "checked_utc": "2026-12-30T17:14:55+00:00",
   "status_counts": {
    "behind": 21,
    "unverified": 1
