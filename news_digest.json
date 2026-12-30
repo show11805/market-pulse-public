@@ -1,17 +1,235 @@
 {
  "version": 1,
- "generated_utc": "2026-12-30T09:18:35+00:00",
+ "generated_utc": "2026-12-30T13:18:41+00:00",
  "window_hours": 40,
  "global_news": {
-  "collected_utc": "2026-12-30T09:18:03+00:00",
-  "window_total": 369,
+  "collected_utc": "2026-12-30T13:18:08+00:00",
+  "window_total": 400,
   "evidence_counts": {
-   "headline_only": 2956,
-   "article_excerpt": 549,
-   "publisher_feed_content": 170,
+   "headline_only": 2986,
+   "article_excerpt": 564,
+   "publisher_feed_content": 173,
    "publisher_abstract": 44
   },
   "items": [
+   {
+    "region": "CN",
+    "published": "2026-12-30T12:53:14+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "马斯克又“画饼”？承诺年内推出的 AI 版《奥德赛》悬了",
+    "summary": "该项目由 SpaceXSI 旗下 Grok 的 AI 图像与视频生成部门 Grok Imagine、AI 电影工作室 Wonder Studios，以及 AI 短片项目 Glumlot 导演德夫・沃克（Dev Walker）联合制作。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/050/019.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-30T12:47:40+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "OpenAI 押注的 1X NEO 机器人终于交付，但首批用户仅限团队亲友",
+    "summary": "IT之家 12 月 30 日消息，获得 OpenAI 投资的人形机器人初创公司 1X 已开始交付其家用机器人 NEO，不过首批用户并非普通消费者，而是公司团队成员的亲友。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/050/017.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-30T12:41:28+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Cooling"
+    ],
+    "title": "Frore 发布 AirJet Mini G3 固态主动散热芯片，解热能力提升 1/3",
+    "summary": "AirJet Mini G3 在相同尺寸、质量、功耗、噪声下 将总散热能力从二代的 7.5W 提升至 10W ，同时 背压从 1,750 Pa 增至 2,000 Pa ，这意味其在相同安装环境下支持更高性能释放，为无风扇紧凑型系统带来更优秀的持续表现。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/050/015.htm"
+   },
+   {
+    "region": "Global",
+    "published": "2026-12-30T12:40:00+00:00",
+    "source": "Tom’s Hardware",
+    "tags": [
+     "Chips",
+     "AI/DC"
+    ],
+    "title": "Broadcom's upcoming AI chip packages to consume 3,000W — AI XPUs pack 6,000 mm² of stacked silicon and 12 HBM stacks, Frore's multistage LiquidJet coldplates step in to cool extreme hotspots",
+    "summary": "However, such accelerators require exotic cooling, so Broadcom teamed up with Frore Systems to develop custom LiquidJet coldplates that are designed to remove up to 3,000W of heat from Broadcom's next…",
+    "evidence_type": "publisher_feed_content",
+    "url": "https://www.tomshardware.com/pc-components/liquid-cooling/broadcoms-upcoming-ai-chip-packages-to-consume-3-000w-ai-xpus-pack-6-000-mm2-of-stacked-silicon-and-12-hbm-stacks-frores-multistage-liquidjet-coldplates-step-in-to-cool-extreme-hotspots"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-30T12:37:29+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "男子凌晨落水京杭大运河，苏州民警用“水上机器人”成功施救",
+    "summary": "开发区派出所民警李昊泽带领辅警赶赴现场，协调过往船只避让，并启动水上救援机器人施救。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/050/014.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-30T12:20:23+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "联想 AI 主机 P7 正式版开售：80GB 内存、至高可运行 125B MoE 大模型，19999 元",
+    "summary": "联想 AI 主机 P7 采用此芯 P1 SoC（12 核 Arm v9.2 CPU、45TOPS）+ 后摩 M50 dNPU（160 TOPS INT8）的异构 AI 计算架构，实现 INT4/INT8 混合精度量化推理，基准测试精度达到 BF16 全精度的 98.3%，Decode 速度平均约 15~50 Token/s。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/050/011.htm"
+   },
+   {
+    "region": "Global",
+    "published": "2026-12-30T12:00:00+00:00",
+    "source": "Tom’s Hardware",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "Modder uses two RTX 5090 cards in 'SLI' to nearly top the 3DMark Fire Strike Extreme leaderboards — modded setup leverages a pair of GPUs for a world first",
+    "summary": "Gamers active around 2010 might remember all the hubbub about building machines with two GPUs, in setups called SLI or CrossFireX, depending on whether they used Nvidia or AMD graphics cards.",
+    "evidence_type": "publisher_feed_content",
+    "url": "https://www.tomshardware.com/pc-components/gpus/modder-uses-two-rtx-5090-cards-in-sli-to-nearly-top-the-3dmark-fire-strike-extreme-leaderboards-modded-setup-leverages-a-pair-of-gpus-for-a-world-first"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-30T11:52:50+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Space"
+    ],
+    "title": "SpaceX 拟建 605 颗卫星“月链”通信网络，马斯克称月球文明离不开互联网与 GPS",
+    "summary": "IT之家 12 月 30 日消息，美国太空探索技术公司 SpaceX 于 28 日向美国联邦通信委员会提出申请，拟发射 605 颗卫星， 搭建名为“月链”（Lunarlink）的月球通信网络 。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/050/006.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-30T11:48:20+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Robotics",
+     "AI/DC"
+    ],
+    "title": "美国车商遇上“AI 砍价王”：大批智能体代客询价，经销商拟开发“反机器人”工具应对",
+    "summary": "相对的，这一趋势也让部分经销商开始寻求应对方案，开发能够识别 AI 询价的“反机器人”识别工具。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/050/004.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-30T11:37:53+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "特斯拉 Robotaxi 车队累计自动驾驶里程突破 2000 万英里，27 天实现翻倍",
+    "summary": "作为对比，特斯拉今年 10 月公布的 Robotaxi 安全报告显示，截至 10 月 18 日，其车队累计自动驾驶里程为 311.25 万英里。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/050/002.htm"
+   },
+   {
+    "region": "Global",
+    "published": "2026-12-30T11:30:00+00:00",
+    "source": "Tom’s Hardware",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "Residents sue Vantage Data Centers under federal racketeering laws over noisy onsite gas turbines — 59-page complaint alleges firm hid 40+ diesel generators and eight gas turbines",
+    "summary": "Following OpenAI and Georgia county leaders being hit with a RICO lawsuit, another data center is facing a potential class-action case that invokes the same statute.",
+    "evidence_type": "publisher_feed_content",
+    "url": "https://www.tomshardware.com/tech-industry/data-centers/residents-of-virginia-suburb-sue-vantage-data-centers-for-noisy-gas-turbines-plaintiffs-invoke-federal-rico-laws-claim-pattern-of-deception"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-30T11:16:50+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "OpenAI 董事长布雷特：AI 将取代一线电销岗位，单通电话成本可降两个数量级",
+    "summary": "IT之家 12 月 30 日消息，据《商业内幕》（Business Insider）北京时间 12 月 30 日报道，OpenAI 董事长兼初创公司 Sierra 联合创始人布雷特・泰勒（Bret Taylor）表示，企业未来可以保留核心销售团队，同时将与潜在客户的首次对话交由 AI 处理，这可能会消除对一线销售开发（SDR）人员的需求。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/049/999.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-30T11:10:31+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "中国科学院研发自进化元求解器：引入 AI 大语言模型智能体自主设计和优化算法，用一套算法解决多个问题",
+    "summary": "IT之家 12 月 30 日消息，据新华社今日报道，中国科学院软件研究所团队自主研发出自进化元求解器 Yuan-Solver，通过大语言模型智能体自主设计算法、优化求解器，实现不同类型约束与优化问题的协同求解。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/049/998.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-30T10:52:56+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "雷军宣布小米计划近期全面开源 Xiaomi-Robotics-2，号称国内首个“真实场景开箱即用”具身模型",
+    "summary": "IT之家 12 月 30 日消息， 小米今天正式发布新一代通用机器人基座模型 Xiaomi-Robotics-2 ，号称国内首个“真实场景开箱即用”具身模型。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/049/986.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-30T10:13:19+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "AI 出手又圆一梦：华为 Mate 40 Pro 手机成功用上鸿蒙 HarmonyOS 7 系统",
+    "summary": "IT之家 12 月 30 日消息，据博主 @小白测评 分享，在 AI 的辅助下， 他成功让华为 Mate 40 Pro 手机用上了 鸿蒙 HarmonyOS 7 系统 。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/049/979.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-30T09:56:50+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "韩国启动前沿 AI 开发计划，将投入逾 9 万亿韩元挑战 10 万亿参数模型",
+    "summary": "IT之家 12 月 30 日消息，据韩联社韩国时间 12 月 30 日报道，为追赶美国和中国的前沿人工智能（AI）技术， 韩国政府将携手民间力量投入逾 9 万亿韩元（IT之家注：现汇率约合 449.91 亿元人民币），启动自主前沿 AI（Frontier AI）开发计划 。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/049/956.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-30T09:20:02+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "AI 挑战“数学大统一理论”：约 1800 万行代码、近 100GB 的“神级证明”空降开源社区",
+    "summary": "IT之家 12 月 30 日消息，《科学美国人》12 月 29 日报道，一名匿名 GitHub 用户借助人工智能（AI）， 公开了一份包含约 1,800 万行代码的数学研究成果，声称证明朗兰兹纲领（Langlands program）的大部分内容。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/049/914.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-30T09:16:37+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "消息称意大利因担忧算力需求有限放弃投标欧盟 AI 超级工厂补贴",
+    "summary": "欧盟委员会今年 7 月末宣布将通过欧盟和成员国政府向 7 座 AI 超级工厂数据中心提供合计 100 亿欧元 （IT之家注：现汇率约合 711.43 亿元人民币） 的补贴。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/049/913.htm"
+   },
    {
     "region": "CN",
     "published": "2026-12-30T08:34:55+00:00",
@@ -275,230 +493,73 @@
     "summary": "IT之家 12 月 30 日消息，科技媒体 XDA-Developers 昨日（12 月 29 日）发布博文， 在 Anthropic 因 Claude Desktop 的隐私争议陷入舆论风波之际 ，OpenAI 选择公开“补刀”。",
     "evidence_type": "article_excerpt",
     "url": "https://www.ithome.com/1/049/476.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-30T01:40:57+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "AI 魔法对轰：企业用 AI 折磨消费者，人类客服被用户 AI 逼疯",
-    "summary": "报道称 OpenAI 的 dots、SpaceX 旗下的 Grok Bot、Meta 的 Muse 等个人 AI 智能体涌现，其月费低至 20 美元 （IT之家注：现汇率约合 133.6 元人民币） ，可以代用户申请退款、预订旅行、与有线电视公司讨价还价。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/049/472.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-30T01:28:01+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "只靠 AI 和常规 CT 扫描，牛津大学新发明有望提前数年预警心脏病发作风险",
-    "summary": "IT之家 12 月 30 日消息，当地时间 29 日，据英国《卫报》报道，牛津大学科学家开发出一款简单的 AI 工具，仅凭常规 CT 扫描就能发现隐藏的心脏炎症，有望在心脏病发作前数年就识别出这一隐患。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/049/469.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-30T01:25:47+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "AI 降本增效已烧到最高管理层：澳洲一公司宣布 CEO 离职，AI 顶上",
-    "summary": "IT之家 12 月 30 日消息，科技媒体 Business Insider 昨日（12 月 29 日）发布博文，报道称澳大利亚投资机构 Scalare Partners 在 CEO 离职后决定暂不补位， 交由 AI 辅助 4 位合伙人分担其职责。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/049/468.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-30T00:55:54+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "本地 AI 算力暴涨 492.31%：英特尔 Nova Lake 迎史诗级 NPU 升级，支持 50MHz 逐级超频微调",
-    "summary": "IT之家援引推文介绍，NPU 6 配备 4 个计算单元，多数单元的运行频率为 2.35 GHz，INT8 算力最高可达 77 TOPS。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/049/461.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-30T00:05:15+00:00",
-    "source": "IT之家",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "三星打破子公司 20 年铁饭碗，首次引入外部强援研发超级“内存挑拣机器人”",
-    "summary": "IT之家注：内存测试分选机（Memory Test Handler）是半导体后道测试环节的自动化设备，负责搬运封装好的内存芯片，并把芯片连接到测试机上，再按测试结果分拣。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/049/456.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-29T23:34:02+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "谷歌承认旗下两款最强 Gemini 4 AI 模型被盗，曝 FBI 介入调查",
-    "summary": "越来越多的不法分子盯上 AI 模型开发商，试图攻入内部系统， 获取尚未发布的模型 。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/049/450.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-29T23:31:46+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "马斯克、奥尔特曼、阿莫迪等五大 AI 巨头掌门人明年 2 月赴美国国会，就 AI 安全问题作证",
-    "summary": "IT之家 12 月 30 日消息，据彭博社报道，OpenAI、Anthropic、Alphabet、Meta 和 SpaceX 五家科技与 AI 企业的 CEO，将在 2027 年 2 月 9 日出席美国众议院听证会， 就 AI 技术安全问题作证 。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/049/449.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-29T23:29:26+00:00",
-    "source": "IT之家",
-    "tags": [
-     "Chips",
-     "AI/DC"
-    ],
-    "title": "IT早报 1230：2027 国补政策公布家电手机燃油车退出；96GB 显存摩尔线程 MTT S180 显卡发布；日媒称中国 AI 向华为半导体集结；美国涉军名单移除长鑫存储...",
-    "summary": ">> 查看详情 《日经中文网》12 月 29 日发布，报道称 DeepSeek 等中国 AI 企业正围绕华为半导体深化合作，通过技术共享等方式抱团，以应对美国管制。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/049/448.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-29T23:22:37+00:00",
-    "source": "IT之家",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "何小鹏：三到四年后，小鹏人形机器人业务将比汽车更赚钱",
-    "summary": "何小鹏以导航、避障和 AI 计算等能力为例说：“实际上， 75% 的汽车技术都能用在人形机器人上。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/049/446.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-29T23:19:29+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "Meta 首席 AI 官汪滔被曝私下称“人类太蠢了”，本人回应称部分言论遭断章取义",
-    "summary": "IT之家 12 月 30 日消息，据《纽约时报》今日报道，Meta 首席 AI 官汪滔最近在美国加州出席一场闭门大会，部分言论引发争议。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/049/445.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-29T23:03:39+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "谷歌 AI 芯片产量明年或将追平英伟达，消息称 Meta 已同意大笔 TPU 算力订单",
-    "summary": "IT之家 12 月 30 日消息，据路透社今天报道，两名知情人士透露，谷歌正扩大自研 AI 芯片的对外销售规模，不再局限于自家数据中心。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/049/442.htm"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-29T20:49:42+00:00",
-    "source": "Tom’s Hardware",
-    "tags": [
-     "Space",
-     "AI/DC"
-    ],
-    "title": "Elon Musk denies that SpaceXSI gets discounts from Nvidia on AI hardware — ‘We’re paying the same price as everyone else’, says CEO, but doesn't address other possible perks",
-    "summary": "Even though Musk said that SpaceXSI is not getting a discount on Nvidia AI chips, pricing isn’t the only advantage that Nvidia could offer, as the New York Times article notes.",
-    "evidence_type": "publisher_feed_content",
-    "url": "https://www.tomshardware.com/tech-industry/data-centers/elon-musk-denies-that-spacexsi-gets-discounts-from-nvidia-on-ai-hardware-were-paying-the-same-price-as-everyone-else-says-ceo-but-doesnt-address-other-possible-perks"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-29T19:59:46+00:00",
-    "source": "Tom’s Hardware",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "Moore Threads S180 graphics card touts RTX 5080-class performance with 96GB of VRAM — new high-end Chinese GPU promises to do it all for gaming and local AI",
-    "summary": "It pairs a 96GB of VRAM, the most available from a consumer graphics card, with a multi-die GPU built on the company’s Huagang architecture, and its theoretical performance takes aim at Nvidia’s GeFor…",
-    "evidence_type": "publisher_feed_content",
-    "url": "https://www.tomshardware.com/pc-components/gpus/moore-threads-s180-graphics-card-touts-rtx-5080-class-performance-with-96gb-of-vram-new-high-end-chinese-gpu-promises-to-do-it-all-for-gaming-and-local-ai"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-29T16:06:35+00:00",
-    "source": "Tom’s Hardware",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "Soaring PC hardware prices fuel workplace GPU, RAM, and SSD hardware theft in South Korea",
-    "summary": "Thieves in South Korea are increasingly targeting used PC components , and even stealing SSDs, GPUs, and memory from machines on the factory floor, reports DigiTimes .",
-    "evidence_type": "publisher_feed_content",
-    "url": "https://www.tomshardware.com/pc-components/ram/soaring-pc-hardware-prices-fuel-workplace-gpu-ram-and-ssd-hardware-theft-in-south-korea-usd128-000-sk-hynix-ram-heist-stolen-battery-plant-ssds-and-warehouse-gpu-theft-detailed"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-29T15:59:42+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "华为 MatePad Pro 13.2 2023 等平板获 HarmonyOS 7.0.0.130 升级，实装 AI 快捷栏等功能",
-    "summary": "IT之家 12 月 29 日消息，华为 MatePad Pro 13.2 2023 等旧款平板现已开启 鸿蒙 HarmonyOS 7.0.0.130 SP6 版本升级，带来了 AI 快捷栏，同时还新增小艺帮记跨端同步、笔记胶带、文件标签、轮班制闹钟等功能。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/049/437.htm"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-29T15:30:19+00:00",
-    "source": "Tom’s Hardware",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "Premium Build: Atlas’ Eyrie – building a boutique home server with consumer components",
-    "summary": "You’ve probably heard the term ‘servers are like utilities,’ and in a way, that’s entirely true – whack together a bunch of parts, find the cheapest fans possible, and shove it in a place where you…",
-    "evidence_type": "publisher_feed_content",
-    "url": "https://www.tomshardware.com/desktops/pc-building/premium-build-atlas-eyrie-building-a-boutique-home-server-with-consumer-components"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-29T14:56:05+00:00",
-    "source": "IT之家",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "元点机器人官宣达成全球首个 5000 台消费级人形机器人量产交付",
-    "summary": "该机器人高度约 38.1cm，起售价 2,899 美元 （IT之家注：现汇率约合 19,399 元人民币；国内 M1 家庭版现价 10,999 元） ，定位为家庭陪伴设备。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/049/430.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-29T14:43:03+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "韩国警方破获利用 AI 参与美国大学入学考试作弊案，30 人被移送检方",
-    "summary": "IT之家 12 月 29 日消息，据韩国《朝鲜日报》（Chosun Ilbo）当地时间 12 月 29 日报道，韩国警方已逮捕并将 30 名涉嫌在美国大学入学考试中进行有组织作弊的人员移送检方，涉案人员包括留学机构院长、中间人、考生及家长。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/049/427.htm"
    }
   ]
  },
  "robotics_news": {
   "count": 15,
   "items": [
+   {
+    "region": "CN",
+    "published": "2026-12-30T12:47:40+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "OpenAI 押注的 1X NEO 机器人终于交付，但首批用户仅限团队亲友",
+    "summary": "IT之家 12 月 30 日消息，获得 OpenAI 投资的人形机器人初创公司 1X 已开始交付其家用机器人 NEO，不过首批用户并非普通消费者，而是公司团队成员的亲友。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/050/017.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-30T12:37:29+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "男子凌晨落水京杭大运河，苏州民警用“水上机器人”成功施救",
+    "summary": "开发区派出所民警李昊泽带领辅警赶赴现场，协调过往船只避让，并启动水上救援机器人施救。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/050/014.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-30T11:48:20+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Robotics",
+     "AI/DC"
+    ],
+    "title": "美国车商遇上“AI 砍价王”：大批智能体代客询价，经销商拟开发“反机器人”工具应对",
+    "summary": "相对的，这一趋势也让部分经销商开始寻求应对方案，开发能够识别 AI 询价的“反机器人”识别工具。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/050/004.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-30T11:37:53+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "特斯拉 Robotaxi 车队累计自动驾驶里程突破 2000 万英里，27 天实现翻倍",
+    "summary": "作为对比，特斯拉今年 10 月公布的 Robotaxi 安全报告显示，截至 10 月 18 日，其车队累计自动驾驶里程为 311.25 万英里。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/050/002.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-30T10:52:56+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "雷军宣布小米计划近期全面开源 Xiaomi-Robotics-2，号称国内首个“真实场景开箱即用”具身模型",
+    "summary": "IT之家 12 月 30 日消息， 小米今天正式发布新一代通用机器人基座模型 Xiaomi-Robotics-2 ，号称国内首个“真实场景开箱即用”具身模型。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/049/986.htm"
+   },
    {
     "region": "CN",
     "published": "2026-12-30T06:18:54+00:00",
@@ -620,68 +681,11 @@
     "summary": "IT之家 12 月 29 日消息，据韩联社于韩国标准时间 12 月 29 日报道，在国际安全标准尚未正式出台之际，韩国政府已率先推出人形机器人相关安全规范。",
     "evidence_type": "article_excerpt",
     "url": "https://www.ithome.com/1/049/105.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-29T07:01:19+00:00",
-    "source": "IT之家",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "智元超拟人高阶智能机器人 NORA 首秀：能跳舞下腰，超 30 种微表情",
-    "summary": "IT之家 12 月 29 日消息，智元超拟人高阶智能机器人 NORA 今日正式发布，概念版首次亮相， 商用版预计 2027 年推出 。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/049/102.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-29T04:13:43+00:00",
-    "source": "IT之家",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "MTT E300 装入人形机器人，摩尔线程推出具身智能全栈平台 MT LambdaX",
-    "summary": "发布会现场， 搭载 MTT E300 AI 模组 的人形机器人登台互动。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/049/001.htm"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-30T08:41:00+00:00",
-    "source": "Global Times",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "Chinese consumer-grade humanoid robot hits 5,000-unit production milestone",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAzT3hjd3BvRE8wTC1Bb2sxanBoVVhzTVRkTUtVeE5oQVBqUTdSU2gtREg0dFNxejJLaVlFbHdKMEk5SXpQY0dCNFZkcWR2VEgzbms0bzIwTWdvVjRsM3RGd19B?oc=5"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-30T07:41:31+00:00",
-    "source": "Instagram",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "Kerala-based robotics startup iHub Robotics has deployed its DAKSHA Gen-2 industrial humanoid robot at a manufacturing multinational in Germany, marking a step towards taking its India-developed robotics technology to international factory floors. The start",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5EdFROeHpaWGV2dU1nVWwzS3JsUUFvclZ6NG9YQWRvNi1WLUZSRWxSa3JvQ3I1WUMwWjNxWklsV2pBMDdYSEYyX0dhak5yV0llTmRobWlB?oc=5"
-   },
-   {
-    "region": "JP",
-    "published": "2026-12-30T06:43:04+00:00",
-    "source": "Korea.net",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "政府、ヒューマノイドロボットの安全指針を策定",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE41LWgzLURDVWJIWEQ1d3NsREp5RDY1al9uc0VtT1lIc2dURm10R19ncVVDcXFQOTF0OTBjdUQtWVd0ekFoTWRmWkIxZnJMZzZzSTByVnpWUEdKMGdrcWF4aWhGdDdPb2NGS194YXJMWHl3WU13QVE?oc=5"
    }
   ]
  },
  "industry_primary": {
-  "collected_utc": "2026-12-30T08:44:16+00:00",
+  "collected_utc": "2026-12-30T12:44:14+00:00",
   "items": [
    {
     "source": "KR-DART",
@@ -928,7 +932,7 @@
   "summary": {}
  },
  "ai_ir": {
-  "checked_utc": "2026-12-30T02:06:00+00:00",
+  "checked_utc": "2026-12-30T09:37:45+00:00",
   "status_counts": {
    "behind": 21,
    "unverified": 1
