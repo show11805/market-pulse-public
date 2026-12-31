@@ -1,17 +1,102 @@
 {
  "version": 1,
- "generated_utc": "2026-12-31T09:18:51+00:00",
+ "generated_utc": "2026-12-31T13:18:27+00:00",
  "window_hours": 40,
  "global_news": {
-  "collected_utc": "2026-12-31T09:18:19+00:00",
-  "window_total": 327,
+  "collected_utc": "2026-12-31T13:18:02+00:00",
+  "window_total": 347,
   "evidence_counts": {
-   "article_excerpt": 596,
-   "headline_only": 3113,
-   "publisher_feed_content": 179,
+   "publisher_feed_content": 183,
+   "headline_only": 3145,
+   "article_excerpt": 599,
    "publisher_abstract": 44
   },
   "items": [
+   {
+    "region": "Global",
+    "published": "2026-12-31T13:00:00+00:00",
+    "source": "Tom’s Hardware",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "Budget GTX 1650 unlocked to full RTX 2070 core count via USB tool — salvaged TU106 GPU hits up to 3.5X the performance in Cyberpunk 2077 with DLSS, 1.4X without",
+    "summary": "This user's specific revision of the GeForce GTX 1650 employs the TU106 chip, the same one that powers the GeForce RTX 2070 , and so after the unlock, the CUDA core count of the card rose…",
+    "evidence_type": "publisher_feed_content",
+    "url": "https://www.tomshardware.com/pc-components/gpus/gtx-1650-owner-unlocks-full-rtx-2070-core-count-from-salvaged-tu106-silicon-on-budget-card-software-tool-takes-card-from-896-to-2-304-cuda-cores-and-wakes-up-dormant-tensor-cores"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-31T12:59:32+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "只改一个词结果就反转，AI 文本检测工具 Pangram 翻车",
+    "summary": "Pangram 最初将原帖判定为 100% AI 生成； 但只要把文中两处“Claude”都替换成“Chrome”，Pangram 就立刻将其改判为 100% 人类撰写 ；若再替换成“ChatGPT”，结果又会重新跳回 AI 生成。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/050/651.htm"
+   },
+   {
+    "region": "Global",
+    "published": "2026-12-31T12:44:28+00:00",
+    "source": "Tom’s Hardware",
+    "tags": [
+     "Chips",
+     "AI/DC"
+    ],
+    "title": "Smuggling operation sets fire to data center as part of ploy to move Nvidia AI chips into China — chips allegedly sold at a 50% markup, fire erases paper trail",
+    "summary": "According to The Information , a seller approached two chip smugglers in China, offering them Nvidia servers located in South Korea.",
+    "evidence_type": "publisher_feed_content",
+    "url": "https://www.tomshardware.com/tech-industry/data-centers/smuggling-operation-sets-fire-to-data-center-as-part-of-ploy-to-move-nvidia-ai-chips-into-china-chips-allegedly-sold-at-a-50-percent-markup-fire-erases-paper-trail"
+   },
+   {
+    "region": "Global",
+    "published": "2026-12-31T12:40:00+00:00",
+    "source": "Tom’s Hardware",
+    "tags": [
+     "Chips"
+    ],
+    "title": "Silver smuggling seizures surge 7X in Hong Kong — semiconductor and electronics industries drive demand for precious metal",
+    "summary": "While silver is hardly a widely used material in front-end semiconductor production, the precious metal has numerous applications in semiconductor assembly due to its excellent electrical and thermal …",
+    "evidence_type": "publisher_feed_content",
+    "url": "https://www.tomshardware.com/tech-industry/semiconductors/silver-smuggling-seizures-surge-7x-in-hong-kong-semiconductor-and-electronics-industries-drive-demand-for-precious-metal"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-31T11:03:31+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Chips"
+    ],
+    "title": "时创意推出 M.2 固态硬盘 C11000：DRAM-less 方案，11GB/s 顺序读取",
+    "summary": "这一主流级产品采用 DRAM-less 架构，支持 PCIe Gen5 ×4 接口， 可提供至高 11GB/s 顺序读取性能 。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/050/597.htm"
+   },
+   {
+    "region": "Global",
+    "published": "2026-12-31T11:00:00+00:00",
+    "source": "Tom’s Hardware",
+    "tags": [
+     "Space"
+    ],
+    "title": "Elon Musk's SpaceX reveals 605-satellite Lunarlink constellation to bring high-speed internet to the Moon",
+    "summary": "SpaceX says that it would use radio frequency links for telemetry, tracking, and control (TT&C) and to deliver user service, but it will primarily use optical links to connect the Lunarlink constellat…",
+    "evidence_type": "publisher_feed_content",
+    "url": "https://www.tomshardware.com/tech-industry/space/elon-musks-spacex-reveals-605-satellite-lunarlink-constellation-to-bring-high-speed-internet-to-the-moon-lunar-satellite-constellation-would-connect-to-starlink-using-optical-links"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-31T09:16:42+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Cooling"
+    ],
+    "title": "TRYX 推出 NOVA 360 ARGB 液冷：320W 解热，3.95\" 720p 方屏，699 元",
+    "summary": "IT之家 12 月 31 日消息，PC DIY 硬件制造商 TRYX（创氪星系）昨日推出了处理器液冷散热器新品 NOVA 360 ARGB。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/050/495.htm"
+   },
    {
     "region": "CN",
     "published": "2026-12-31T09:05:04+00:00",
@@ -411,91 +496,6 @@
     "summary": "@ayro0x 称，GPT-6.3 Astra 分析了 MH370 与国际海事卫星组织（Inmarsat）卫星之间的 7 次握手数据，利用留尼汪岛发现的飞机襟副翼残骸上附着的藤壶壳体温度信息，反向推演长达 3700 公里的残骸漂流路径，并结合水下声学信号和无线电传播异常数据进行交叉分析。",
     "evidence_type": "article_excerpt",
     "url": "https://www.ithome.com/1/050/058.htm"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-30T15:08:53+00:00",
-    "source": "Tom’s Hardware",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "AI researcher claims to have ‘completely solved’ the KV cache problem with 10x savings",
-    "summary": "Model designers already find ways to get the KV cache to store far less than the baseline because high-bandwidth memory (HBM), the stacked memory beside an AI GPU, is scarce and expensive.",
-    "evidence_type": "publisher_feed_content",
-    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-researcher-claims-to-have-completely-solved-the-kv-cache-problem-with-10x-savings-lastkvs-memory-cut-is-conditionally-valid-but-the-post-follows-a-trend-of-hype"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-30T13:34:09+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "最高法：人工智能系统不能作为专利法意义上的发明人",
-    "summary": "IT之家 12 月 30 日消息，最高人民法院知识产权法庭今日发文，称人工智能系统不能作为专利法意义上的发明人。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/050/031.htm"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-30T13:20:00+00:00",
-    "source": "Tom’s Hardware",
-    "tags": [
-     "Chips"
-    ],
-    "title": "China's Innosilicon demos shipping DRAM-on-Logic chip with 32 TB/s of bandwidth, matches 16 stacks of HBM4 — mystery client and application kept under wraps",
-    "summary": "And indeed, Innosilicon, a China-based developer of semiconductor IP and various processors, demonstrated what appears to be one of the industry's first commercial implementations of DRAM-on-Logic (Do…",
-    "evidence_type": "publisher_feed_content",
-    "url": "https://www.tomshardware.com/pc-components/dram/chinas-innosilicon-demos-shipping-dram-on-logic-chip-with-32-tb-s-of-bandwidth-matches-16-stacks-of-hbm4-mystery-client-and-application-kept-under-wraps"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-30T13:14:12+00:00",
-    "source": "IT之家",
-    "tags": [
-     "Robotics",
-     "AI/DC"
-    ],
-    "title": "微软 AI 掌舵者苏莱曼预测超级智能有望在 2027 年底前出现、明年有超 10 万台人形机器人出货，大多数在中国制造",
-    "summary": "IT之家 12 月 30 日消息，微软 AI 负责人穆斯塔法 · 苏莱曼（Mustafa Suleyman）今日发文，阐述了他对于 2027 年人工智能发展的 15 项预测。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/050/027.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-30T13:10:28+00:00",
-    "source": "IT之家",
-    "tags": [
-     "Chips"
-    ],
-    "title": "消息称三星向苹果提出移动 DRAM 涨价约 30%，对方已接受",
-    "summary": "群智咨询解释称：“随着存储厂商集中扩产服务器 DRAM，移动 DRAM 供应日趋紧张， 据悉三星电子已向苹果提出约 30% 的供货涨价要求，苹果亦已接受 。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/050/025.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-30T12:53:14+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "马斯克又“画饼”？承诺年内推出的 AI 版《奥德赛》悬了",
-    "summary": "该项目由 SpaceXSI 旗下 Grok 的 AI 图像与视频生成部门 Grok Imagine、AI 电影工作室 Wonder Studios，以及 AI 短片项目 Glumlot 导演德夫・沃克（Dev Walker）联合制作。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/050/019.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-30T12:47:40+00:00",
-    "source": "IT之家",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "OpenAI 押注的 1X NEO 机器人终于交付，但首批用户仅限团队亲友",
-    "summary": "IT之家 12 月 30 日消息，获得 OpenAI 投资的人形机器人初创公司 1X 已开始交付其家用机器人 NEO，不过首批用户并非普通消费者，而是公司团队成员的亲友。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/050/017.htm"
    }
   ]
  },
@@ -686,8 +686,112 @@
   ]
  },
  "industry_primary": {
-  "collected_utc": "2026-12-31T08:44:15+00:00",
+  "collected_utc": "2026-12-31T12:44:16+00:00",
   "items": [
+   {
+    "source": "CN-CNINFO",
+    "region": null,
+    "company": null,
+    "date": "2026-12-31",
+    "title": "H股公告-翌日披露報表",
+    "signals": {},
+    "url": "https://static.cninfo.com.cn/finalpage/2026-12-31/1225765416.PDF"
+   },
+   {
+    "source": "CN-CNINFO",
+    "region": null,
+    "company": null,
+    "date": "2026-12-31",
+    "title": "第四届董事会第二十四次会议决议公告",
+    "signals": {
+     "results": 1
+    },
+    "url": "https://static.cninfo.com.cn/finalpage/2026-12-31/1225761195.PDF"
+   },
+   {
+    "source": "CN-CNINFO",
+    "region": null,
+    "company": null,
+    "date": "2026-12-31",
+    "title": "国泰海通证券股份有限公司、中航证券有限公司关于深南电路股份有限公司使用部分闲置募集资金进行现金管理并以协定存款方式存放募集资金的核查意见",
+    "signals": {
+     "results": 1
+    },
+    "url": "https://static.cninfo.com.cn/finalpage/2026-12-31/1225761194.PDF"
+   },
+   {
+    "source": "CN-CNINFO",
+    "region": null,
+    "company": null,
+    "date": "2026-12-31",
+    "title": "北京市嘉源律师事务所关于深南电路股份有限公司A股限制性股票激励计划（第二期）回购注销部分限制性股票的法律意见书",
+    "signals": {},
+    "url": "https://static.cninfo.com.cn/finalpage/2026-12-31/1225761200.PDF"
+   },
+   {
+    "source": "CN-CNINFO",
+    "region": null,
+    "company": null,
+    "date": "2026-12-31",
+    "title": "关于开展外汇衍生品套期保值业务的可行性分析报告",
+    "signals": {
+     "results": 0
+    },
+    "url": "https://static.cninfo.com.cn/finalpage/2026-12-31/1225761197.PDF"
+   },
+   {
+    "source": "CN-CNINFO",
+    "region": null,
+    "company": null,
+    "date": "2026-12-31",
+    "title": "关于开展外汇衍生品套期保值业务的公告",
+    "signals": {
+     "results": 2
+    },
+    "url": "https://static.cninfo.com.cn/finalpage/2026-12-31/1225761196.PDF"
+   },
+   {
+    "source": "CN-CNINFO",
+    "region": null,
+    "company": null,
+    "date": "2026-12-31",
+    "title": "关于回购注销限制性股票激励计划（第二期）部分限制性股票的公告",
+    "signals": {
+     "results": 2
+    },
+    "url": "https://static.cninfo.com.cn/finalpage/2026-12-31/1225761199.PDF"
+   },
+   {
+    "source": "CN-CNINFO",
+    "region": null,
+    "company": null,
+    "date": "2026-12-31",
+    "title": "关于使用部分闲置募集资金进行现金管理并以协定存款方式存放募集资金的公告",
+    "signals": {
+     "results": 1
+    },
+    "url": "https://static.cninfo.com.cn/finalpage/2026-12-31/1225761193.PDF"
+   },
+   {
+    "source": "CN-CNINFO",
+    "region": null,
+    "company": null,
+    "date": "2026-12-31",
+    "title": "关于2027年日常关联交易预计的公告",
+    "signals": {},
+    "url": "https://static.cninfo.com.cn/finalpage/2026-12-31/1225761198.PDF"
+   },
+   {
+    "source": "CN-CNINFO",
+    "region": null,
+    "company": null,
+    "date": "2026-12-31",
+    "title": "浙江华正新材料股份有限公司关于股份回购实施结果暨股份变动的公告",
+    "signals": {
+     "results": 1
+    },
+    "url": "https://static.cninfo.com.cn/finalpage/2026-12-31/1225760315.PDF"
+   },
    {
     "source": "KR-DART",
     "region": null,
@@ -709,6 +813,109 @@
      "orders": 0
     },
     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230800811"
+   },
+   {
+    "source": "CN-CNINFO",
+    "region": null,
+    "company": null,
+    "date": "2026-12-30",
+    "title": "H股公告-翌日披露報表",
+    "signals": {},
+    "url": "https://static.cninfo.com.cn/finalpage/2026-12-30/1225760996.PDF"
+   },
+   {
+    "source": "CN-CNINFO",
+    "region": null,
+    "company": null,
+    "date": "2026-12-30",
+    "title": "生益科技第十一届董事会第二十五次会议决议公告",
+    "signals": {
+     "capacity": 1
+    },
+    "url": "https://static.cninfo.com.cn/finalpage/2026-12-30/1225755895.PDF"
+   },
+   {
+    "source": "CN-CNINFO",
+    "region": null,
+    "company": null,
+    "date": "2026-12-30",
+    "title": "生益科技关于苏州生益科技有限公司投资建设科创东区第二工厂项目的公告",
+    "signals": {
+     "results": 1,
+     "capacity": 2
+    },
+    "url": "https://static.cninfo.com.cn/finalpage/2026-12-30/1225755894.PDF"
+   },
+   {
+    "source": "CN-CNINFO",
+    "region": null,
+    "company": null,
+    "date": "2026-12-30",
+    "title": "生益科技关于召开2027年第一次临时股东会的通知",
+    "signals": {},
+    "url": "https://static.cninfo.com.cn/finalpage/2026-12-30/1225755888.PDF"
+   },
+   {
+    "source": "CN-CNINFO",
+    "region": null,
+    "company": null,
+    "date": "2026-12-30",
+    "title": "生益科技2027年第一次临时股东会会议资料",
+    "signals": {
+     "capacity": 5
+    },
+    "url": "https://static.cninfo.com.cn/finalpage/2026-12-30/1225755885.PDF"
+   },
+   {
+    "source": "CN-CNINFO",
+    "region": null,
+    "company": null,
+    "date": "2026-12-30",
+    "title": "投资者关系活动记录表",
+    "signals": {
+     "capacity": 1,
+     "results": 1,
+     "orders": 2
+    },
+    "url": "https://static.cninfo.com.cn/finalpage/2026-12-30/1225753299.PDF"
+   },
+   {
+    "source": "CN-CNINFO",
+    "region": null,
+    "company": null,
+    "date": "2026-12-30",
+    "title": "关于为控股子公司提供担保的进展公告",
+    "signals": {},
+    "url": "https://static.cninfo.com.cn/finalpage/2026-12-30/1225753298.PDF"
+   },
+   {
+    "source": "CN-CNINFO",
+    "region": null,
+    "company": null,
+    "date": "2026-12-30",
+    "title": "国泰海通证券股份有限公司关于苏州东山精密制造股份有限公司2026年度持续督导培训情况报告",
+    "signals": {
+     "results": 0
+    },
+    "url": "https://static.cninfo.com.cn/finalpage/2026-12-30/1225754656.PDF"
+   },
+   {
+    "source": "CN-CNINFO",
+    "region": null,
+    "company": null,
+    "date": "2026-12-30",
+    "title": "2026年度第四次临时股东会法律意见书",
+    "signals": {},
+    "url": "https://static.cninfo.com.cn/finalpage/2026-12-30/1225754655.PDF"
+   },
+   {
+    "source": "CN-CNINFO",
+    "region": null,
+    "company": null,
+    "date": "2026-12-30",
+    "title": "2026年度第四次临时股东会决议公告",
+    "signals": {},
+    "url": "https://static.cninfo.com.cn/finalpage/2026-12-30/1225754654.PDF"
    },
    {
     "source": "KR-IR",
@@ -736,194 +943,6 @@
     "title": "AI로 해법을 찾는 실무형 개발자로의 성장… SSAFY 15기 수료생들을 만나다",
     "signals": {},
     "url": "https://news.samsung.com/kr/ai%eb%a1%9c-%ed%95%b4%eb%b2%95%ec%9d%84-%ec%b0%be%eb%8a%94-%ec%8b%a4%eb%ac%b4%ed%98%95-%ea%b0%9c%eb%b0%9c%ec%9e%90%eb%a1%9c%ec%9d%98-%ec%84%b1%ec%9e%a5-ssafy-15%ea%b8%b0-%ec%88%98%eb%a3%8c"
-   },
-   {
-    "source": "KR-DART",
-    "region": null,
-    "company": null,
-    "date": "2026-12-30",
-    "title": "(유가)SK하이닉스 - 임원ㆍ주요주주특정증권등소유상황보고서",
-    "signals": {
-     "results": 0
-    },
-    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000787"
-   },
-   {
-    "source": "KR-DART",
-    "region": null,
-    "company": null,
-    "date": "2026-12-30",
-    "title": "(유가)SK하이닉스 - 유형자산취득결정",
-    "signals": {},
-    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230801171"
-   },
-   {
-    "source": "KR-DART",
-    "region": null,
-    "company": null,
-    "date": "2026-12-29",
-    "title": "(유가)이수페타시스 - 소송등의제기ㆍ신청(자율공시:일정금액미만의청구)",
-    "signals": {},
-    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229800536"
-   },
-   {
-    "source": "KR-DART",
-    "region": null,
-    "company": null,
-    "date": "2026-12-29",
-    "title": "(유가)삼성전기 - 특수관계인과의보험거래",
-    "signals": {},
-    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000349"
-   },
-   {
-    "source": "CN-CNINFO",
-    "region": null,
-    "company": null,
-    "date": "2026-12-29",
-    "title": "浙江天册律师事务所关于浙江华正新材料股份有限公司2026年第一次临时股东会的法律意见书",
-    "signals": {},
-    "url": "https://static.cninfo.com.cn/finalpage/2026-12-29/1225749102.PDF"
-   },
-   {
-    "source": "CN-CNINFO",
-    "region": null,
-    "company": null,
-    "date": "2026-12-29",
-    "title": "浙江华正新材料股份有限公司2026年第一次临时股东会决议公告",
-    "signals": {},
-    "url": "https://static.cninfo.com.cn/finalpage/2026-12-29/1225749085.PDF"
-   },
-   {
-    "source": "KR-IR",
-    "region": null,
-    "company": null,
-    "date": "2026-12-29",
-    "title": "삼성전자, ‘CES 2027’에 ‘C랩 전시관’ 마련… C랩 스타트업, 글로벌 성장 기회 모색",
-    "signals": {},
-    "url": "https://news.samsung.com/kr/%ec%82%bc%ec%84%b1%ec%a0%84%ec%9e%90-ces-2027%ec%97%90-c%eb%9e%a9-%ec%a0%84%ec%8b%9c%ea%b4%80-%eb%a7%88%eb%a0%a8-c%eb%9e%a9-%ec%8a%a4%ed%83%80%ed%8a%b8%ec%97%85-%ea%b8%80%eb%a1%9c"
-   },
-   {
-    "source": "KR-DART",
-    "region": null,
-    "company": null,
-    "date": "2026-12-28",
-    "title": "(유가)한미반도체 - 기업설명회(IR)개최(안내공시)",
-    "signals": {},
-    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800075"
-   },
-   {
-    "source": "JP-TDnet",
-    "region": null,
-    "company": null,
-    "date": "2026-12-28",
-    "title": "自己株式の取得状況および取得終了に関するお知らせ",
-    "signals": {},
-    "url": "https://www.release.tdnet.info/inbs/140120261221500170.pdf"
-   },
-   {
-    "source": "CN-CNINFO",
-    "region": null,
-    "company": null,
-    "date": "2026-12-28",
-    "title": "H股公告-翌日披露報表",
-    "signals": {},
-    "url": "https://static.cninfo.com.cn/finalpage/2026-12-28/1225749871.PDF"
-   },
-   {
-    "source": "CN-CNINFO",
-    "region": null,
-    "company": null,
-    "date": "2026-12-28",
-    "title": "生益科技2026年前三季度权益分派实施公告",
-    "signals": {
-     "results": 4
-    },
-    "url": "https://static.cninfo.com.cn/finalpage/2026-12-28/1225747876.PDF"
-   },
-   {
-    "source": "CN-CNINFO",
-    "region": null,
-    "company": null,
-    "date": "2026-12-28",
-    "title": "北京市康达（广州）律师事务所关于生益科技差异化分红的法律意见书",
-    "signals": {
-     "results": 1
-    },
-    "url": "https://static.cninfo.com.cn/finalpage/2026-12-28/1225747877.PDF"
-   },
-   {
-    "source": "JP-TDnet",
-    "region": null,
-    "company": null,
-    "date": "2026-12-28",
-    "title": "インドにおける子会社設立に関するお知らせ",
-    "signals": {
-     "results": 1
-    },
-    "url": "https://www.release.tdnet.info/inbs/140120261228504563.pdf"
-   },
-   {
-    "source": "KR-IR",
-    "region": null,
-    "company": null,
-    "date": "2026-12-28",
-    "title": "삼성전자, 스마트폰 더하고 소상공인 혜택 넓힌 ‘2027 삼성전자 세일 페스타’ 진행",
-    "signals": {},
-    "url": "https://news.samsung.com/kr/%ec%82%bc%ec%84%b1%ec%a0%84%ec%9e%90-%ec%8a%a4%eb%a7%88%ed%8a%b8%ed%8f%b0-%eb%8d%94%ed%95%98%ea%b3%a0-%ec%86%8c%ec%83%81%ea%b3%b5%ec%9d%b8-%ed%98%9c%ed%83%9d-%eb%84%93%ed%9e%8c-2027-%ec%82%bc"
-   },
-   {
-    "source": "KR-IR",
-    "region": null,
-    "company": null,
-    "date": "2026-12-28",
-    "title": "[기고문] 에이전틱 AI 시대, TV의 새로운 역할",
-    "signals": {},
-    "url": "https://news.samsung.com/kr/%ea%b8%b0%ea%b3%a0%eb%ac%b8-%ec%97%90%ec%9d%b4%ec%a0%84%ed%8b%b1-ai-%ec%8b%9c%eb%8c%80-tv%ec%9d%98-%ec%83%88%eb%a1%9c%ec%9a%b4-%ec%97%ad%ed%95%a0"
-   },
-   {
-    "source": "KR-IR",
-    "region": null,
-    "company": null,
-    "date": "2026-12-27",
-    "title": "삼성전자, 고효율 히트펌프 냉난방시스템 ‘EHS 올인원’ 국내 출시",
-    "signals": {},
-    "url": "https://news.samsung.com/kr/%ec%82%bc%ec%84%b1%ec%a0%84%ec%9e%90-%ea%b3%a0%ed%9a%a8%ec%9c%a8-%ed%9e%88%ed%8a%b8%ed%8e%8c%ed%94%84-%eb%83%89%eb%82%9c%eb%b0%a9%ec%8b%9c%ec%8a%a4%ed%85%9c-ehs-%ec%98%ac%ec%9d%b8%ec%9b%90-2"
-   },
-   {
-    "source": "KR-IR",
-    "region": null,
-    "company": null,
-    "date": "2026-12-27",
-    "title": "[영상] 실외기 한 대로 사계절을, 삼성 EHS 히트펌프",
-    "signals": {},
-    "url": "https://news.samsung.com/kr/%ec%98%81%ec%83%81-%ec%8b%a4%ec%99%b8%ea%b8%b0-%ed%95%9c-%eb%8c%80%eb%a1%9c-%ec%82%ac%ea%b3%84%ec%a0%88%ec%9d%84-%ec%82%bc%ec%84%b1-ehs-%ed%9e%88%ed%8a%b8%ed%8e%8c%ed%94%84"
-   },
-   {
-    "source": "KR-IR",
-    "region": null,
-    "company": null,
-    "date": "2026-12-27",
-    "title": "SK hynix Completes Development and Begins Mass Production of ‘HBM4E’",
-    "signals": {},
-    "url": "https://news.skhynix.com/en/mass-production-hbm4e/"
-   },
-   {
-    "source": "KR-IR",
-    "region": null,
-    "company": null,
-    "date": "2026-12-27",
-    "title": "SK hynix Completes Development and Begins Mass Production of ‘HBM4E’",
-    "signals": {},
-    "url": "https://news.skhynix.com/en/mass-production-hbm4e-2/"
-   },
-   {
-    "source": "KR-IR",
-    "region": null,
-    "company": null,
-    "date": "2026-12-27",
-    "title": "SK hynix Completes Development and Begins Mass Production of ‘HBM4E’",
-    "signals": {},
-    "url": "https://news.skhynix.com/en/mass-production-hbm4e-1/"
    }
   ]
  },
@@ -933,7 +952,7 @@
   "summary": {}
  },
  "ai_ir": {
-  "checked_utc": "2026-12-31T01:51:58+00:00",
+  "checked_utc": "2026-12-31T09:37:52+00:00",
   "status_counts": {
    "behind": 21,
    "unverified": 1
