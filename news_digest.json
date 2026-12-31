@@ -1,17 +1,114 @@
 {
  "version": 1,
- "generated_utc": "2026-12-31T01:18:34+00:00",
+ "generated_utc": "2026-12-31T05:18:41+00:00",
  "window_hours": 40,
  "global_news": {
-  "collected_utc": "2026-12-31T01:18:06+00:00",
-  "window_total": 331,
+  "collected_utc": "2026-12-31T05:18:12+00:00",
+  "window_total": 324,
   "evidence_counts": {
-   "headline_only": 3047,
-   "article_excerpt": 576,
+   "headline_only": 3087,
+   "article_excerpt": 584,
    "publisher_feed_content": 179,
    "publisher_abstract": 44
   },
   "items": [
+   {
+    "region": "CN",
+    "published": "2026-12-31T04:25:13+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "8192 张昇腾芯片练出 285B AI 大模型：中国电信开源 Xing4.1-Flash，智能指数超 DeepSeek-V4.1-Flash-1017",
+    "summary": "IT之家 12 月 31 日消息，中国电信人工智能科技（北京）有限公司星辰 AGI 实验室昨日（12 月 30 日）开源星辰语义大模型 Xing4.1-Flash， 在国产算力与框架上训练，主打智能体与编程场景。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/050/221.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-31T03:57:32+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "曾与梁文锋共创多篇论文：前 DeepSeek 核心老将阮翀挂帅，曝元戎启行合并两大核心 AI 研发线",
+    "summary": "调整后， 阮翀统筹的范围进一步扩大，覆盖预训练、后训练、AI 数据引擎和离线模型等方向。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/050/217.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-31T03:29:42+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "2027 年人工智能十大趋势发布，总台与 9 大高校等联合研究",
+    "summary": "IT之家 12 月 31 日消息，据央视科教今日报道，中央广播电视总台联合工信部中国电子信息产业发展研究院、工信部中国电子技术标准化研究院、北京大学、北京航空航天大学、北京理工大学、北京邮电大学、西安电子科技大学、复旦大学、上海交通大学、浙江大学、华中科技大学、武汉人工智能研究院、深圳市龙岗区人工智能（机器人）署研究发布 2027 年人工智能十大趋势 。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/050/180.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-31T02:57:27+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "AI 数据中心用电激增，美国下令多座老旧燃煤电厂做好“延迟退休”准备",
+    "summary": "据外媒 The Next Web 报道，AI 数据中心的迅速扩张，是美国能源部作出这一决定的原因之一。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/050/154.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-31T02:03:06+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "纬钛机器人发布全球首款视触觉数采手套，指尖传感器平均厚 2.8mm，力分辨率 0.01N",
+    "summary": "IT之家 12 月 31 日消息，纬钛机器人 12 月 30 日发布视触觉数据采集手套 VT-TacGlove，官方称其为 全球首款视触觉数采手套 ，指尖传感器超薄款平均厚度 2.8mm。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/050/112.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-31T01:36:29+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "微软 Office 掌门人放狠话：ChatGPT 和 Claude 做的 AI 办公软件只是“玩具”",
+    "summary": "IT之家 12 月 31 日消息，12 月 22 日接受 Geekwire 采访时，微软 Office 负责人苏米特 · 乔汉（Sumit Chauhan）表示， Claude 和 ChatGPT 等 AI 原生办公工具均是“玩具”，Office 应用不会消失。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/050/099.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-31T01:27:32+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "要进厂打工还要进店当销售，消息称吉利汽车具身机器人 EvaBot 明年拟实现特定场景使用",
+    "summary": "其中，EvaCar 面向个人用户，是自主智能移动空间；EvaCab 面向城市交通运营方，把定制车辆、运营平台、补能、维保和调度连成体系； EvaBot 则是具身机器人，2027 年将实现特定场景使用，在自有制造基地和门店跑通任务 。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/050/097.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-31T01:19:33+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Cooling",
+     "AI/DC"
+    ],
+    "title": "一芯一策针对散热：Frore 为博通 3000W AI XPU 开发定制 3D 冷板",
+    "summary": "IT之家 12 月 31 日消息，散热创新企业 Frore Systems 当地时间 28 日宣布，其已与 Broadcom（博通）达成一项合作， 为基于博通 3.5D XDSiP 平台的 AI XPU 提供定制的 LiquidJet 超短回路 3D 冷板 。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/050/094.htm"
+   },
    {
     "region": "CN",
     "published": "2026-12-31T00:21:13+00:00",
@@ -399,108 +496,36 @@
     "summary": "IT之家 12 月 30 日消息， 小米今天正式发布新一代通用机器人基座模型 Xiaomi-Robotics-2 ，号称国内首个“真实场景开箱即用”具身模型。",
     "evidence_type": "article_excerpt",
     "url": "https://www.ithome.com/1/049/986.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-30T10:13:19+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "AI 出手又圆一梦：华为 Mate 40 Pro 手机成功用上鸿蒙 HarmonyOS 7 系统",
-    "summary": "IT之家 12 月 30 日消息，据博主 @小白测评 分享，在 AI 的辅助下， 他成功让华为 Mate 40 Pro 手机用上了 鸿蒙 HarmonyOS 7 系统 。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/049/979.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-30T09:56:50+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "韩国启动前沿 AI 开发计划，将投入逾 9 万亿韩元挑战 10 万亿参数模型",
-    "summary": "IT之家 12 月 30 日消息，据韩联社韩国时间 12 月 30 日报道，为追赶美国和中国的前沿人工智能（AI）技术， 韩国政府将携手民间力量投入逾 9 万亿韩元（IT之家注：现汇率约合 449.91 亿元人民币），启动自主前沿 AI（Frontier AI）开发计划 。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/049/956.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-30T09:20:02+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "AI 挑战“数学大统一理论”：约 1800 万行代码、近 100GB 的“神级证明”空降开源社区",
-    "summary": "IT之家 12 月 30 日消息，《科学美国人》12 月 29 日报道，一名匿名 GitHub 用户借助人工智能（AI）， 公开了一份包含约 1,800 万行代码的数学研究成果，声称证明朗兰兹纲领（Langlands program）的大部分内容。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/049/914.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-30T09:16:37+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "消息称意大利因担忧算力需求有限放弃投标欧盟 AI 超级工厂补贴",
-    "summary": "欧盟委员会今年 7 月末宣布将通过欧盟和成员国政府向 7 座 AI 超级工厂数据中心提供合计 100 亿欧元 （IT之家注：现汇率约合 711.43 亿元人民币） 的补贴。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/049/913.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-30T08:34:55+00:00",
-    "source": "IT之家",
-    "tags": [
-     "Chips"
-    ],
-    "title": "宣布入局仅 3 年，消息称三星电子拟退出 GaN 功率半导体代工业务",
-    "summary": "产能数据方面，三星电子 GaN 功率半导体生产线的产能约为每月 1500 片（以 8 英寸晶圆计），而 DB HiTek 目前的 GaN 功率半导体产能约为每月 800 片；若后者收购并投产三星的制造设备，其月产能可提升至 2300 片，约为现有的 2.9 倍。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/049/829.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-30T08:29:43+00:00",
-    "source": "IT之家",
-    "tags": [
-     "Space"
-    ],
-    "title": "上海：适时启动 6G 商用，到 2030 年本市企业运营在轨卫星力争超 3000 颗",
-    "summary": "争取星地互联中心（上海）落地，支持卫星互联网企业与通信运营商共建共享地面段设施。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/049/826.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-30T08:13:32+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "安卓版 Skydive？谷歌 Gemini Live 新功能曝光：让 AI 直接操控安卓应用",
-    "summary": "IT之家 12 月 30 日消息，科技媒体 Android Authority 今日发文，报道称其在拆解 安卓 版 Google App 17.88 版本后，发现谷歌可能在给 Gemini Live 谋划新功能， 让 AI 能够直接操控安卓应用 ，听起来似乎有些像 OpenAI 的 Skydive。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/049/817.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-30T08:09:50+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "美国 AI 数据中心与居民争水：100MW 设施日耗水约 200 万升可抵 6500 户家庭用量，微软赞助人工海狸水坝推进生态修复",
-    "summary": "IT之家 12 月 30 日消息，据《金融时报》今日报道，美国 AI 数据中心扩张正在加剧当地水资源竞争。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/049/816.htm"
    }
   ]
  },
  "robotics_news": {
   "count": 15,
   "items": [
+   {
+    "region": "CN",
+    "published": "2026-12-31T02:03:06+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "纬钛机器人发布全球首款视触觉数采手套，指尖传感器平均厚 2.8mm，力分辨率 0.01N",
+    "summary": "IT之家 12 月 31 日消息，纬钛机器人 12 月 30 日发布视触觉数据采集手套 VT-TacGlove，官方称其为 全球首款视触觉数采手套 ，指尖传感器超薄款平均厚度 2.8mm。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/050/112.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-31T01:27:32+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "要进厂打工还要进店当销售，消息称吉利汽车具身机器人 EvaBot 明年拟实现特定场景使用",
+    "summary": "其中，EvaCar 面向个人用户，是自主智能移动空间；EvaCab 面向城市交通运营方，把定制车辆、运营平台、补能、维保和调度连成体系； EvaBot 则是具身机器人，2027 年将实现特定场景使用，在自有制造基地和门店跑通任务 。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/050/097.htm"
+   },
    {
     "region": "CN",
     "published": "2026-12-30T13:14:12+00:00",
@@ -636,59 +661,31 @@
     "url": "https://www.ithome.com/1/049/419.htm"
    },
    {
-    "region": "CN",
-    "published": "2026-12-29T10:52:11+00:00",
-    "source": "IT之家",
+    "region": "JP",
+    "published": "2026-12-31T02:31:02+00:00",
+    "source": "Unite.AI",
     "tags": [
      "Robotics"
     ],
-    "title": "2027 年“两新”政策“上新”：消费品以旧换新明确支持三个类别，家庭清洁机器人首次纳入支持",
-    "summary": "2027 年政策在总体延续 2026 年支持内容的基础上，进一步优化支持领域，其中消费品以旧换新将重点支持新能源乘用车和新能源皮卡车、家庭安全节能及适老化改造、家庭清洁机器人购置，以及北方地区清洁取暖“煤改气”用户更换燃气壁挂炉。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/049/343.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-29T10:11:25+00:00",
-    "source": "IT之家",
-    "tags": [
-     "Robotics",
-     "AI/DC"
-    ],
-    "title": "刘强东内部启动“涅槃计划”：在 AI、机器人浪潮下力保京东一线员工岗位",
-    "summary": "京东集团 SEC 副主席、京东集团 CEO 许冉现场表示，京东创始人刘强东今年在京东内部启动了“涅槃计划”， 根本目的是在 AI、机器人的浪潮中，尽最大努力保住员工，尤其是一线员工的就业岗位 。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/049/324.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-29T10:03:03+00:00",
-    "source": "IT之家",
-    "tags": [
-     "Robotics",
-     "AI/DC"
-    ],
-    "title": "韩国首个 AI 除雪机器人项目开启试点：首批两台落地首尔江西区，支持行人识别与语音交互",
-    "summary": "IT之家 12 月 29 日消息，据韩媒 ETNews 报道，韩国宣布在首尔江西区启动全国首个基于 AI 的除雪机器人试点项目，在麻谷站附近的人行道部署了两台除雪机器人，以保障行人出行安全。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/049/297.htm"
+    "title": "臨床チーム退出後、ヒューマノイドロボットがPIPAC中の手術室を監視",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOS2FLdWVvWjF5MEZpcFJTSm9GSVF4bXljNzJxSjdZUVl3bElpUm9vT3dEbHAyZXd1NjBVTWViSWNRSzh0ZEV4MHJtWGxMLUpfbkZhdnpEd3pYLWdKZTRQZ3lxWURqTDE5aHN5M1JZOWlLWWlvUlpDTmpDbW1mQnNmTW95V0ZPdHRocmlQdkpPVQ?oc=5"
    },
    {
     "region": "Global",
-    "published": "2026-12-30T21:34:45+00:00",
-    "source": "The Robot Report",
+    "published": "2026-12-31T02:29:56+00:00",
+    "source": "| Associated Press Of Pakistan",
     "tags": [
-     "Robotics",
-     "AI/DC"
+     "Robotics"
     ],
-    "title": "Why demos don’t ship: Inside Anyware Robotics’ deployment engine for physical AI",
+    "title": "China’s humanoid robot market set for 60% growth in 2027",
     "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQckZFR3ZQTXhlSlNTdXp0Yzc5U1hhb2czTEIzT1hCZ3NxY3l0YUxOMnZMc3J3dklrakowUktzQ0ltTDRweENvMVpHcWtmYVRjZkt0QTh4Q1ZyaFRKMTVRVjl0OVJiRU1XZno4WWRHcFozSzFoSDNQampjTWhqZXRYQ19ReDZPRG5IaXlXQUM5MjA4amowQnlwMHgwaFAwaVB0LURLcFdpWHhfb1EtMmc?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQc0FxZXhCWU1TcXE3TkxqQXJhbURmT3FhbzR1d0pYV0diTjdyblRxRjl5RTlHb3RBdWZHQ0hRWUNyaURQY05xUkJPV3VZeGRKTWgyQUQ5VnJPOUNucndPaWo0ckhHMDk3QkVlOGt1QlNOMmtWVVJOaF9UZUd4V0p4MWlmd0haaW9sNkNnOU5hWnU?oc=5"
    }
   ]
  },
  "industry_primary": {
-  "collected_utc": "2026-12-30T20:44:12+00:00",
+  "collected_utc": "2026-12-31T02:44:16+00:00",
   "items": [
    {
     "source": "KR-DART",
@@ -935,7 +932,7 @@
   "summary": {}
  },
  "ai_ir": {
-  "checked_utc": "2026-12-30T21:37:48+00:00",
+  "checked_utc": "2026-12-31T01:51:58+00:00",
   "status_counts": {
    "behind": 21,
    "unverified": 1
