@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-31",
-  "checked_at": "2026-12-31T05:18:05.541479+08:00",
-  "holiday": "regular",
+  "date": "2027-01-01",
+  "checked_at": "2027-01-01T05:18:00.375682+08:00",
+  "holiday": "closed",
   "taipei": "no_suspension_reported",
   "sources": [
-    "https://www.twse.com.tw/rwd/zh/holidaySchedule/holidaySchedule?response=json&date=20260101",
+    "https://www.twse.com.tw/rwd/zh/holidaySchedule/holidaySchedule?response=json&date=20270101",
     "https://www.dgpa.gov.tw/typh/daily/nds.html"
   ],
-  "calendar_row": "",
+  "calendar_row": "2027-01-01 中華民國開國紀念日 依規定放假1日。",
   "taipei_row": ""
 }
