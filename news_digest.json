@@ -1,17 +1,78 @@
 {
  "version": 1,
- "generated_utc": "2026-12-31T13:18:27+00:00",
+ "generated_utc": "2026-12-31T17:18:31+00:00",
  "window_hours": 40,
  "global_news": {
-  "collected_utc": "2026-12-31T13:18:02+00:00",
-  "window_total": 347,
+  "collected_utc": "2026-12-31T17:18:05+00:00",
+  "window_total": 338,
   "evidence_counts": {
-   "publisher_feed_content": 183,
-   "headline_only": 3145,
-   "article_excerpt": 599,
+   "publisher_feed_content": 185,
+   "headline_only": 3174,
+   "article_excerpt": 602,
    "publisher_abstract": 44
   },
   "items": [
+   {
+    "region": "Global",
+    "published": "2026-12-31T17:00:00+00:00",
+    "source": "Tom’s Hardware",
+    "tags": [
+     "Chips"
+    ],
+    "title": "High-NA EUV unlocks curved chip interconnects that improve chip frequencies — early imec design study demonstrates 2.5% frequency gain on 1nm-class process",
+    "summary": "This curvilinear metal interconnect might also unlock further freedom for chipmakers to innovate on designs, and according to early figures, make chips ever so slightly faster.",
+    "evidence_type": "publisher_feed_content",
+    "url": "https://www.tomshardware.com/tech-industry/semiconductors/high-na-euv-unlocks-curved-chip-interconnects-that-improve-chip-frequencies-early-imec-design-study-demonstrates-2-5-percent-frequency-gain-on-1nm-class-process"
+   },
+   {
+    "region": "Global",
+    "published": "2026-12-31T16:12:36+00:00",
+    "source": "Tom’s Hardware",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "Whistleblower claims Supermicro CEO knew about bribes in AI GPU smuggling scheme — Nvidia inspector allegedly paid off while middlemen offered colleagues up to $100,000 to look the other way as illicit sales continued ‘for years’",
+    "summary": "The investors’ lawsuit against Supermicro is opening a can of worms, with multiple allegations of company employees being aware of Nvidia AI chips being smuggled into China, some of them “for years.” …",
+    "evidence_type": "publisher_feed_content",
+    "url": "https://www.tomshardware.com/tech-industry/policy/whistleblower-claims-supermicro-ceo-knew-about-bribes-in-ai-gpu-smuggling-scheme-nvidia-inspector-allegedly-paid-off-while-middlemen-offered-colleagues-up-to-usd100-000-to-look-the-other-way-as-illicit-sales-continued-for-years"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-31T14:53:10+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Chips"
+    ],
+    "title": "SemiAnalysis：通用 DRAM 毛利率约 92%，价格腰斩仍能超 80%",
+    "summary": "针对存储芯片，Sagar Kumathe 给出了各类产品的当前毛利率估算： 通用 DRAM 约 92% 、服务器 DRAM 约 93%、移动及 PC 端 DRAM 处于 80% 高位至 90% 出头的区间。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/050/663.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-31T14:22:51+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "眼尖才能发现：吉利银河 App 里藏着“豆包 AI 生成”水印",
+    "summary": "IT之家 12 月 31 日消息，近日有网友发帖称， 吉利银河 App 的充电页面右下角出现了“豆包 AI 生成”字样 ，引发网友对该应用使用 AI 生成设计素材的讨论。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/050/660.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-31T13:07:19+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Optics",
+     "AI/DC"
+    ],
+    "title": "高端光模块出口飙涨超 10000%，国产 AI 算力硬件成 2026 外贸新动能",
+    "summary": "IT之家 12 月 31 日消息，据央视财经今日报道，2026 年，AI 相关算力硬件产品成为我国外贸增长的新动能，集成电路、液冷散热设备、高速光模块、存储部件等产品出口表现亮眼，部分企业高端光模块出口同比增幅超过 100 倍。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/050/652.htm"
+   },
    {
     "region": "Global",
     "published": "2026-12-31T13:00:00+00:00",
@@ -44,7 +105,7 @@
      "Chips",
      "AI/DC"
     ],
-    "title": "Smuggling operation sets fire to data center as part of ploy to move Nvidia AI chips into China — chips allegedly sold at a 50% markup, fire erases paper trail",
+    "title": "Smuggling operation sets fire to data center as part of ploy to move Nvidia AI chips into China",
     "summary": "According to The Information , a seller approached two chip smugglers in China, offering them Nvidia servers located in South Korea.",
     "evidence_type": "publisher_feed_content",
     "url": "https://www.tomshardware.com/tech-industry/data-centers/smuggling-operation-sets-fire-to-data-center-as-part-of-ploy-to-move-nvidia-ai-chips-into-china-chips-allegedly-sold-at-a-50-percent-markup-fire-erases-paper-trail"
@@ -435,67 +496,6 @@
     "summary": "The number of graduate-level jobs being posted on Reed's website declined by nearly 80% over the last four years, which, coincidentally, is approximately how long the AI boom has been going on.",
     "evidence_type": "publisher_feed_content",
     "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-is-destroying-the-job-market-in-the-uk-a-recruitment-firm-reports-a-near-80-drop-in-jobs-for-graduates-and-programming-roles-are-among-the-most-impacted"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-30T17:45:00+00:00",
-    "source": "Tom’s Hardware",
-    "tags": [
-     "Chips",
-     "AI/DC"
-    ],
-    "title": "Chinese chip smuggler builds legitimate data center business while selling $400 million worth of banned Nvidia chips",
-    "summary": "Reports indicate that the company took in an estimated revenue of $400 million selling several hundred racks with eight B200 AI GPUs, placing it among the firms that allegedly smuggled $1 billion wort…",
-    "evidence_type": "publisher_feed_content",
-    "url": "https://www.tomshardware.com/tech-industry/policy/chinese-chip-smuggler-builds-legitimate-data-center-business-while-selling-usd400-million-worth-of-banned-b200-chips-increasingly-common-scheme-gives-front-companies-financing-and-political-backing-to-buy-substantial-quantity-of-ai-chips"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-30T17:09:48+00:00",
-    "source": "Tom’s Hardware",
-    "tags": [
-     "PCB"
-    ],
-    "title": "Australian engineer takes 451 MPH drone speed world record with 3D-printed, bullet-shaped quadcopter — acclaimed drone pilot teamed up with Bambu Lab to secure the printers and funding needed to realize his winning design",
-    "summary": "Aerospace engineer Ben Biggs won the event with his drone achieving a top speed of 727.4 km/h (451 mph) in a two-way average race without crashing.",
-    "evidence_type": "publisher_feed_content",
-    "url": "https://www.tomshardware.com/tech-industry/drones/australian-engineer-takes-451-mph-drone-speed-world-record-with-3d-printed-bullet-shaped-quadcopter-acclaimed-drone-pilot-teamed-up-with-bambu-lab-to-secure-the-printers-and-funding-needed-to-realize-his-winning-design"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-30T15:58:41+00:00",
-    "source": "IT之家",
-    "tags": [
-     "Space"
-    ],
-    "title": "马斯克被曝利用 Anthropic 模型训练 Grok 遭封禁，SpaceX 相关员工被永久切断访问权限",
-    "summary": "IT之家 12 月 30 日消息，据《纽约时报》报道，马斯克旗下 SpaceX 工程师秘密利用 Anthropic 的人工智能模型训练自家 Grok 聊天机器人，被 Anthropic 发现后，相关访问权限遭到切断， 涉及数百名参与数据标注和模型训练的员工 。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/050/061.htm"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-30T15:45:11+00:00",
-    "source": "Tom’s Hardware",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "Handheld enthusiast taps the NPU for frame generation on the ROG Xbox Ally X — Ally FrameGen reduces FPS losses and input lag compared to GPU-based frame generation on Ryzen AI Z2 Extreme",
-    "summary": "A handheld gaming enthusiast has developed frame generation software for the ASUS ROG Xbox Ally X using the XDNA 2 NPU built into its AMD Ryzen AI Z2 Extreme APU.",
-    "evidence_type": "publisher_feed_content",
-    "url": "https://www.tomshardware.com/video-games/handheld-gaming/handheld-enthusiast-taps-the-npu-for-frame-generation-on-the-rog-xbox-ally-x-ally-framegen-reduces-fps-losses-and-input-lag-compared-to-gpu-based-frame-generation-on-ryzen-ai-z2-extreme"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-30T15:39:26+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "AI 用 4 分钟破解马航 MH370 坠毁之谜？真相令人失望，模拟扫描被包装成真实发现",
-    "summary": "@ayro0x 称，GPT-6.3 Astra 分析了 MH370 与国际海事卫星组织（Inmarsat）卫星之间的 7 次握手数据，利用留尼汪岛发现的飞机襟副翼残骸上附着的藤壶壳体温度信息，反向推演长达 3700 公里的残骸漂流路径，并结合水下声学信号和无线电传播异常数据进行交叉分析。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/050/058.htm"
    }
   ]
  },
@@ -638,28 +638,15 @@
     "url": "https://www.ithome.com/1/049/685.htm"
    },
    {
-    "region": "CN",
-    "published": "2026-12-30T00:05:15+00:00",
-    "source": "IT之家",
+    "region": "Global",
+    "published": "2026-12-31T15:42:02+00:00",
+    "source": "The Detroit News",
     "tags": [
      "Robotics"
     ],
-    "title": "三星打破子公司 20 年铁饭碗，首次引入外部强援研发超级“内存挑拣机器人”",
-    "summary": "IT之家注：内存测试分选机（Memory Test Handler）是半导体后道测试环节的自动化设备，负责搬运封装好的内存芯片，并把芯片连接到测试机上，再按测试结果分拣。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/049/456.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-29T23:22:37+00:00",
-    "source": "IT之家",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "何小鹏：三到四年后，小鹏人形机器人业务将比汽车更赚钱",
-    "summary": "何小鹏以导航、避障和 AI 计算等能力为例说：“实际上， 75% 的汽车技术都能用在人形机器人上。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/049/446.htm"
+    "title": "Elephant Robotics 2026 Year in Review: A Decade of Innovation, a New Chapter Ahead",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSTlqNUh6U3FkR0I3YzQ1V240ZGFmbGtjLTByQnJPQ3UxTEtLSjlhV3JXTkFoa21EYm4xRUoyYkFCRjJrY1ZuenRTdV9zWWRGaC1FeDcwdTZRZW9yRUlFaThVTEppTHpWYnZtajhkMzUtLXcxWGxyWFcweXNROGpSTkswOHFXZFVQdXI2YUFuYk5vaDU1TkF1d2tzQ19CV0hMaDQ5QVZvdzRoQ0VfQXFuLU9pQkhxMl83cFNqMFJNdVdpTFRSNm1MSmlVWk55N2VibkE?oc=5"
    },
    {
     "region": "JP",
@@ -682,6 +669,17 @@
     "title": "韓国、ヒューマノイドロボットの安全指針を策定―安全柵なしの協働と転倒リスクへの対策",
     "evidence_type": "headline_only",
     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5YTUpqTTNNSWpnV2I3SVh0RjVhblRMQmdUcWR6MGpjRXBjZV9IQzJxSUp0OUpuWTBFbzBpN0FMTnMzMGw1UjRsOFo0aVZ5SHpsbVhlaUxRZDA3Zkt4aHY4enp3ONIBaEFVX3lxTFBNMUw5RWFxSU5oWHFvSWMwOWpwUWJBdEthVUV3Q1pNWk1DOV9CUHRsSlFhWm9FMWlsT25nZnpLak1MOVFkUEdFd1V0OXJoVkpkX2QzLTJ0WHAtN2k1cEI2WE16Y3liOU5F?oc=5"
+   },
+   {
+    "region": "JP",
+    "published": "2026-12-31T07:41:00+00:00",
+    "source": "財経新聞",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "[写真]韓国、ヒューマノイドロボットの安全指針を策定―安全柵なしの協働と転倒リスクへの対策",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBqQ2Yzc2lOUTV3Ym4wS3hVblBZTVpWeTllcVA3ZHEzQVczVmdaT2JoY2dsMWhrVlFVU0U4WEpCSzAzTl90QktIb2MxU3NPOU0yRDRhWA?oc=5"
    }
   ]
  },
