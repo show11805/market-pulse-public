@@ -1,17 +1,53 @@
 {
  "version": 1,
- "generated_utc": "2026-12-31T17:18:31+00:00",
+ "generated_utc": "2026-12-31T21:18:35+00:00",
  "window_hours": 40,
  "global_news": {
-  "collected_utc": "2026-12-31T17:18:05+00:00",
-  "window_total": 338,
+  "collected_utc": "2026-12-31T21:18:14+00:00",
+  "window_total": 312,
   "evidence_counts": {
-   "publisher_feed_content": 185,
-   "headline_only": 3174,
+   "headline_only": 3189,
+   "publisher_feed_content": 188,
    "article_excerpt": 602,
    "publisher_abstract": 44
   },
   "items": [
+   {
+    "region": "Global",
+    "published": "2026-12-31T19:52:04+00:00",
+    "source": "Tom’s Hardware",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "NSA, CISA, and NIST confirm AI discovered weaknesses in public-key cryptography — US government urges immediate mitigation as Chrome and Firefox prepare to drop P-256 certificates by March 2027",
+    "summary": "federal agencies warned on December 30 that the private sector should accelerate its transition to post-quantum cryptography ( PQC ) due to undisclosed weaknesses in public-key cryptography uncovered …",
+    "evidence_type": "publisher_feed_content",
+    "url": "https://www.tomshardware.com/tech-industry/cyber-security/nsa-cisa-and-nist-confirm-ai-discovered-weaknesses-in-public-key-cryptography-us-government-urges-immediate-mitigation-as-chrome-and-firefox-prepare-to-drop-p-256-certificates-by-march-2027"
+   },
+   {
+    "region": "Global",
+    "published": "2026-12-31T19:07:12+00:00",
+    "source": "Tom’s Hardware",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "Meta’s AI chief apologizes for calling humans ‘so stupid’ and saying AI giants will hollow out the economy — apology comes after backlash from leaked audio",
+    "summary": "At an event last summer, Alexandr Wang, Meta's chief AI officer, used a slur to refer to humans in comparison to AI.",
+    "evidence_type": "publisher_feed_content",
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/metas-ai-chief-called-humans-so-stupid-and-said-ai-giants-will-hollow-out-the-economy-he-now-apologizes-after-backlash-from-leaked-audio"
+   },
+   {
+    "region": "Global",
+    "published": "2026-12-31T18:10:58+00:00",
+    "source": "Tom’s Hardware",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "Oracle’s $43 billion Michigan data center has 12-year tax break halted — Judge orders freeze just two days before it would have taken effect",
+    "summary": "Oracle has been dealt a blow after a 12-year tax break for its $43 billion Saline Township, Chicago, data center was paused just two days before it was set to take effect.",
+    "evidence_type": "publisher_feed_content",
+    "url": "https://www.tomshardware.com/tech-industry/data-centers/oracles-usd43-billion-michigan-data-center-has-12-year-tax-break-halted-judge-orders-freeze-just-two-days-before-it-would-have-taken-effect"
+   },
    {
     "region": "Global",
     "published": "2026-12-31T17:00:00+00:00",
@@ -19,7 +55,7 @@
     "tags": [
      "Chips"
     ],
-    "title": "High-NA EUV unlocks curved chip interconnects that improve chip frequencies — early imec design study demonstrates 2.5% frequency gain on 1nm-class process",
+    "title": "High-NA EUV unlocks curved chip interconnects that improve chip frequencies",
     "summary": "This curvilinear metal interconnect might also unlock further freedom for chipmakers to innovate on designs, and according to early figures, make chips ever so slightly faster.",
     "evidence_type": "publisher_feed_content",
     "url": "https://www.tomshardware.com/tech-industry/semiconductors/high-na-euv-unlocks-curved-chip-interconnects-that-improve-chip-frequencies-early-imec-design-study-demonstrates-2-5-percent-frequency-gain-on-1nm-class-process"
@@ -31,7 +67,7 @@
     "tags": [
      "AI/DC"
     ],
-    "title": "Whistleblower claims Supermicro CEO knew about bribes in AI GPU smuggling scheme — Nvidia inspector allegedly paid off while middlemen offered colleagues up to $100,000 to look the other way as illicit sales continued ‘for years’",
+    "title": "Whistleblower claims Supermicro CEO knew about bribes in AI GPU smuggling scheme",
     "summary": "The investors’ lawsuit against Supermicro is opening a can of worms, with multiple allegations of company employees being aware of Nvidia AI chips being smuggled into China, some of them “for years.” …",
     "evidence_type": "publisher_feed_content",
     "url": "https://www.tomshardware.com/tech-industry/policy/whistleblower-claims-supermicro-ceo-knew-about-bribes-in-ai-gpu-smuggling-scheme-nvidia-inspector-allegedly-paid-off-while-middlemen-offered-colleagues-up-to-usd100-000-to-look-the-other-way-as-illicit-sales-continued-for-years"
@@ -460,42 +496,6 @@
     "summary": "IT之家 12 月 31 日消息，尽管借助 AI“氛围编程”制作的低质量游戏正大量涌入市场，Epic Games CEO 蒂姆 · 斯威尼却并不担心。",
     "evidence_type": "article_excerpt",
     "url": "https://www.ithome.com/1/050/075.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-30T23:22:14+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "前微软高管：C# 扼杀 Win11 客户端开发，AI 时代应回归 Win32",
-    "summary": "IT之家 12 月 31 日消息，戴维 · 索贝斯基（David Sobeski）于 12 月 29 日在 X 平台发布推文， 认为 C#“扼杀”了 Windows 客户端开发，AI 时代应回归 Win32。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/050/070.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-30T23:05:16+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "黑客盯上的不只谷歌最强 AI 模型？曝 Anthropic 也发现并挫败类似入侵企图",
-    "summary": "OpenAI、Meta 和 SpaceX 等其他头部 AI 企业暂未回复消息。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/050/069.htm"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-30T18:59:33+00:00",
-    "source": "Tom’s Hardware",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "AI is destroying the UK job market — recruitment firm reports a near 80% drop in jobs for graduates, and programming roles are among the most impacted",
-    "summary": "The number of graduate-level jobs being posted on Reed's website declined by nearly 80% over the last four years, which, coincidentally, is approximately how long the AI boom has been going on.",
-    "evidence_type": "publisher_feed_content",
-    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-is-destroying-the-job-market-in-the-uk-a-recruitment-firm-reports-a-near-80-drop-in-jobs-for-graduates-and-programming-roles-are-among-the-most-impacted"
    }
   ]
  },
@@ -638,6 +638,17 @@
     "url": "https://www.ithome.com/1/049/685.htm"
    },
    {
+    "region": "JP",
+    "published": "2026-12-31T19:05:00+00:00",
+    "source": "BigGo ファイナンス",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "ヒューマノイドロボットを次の成長の柱に据えるマイクロン、メモリー株は年末にかけて下落",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBmWHFiRXRSSWFqUWVnYnQ5VWtYcnhBNzFaOHYwQTZDaklOMHVQekR5QmZiM0k0amV2akFhUlR0R2NrQnk1bThnSW1ZcU5MU0gySF9pTXN0czBjMlptUm1Id2NUdTdHYnFESzVLYkVfSktmbG5U?oc=5"
+   },
+   {
     "region": "Global",
     "published": "2026-12-31T15:42:02+00:00",
     "source": "The Detroit News",
@@ -650,6 +661,17 @@
    },
    {
     "region": "JP",
+    "published": "2026-12-31T08:12:46+00:00",
+    "source": "Vietnam.vn",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "ビングループは、自社のショッピングモールに初めて人型ロボットを導入した。",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeHdhVXFnMDVWWHFvYk11aktROXdscnhlekF6d19uUENpM3lZMUc3UExRblF2eW1RTTR6ZDdEZWxVVWNwVGtaYXAwZkR0c2JQaFphWTVWaGFQMUpyaFVIbFlSTHJsb2J2VFZ3QkRzQnVzNzRTWXZSSHE0TWZBTkNOcDJpQUVnY2RDRTVHQXpkYWtDZWVjeDZyUkRwRQ?oc=5"
+   },
+   {
+    "region": "JP",
     "published": "2026-12-31T07:52:06+00:00",
     "source": "北海道新聞デジタル",
     "tags": [
@@ -658,34 +680,30 @@
     "title": "エディオンなんば本店にて、ヒューマノイドロボットによる店頭案内・商品説明の実証実験を開始",
     "evidence_type": "headline_only",
     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVUcwaGg5c0FxM1JqckVQT0dSYTBManBDZVhNNFNvY2lmYV9hdGVlQW1MWm1PR0RPbDFBR2hINzRVNTZubDVoeUxSM3lkNXotUTk4cVBhVHozV0Zfcm9zVVc5REpMWmtiWWNzcW1ra3M3OXk2M1p1WktWM2M4UjlNM0dvNHhRN1Bz?oc=5"
-   },
-   {
-    "region": "JP",
-    "published": "2026-12-31T07:41:52+00:00",
-    "source": "財経新聞",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "韓国、ヒューマノイドロボットの安全指針を策定―安全柵なしの協働と転倒リスクへの対策",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5YTUpqTTNNSWpnV2I3SVh0RjVhblRMQmdUcWR6MGpjRXBjZV9IQzJxSUp0OUpuWTBFbzBpN0FMTnMzMGw1UjRsOFo0aVZ5SHpsbVhlaUxRZDA3Zkt4aHY4enp3ONIBaEFVX3lxTFBNMUw5RWFxSU5oWHFvSWMwOWpwUWJBdEthVUV3Q1pNWk1DOV9CUHRsSlFhWm9FMWlsT25nZnpLak1MOVFkUEdFd1V0OXJoVkpkX2QzLTJ0WHAtN2k1cEI2WE16Y3liOU5F?oc=5"
-   },
-   {
-    "region": "JP",
-    "published": "2026-12-31T07:41:00+00:00",
-    "source": "財経新聞",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "[写真]韓国、ヒューマノイドロボットの安全指針を策定―安全柵なしの協働と転倒リスクへの対策",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBqQ2Yzc2lOUTV3Ym4wS3hVblBZTVpWeTllcVA3ZHEzQVczVmdaT2JoY2dsMWhrVlFVU0U4WEpCSzAzTl90QktIb2MxU3NPOU0yRDRhWA?oc=5"
    }
   ]
  },
  "industry_primary": {
-  "collected_utc": "2026-12-31T12:44:16+00:00",
+  "collected_utc": "2026-12-31T20:44:26+00:00",
   "items": [
+   {
+    "source": "CN-CNINFO",
+    "region": null,
+    "company": null,
+    "date": "2027-01-01",
+    "title": "国浩律师（上海）事务所关于南亚新材料科技股份有限公司2026年第六次临时股东会的法律意见书",
+    "signals": {},
+    "url": "https://static.cninfo.com.cn/finalpage/2027-01-01/1225764752.PDF"
+   },
+   {
+    "source": "CN-CNINFO",
+    "region": null,
+    "company": null,
+    "date": "2027-01-01",
+    "title": "2026年第六次临时股东会决议公告",
+    "signals": {},
+    "url": "https://static.cninfo.com.cn/finalpage/2027-01-01/1225764750.PDF"
+   },
    {
     "source": "CN-CNINFO",
     "region": null,
@@ -923,24 +941,6 @@
     "title": "삼성전자, CES 2027서 차세대 ‘오디세이 게이밍 모니터’ 신제품 공개",
     "signals": {},
     "url": "https://news.samsung.com/kr/%ec%82%bc%ec%84%b1%ec%a0%84%ec%9e%90-ces-2027%ec%84%9c-%ec%b0%a8%ec%84%b8%eb%8c%80-%ec%98%a4%eb%94%94%ec%84%b8%ec%9d%b4-%ea%b2%8c%ec%9d%b4%eb%b0%8d-%eb%aa%a8%eb%8b%88%ed%84%b0-%ec%8b%a0%ec%a0%9c"
-   },
-   {
-    "source": "KR-IR",
-    "region": null,
-    "company": null,
-    "date": "2026-12-30",
-    "title": "SSAFY 15기 수료… 누적 취업자 1만명 돌파",
-    "signals": {},
-    "url": "https://news.samsung.com/kr/ssafy-15%ea%b8%b0-%ec%88%98%eb%a3%8c-%eb%88%84%ec%a0%81-%ec%b7%a8%ec%97%85%ec%9e%90-1%eb%a7%8c%eb%aa%85-%eb%8f%8c%ed%8c%8c"
-   },
-   {
-    "source": "KR-IR",
-    "region": null,
-    "company": null,
-    "date": "2026-12-30",
-    "title": "AI로 해법을 찾는 실무형 개발자로의 성장… SSAFY 15기 수료생들을 만나다",
-    "signals": {},
-    "url": "https://news.samsung.com/kr/ai%eb%a1%9c-%ed%95%b4%eb%b2%95%ec%9d%84-%ec%b0%be%eb%8a%94-%ec%8b%a4%eb%ac%b4%ed%98%95-%ea%b0%9c%eb%b0%9c%ec%9e%90%eb%a1%9c%ec%9d%98-%ec%84%b1%ec%9e%a5-ssafy-15%ea%b8%b0-%ec%88%98%eb%a3%8c"
    }
   ]
  },
@@ -950,7 +950,7 @@
   "summary": {}
  },
  "ai_ir": {
-  "checked_utc": "2026-12-31T09:37:52+00:00",
+  "checked_utc": "2026-12-31T17:27:52+00:00",
   "status_counts": {
    "behind": 21,
    "unverified": 1
