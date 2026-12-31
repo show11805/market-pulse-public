@@ -1,6 +1,6 @@
 {
  "version": 1,
- "collected_utc": "2026-12-31T08:44:15+00:00",
+ "collected_utc": "2026-12-31T12:44:16+00:00",
  "status": {
   "JP 2026-12-31": {
    "state": "empty_or_unparsed",
@@ -73,44 +73,44 @@
    "selected": 3
   },
   "CN 深南电路": {
-   "state": "HTTPError555",
-   "observed": 0,
-   "selected": 0
+   "state": "ok",
+   "observed": 18,
+   "selected": 18
   },
   "CN 沪电股份": {
-   "state": "HTTPError555",
-   "observed": 0,
-   "selected": 0
+   "state": "ok",
+   "observed": 9,
+   "selected": 9
   },
   "CN 胜宏科技": {
-   "state": "HTTPError555",
-   "observed": 0,
-   "selected": 0
+   "state": "ok",
+   "observed": 30,
+   "selected": 30
   },
   "CN 生益科技": {
-   "state": "HTTPError555",
-   "observed": 0,
-   "selected": 0
+   "state": "ok",
+   "observed": 20,
+   "selected": 20
   },
   "CN 大族数控": {
-   "state": "HTTPError555",
-   "observed": 0,
-   "selected": 0
+   "state": "ok",
+   "observed": 27,
+   "selected": 27
   },
   "CN 东山精密": {
-   "state": "HTTPError555",
-   "observed": 0,
-   "selected": 0
+   "state": "ok",
+   "observed": 28,
+   "selected": 28
   },
   "CN 南亚新材": {
-   "state": "HTTPError555",
-   "observed": 0,
-   "selected": 0
+   "state": "ok",
+   "observed": 23,
+   "selected": 23
   },
   "CN 华正新材": {
-   "state": "HTTPError555",
-   "observed": 0,
-   "selected": 0
+   "state": "ok",
+   "observed": 17,
+   "selected": 17
   },
   "TW L": {
    "state": "ok",
@@ -158,9 +158,123 @@
    "selected": 3
   }
  },
- "current_matches": 167,
- "retained": 488,
+ "current_matches": 339,
+ "retained": 508,
  "items": [
+  {
+   "source": "CN-CNINFO",
+   "issuer": "胜宏科技",
+   "published": "2026-12-31",
+   "title": "H股公告-翌日披露報表",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-12-31/1225765416.PDF",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "深南电路",
+   "published": "2026-12-31",
+   "title": "第四届董事会第二十四次会议决议公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-12-31/1225761195.PDF",
+   "category": "filing",
+   "signals": {
+    "results": 1
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "深南电路",
+   "published": "2026-12-31",
+   "title": "国泰海通证券股份有限公司、中航证券有限公司关于深南电路股份有限公司使用部分闲置募集资金进行现金管理并以协定存款方式存放募集资金的核查意见",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-12-31/1225761194.PDF",
+   "category": "filing",
+   "signals": {
+    "results": 1
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "深南电路",
+   "published": "2026-12-31",
+   "title": "北京市嘉源律师事务所关于深南电路股份有限公司A股限制性股票激励计划（第二期）回购注销部分限制性股票的法律意见书",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-12-31/1225761200.PDF",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "深南电路",
+   "published": "2026-12-31",
+   "title": "关于开展外汇衍生品套期保值业务的可行性分析报告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-12-31/1225761197.PDF",
+   "category": "filing",
+   "signals": {
+    "results": 0
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "深南电路",
+   "published": "2026-12-31",
+   "title": "关于开展外汇衍生品套期保值业务的公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-12-31/1225761196.PDF",
+   "category": "filing",
+   "signals": {
+    "results": 2
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "深南电路",
+   "published": "2026-12-31",
+   "title": "关于回购注销限制性股票激励计划（第二期）部分限制性股票的公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-12-31/1225761199.PDF",
+   "category": "filing",
+   "signals": {
+    "results": 2
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "深南电路",
+   "published": "2026-12-31",
+   "title": "关于使用部分闲置募集资金进行现金管理并以协定存款方式存放募集资金的公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-12-31/1225761193.PDF",
+   "category": "filing",
+   "signals": {
+    "results": 1
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "深南电路",
+   "published": "2026-12-31",
+   "title": "关于2027年日常关联交易预计的公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-12-31/1225761198.PDF",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "华正新材",
+   "published": "2026-12-31",
+   "title": "浙江华正新材料股份有限公司关于股份回购实施结果暨股份变动的公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-12-31/1225760315.PDF",
+   "category": "filing",
+   "signals": {
+    "results": 1
+   },
+   "scan": "text_first60"
+  },
   {
    "source": "KR-DART",
    "issuer": "한미반도체",
@@ -182,6 +296,119 @@
    "signals": {
     "orders": 0
    }
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "胜宏科技",
+   "published": "2026-12-30",
+   "title": "H股公告-翌日披露報表",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-12-30/1225760996.PDF",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "生益科技",
+   "published": "2026-12-30",
+   "title": "生益科技第十一届董事会第二十五次会议决议公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-12-30/1225755895.PDF",
+   "category": "filing",
+   "signals": {
+    "capacity": 1
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "生益科技",
+   "published": "2026-12-30",
+   "title": "生益科技关于苏州生益科技有限公司投资建设科创东区第二工厂项目的公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-12-30/1225755894.PDF",
+   "category": "filing",
+   "signals": {
+    "results": 1,
+    "capacity": 2
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "生益科技",
+   "published": "2026-12-30",
+   "title": "生益科技关于召开2027年第一次临时股东会的通知",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-12-30/1225755888.PDF",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "生益科技",
+   "published": "2026-12-30",
+   "title": "生益科技2027年第一次临时股东会会议资料",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-12-30/1225755885.PDF",
+   "category": "filing",
+   "signals": {
+    "capacity": 5
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "沪电股份",
+   "published": "2026-12-30",
+   "title": "投资者关系活动记录表",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-12-30/1225753299.PDF",
+   "category": "filing",
+   "signals": {
+    "capacity": 1,
+    "results": 1,
+    "orders": 2
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "沪电股份",
+   "published": "2026-12-30",
+   "title": "关于为控股子公司提供担保的进展公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-12-30/1225753298.PDF",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "东山精密",
+   "published": "2026-12-30",
+   "title": "国泰海通证券股份有限公司关于苏州东山精密制造股份有限公司2026年度持续督导培训情况报告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-12-30/1225754656.PDF",
+   "category": "filing",
+   "signals": {
+    "results": 0
+   },
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "东山精密",
+   "published": "2026-12-30",
+   "title": "2026年度第四次临时股东会法律意见书",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-12-30/1225754655.PDF",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
+  },
+  {
+   "source": "CN-CNINFO",
+   "issuer": "东山精密",
+   "published": "2026-12-30",
+   "title": "2026年度第四次临时股东会决议公告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-12-30/1225754654.PDF",
+   "category": "filing",
+   "signals": {},
+   "scan": "text_first60"
   },
   {
    "source": "KR-IR",
