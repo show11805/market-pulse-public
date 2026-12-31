@@ -1,17 +1,101 @@
 {
  "version": 1,
- "generated_utc": "2026-12-30T21:18:34+00:00",
+ "generated_utc": "2026-12-31T01:18:34+00:00",
  "window_hours": 40,
  "global_news": {
-  "collected_utc": "2026-12-30T21:18:13+00:00",
-  "window_total": 369,
+  "collected_utc": "2026-12-31T01:18:06+00:00",
+  "window_total": 331,
   "evidence_counts": {
-   "headline_only": 3028,
+   "headline_only": 3047,
+   "article_excerpt": 576,
    "publisher_feed_content": 179,
-   "article_excerpt": 569,
    "publisher_abstract": 44
   },
   "items": [
+   {
+    "region": "CN",
+    "published": "2026-12-31T00:21:13+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "用 AI 给 AI 降温：英伟达“智能水枪”专利曝光，专治服务器局部发烧",
+    "summary": "专利指出随着 AI 服务器功率密度持续上升，浸没式冷却（把服务器直接泡在不导电的冷却液里散热）正受到行业关注。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/050/082.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-30T23:54:19+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "微软资深程序员自曝“失业感”：写代码技能如今基本无用，全靠 AI 一句话生成",
+    "summary": "“我就不信有什么东西你能做出来，我开口让 AI 做却做不出来。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/050/078.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-30T23:50:33+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "隔 12 天就“变笨”了：OpenAI GPT-6.3 Astra AI 被曝暗中“降智”",
+    "summary": "IT之家 12 月 31 日消息，开发者 @marcthecreatorr 今天（12 月 31 日）在 X 平台发布推文，分享了一段对比视频， 展示了 2026 年 12 月 18 日和 12 月 30 日（相隔 12 天）完成同一任务时的两组输出，从而质疑 GPT-6.3 Astra 模型被“降智”。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/050/077.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-30T23:46:04+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "Meta 首席 AI 官汪滔贬低人类言论引发争议，《纽约时报》否认“断章取义”",
+    "summary": "IT之家 12 月 31 日消息，据《华尔街日报》报道，《纽约时报》12 月 29 日刊出 Meta 首席 AI 官汪滔（Alexandr Wang）今夏闭门活动的录音片段，其在谈话中称人类“太愚蠢”。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/050/076.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-30T23:43:07+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "Epic CEO 斯威尼：AI 制作的“低质”游戏无法撼动优质游戏的玩家地位",
+    "summary": "IT之家 12 月 31 日消息，尽管借助 AI“氛围编程”制作的低质量游戏正大量涌入市场，Epic Games CEO 蒂姆 · 斯威尼却并不担心。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/050/075.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-30T23:22:14+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "前微软高管：C# 扼杀 Win11 客户端开发，AI 时代应回归 Win32",
+    "summary": "IT之家 12 月 31 日消息，戴维 · 索贝斯基（David Sobeski）于 12 月 29 日在 X 平台发布推文， 认为 C#“扼杀”了 Windows 客户端开发，AI 时代应回归 Win32。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/050/070.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-30T23:05:16+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "黑客盯上的不只谷歌最强 AI 模型？曝 Anthropic 也发现并挫败类似入侵企图",
+    "summary": "OpenAI、Meta 和 SpaceX 等其他头部 AI 企业暂未回复消息。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/050/069.htm"
+   },
    {
     "region": "Global",
     "published": "2026-12-30T18:59:33+00:00",
@@ -411,90 +495,6 @@
     "summary": "IT之家 12 月 30 日消息，据《金融时报》今日报道，美国 AI 数据中心扩张正在加剧当地水资源竞争。",
     "evidence_type": "article_excerpt",
     "url": "https://www.ithome.com/1/049/816.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-30T08:03:47+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "微软 CEO 纳德拉长文谈 AI：只有能够掌握自己命运的人，才会觉得自己身处黄金时代",
-    "summary": "IT之家 12 月 30 日消息，读完艾达 · 帕尔默的历史著作《发明文艺复兴：黄金时代的神话》后，微软 CEO 萨提亚 · 纳德拉开始思考两个更大的问题：AI 究竟会把世界带向何方？",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/049/814.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-30T07:45:37+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "“AI 黑客”威胁日益严峻，曝印度央行下令要求各银行开展网络攻防演练",
-    "summary": "全球金融机构正面临黑客利用先进 AI 工具发动攻击的威胁。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/049/805.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-30T07:44:00+00:00",
-    "source": "IT之家",
-    "tags": [
-     "PCB"
-    ],
-    "title": "宇树王兴兴新公司“长昇科技”成立，涉生物医学及集成电路业务",
-    "summary": "上海长昇科技有限公司 于 12 月 29 日成立，法定代表人为闻均飞，经营范围包含：生物医学工程技术服务；细胞技术研发和应用；集成电路设计；集成电路销售；集成电路芯片及产品销售；人工智能基础软件开发等。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/049/803.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-30T07:14:34+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "樟宜机场、银行、博彩公司接连中招，新加坡遭遇大规模 AI 辅助网络攻击",
-    "summary": "IT之家 12 月 30 日消息，据彭博社当地时间 12 月 30 日报道，新加坡正遭遇一波波网络攻击浪潮，导致数百万人的个人数据遭到泄露，暴露出这一全球数字化程度最高经济体之一的薄弱环节，也让这座国际金融中心面临在 AI 辅助威胁下加固防线的巨大压力。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/049/748.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-30T06:45:49+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "韩国砸钱力推青年从事 AI 行业：雇主每招一人两年最高可领 5400 万韩元",
-    "summary": "IT之家查询韩国雇佣劳动部官网公告获悉，该“青年 AI 第一份工作职业支持”试点项目由该部门联合韩国产业人力公团共同推进，除最高 225 万韩元 （现汇率约合 11,248 元人民币） 的人力成本补贴外，政府还将按每名入职青年每月额外提供 10 万韩元 （现汇率约合 499.9 元人民币） 的导师指导费；参与企业可灵活选择 1 年、“1+1 年”或 2 年的劳动合同期限，但须自行承担四大社会保险等…",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/049/701.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-30T06:38:49+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "Sand.ai 发布视频模型 MAGI-2.5：参考素材从 20 增至 70 个，价格不变",
-    "summary": "IT之家 12 月 30 日消息，三呆科技 Sand.ai 今日发布 MAGI-2.5 视频生成模型。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/049/695.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-30T06:28:51+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "全球最大对冲基金桥水创始人达利欧警告 AI 就像“新物种”，担忧人类会被取代",
-    "summary": "IT之家 12 月 30 日消息，即将迈入 2027 年，亿万富翁、全球最大对冲基金桥水基金创始人瑞 · 达利欧对 AI 的疑虑又深了几分。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/049/690.htm"
    }
   ]
  },
@@ -674,16 +674,16 @@
     "url": "https://www.ithome.com/1/049/297.htm"
    },
    {
-    "region": "CN",
-    "published": "2026-12-29T07:30:06+00:00",
-    "source": "IT之家",
+    "region": "Global",
+    "published": "2026-12-30T21:34:45+00:00",
+    "source": "The Robot Report",
     "tags": [
-     "Robotics"
+     "Robotics",
+     "AI/DC"
     ],
-    "title": "京东四大全球运控中心落地宿迁，包括智能体、机器人、无人车等",
-    "summary": "IT之家注意到，京东集团创始人、董事局主席刘强东此前已在内部启动“涅槃计划”，旨在降低人工智能和机器人技术普及对一线员工就业的冲击。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/049/134.htm"
+    "title": "Why demos don’t ship: Inside Anyware Robotics’ deployment engine for physical AI",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQckZFR3ZQTXhlSlNTdXp0Yzc5U1hhb2czTEIzT1hCZ3NxY3l0YUxOMnZMc3J3dklrakowUktzQ0ltTDRweENvMVpHcWtmYVRjZkt0QTh4Q1ZyaFRKMTVRVjl0OVJiRU1XZno4WWRHcFozSzFoSDNQampjTWhqZXRYQ19ReDZPRG5IaXlXQUM5MjA4amowQnlwMHgwaFAwaVB0LURLcFdpWHhfb1EtMmc?oc=5"
    }
   ]
  },
@@ -930,12 +930,12 @@
   ]
  },
  "corp_radar": {
-  "news_date": "20261229",
-  "insider_date": "20261229",
+  "news_date": "20261230",
+  "insider_date": "20261230",
   "summary": {}
  },
  "ai_ir": {
-  "checked_utc": "2026-12-30T17:14:55+00:00",
+  "checked_utc": "2026-12-30T21:37:48+00:00",
   "status_counts": {
    "behind": 21,
    "unverified": 1
