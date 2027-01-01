@@ -59,6 +59,8 @@ jobs:
       - uses: actions/checkout@v5
         with:
           fetch-depth: 1
+      - name: Verify Python HTTP identity
+        run: python3 -I scripts/identified_http.py
       - name: Install parsers
         run: |
           python -m pip install -q requests beautifulsoup4 lxml
@@ -84,7 +86,7 @@ jobs:
                       'results':r'決算|業績|실적|보고서|业绩|报告|營收|財務報告'}
 
           def fetch(link, data=None, **kw):
-              r = requests.request('GET' if data is None else 'POST',link,data=data,timeout=(9,14),**kw)
+              r = requests.request('GET' if data is None else 'POST',link,data=data,timeout=(9,14),headers={**kw.pop('headers',{}),'User-Agent':'market-pulse-public/1.0'},**kw)
               r.raise_for_status()
               return r
 

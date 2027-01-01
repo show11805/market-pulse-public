@@ -66,11 +66,14 @@ jobs:
     timeout-minutes: 6
     steps:
       - uses: actions/checkout@v6
+      - name: Verify Python HTTP identity
+        run: python3 -I scripts/identified_http.py
       - name: Verify data and request missing runs
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           python3 - <<'PY'
+          from scripts.identified_http import identified_request
           import datetime as dt, json, os, pathlib, subprocess, urllib.request, re
           P=pathlib.Path
           now=dt.datetime.now(dt.timezone(dt.timedelta(hours=8)))
@@ -121,7 +124,7 @@ jobs:
           valid=day==today and s.get('date')==today and s.get('state')=='ok' and len(j.get('S',[]))==200 and len(table)==6
           check('雙百與廣度','tw_double100',day,wd<5 and 1720<=hm<2140 and not closed,valid,1555,'休市紀錄' if closed else '200 筆、兩市場六條均線')
           try:
-              html=urllib.request.urlopen('https://show11805.github.io/market-pulse-public/index.html?check='+str(int(now.timestamp())),timeout=20).read().decode()
+              html=urllib.request.urlopen(identified_request('https://show11805.github.io/market-pulse-public/index.html?check='+str(int(now.timestamp())),headers={'User-Agent':'market-pulse-public/1.0'}),timeout=20).read().decode()
               tx=re.search(r'交易日 (\d{4}-\d{2}-\d{2})',html)[1]
           except Exception: tx=''
           check('外資台指期網頁','foreign_tx_report',tx,wd<5 and 1630<=hm<2110 and not closed,tx==today,1520,'回讀公開頁交易日')
