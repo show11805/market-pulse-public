@@ -1,17 +1,53 @@
 {
  "version": 1,
- "generated_utc": "2026-12-31T21:18:35+00:00",
+ "generated_utc": "2027-01-01T01:18:36+00:00",
  "window_hours": 40,
  "global_news": {
-  "collected_utc": "2026-12-31T21:18:14+00:00",
-  "window_total": 312,
+  "collected_utc": "2027-01-01T01:18:15+00:00",
+  "window_total": 275,
   "evidence_counts": {
-   "headline_only": 3189,
+   "headline_only": 3206,
+   "article_excerpt": 605,
    "publisher_feed_content": 188,
-   "article_excerpt": 602,
    "publisher_abstract": 44
   },
   "items": [
+   {
+    "region": "CN",
+    "published": "2027-01-01T00:01:35+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Space"
+    ],
+    "title": "SpaceXSI 开年炸场！Grok 5 模型测试版上线：首次回复快 60%，还复刻了曼哈顿",
+    "summary": "IT之家 1 月 1 日消息，北京时间今天（1 日）凌晨，SpaceXSI 正式推出 Grok 5 测试版，首批面向 Ultra 订阅用户和受邀测试者 开放。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/050/682.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-31T23:57:28+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "微软高管承认 Excel AI 上线初期“不出色”，第三方测试算错高达 22.7 万美元",
+    "summary": "在此之前，这款 AI 功能已以每人每月 30 美元 （IT之家注：现汇率约合 200.3 元人民币） 的价格面向企业用户销售。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/050/681.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2026-12-31T23:20:45+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "AI 训练条款成导火索：微软与声优谈崩，《神鬼寓言》游戏痛失多语种配音",
+    "summary": "IT之家 1 月 1 日消息，科技媒体 Notebookcheck 昨日（2026 年 12 月 31 日）发布博文，报道称由于配音演员（声优）和微软在 AI 训练条款上存在分歧， 《神鬼寓言》（Fable）游戏上线后不会提供法语、卡斯蒂利亚西班牙语和意大利语配音。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/050/675.htm"
+   },
    {
     "region": "Global",
     "published": "2026-12-31T19:52:04+00:00",
@@ -460,42 +496,6 @@
     "summary": "“我就不信有什么东西你能做出来，我开口让 AI 做却做不出来。",
     "evidence_type": "article_excerpt",
     "url": "https://www.ithome.com/1/050/078.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-30T23:50:33+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "隔 12 天就“变笨”了：OpenAI GPT-6.3 Astra AI 被曝暗中“降智”",
-    "summary": "IT之家 12 月 31 日消息，开发者 @marcthecreatorr 今天（12 月 31 日）在 X 平台发布推文，分享了一段对比视频， 展示了 2026 年 12 月 18 日和 12 月 30 日（相隔 12 天）完成同一任务时的两组输出，从而质疑 GPT-6.3 Astra 模型被“降智”。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/050/077.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-30T23:46:04+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "Meta 首席 AI 官汪滔贬低人类言论引发争议，《纽约时报》否认“断章取义”",
-    "summary": "IT之家 12 月 31 日消息，据《华尔街日报》报道，《纽约时报》12 月 29 日刊出 Meta 首席 AI 官汪滔（Alexandr Wang）今夏闭门活动的录音片段，其在谈话中称人类“太愚蠢”。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/050/076.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-30T23:43:07+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "Epic CEO 斯威尼：AI 制作的“低质”游戏无法撼动优质游戏的玩家地位",
-    "summary": "IT之家 12 月 31 日消息，尽管借助 AI“氛围编程”制作的低质量游戏正大量涌入市场，Epic Games CEO 蒂姆 · 斯威尼却并不担心。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/050/075.htm"
    }
   ]
  },
@@ -626,16 +626,26 @@
     "url": "https://www.ithome.com/1/049/986.htm"
    },
    {
-    "region": "CN",
-    "published": "2026-12-30T06:18:54+00:00",
-    "source": "IT之家",
+    "region": "JP",
+    "published": "2026-12-31T23:00:20+00:00",
+    "source": "Yahoo!ファイナンス",
     "tags": [
      "Robotics"
     ],
-    "title": "国内首个“真实场景开箱即用”的具身模型：小米发布 Xiaomi-Robotics-2，汽车产线连续打工 20 小时，还能自己叠衣服",
-    "summary": "评测结果显示，Xiaomi-Robotics-2 在这些开放任务上的平均任务进度达到 78.1%，任务成功率达到 54.2%。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/049/685.htm"
+    "title": "(株)安川電機【YASKY】：株価・株式情報",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1salBmckNfeGg0U1o3SzZkOEd3MjAyc19fakFKWWcteWlKMEprZGo5LU41QmpKbHdWYnA1NWdBWVBvcHFXV2k5eE05cEMyajV3?oc=5"
+   },
+   {
+    "region": "JP",
+    "published": "2026-12-31T21:56:00+00:00",
+    "source": "BigGo ファイナンス",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "テスラ、自律デモ動画で「Optimus Gen 3」ヒューマノイドロボットを公開",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9ZX0YwZVVQWTVHODY5T2Z0ZUpaUjlkU0w1YmwzQjRVcERkdmpLc3FvU05sXzNXZW5DemFDbkpaMDNzRGlrNnVhT1UwWTZrbnktZmM1RERaOGlYUUxpUUxndUNnejZQbkJNdVhPY0NUNG9lcHJV?oc=5"
    },
    {
     "region": "JP",
@@ -669,17 +679,6 @@
     "title": "ビングループは、自社のショッピングモールに初めて人型ロボットを導入した。",
     "evidence_type": "headline_only",
     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeHdhVXFnMDVWWHFvYk11aktROXdscnhlekF6d19uUENpM3lZMUc3UExRblF2eW1RTTR6ZDdEZWxVVWNwVGtaYXAwZkR0c2JQaFphWTVWaGFQMUpyaFVIbFlSTHJsb2J2VFZ3QkRzQnVzNzRTWXZSSHE0TWZBTkNOcDJpQUVnY2RDRTVHQXpkYWtDZWVjeDZyUkRwRQ?oc=5"
-   },
-   {
-    "region": "JP",
-    "published": "2026-12-31T07:52:06+00:00",
-    "source": "北海道新聞デジタル",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "エディオンなんば本店にて、ヒューマノイドロボットによる店頭案内・商品説明の実証実験を開始",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVUcwaGg5c0FxM1JqckVQT0dSYTBManBDZVhNNFNvY2lmYV9hdGVlQW1MWm1PR0RPbDFBR2hINzRVNTZubDVoeUxSM3lkNXotUTk4cVBhVHozV0Zfcm9zVVc5REpMWmtiWWNzcW1ra3M3OXk2M1p1WktWM2M4UjlNM0dvNHhRN1Bz?oc=5"
    }
   ]
  },
@@ -945,12 +944,12 @@
   ]
  },
  "corp_radar": {
-  "news_date": "20261230",
-  "insider_date": "20261230",
+  "news_date": "20261231",
+  "insider_date": "20261231",
   "summary": {}
  },
  "ai_ir": {
-  "checked_utc": "2026-12-31T17:27:52+00:00",
+  "checked_utc": "2026-12-31T21:37:43+00:00",
   "status_counts": {
    "behind": 21,
    "unverified": 1
