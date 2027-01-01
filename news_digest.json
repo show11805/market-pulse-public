@@ -1,17 +1,41 @@
 {
  "version": 1,
- "generated_utc": "2027-01-01T17:18:22+00:00",
+ "generated_utc": "2027-01-01T21:18:22+00:00",
  "window_hours": 40,
  "global_news": {
-  "collected_utc": "2027-01-01T17:18:00+00:00",
-  "window_total": 243,
+  "collected_utc": "2027-01-01T21:18:01+00:00",
+  "window_total": 213,
   "evidence_counts": {
-   "publisher_feed_content": 197,
-   "headline_only": 3273,
+   "publisher_feed_content": 199,
+   "headline_only": 3282,
    "article_excerpt": 626,
    "publisher_abstract": 45
   },
   "items": [
+   {
+    "region": "Global",
+    "published": "2027-01-01T19:10:18+00:00",
+    "source": "Tom’s Hardware",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "AMD’s next-gen RDNA 5 GPUs could pack 3X the compute units of the flagship RX 9070 XT — latest Adrenalin driver reportedly leaves room for up to 192",
+    "summary": "Hardware detective Tomasz Gawroński discovered in the kernel driver of AMD’s Adrenalin 26.12.1 package that RDNA 5 could have up to 12 shader engines, 2X the limit for RDNA 4, the architecture behind …",
+    "evidence_type": "publisher_feed_content",
+    "url": "https://www.tomshardware.com/pc-components/gpus/amds-next-gen-rdna-5-gpus-could-pack-3x-the-compute-units-of-the-flagship-rx-9070-xt-latest-adrenalin-driver-reportedly-leaves-room-for-up-to-192"
+   },
+   {
+    "region": "Global",
+    "published": "2027-01-01T18:02:37+00:00",
+    "source": "Tom’s Hardware",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "China releases full AI law draft, enables retaliation against foreign restrictions — proposed rules allow Beijing and State departments to tighten LLM guardrails, regulate offshore providers",
+    "summary": "Congress’ passing of the Export Controls Modernization Act of 2026 , which tightens Washington’s export controls on advanced AI chips, among other issues.",
+    "evidence_type": "publisher_feed_content",
+    "url": "https://www.tomshardware.com/tech-industry/policy/china-releases-full-ai-law-draft-enables-retaliation-against-foreign-restrictions-proposed-rules-allow-beijing-and-state-departments-to-tighten-llm-guardrails-regulate-offshore-providers"
+   },
    {
     "region": "Global",
     "published": "2027-01-01T16:20:00+00:00",
@@ -19,7 +43,7 @@
     "tags": [
      "AI/DC"
     ],
-    "title": "Anthropic's ongoing privacy firestorm tests the case for locally run AI — 2027 sets the stage for a fierce battle between open weights and cloud models",
+    "title": "Anthropic's ongoing privacy firestorm tests the case for locally run AI",
     "summary": "For those looking to make the most out of using AI models, many flocked to Anthropic's Claude AI ecosystem: boasting some of the most powerful models in the world, with exceptional capabilities by alm…",
     "evidence_type": "publisher_feed_content",
     "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropics-ongoing-privacy-firestorm-tests-the-case-for-locally-run-ai-2027-sets-the-stage-for-a-fierce-battle-between-open-weights-and-cloud-models"
@@ -469,30 +493,6 @@
     "summary": "This curvilinear metal interconnect might also unlock further freedom for chipmakers to innovate on designs, and according to early figures, make chips ever so slightly faster.",
     "evidence_type": "publisher_feed_content",
     "url": "https://www.tomshardware.com/tech-industry/semiconductors/high-na-euv-unlocks-curved-chip-interconnects-that-improve-chip-frequencies-early-imec-design-study-demonstrates-2-5-percent-frequency-gain-on-1nm-class-process"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-31T16:12:36+00:00",
-    "source": "Tom’s Hardware",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "Whistleblower claims Supermicro CEO knew about bribes in AI GPU smuggling scheme",
-    "summary": "The investors’ lawsuit against Supermicro is opening a can of worms, with multiple allegations of company employees being aware of Nvidia AI chips being smuggled into China, some of them “for years.” …",
-    "evidence_type": "publisher_feed_content",
-    "url": "https://www.tomshardware.com/tech-industry/policy/whistleblower-claims-supermicro-ceo-knew-about-bribes-in-ai-gpu-smuggling-scheme-nvidia-inspector-allegedly-paid-off-while-middlemen-offered-colleagues-up-to-usd100-000-to-look-the-other-way-as-illicit-sales-continued-for-years"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-31T14:53:10+00:00",
-    "source": "IT之家",
-    "tags": [
-     "Chips"
-    ],
-    "title": "SemiAnalysis：通用 DRAM 毛利率约 92%，价格腰斩仍能超 80%",
-    "summary": "针对存储芯片，Sagar Kumathe 给出了各类产品的当前毛利率估算： 通用 DRAM 约 92% 、服务器 DRAM 约 93%、移动及 PC 端 DRAM 处于 80% 高位至 90% 出头的区间。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/050/663.htm"
    }
   ]
  },
@@ -573,28 +573,15 @@
     "url": "https://www.ithome.com/1/050/288.htm"
    },
    {
-    "region": "CN",
-    "published": "2026-12-31T02:03:06+00:00",
-    "source": "IT之家",
+    "region": "Global",
+    "published": "2027-01-01T15:29:33+00:00",
+    "source": "OpenTools",
     "tags": [
      "Robotics"
     ],
-    "title": "纬钛机器人发布全球首款视触觉数采手套，指尖传感器平均厚 2.8mm，力分辨率 0.01N",
-    "summary": "IT之家 12 月 31 日消息，纬钛机器人 12 月 30 日发布视触觉数据采集手套 VT-TacGlove，官方称其为 全球首款视触觉数采手套 ，指尖传感器超薄款平均厚度 2.8mm。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/050/112.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-31T01:27:32+00:00",
-    "source": "IT之家",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "要进厂打工还要进店当销售，消息称吉利汽车具身机器人 EvaBot 明年拟实现特定场景使用",
-    "summary": "其中，EvaCar 面向个人用户，是自主智能移动空间；EvaCab 面向城市交通运营方，把定制车辆、运营平台、补能、维保和调度连成体系； EvaBot 则是具身机器人，2027 年将实现特定场景使用，在自有制造基地和门店跑通任务 。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/050/097.htm"
+    "title": "Dexmal releases DM1-Flash open robot model",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9kVUZBUnQ0ekFYM2NrSlo2Umc2UWF3TkJ6dnpFXzU4UXFWNVctWGxFeUFRdkxseFN0RmVBaVlZZzhWZnpYRGRGSGdTQ1M4YjZlN2MtTkxXQldKZHp6ZXUxdW1GNG1kb0YzU1NkRktZWWg2bTlrMFdxUS1PTVVrZw?oc=5"
    },
    {
     "region": "Global",
@@ -606,17 +593,6 @@
     "title": "Tesla Shows Optimus Gen 3 Robots Playing Soccer Autonomously",
     "evidence_type": "headline_only",
     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBlbmlTeWVTRDVTWHNHcjBlamtGUy1fMWxaTlNKYXp5TU42dDZoUTBJc0x3OEZCV2RQUWpTUGE0UnVZdTQ4cXRPYi1GbzNiOGRKUzRBajBYSFhKNnZFU3BLbzZMRjc5Zw?oc=5"
-   },
-   {
-    "region": "Global",
-    "published": "2027-01-01T12:36:10+00:00",
-    "source": "OpenTools",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "Dexmal releases DM1-Flash open robot model",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9kVUZBUnQ0ekFYM2NrSlo2Umc2UWF3TkJ6dnpFXzU4UXFWNVctWGxFeUFRdkxseFN0RmVBaVlZZzhWZnpYRGRGSGdTQ1M4YjZlN2MtTkxXQldKZHp6ZXUxdW1GNG1kb0YzU1NkRktZWWg2bTlrMFdxUS1PTVVrZw?oc=5"
    },
    {
     "region": "Global",
@@ -672,11 +648,33 @@
     "title": "(株)安川電機【YASKY】：株価・株式情報",
     "evidence_type": "headline_only",
     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1salBmckNfeGg0U1o3SzZkOEd3MjAyc19fakFKWWcteWlKMEprZGo5LU41QmpKbHdWYnA1NWdBWVBvcHFXV2k5eE05cEMyajV3?oc=5"
+   },
+   {
+    "region": "JP",
+    "published": "2026-12-31T21:56:00+00:00",
+    "source": "BigGo ファイナンス",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "テスラ、自律デモ動画で「Optimus Gen 3」ヒューマノイドロボットを公開",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9ZX0YwZVVQWTVHODY5T2Z0ZUpaUjlkU0w1YmwzQjRVcERkdmpLc3FvU05sXzNXZW5DemFDbkpaMDNzRGlrNnVhT1UwWTZrbnktZmM1RERaOGlYUUxpUUxndUNnejZQbkJNdVhPY0NUNG9lcHJV?oc=5"
+   },
+   {
+    "region": "Global",
+    "published": "2026-12-31T21:53:02+00:00",
+    "source": "Rare Earth Exchanges",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "Humanoid Robot Magnet Supply Chain: US vs China",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1kNUdNaTY1MFR2TGNyZjNhMi1mMUhqUmlGaW8wZjRndG5obmxpUVEzbHVod3hoblptV3RLckZZT3VvdDBueW1uUFlzNlRoS1o2SGRUMHRoSEhLaENUM0V2ODJsRWxROTB6Wk8xTWI3VlRna19TejRHaWMwNA?oc=5"
    }
   ]
  },
  "industry_primary": {
-  "collected_utc": "2027-01-01T12:45:36+00:00",
+  "collected_utc": "2027-01-01T20:44:09+00:00",
   "items": [
    {
     "source": "CN-CNINFO",
@@ -942,7 +940,7 @@
   "summary": {}
  },
  "ai_ir": {
-  "checked_utc": "2027-01-01T09:37:37+00:00",
+  "checked_utc": "2027-01-01T17:40:07+00:00",
   "status_counts": {
    "behind": 21,
    "unverified": 1
