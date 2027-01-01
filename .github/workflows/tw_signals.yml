@@ -62,6 +62,9 @@ jobs:
     needs: clock_guard
     if: >-
       !cancelled() && needs.clock_guard.outputs.covered != 'yes' && (github.ref == 'refs/heads/main' && (github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'))
+    permissions:
+      contents: write
+      id-token: write
     runs-on: ubuntu-latest
     timeout-minutes: 25
     steps:
@@ -192,3 +195,13 @@ jobs:
             sleep 5
           done
           exit 1
+      - name: Notify sector close after publication
+        if: success() && github.event_name != 'push' && env.SKIP != '1' && github.ref == 'refs/heads/main'
+        continue-on-error: true
+        timeout-minutes: 1
+        shell: bash
+        run: |
+          set -euo pipefail
+          token=$(curl -fsS --max-time 5 -H "Authorization: bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=tw-sector-close-v1" | jq -er .value)
+          echo "::add-mask::$token"
+          curl -fsS --max-time 7 -X POST -H "Authorization: Bearer $token" https://tw-sector-signal.show11805.workers.dev/api/source-ready
