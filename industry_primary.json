@@ -1,6 +1,6 @@
 {
  "version": 1,
- "collected_utc": "2026-12-31T20:44:26+00:00",
+ "collected_utc": "2027-01-01T02:44:10+00:00",
  "status": {
   "JP 2027-01-01": {
    "state": "empty_or_unparsed",
@@ -53,9 +53,29 @@
    "selected": 2
   },
   "KR 00164779": {
-   "state": "ConnectTimeout",
+   "state": "ok",
+   "observed": 8,
+   "selected": 8
+  },
+  "KR 00126371": {
+   "state": "ok",
+   "observed": 1,
+   "selected": 1
+  },
+  "KR 00105961": {
+   "state": "empty_or_unparsed",
    "observed": 0,
    "selected": 0
+  },
+  "KR 00107613": {
+   "state": "ok",
+   "observed": 2,
+   "selected": 2
+  },
+  "KR 00161383": {
+   "state": "ok",
+   "observed": 3,
+   "selected": 3
   },
   "CN 深南电路": {
    "state": "ok",
@@ -134,7 +154,7 @@
   },
   "JP IR 三井化学": {
    "state": "ok",
-   "observed": 122,
+   "observed": 121,
    "selected": 34
   },
   "JP IR DISCO": {
@@ -143,7 +163,7 @@
    "selected": 3
   }
  },
- "current_matches": 321,
+ "current_matches": 335,
  "retained": 509,
  "items": [
   {
