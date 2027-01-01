@@ -41,6 +41,18 @@ jobs:
           REPO: ${{ github.repository }}
         run: |
           echo "偵測到失敗：$RUN_NAME (run_id=$RUN_ID, attempt=$RUN_ATTEMPT)"
+          if [[ "$RUN_NAME" == "Daily foreign TX futures" ]]; then
+            # Do not repeat a refused download. Preserve retries for deploy or runner failures.
+            if gh run view "$RUN_ID" --repo "$REPO" --log-failed > "$RUNNER_TEMP/tx-report.log"; then
+              if grep -Eq 'TAIFEX_403_KEEP_LAST|403 Client Error: Forbidden for url: https://www.taifex.com.tw/' "$RUNNER_TEMP/tx-report.log"; then
+                echo 'TAIFEX refused access. Keep last report and wait for next slot.'
+                exit 0
+              fi
+            else
+              echo '::warning::Could not verify report failure. Leave the next scheduled run in place.'
+              exit 0
+            fi
+          fi
           SLEEP_SEC=$((RUN_ATTEMPT * 30))
           echo "等待 ${SLEEP_SEC} 秒後自動重連並重跑失敗項目（最多 3 次嘗試）..."
           sleep "$SLEEP_SEC"

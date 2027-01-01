@@ -35,6 +35,21 @@ jobs:
         shell: python
         run: |
           import datetime as dt, json, os, subprocess
+          import urllib.request
+          day=dt.datetime.now(dt.timezone(dt.timedelta(hours=8))).date()
+          closed=set(['2026-01-01', '2026-02-12', '2026-02-13', '2026-02-16', '2026-02-17', '2026-02-18', '2026-02-19', '2026-02-20', '2026-02-27', '2026-04-03', '2026-04-06', '2026-05-01', '2026-06-19', '2026-09-25', '2026-09-28', '2026-10-09', '2026-10-26', '2026-12-25', '2027-01-01', '2027-02-02', '2027-02-03', '2027-02-04', '2027-02-05', '2027-02-08', '2027-02-09', '2027-02-10', '2027-03-01', '2027-04-05', '2027-04-06', '2027-04-30', '2027-06-09', '2027-09-15', '2027-09-28', '2027-10-11', '2027-10-25', '2027-12-24', '2027-12-31'])
+          try:
+              with urllib.request.urlopen('https://warrant-screener.show11805.workers.dev/api/market-days',timeout=4) as resp:
+                  cal=json.load(resp)
+              closed.update(cal.get('years',{}).get(str(day.year),[]))
+              closed.update(cal.get('extra',[]))
+          except Exception:
+              print('Calendar unavailable, keeping known holidays and allowing unknown dates')
+          if day.weekday()>=5 or day.isoformat() in closed:
+              with open(os.environ['GITHUB_OUTPUT'],'a') as f: print('covered=yes',file=f)
+              print('Taiwan market closed',day)
+              raise SystemExit(0)
+          if os.environ.get('GITHUB_EVENT_NAME')!='schedule': raise SystemExit(0)
           def api(path):
               return json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/actions/'+path],timeout=25))
           def matches(f,v):
@@ -126,17 +141,69 @@ jobs:
                   raise ValueError(f'TAIFEX date or values not verified, latest {dates[:1]}')
               return [(day, *first[day]) for day in dates]
 
-          if today.weekday() >= 5:
+          closed=set(['2026-01-01', '2026-02-12', '2026-02-13', '2026-02-16', '2026-02-17', '2026-02-18', '2026-02-19', '2026-02-20', '2026-02-27', '2026-04-03', '2026-04-06', '2026-05-01', '2026-06-19', '2026-09-25', '2026-09-28', '2026-10-09', '2026-10-26', '2026-12-25', '2027-01-01', '2027-02-02', '2027-02-03', '2027-02-04', '2027-02-05', '2027-02-08', '2027-02-09', '2027-02-10', '2027-03-01', '2027-04-05', '2027-04-06', '2027-04-30', '2027-06-09', '2027-09-15', '2027-09-28', '2027-10-11', '2027-10-25', '2027-12-24', '2027-12-31'])
+          try:
+              cal=session.get('https://warrant-screener.show11805.workers.dev/api/market-days',timeout=4).json()
+              closed.update(cal.get('extra',[]))
+              for year in (today.year-1,today.year):
+                  closed.update(cal.get('years',{}).get(str(year),[]))
+          except Exception:
+              print('Calendar unavailable, retaining built-in dates')
+          def trading(day):
+              return day.weekday()<5 and day.isoformat() not in closed
+
+          def official_backup():
+              api='https://openapi.taifex.com.tw/v1/MarketDataOfMajorInstitutionalTradersDetailsOfFuturesContractsBytheDate'
+              contracts=[r for r in fetch(api).json() if r['ContractCode'] in ('臺股期貨','台股期貨')
+                         and r['Item'] in ('外資及陸資','外資') and r['Date']==today.strftime('%Y%m%d')]
+              if len(contracts)!=1: raise ValueError('Missing or ambiguous TXF contract for today')
+              values=tuple(int(str(contracts[0]['OpenInterest('+k+')']).replace(',','')) for k in ('Long','Short','Net'))
+              if min(values[:2])<0 or values[0]-values[1]!=values[2]: raise ValueError('Invalid official net')
+              page=fetch('https://show11805.github.io/market-pulse-public/').content.decode('utf-8')
+              last=datetime.strptime(re.search(r'交易日 (\d{4}-\d{2}-\d{2})',page)[1],'%Y-%m-%d').date()
+              if last>today: raise ValueError('Published date ahead')
+              prior={}
+              cursor=last
+              table=page.split('<tbody>',1)[1].split('</tbody>',1)[0]
+              for row in re.findall(r'<tr[^>]*>(.*?)</tr>',table):
+                  md,l,sh,n,delta=re.findall(r'<td>(.*?)</td>',row)
+                  for _ in range(40):
+                      if cursor.strftime('%m/%d')==md: break
+                      cursor-=timedelta(days=1)
+                  else: raise ValueError('Invalid prior date')
+                  v=tuple(int(x.replace(',','')) for x in (l,sh,n))
+                  if min(v[:2])<0 or v[0]-v[1]!=v[2]: raise ValueError('Invalid prior net')
+                  prior[cursor]=v
+                  cursor-=timedelta(days=1)
+              if len(prior)!=6 or max(prior)!=last: raise ValueError('Incomplete prior table')
+              if today in prior and prior[today]!=values: raise ValueError('Conflict with published data')
+              prior[today]=values
+              dates=[today-timedelta(days=i) for i in range(45) if trading(today-timedelta(days=i))][:6]
+              if len(dates)!=6 or any(d not in prior for d in dates): raise ValueError('Missing trading session')
+              return [(d,*prior[d]) for d in dates]
+
+          if not trading(today):
+              print('Taiwan market closed',today)
               raise SystemExit(0)
+          source_note='官方 CSV 以兩個查詢區間重讀並驗算。'
           for attempt in range(3):
               try:
-                  rows = collect()
+                  rows=collect()
                   break
-              except (ValueError, requests.RequestException) as error:
-                  print(f'TAIFEX attempt {attempt+1}: {error}', flush=True)
-                  if attempt == 2:
-                      raise
-                  time.sleep(30 * (attempt+1))
+              except (ValueError,requests.RequestException) as error:
+                  forbidden=getattr(getattr(error,'response',None),'status_code',0)==403
+                  print(f'TAIFEX attempt {attempt+1}: {error}',flush=True)
+                  if forbidden or attempt==2:
+                      try:
+                          rows=official_backup()
+                          source_note='當日期交所 OpenAPI 未平倉量，搭配已發布且核對過的交易日資料。'
+                          break
+                      except Exception as backup_error:
+                          if forbidden:
+                              print('::error::TAIFEX_403_KEEP_LAST official backup unavailable',type(backup_error).__name__)
+                          raise
+                  time.sleep(30*(attempt+1))
+
 
           def with_fallback(label, builder):
               try:
@@ -222,7 +289,7 @@ jobs:
           :root{{color-scheme:dark}}body{{background:#0e1319;color:#e7ecf1;font:1rem system-ui,sans-serif;margin:0}}main{{max-width:850px;margin:auto;padding:clamp(.65rem,3vw,2rem)}}section{{background:#161d25;border-radius:12px;padding:clamp(.6rem,3vw,1.5rem);margin:1rem 0}}a{{color:#9bd1ff}}table{{width:100%;border-collapse:collapse;text-align:right;font-variant-numeric:tabular-nums}}th,td{{padding:.5em .2em;border-bottom:1px solid #384553}}th:first-child,td:first-child{{text-align:left}}.today,.headline{{color:#ffac67}}.headline{{font-size:2rem;font-weight:bold}}.barrow{{display:grid;grid-template-columns:3em 1fr 6em;gap:.3em;align-items:center}}meter{{width:100%}}.today meter::-webkit-meter-optimum-value{{background:#ffac67}}button{{padding:.45em .65em}}.table{{overflow-x:auto}}
           </style><main><h1>外資台指期未平倉</h1><p>交易日 {today} · 台北更新 {now:%H:%M}</p><div aria-label="字級">{''.join(f'<button onclick="document.documentElement.style.fontSize=\'{size}%\'">{label}</button> ' for label,size in [('小',90),('中',100),('大',115),('特大',130)])}</div>
           <section><h2>外資未平倉淨額</h2><p class="headline">{net:,} 口</p><p>較前一交易日 {delta:+,} 口</p><div aria-label="近五日淨額絕對值">{''.join(bars)}</div><p>橘色為當日，長條依淨額絕對值顯示。</p></section>
-          <section><h2>近五個交易日</h2><div class="table"><table><thead><tr><th>日期</th><th>多方</th><th>空方</th><th>淨額</th><th>較前日</th></tr></thead><tbody>{''.join(details)}</tbody></table></div><p>官方 CSV 以兩個查詢區間重讀並驗算。<a href="https://www.taifex.com.tw/cht/3/futContractsDate">期交所三大法人分契約</a></p></section>{cards}</main></html>'''
+          <section><h2>近五個交易日</h2><div class="table"><table><thead><tr><th>日期</th><th>多方</th><th>空方</th><th>淨額</th><th>較前日</th></tr></thead><tbody>{''.join(details)}</tbody></table></div><p>{source_note}<a href="https://www.taifex.com.tw/cht/3/futContractsDate">期交所三大法人分契約</a></p></section>{cards}</main></html>'''
           output = Path('site')
           output.mkdir()
           (output/'index.html').write_text(page, encoding='utf-8')
