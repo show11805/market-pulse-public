@@ -1,6 +1,6 @@
 {
  "version": 1,
- "collected_utc": "2027-01-01T12:45:36+00:00",
+ "collected_utc": "2027-01-01T20:44:09+00:00",
  "status": {
   "JP 2027-01-01": {
    "state": "empty_or_unparsed",
@@ -47,11 +47,6 @@
    "observed": 241,
    "selected": 1
   },
-  "JP 2026-12-21": {
-   "state": "ok",
-   "observed": 180,
-   "selected": 2
-  },
   "KR 00164779": {
    "state": "ok",
    "observed": 8,
@@ -94,8 +89,8 @@
   },
   "CN 生益科技": {
    "state": "ok",
-   "observed": 20,
-   "selected": 20
+   "observed": 19,
+   "selected": 19
   },
   "CN 大族数控": {
    "state": "ok",
@@ -114,8 +109,8 @@
   },
   "CN 华正新材": {
    "state": "ok",
-   "observed": 17,
-   "selected": 17
+   "observed": 16,
+   "selected": 16
   },
   "TW L": {
    "state": "ok",
@@ -158,12 +153,12 @@
    "selected": 34
   },
   "JP IR DISCO": {
-   "state": "ConnectTimeout",
-   "observed": 0,
-   "selected": 0
+   "state": "ok",
+   "observed": 147,
+   "selected": 3
   }
  },
- "current_matches": 332,
+ "current_matches": 331,
  "retained": 509,
  "items": [
   {
