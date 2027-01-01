@@ -1,17 +1,89 @@
 {
  "version": 1,
- "generated_utc": "2027-01-01T13:18:28+00:00",
+ "generated_utc": "2027-01-01T17:18:22+00:00",
  "window_hours": 40,
  "global_news": {
-  "collected_utc": "2027-01-01T13:18:01+00:00",
-  "window_total": 262,
+  "collected_utc": "2027-01-01T17:18:00+00:00",
+  "window_total": 243,
   "evidence_counts": {
-   "article_excerpt": 625,
-   "publisher_feed_content": 192,
-   "headline_only": 3261,
+   "publisher_feed_content": 197,
+   "headline_only": 3273,
+   "article_excerpt": 626,
    "publisher_abstract": 45
   },
   "items": [
+   {
+    "region": "Global",
+    "published": "2027-01-01T16:20:00+00:00",
+    "source": "Tom’s Hardware",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "Anthropic's ongoing privacy firestorm tests the case for locally run AI — 2027 sets the stage for a fierce battle between open weights and cloud models",
+    "summary": "For those looking to make the most out of using AI models, many flocked to Anthropic's Claude AI ecosystem: boasting some of the most powerful models in the world, with exceptional capabilities by alm…",
+    "evidence_type": "publisher_feed_content",
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropics-ongoing-privacy-firestorm-tests-the-case-for-locally-run-ai-2027-sets-the-stage-for-a-fierce-battle-between-open-weights-and-cloud-models"
+   },
+   {
+    "region": "Global",
+    "published": "2027-01-01T16:00:00+00:00",
+    "source": "Tom’s Hardware",
+    "tags": [
+     "Cooling"
+    ],
+    "title": "Frore fanless AirJet Mini G3 doubles airflow with its revamped solid-state MEMS design — laptop cooling system consumes 40% less power, packs 2,000 Pa of back pressure into a 2.75mm slab",
+    "summary": "By contrast, the original AirJet Mini consumed 1W and could remove 4.25W of thermal energy from a chip.",
+    "evidence_type": "publisher_feed_content",
+    "url": "https://www.tomshardware.com/pc-components/cooling/frore-fanless-airjet-mini-g3-doubles-airflow-with-its-revamped-solid-state-mems-design-laptop-cooling-system-consumes-40-percent-less-power-packs-2-000-pa-of-back-pressure-into-a-2-75mm-slab"
+   },
+   {
+    "region": "CN",
+    "published": "2027-01-01T15:15:51+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "AI 辅助攻击 4 个月增 91 倍：网安团队满负荷，超六成从业者称缺人",
+    "summary": "2026 年 7 月至 11 月， 该公司观测到的 AI 辅助入侵增长了 91 倍 ；2025 年入侵者取得目标访问权的平均用时为 29 分钟，比 2024 年快 65%。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/050/840.htm"
+   },
+   {
+    "region": "Global",
+    "published": "2027-01-01T15:00:00+00:00",
+    "source": "Tom’s Hardware",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "Google's TPUs emerge as Nvidia's chief rival in the AI race with over 25% of compute in mid-2026, report claims",
+    "summary": "Google is the AI accelerator company chipping away at Nvidia's AI compute market share, according to the latest estimates from nonprofit research group Epoch AI .",
+    "evidence_type": "publisher_feed_content",
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/googles-tpus-emerge-as-nvidias-chief-rival-in-the-ai-race-with-over-25-percent-of-compute-in-mid-2026-report-claims-the-green-team-slid-slightly-but-still-provided-over-62-percent-of-ai-compute"
+   },
+   {
+    "region": "Global",
+    "published": "2027-01-01T14:40:00+00:00",
+    "source": "Tom’s Hardware",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "Open-source driver supports using Nvidia and AMD GPUs with Apple M4",
+    "summary": "All that was needed was a USB4/Thunderbolt eGPU (and supporting hardware) and Jeff Geerling’s Windfall , which is a modern Metal AMD/Nvidia driver for macOS on Arm.",
+    "evidence_type": "publisher_feed_content",
+    "url": "https://www.tomshardware.com/pc-components/gpu-drivers/open-source-driver-supports-using-nvidia-and-amd-gpus-with-apple-m4-windfall-metal-driver-demoed-pairing-macbook-air-m4-with-rtx-pro-6000-egpu-rivaling-m5-ultra-mac-studio-performance-in-some-workloads"
+   },
+   {
+    "region": "Global",
+    "published": "2027-01-01T14:00:00+00:00",
+    "source": "Tom’s Hardware",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "Startup's free DLSS rival brings AI upscaling and ray reconstruction to Nvidia, AMD, and Intel GPUs",
+    "summary": "Today we're launching ANR Super Resolution, ANR Ray Reconstruction, and the ANR SDK.Delivering up to 30% faster performance and higher-quality rendering than NVIDIA DLSS Super Resolution, and up to 10…",
+    "evidence_type": "publisher_feed_content",
+    "url": "https://www.tomshardware.com/pc-components/gpus/startups-free-dlss-rival-brings-ai-upscaling-and-ray-reconstruction-to-nvidia-amd-and-intel-gpus-claims-up-to-30-percent-speed-lead-over-nvidia-but-only-at-native-4k"
+   },
    {
     "region": "CN",
     "published": "2027-01-01T13:05:25+00:00",
@@ -55,7 +127,7 @@
     "tags": [
      "AI/DC"
     ],
-    "title": "User details conning AI spambots out of about $960 in crypto after posing as their admin — bot said no three times before leaking its login key and later thanked the thief",
+    "title": "User details conning AI spambots out of about $960 in crypto after posing as their admin",
     "summary": "A user known as QuantumEraser (QE) on Fedia, a Reddit-style forum, says they tricked a network of AI spambots into giving up their login keys, taking around $960 of its cryptocurrency.",
     "evidence_type": "publisher_feed_content",
     "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/user-details-conning-ai-spambots-out-of-about-usd960-in-crypto-after-posing-as-their-admin-bot-said-no-three-times-before-leaking-its-login-key-and-later-thanked-the-thief"
@@ -67,7 +139,7 @@
     "tags": [
      "AI/DC"
     ],
-    "title": "Car buyers deploy AI agents to out-negotiate car dealerships, cutting potential upsells and revenue — dealers fight back with bot-detection software",
+    "title": "Car buyers deploy AI agents to out-negotiate car dealerships, cutting potential upsells and revenue",
     "summary": "AI agents are becoming more popular with the average person, especially with the arrival of easy-to-use tools like OpenAI’s Dots, Meta’s Muse, and Grok, which are quite adept at doing a lot of things,…",
     "evidence_type": "publisher_feed_content",
     "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/auto-dealers-face-relentless-ai-negotiators-cutting-potential-upsells-and-revenue-would-be-customers-use-ai-agents-to-get-the-best-out-the-door-price"
@@ -79,7 +151,7 @@
     "tags": [
      "AI/DC"
     ],
-    "title": "Developer jams a sub-1MB AI model onto a TI-84 calculator that writes its own programs offline — 48 MHz CPU, 150KB RAM, and 3.74 million weights packed under 1MB",
+    "title": "Developer jams a sub-1MB AI model onto a TI-84 calculator that writes its own programs offline",
     "summary": "In a blog post , a developer who goes by cwklurk shows an AI language model named CalcLM running on a TI-84 Plus CE, a popular graphing calculator made by Texas Instruments.",
     "evidence_type": "publisher_feed_content",
     "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/developer-jams-a-sub-1mb-ai-model-onto-a-ti-84-calculator-that-writes-its-own-programs-offline-48-mhz-cpu-150kb-ram-and-3-74-million-weights-packed-under-1mb"
@@ -421,80 +493,6 @@
     "summary": "针对存储芯片，Sagar Kumathe 给出了各类产品的当前毛利率估算： 通用 DRAM 约 92% 、服务器 DRAM 约 93%、移动及 PC 端 DRAM 处于 80% 高位至 90% 出头的区间。",
     "evidence_type": "article_excerpt",
     "url": "https://www.ithome.com/1/050/663.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-31T14:22:51+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "眼尖才能发现：吉利银河 App 里藏着“豆包 AI 生成”水印",
-    "summary": "IT之家 12 月 31 日消息，近日有网友发帖称， 吉利银河 App 的充电页面右下角出现了“豆包 AI 生成”字样 ，引发网友对该应用使用 AI 生成设计素材的讨论。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/050/660.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-31T13:07:19+00:00",
-    "source": "IT之家",
-    "tags": [
-     "Optics",
-     "AI/DC"
-    ],
-    "title": "高端光模块出口飙涨超 10000%，国产 AI 算力硬件成 2026 外贸新动能",
-    "summary": "IT之家 12 月 31 日消息，据央视财经今日报道，2026 年，AI 相关算力硬件产品成为我国外贸增长的新动能，集成电路、液冷散热设备、高速光模块、存储部件等产品出口表现亮眼，部分企业高端光模块出口同比增幅超过 100 倍。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/050/652.htm"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-31T13:00:00+00:00",
-    "source": "Tom’s Hardware",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "Budget GTX 1650 unlocked to full RTX 2070 core count via USB tool — salvaged TU106 GPU hits up to 3.5X the performance in Cyberpunk 2077 with DLSS, 1.4X without",
-    "summary": "This user's specific revision of the GeForce GTX 1650 employs the TU106 chip, the same one that powers the GeForce RTX 2070 , and so after the unlock, the CUDA core count of the card rose…",
-    "evidence_type": "publisher_feed_content",
-    "url": "https://www.tomshardware.com/pc-components/gpus/gtx-1650-owner-unlocks-full-rtx-2070-core-count-from-salvaged-tu106-silicon-on-budget-card-software-tool-takes-card-from-896-to-2-304-cuda-cores-and-wakes-up-dormant-tensor-cores"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-31T12:59:32+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "只改一个词结果就反转，AI 文本检测工具 Pangram 翻车",
-    "summary": "Pangram 最初将原帖判定为 100% AI 生成； 但只要把文中两处“Claude”都替换成“Chrome”，Pangram 就立刻将其改判为 100% 人类撰写 ；若再替换成“ChatGPT”，结果又会重新跳回 AI 生成。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/050/651.htm"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-31T12:44:28+00:00",
-    "source": "Tom’s Hardware",
-    "tags": [
-     "Chips",
-     "AI/DC"
-    ],
-    "title": "Smuggling operation sets fire to data center as part of ploy to move Nvidia AI chips into China",
-    "summary": "According to The Information , a seller approached two chip smugglers in China, offering them Nvidia servers located in South Korea.",
-    "evidence_type": "publisher_feed_content",
-    "url": "https://www.tomshardware.com/tech-industry/data-centers/smuggling-operation-sets-fire-to-data-center-as-part-of-ploy-to-move-nvidia-ai-chips-into-china-chips-allegedly-sold-at-a-50-percent-markup-fire-erases-paper-trail"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-31T12:40:00+00:00",
-    "source": "Tom’s Hardware",
-    "tags": [
-     "Chips"
-    ],
-    "title": "Silver smuggling seizures surge 7X in Hong Kong — semiconductor and electronics industries drive demand for precious metal",
-    "summary": "While silver is hardly a widely used material in front-end semiconductor production, the precious metal has numerous applications in semiconductor assembly due to its excellent electrical and thermal …",
-    "evidence_type": "publisher_feed_content",
-    "url": "https://www.tomshardware.com/tech-industry/semiconductors/silver-smuggling-seizures-surge-7x-in-hong-kong-semiconductor-and-electronics-industries-drive-demand-for-precious-metal"
    }
   ]
  },
@@ -600,6 +598,17 @@
    },
    {
     "region": "Global",
+    "published": "2027-01-01T14:09:32+00:00",
+    "source": "International Business Times",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "Tesla Shows Optimus Gen 3 Robots Playing Soccer Autonomously",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBlbmlTeWVTRDVTWHNHcjBlamtGUy1fMWxaTlNKYXp5TU42dDZoUTBJc0x3OEZCV2RQUWpTUGE0UnVZdTQ4cXRPYi1GbzNiOGRKUzRBajBYSFhKNnZFU3BLbzZMRjc5Zw?oc=5"
+   },
+   {
+    "region": "Global",
     "published": "2027-01-01T12:36:10+00:00",
     "source": "OpenTools",
     "tags": [
@@ -632,6 +641,17 @@
     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5vTkdTcDBtalBLcHFHWm1WSE8tTF9vMUd1TTlaOHR2Q0RjblpiYjVTdVhaVnRkTWlXZmJsRTVyanM3UjFmeXI2cG1RYlBzbGtNalNCSQ?oc=5"
    },
    {
+    "region": "JP",
+    "published": "2027-01-01T09:03:21+00:00",
+    "source": "ニコニコニュース",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "人型ロボット「NEO」がついに工場を出て家庭へ初出荷。家事の様子をモニタリング",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5HLXExSFJSdTU1WGlfUzFUVjNqZXgtZUpkM1lrc3ZiSVZBS0NrZUtNS1UzQTdfR2xSbXdSZnFxU3cwaExHOW9mTFhSNG16U0FGeVg1YQ?oc=5"
+   },
+   {
     "region": "Global",
     "published": "2027-01-01T02:51:24+00:00",
     "source": "36Kr",
@@ -652,28 +672,6 @@
     "title": "(株)安川電機【YASKY】：株価・株式情報",
     "evidence_type": "headline_only",
     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1salBmckNfeGg0U1o3SzZkOEd3MjAyc19fakFKWWcteWlKMEprZGo5LU41QmpKbHdWYnA1NWdBWVBvcHFXV2k5eE05cEMyajV3?oc=5"
-   },
-   {
-    "region": "JP",
-    "published": "2026-12-31T21:56:00+00:00",
-    "source": "BigGo ファイナンス",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "テスラ、自律デモ動画で「Optimus Gen 3」ヒューマノイドロボットを公開",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9ZX0YwZVVQWTVHODY5T2Z0ZUpaUjlkU0w1YmwzQjRVcERkdmpLc3FvU05sXzNXZW5DemFDbkpaMDNzRGlrNnVhT1UwWTZrbnktZmM1RERaOGlYUUxpUUxndUNnejZQbkJNdVhPY0NUNG9lcHJV?oc=5"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-31T21:53:02+00:00",
-    "source": "Rare Earth Exchanges",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "Humanoid Robot Magnet Supply Chain: US vs China",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1kNUdNaTY1MFR2TGNyZjNhMi1mMUhqUmlGaW8wZjRndG5obmxpUVEzbHVod3hoblptV3RLckZZT3VvdDBueW1uUFlzNlRoS1o2SGRUMHRoSEhLaENUM0V2ODJsRWxROTB6Wk8xTWI3VlRna19TejRHaWMwNA?oc=5"
    }
   ]
  },
