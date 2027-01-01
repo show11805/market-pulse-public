@@ -1,17 +1,137 @@
 {
  "version": 1,
- "generated_utc": "2027-01-01T09:18:32+00:00",
+ "generated_utc": "2027-01-01T13:18:28+00:00",
  "window_hours": 40,
  "global_news": {
-  "collected_utc": "2027-01-01T09:18:02+00:00",
-  "window_total": 248,
+  "collected_utc": "2027-01-01T13:18:01+00:00",
+  "window_total": 262,
   "evidence_counts": {
-   "headline_only": 3245,
-   "article_excerpt": 619,
-   "publisher_abstract": 45,
-   "publisher_feed_content": 188
+   "article_excerpt": 625,
+   "publisher_feed_content": 192,
+   "headline_only": 3261,
+   "publisher_abstract": 45
   },
   "items": [
+   {
+    "region": "CN",
+    "published": "2027-01-01T13:05:25+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "亚马逊热销儿童玩具手机被 Claude 扒出暗藏联网程序：开机满 20 天首次联系服务器，还能按指令发短信",
+    "summary": "IT之家 1 月 1 日消息，一位父亲原本想把儿子的恐龙造型玩具手机改造成智能家居遥控器，却在 Claude 的帮助下，从固件中发现了一个隐藏的联网程序，具备向服务器上报 SIM 卡信息、按远程指令发送短信的能力，但这款玩具手机实际上并没有配备 SIM 卡槽、天线、eSIM 芯片等可供联网的硬件。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/050/820.htm"
+   },
+   {
+    "region": "Global",
+    "published": "2027-01-01T13:00:00+00:00",
+    "source": "Tom’s Hardware",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "Enthusiast mods $310 auction-junk RTX 2080 Ti to have more VRAM than an RTX 5080 and as many CUDA cores as an RTX 5060 Ti — 22GB GPU still games like an RTX 5060, outguns RTX 5080 memory for larger AI models",
+    "summary": "A stock GeForce RTX 2080 Ti is already faster on average than a GeForce RTX 5060.",
+    "evidence_type": "publisher_feed_content",
+    "url": "https://www.tomshardware.com/pc-components/gpus/modded-rtx-2080-ti-gets-more-vram-than-an-rtx-5080-and-as-many-cuda-cores-as-an-rtx-5060-ti-22gb-gpu-still-games-like-an-rtx-5060-owner-says"
+   },
+   {
+    "region": "CN",
+    "published": "2027-01-01T12:48:57+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "科沃斯扫地机器人新年批量“罢工”后陆续恢复，官方给出处理方案",
+    "summary": "IT之家 1 月 1 日消息，科沃斯扫地机器人在经历新年第一天批量“罢工”后，IT之家网友今晚反馈官方已经给出解决方案，产品已陆续恢复使用。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/050/817.htm"
+   },
+   {
+    "region": "Global",
+    "published": "2027-01-01T12:40:00+00:00",
+    "source": "Tom’s Hardware",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "User details conning AI spambots out of about $960 in crypto after posing as their admin — bot said no three times before leaking its login key and later thanked the thief",
+    "summary": "A user known as QuantumEraser (QE) on Fedia, a Reddit-style forum, says they tricked a network of AI spambots into giving up their login keys, taking around $960 of its cryptocurrency.",
+    "evidence_type": "publisher_feed_content",
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/user-details-conning-ai-spambots-out-of-about-usd960-in-crypto-after-posing-as-their-admin-bot-said-no-three-times-before-leaking-its-login-key-and-later-thanked-the-thief"
+   },
+   {
+    "region": "Global",
+    "published": "2027-01-01T12:20:00+00:00",
+    "source": "Tom’s Hardware",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "Car buyers deploy AI agents to out-negotiate car dealerships, cutting potential upsells and revenue — dealers fight back with bot-detection software",
+    "summary": "AI agents are becoming more popular with the average person, especially with the arrival of easy-to-use tools like OpenAI’s Dots, Meta’s Muse, and Grok, which are quite adept at doing a lot of things,…",
+    "evidence_type": "publisher_feed_content",
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/auto-dealers-face-relentless-ai-negotiators-cutting-potential-upsells-and-revenue-would-be-customers-use-ai-agents-to-get-the-best-out-the-door-price"
+   },
+   {
+    "region": "Global",
+    "published": "2027-01-01T11:40:00+00:00",
+    "source": "Tom’s Hardware",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "Developer jams a sub-1MB AI model onto a TI-84 calculator that writes its own programs offline — 48 MHz CPU, 150KB RAM, and 3.74 million weights packed under 1MB",
+    "summary": "In a blog post , a developer who goes by cwklurk shows an AI language model named CalcLM running on a TI-84 Plus CE, a popular graphing calculator made by Texas Instruments.",
+    "evidence_type": "publisher_feed_content",
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/developer-jams-a-sub-1mb-ai-model-onto-a-ti-84-calculator-that-writes-its-own-programs-offline-48-mhz-cpu-150kb-ram-and-3-74-million-weights-packed-under-1mb"
+   },
+   {
+    "region": "CN",
+    "published": "2027-01-01T11:24:59+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "（更新：已陆续恢复使用）新年第一天扫地机器人批量“罢工”，科沃斯回应称正在处理",
+    "summary": "20:27 更新： IT之家网友反馈，科沃斯扫地机器人已陆续恢复使用。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/050/811.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2027-01-01T09:36:56+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "中国移动拟采购 1.1 万张阿里平头哥加速卡，自筹资金加码 AI 服务器",
+    "summary": "IT之家 1 月 1 日消息，中国移动 2026 年 12 月 30 日发布 2027 年至 2028 年人工智能服务器（类 CUDA 生态）集中采购项目资格预审公告， 拟采购 1,375 台搭载平头哥 PPU 1.5 加速卡的人工智能服务器，对应加速卡总规模达 1.1 万张 。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/050/796.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2027-01-01T09:36:15+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "17 岁高龄苹果 iPhone 3G 被改造成服务器，成功撑起一个完整网站",
+    "summary": "IT之家 1 月 1 日消息，网友 u/Powermadlux 昨日（2026 年 12 月 31 日）在 Reddit 社区发帖， 成功改造苹果 2009 年款 iPhone 3G 手机（距今约 17 年），将其打造成为可正常运行的网络服务器。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/050/794.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2027-01-01T09:10:45+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "4 人 60 天训出 2.66T 开源 AI 基座：River-1-Base 登场，性能超 10 倍算力训练的 AI",
+    "summary": "背景方面，IT之家查询公开资料，该公司由 xAI 联合创始人 Igor Babuschkin 创立， 项目团队 4 人（暂未查询到具体人员）在英伟达 GB300 GPU 集群上训练，上耗时约 60 天完成端到端构建，训练平均使用效率达 57%。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/050/790.htm"
+   },
    {
     "region": "CN",
     "published": "2027-01-01T08:24:14+00:00",
@@ -375,132 +495,36 @@
     "summary": "While silver is hardly a widely used material in front-end semiconductor production, the precious metal has numerous applications in semiconductor assembly due to its excellent electrical and thermal …",
     "evidence_type": "publisher_feed_content",
     "url": "https://www.tomshardware.com/tech-industry/semiconductors/silver-smuggling-seizures-surge-7x-in-hong-kong-semiconductor-and-electronics-industries-drive-demand-for-precious-metal"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-31T11:03:31+00:00",
-    "source": "IT之家",
-    "tags": [
-     "Chips"
-    ],
-    "title": "时创意推出 M.2 固态硬盘 C11000：DRAM-less 方案，11GB/s 顺序读取",
-    "summary": "这一主流级产品采用 DRAM-less 架构，支持 PCIe Gen5 ×4 接口， 可提供至高 11GB/s 顺序读取性能 。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/050/597.htm"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-31T11:00:00+00:00",
-    "source": "Tom’s Hardware",
-    "tags": [
-     "Space"
-    ],
-    "title": "Elon Musk's SpaceX reveals 605-satellite Lunarlink constellation to bring high-speed internet to the Moon",
-    "summary": "SpaceX says that it would use radio frequency links for telemetry, tracking, and control (TT&C) and to deliver user service, but it will primarily use optical links to connect the Lunarlink constellat…",
-    "evidence_type": "publisher_feed_content",
-    "url": "https://www.tomshardware.com/tech-industry/space/elon-musks-spacex-reveals-605-satellite-lunarlink-constellation-to-bring-high-speed-internet-to-the-moon-lunar-satellite-constellation-would-connect-to-starlink-using-optical-links"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-31T09:16:42+00:00",
-    "source": "IT之家",
-    "tags": [
-     "Cooling"
-    ],
-    "title": "TRYX 推出 NOVA 360 ARGB 液冷：320W 解热，3.95\" 720p 方屏，699 元",
-    "summary": "IT之家 12 月 31 日消息，PC DIY 硬件制造商 TRYX（创氪星系）昨日推出了处理器液冷散热器新品 NOVA 360 ARGB。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/050/495.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-31T09:05:04+00:00",
-    "source": "IT之家",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "机器人送外卖上楼，骑手都发愁的 9000 户超大型小区打通配送“最后一百米”",
-    "summary": "据央视新闻今日报道，在四川成都， 一批配送机器人开始接手社区配送的“最后一百米” ，让末端配送更高效。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/050/465.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-31T08:40:58+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "“我爸刷 AI 短剧刷魔怔了”：父亲把亲女儿当“心机女”、把女婿当“抢房贼”",
-    "summary": "IT之家 12 月 31 日消息，广州日报本月报道，AI 短剧正越来越多地占据部分老年人的日常生活。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/050/412.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-31T08:38:14+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "《金融时报》：2027 年将成 AI 硬件之年，苹果、OpenAI 等竞逐智能手机替代赛道",
-    "summary": "IT之家 12 月 31 日消息，英国《金融时报》今日发文称，2027 年全球市场将迎来一大批搭载 AI 技术的新设备，各大厂商希望借此让虚拟助手走出智能手机，融入人们日常生活的更多场景。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/050/405.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-31T08:23:21+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "Anthropic CEO 阿莫迪：2027 年将把安全放在首位，哪怕牺牲 AI 模型研发速度",
-    "summary": "IT之家 12 月 31 日消息，Anthropic 联合创始人兼 CEO 达里奥・阿莫迪（Dario Amodei）于美国东部时间 12 月 30 日 18:32（北京时间 12 月 31 日 7:32）在 X 平台发文，宣布将安全列为公司新一年的首要任务，即使这意味着放缓 AI 模型的研发进度。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/050/401.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-31T07:10:04+00:00",
-    "source": "IT之家",
-    "tags": [
-     "PCB"
-    ],
-    "title": "确保芯片基板供应：消息称英伟达将斥资 9 万亿韩元支持三星电机扩产",
-    "summary": "IT之家 12 月 31 日消息，《韩国经济日报》当地时间今日报道称，NVIDIA（英伟达）计划对三星电机 (SEM) 的 AI 半导体封装基板扩产项目 进行合计 9 万亿韩元 （IT之家注：现汇率约合 451.44 亿元人民币） 的投资 ，相关协议预计于 2027 年 1 月正式签署。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/050/370.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-31T07:09:42+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "LG 将在 CES 2027 推出 LG Onspire，打造原生 AI 整车解决方案",
-    "summary": "IT之家 12 月 31 日消息，LG 电子于美东时间 2026 年 12 月 30 日通过美通社（PR Newswire）发布新闻稿宣布， 将在 CES 2027 上推出旗下 AI 原生出行解决方案（AI Native Mobility Solutions）的全新统一品牌“LG Onspire” ，旨在帮助车企从“在车内叠加 AI 功能”迈向“从头围绕 AI 造车”。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/050/367.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-31T07:03:14+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "Meta 被指借 AI 开展裁员，25 名前员工申请暂时复职却遭法院驳回",
-    "summary": "今年 5 月，大举加码 AI 投资的 Meta 向 近 8000 名员工发出裁员通知 ，涉及人数约占全球员工总数的 10%。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/050/363.htm"
    }
   ]
  },
  "robotics_news": {
   "count": 15,
   "items": [
+   {
+    "region": "CN",
+    "published": "2027-01-01T12:48:57+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "科沃斯扫地机器人新年批量“罢工”后陆续恢复，官方给出处理方案",
+    "summary": "IT之家 1 月 1 日消息，科沃斯扫地机器人在经历新年第一天批量“罢工”后，IT之家网友今晚反馈官方已经给出解决方案，产品已陆续恢复使用。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/050/817.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2027-01-01T11:24:59+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "（更新：已陆续恢复使用）新年第一天扫地机器人批量“罢工”，科沃斯回应称正在处理",
+    "summary": "20:27 更新： IT之家网友反馈，科沃斯扫地机器人已陆续恢复使用。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/050/811.htm"
+   },
    {
     "region": "CN",
     "published": "2027-01-01T04:57:46+00:00",
@@ -575,6 +599,28 @@
     "url": "https://www.ithome.com/1/050/097.htm"
    },
    {
+    "region": "Global",
+    "published": "2027-01-01T12:36:10+00:00",
+    "source": "OpenTools",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "Dexmal releases DM1-Flash open robot model",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9kVUZBUnQ0ekFYM2NrSlo2Umc2UWF3TkJ6dnpFXzU4UXFWNVctWGxFeUFRdkxseFN0RmVBaVlZZzhWZnpYRGRGSGdTQ1M4YjZlN2MtTkxXQldKZHp6ZXUxdW1GNG1kb0YzU1NkRktZWWg2bTlrMFdxUS1PTVVrZw?oc=5"
+   },
+   {
+    "region": "Global",
+    "published": "2027-01-01T10:14:04+00:00",
+    "source": "KED Global",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "Wheeled humanoids roll into spotlight as economics trump acrobatics",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1KR2xTeF96WXMyNWtBelFIbUc5VHRtelZpRWxkVGxKaVFzcTlURTVhRlZ0UGl0V3FQNjdsM1NPVUdNRW5VdWpraFlEUGVqaWxrbl9SLWN6VFZzZUdnM0tRemY3RW5icFpxMU5j?oc=5"
+   },
+   {
     "region": "JP",
     "published": "2027-01-01T09:05:29+00:00",
     "source": "Switch news",
@@ -628,55 +674,11 @@
     "title": "Humanoid Robot Magnet Supply Chain: US vs China",
     "evidence_type": "headline_only",
     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1kNUdNaTY1MFR2TGNyZjNhMi1mMUhqUmlGaW8wZjRndG5obmxpUVEzbHVod3hoblptV3RLckZZT3VvdDBueW1uUFlzNlRoS1o2SGRUMHRoSEhLaENUM0V2ODJsRWxROTB6Wk8xTWI3VlRna19TejRHaWMwNA?oc=5"
-   },
-   {
-    "region": "JP",
-    "published": "2026-12-31T19:05:00+00:00",
-    "source": "BigGo ファイナンス",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "ヒューマノイドロボットを次の成長の柱に据えるマイクロン、メモリー株は年末にかけて下落",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBmWHFiRXRSSWFqUWVnYnQ5VWtYcnhBNzFaOHYwQTZDaklOMHVQekR5QmZiM0k0amV2akFhUlR0R2NrQnk1bThnSW1ZcU5MU0gySF9pTXN0czBjMlptUm1Id2NUdTdHYnFESzVLYkVfSktmbG5U?oc=5"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-31T15:42:02+00:00",
-    "source": "The Detroit News",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "Elephant Robotics 2026 Year in Review: A Decade of Innovation, a New Chapter Ahead",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSTlqNUh6U3FkR0I3YzQ1V240ZGFmbGtjLTByQnJPQ3UxTEtLSjlhV3JXTkFoa21EYm4xRUoyYkFCRjJrY1ZuenRTdV9zWWRGaC1FeDcwdTZRZW9yRUlFaThVTEppTHpWYnZtajhkMzUtLXcxWGxyWFcweXNROGpSTkswOHFXZFVQdXI2YUFuYk5vaDU1TkF1d2tzQ19CV0hMaDQ5QVZvdzRoQ0VfQXFuLU9pQkhxMl83cFNqMFJNdVdpTFRSNm1MSmlVWk55N2VibkE?oc=5"
-   },
-   {
-    "region": "JP",
-    "published": "2026-12-31T13:52:21+00:00",
-    "source": "北海道新聞デジタル",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "世界初のバイオニック・ヒューマノイドロボットのニュースキャスターを公開",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaG10RmV5LTRyTW1LZEpXTDRrQXRFZ2JQb21PdG1CZ3ZjMmphYk5iSHY5Qm1IRFFkZ1A3Uno3OGxjNkpHLThRbkd0THJwNGw1OERzeXE2T2JkNndsRTJORF9uWDF4LWtuMDFUbUNPTUpINGtFaEktQktiS1pzdzl5c0pBYTRWdENK?oc=5"
-   },
-   {
-    "region": "JP",
-    "published": "2026-12-31T08:12:46+00:00",
-    "source": "Vietnam.vn",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "ビングループは、自社のショッピングモールに初めて人型ロボットを導入した。",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeHdhVXFnMDVWWHFvYk11aktROXdscnhlekF6d19uUENpM3lZMUc3UExRblF2eW1RTTR6ZDdEZWxVVWNwVGtaYXAwZkR0c2JQaFphWTVWaGFQMUpyaFVIbFlSTHJsb2J2VFZ3QkRzQnVzNzRTWXZSSHE0TWZBTkNOcDJpQUVnY2RDRTVHQXpkYWtDZWVjeDZyUkRwRQ?oc=5"
    }
   ]
  },
  "industry_primary": {
-  "collected_utc": "2027-01-01T08:44:09+00:00",
+  "collected_utc": "2027-01-01T12:45:36+00:00",
   "items": [
    {
     "source": "CN-CNINFO",
@@ -942,7 +944,7 @@
   "summary": {}
  },
  "ai_ir": {
-  "checked_utc": "2027-01-01T02:00:52+00:00",
+  "checked_utc": "2027-01-01T09:37:37+00:00",
   "status_counts": {
    "behind": 21,
    "unverified": 1
