@@ -1,17 +1,102 @@
 {
  "version": 1,
- "generated_utc": "2027-01-01T05:18:35+00:00",
+ "generated_utc": "2027-01-01T09:18:32+00:00",
  "window_hours": 40,
  "global_news": {
-  "collected_utc": "2027-01-01T05:18:06+00:00",
-  "window_total": 258,
+  "collected_utc": "2027-01-01T09:18:02+00:00",
+  "window_total": 248,
   "evidence_counts": {
-   "article_excerpt": 612,
-   "headline_only": 3231,
+   "headline_only": 3245,
+   "article_excerpt": 619,
    "publisher_abstract": 45,
    "publisher_feed_content": 188
   },
   "items": [
+   {
+    "region": "CN",
+    "published": "2027-01-01T08:24:14+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "大水冲了龙王庙：安全厂商内部 AI 攻防演练失控，真把自家开源代码库给“黑”了",
+    "summary": "ProjectDiscovery 事后回应称， 这是其使用自有 AI 智能体开展的大规模红队演练，但智能体“超出了预定范围”。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/050/784.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2027-01-01T08:18:33+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "美国白宫出手，OpenAI、Anthropic 等头部科技公司已聘请独立机构监管 AI",
+    "summary": "IT之家 1 月 1 日消息，据 Semafor 当地时间周四援引美国国家情报总监 Jay Clayton（杰伊 · 克莱顿）的消息报道， OpenAI、Anthropic、Meta 及其他美国主要科技公司已聘请独立机构 ，对其 AI 安全性进行监测，这是今年早些时候科技公司与白宫签署的非约束性协议的一部分。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/050/780.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2027-01-01T07:16:07+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Chips",
+     "AI/DC"
+    ],
+    "title": "AI 基建需求暴涨，韩国 12 月半导体出口首破 700 亿美元同比增 258.5%",
+    "summary": "IT之家 1 月 1 日消息，韩国产业通商部 1 月 1 日发布《2026 年 12 月及年度进出口动向》，2026 年 12 月半导体出口额达 744.5 亿美元 （IT之家注：现汇率约合 4,970.51 亿元人民币） ，同比增长 258.5%， 单一品目单月首次突破 700 亿美元 （现汇率约合 4,673.41 亿元人民币） ，并刷新月度历史最高纪录。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/050/773.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2027-01-01T06:37:05+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "国内首个全 AI 跨年晚会：安徽卫视主持人、演员、观众都是 AI，由爱奇艺打造",
+    "summary": "据极目新闻今日报道， 安徽卫视跨年晚会全程使用 AI 。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/050/766.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2027-01-01T06:36:54+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "微软：2027 年将是 Windows Server 2028 大有看头的一年",
+    "summary": "身份验证和系统管理方面，Windows Server 2028 允许 PowerShell 7 与 PowerShell 5.1 共存 ，确保现有自动化任务能够继续运行。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/050/765.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2027-01-01T06:02:44+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "拒绝“偷师”标签：马斯克回应“ Grok 蒸馏 Claude”，转发 AI 实测数据自证",
+    "summary": "半导体与人工智能研究机构 SemiAnalysis 创始人迪伦 · 帕特尔（Dylan Patel）今天（1 月 1 日）在 X 平台发布推文，表示外界一直有声音称 Grok 5 源自 Anthropic 的模型，但在他看来事实并非如此。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/050/761.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2027-01-01T05:42:05+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Space"
+    ],
+    "title": "马斯克 SpaceX 晒 2026 成绩：人类首次“双回收”、火箭复用 37 次创纪录、平均约 2.7 天发射一次",
+    "summary": "IT之家 1 月 1 日消息，全球首富埃隆 · 马斯克（Elon Musk）旗下航天公司 SpaceX 今天（2027 年 1 月 1 日）在 X 平台发布推文， 宣布团队在 2026 年完成 136 次猎鹰火箭发射任务和 5 次星舰飞行任务。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/050/757.htm"
+   },
    {
     "region": "CN",
     "published": "2027-01-01T04:57:46+00:00",
@@ -410,92 +495,6 @@
     "summary": "今年 5 月，大举加码 AI 投资的 Meta 向 近 8000 名员工发出裁员通知 ，涉及人数约占全球员工总数的 10%。",
     "evidence_type": "article_excerpt",
     "url": "https://www.ithome.com/1/050/363.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-31T06:51:45+00:00",
-    "source": "IT之家",
-    "tags": [
-     "Chips"
-    ],
-    "title": "三星计划 2028 年率先将 High-NA EUV 光刻机用于 DRAM 量产，消息称明年攻坚良率验证",
-    "summary": "由于电路微缩精度直接决定 DRAM 的性能与成本，High-NA EUV 被视为左右 AI 时代存储芯片主导权的关键装备。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/050/321.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-31T06:49:03+00:00",
-    "source": "IT之家",
-    "tags": [
-     "Space",
-     "AI/DC"
-    ],
-    "title": "算力碾压同行：SpaceX 成全球最大 AI 超算巨头，马斯克晒 120 万块英伟达 Blackwell 芯片家底",
-    "summary": "IT之家附上相关截图如下： Epoch AI 最新排名显示，在全球 102 个 AI 数据中心中，SpaceX 位于孟菲斯的 Colossus 2 位居第一，算力比 OpenAI 的 Stargate 高出近 45%，相当于 147.5 万块 H100。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/050/315.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-31T06:48:06+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "美议员提案要求下载开源 AI 模型前“实名登记”，以防止黑客滥用",
-    "summary": "IT之家 12 月 31 日消息，当地时间 30 日，据外媒 TechSpot 报道，美国民主党众议员乔希 · 戈特海默、共和党众议员约翰 · 穆勒纳尔近日提出一项法案，拟大幅加强 对开放权重 AI 模型使用者和分享者的身份核验与行为追踪 。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/050/312.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-31T06:33:52+00:00",
-    "source": "IT之家",
-    "tags": [
-     "Robotics",
-     "AI/DC"
-    ],
-    "title": "印度一服务员佩戴 5 台摄像头上班：被指用于训练机器人，引发“AI 取代人类”疑虑",
-    "summary": "” 不少网友担心，AI 机器人将来会抢走服务业从业者的饭碗。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/050/288.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-31T06:18:13+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "花旗 2027 网安七大预测：企业被迫交“AI 税”，小众软件迎商业化爆发",
-    "summary": "IT之家 12 月 31 日消息，花旗分析师 Fatima Boolani 团队昨日（12 月 30 日）发布研报，对 2027 年网络安全行业提出 7 项预测，涵盖漏洞修复、AI 智能体治理、后量子迁移、系统韧性、厂商与 AI 实验室的关系、“AI 税”以及行业并购。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/050/241.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-31T04:25:13+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "8192 张昇腾芯片练出 285B AI 大模型：中国电信开源 Xing4.1-Flash，智能指数超 DeepSeek-V4.1-Flash-1017",
-    "summary": "IT之家 12 月 31 日消息，中国电信人工智能科技（北京）有限公司星辰 AGI 实验室昨日（12 月 30 日）开源星辰语义大模型 Xing4.1-Flash， 在国产算力与框架上训练，主打智能体与编程场景。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/050/221.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-31T03:57:32+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "曾与梁文锋共创多篇论文：前 DeepSeek 核心老将阮翀挂帅，曝元戎启行合并两大核心 AI 研发线",
-    "summary": "调整后， 阮翀统筹的范围进一步扩大，覆盖预训练、后训练、AI 数据引擎和离线模型等方向。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/050/217.htm"
    }
   ]
  },
@@ -576,6 +575,17 @@
     "url": "https://www.ithome.com/1/050/097.htm"
    },
    {
+    "region": "JP",
+    "published": "2027-01-01T09:05:29+00:00",
+    "source": "Switch news",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "ヒューマノイドロボットが制御を失い、花瓶を割り、人間を蹴り続ける【動画】",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5vTkdTcDBtalBLcHFHWm1WSE8tTF9vMUd1TTlaOHR2Q0RjblpiYjVTdVhaVnRkTWlXZmJsRTVyanM3UjFmeXI2cG1RYlBzbGtNalNCSQ?oc=5"
+   },
+   {
     "region": "Global",
     "published": "2027-01-01T02:51:24+00:00",
     "source": "36Kr",
@@ -643,6 +653,17 @@
    },
    {
     "region": "JP",
+    "published": "2026-12-31T13:52:21+00:00",
+    "source": "北海道新聞デジタル",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "世界初のバイオニック・ヒューマノイドロボットのニュースキャスターを公開",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaG10RmV5LTRyTW1LZEpXTDRrQXRFZ2JQb21PdG1CZ3ZjMmphYk5iSHY5Qm1IRFFkZ1A3Uno3OGxjNkpHLThRbkd0THJwNGw1OERzeXE2T2JkNndsRTJORF9uWDF4LWtuMDFUbUNPTUpINGtFaEktQktiS1pzdzl5c0pBYTRWdENK?oc=5"
+   },
+   {
+    "region": "JP",
     "published": "2026-12-31T08:12:46+00:00",
     "source": "Vietnam.vn",
     "tags": [
@@ -651,33 +672,11 @@
     "title": "ビングループは、自社のショッピングモールに初めて人型ロボットを導入した。",
     "evidence_type": "headline_only",
     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeHdhVXFnMDVWWHFvYk11aktROXdscnhlekF6d19uUENpM3lZMUc3UExRblF2eW1RTTR6ZDdEZWxVVWNwVGtaYXAwZkR0c2JQaFphWTVWaGFQMUpyaFVIbFlSTHJsb2J2VFZ3QkRzQnVzNzRTWXZSSHE0TWZBTkNOcDJpQUVnY2RDRTVHQXpkYWtDZWVjeDZyUkRwRQ?oc=5"
-   },
-   {
-    "region": "JP",
-    "published": "2026-12-31T07:52:06+00:00",
-    "source": "北海道新聞デジタル",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "エディオンなんば本店にて、ヒューマノイドロボットによる店頭案内・商品説明の実証実験を開始",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVUcwaGg5c0FxM1JqckVQT0dSYTBManBDZVhNNFNvY2lmYV9hdGVlQW1MWm1PR0RPbDFBR2hINzRVNTZubDVoeUxSM3lkNXotUTk4cVBhVHozV0Zfcm9zVVc5REpMWmtiWWNzcW1ra3M3OXk2M1p1WktWM2M4UjlNM0dvNHhRN1Bz?oc=5"
-   },
-   {
-    "region": "JP",
-    "published": "2026-12-31T07:41:52+00:00",
-    "source": "財経新聞",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "韓国、ヒューマノイドロボットの安全指針を策定―安全柵なしの協働と転倒リスクへの対策",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5YTUpqTTNNSWpnV2I3SVh0RjVhblRMQmdUcWR6MGpjRXBjZV9IQzJxSUp0OUpuWTBFbzBpN0FMTnMzMGw1UjRsOFo0aVZ5SHpsbVhlaUxRZDA3Zkt4aHY4enp3ONIBaEFVX3lxTFBNMUw5RWFxSU5oWHFvSWMwOWpwUWJBdEthVUV3Q1pNWk1DOV9CUHRsSlFhWm9FMWlsT25nZnpLak1MOVFkUEdFd1V0OXJoVkpkX2QzLTJ0WHAtN2k1cEI2WE16Y3liOU5F?oc=5"
    }
   ]
  },
  "industry_primary": {
-  "collected_utc": "2027-01-01T02:44:10+00:00",
+  "collected_utc": "2027-01-01T08:44:09+00:00",
   "items": [
    {
     "source": "CN-CNINFO",
