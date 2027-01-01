@@ -1,10 +1,14 @@
 {
- "date": "2026-12-31",
- "state": "ok",
- "message": "資料完整",
- "generated_at_taipei": "2026-12-31T16:16:22+08:00",
- "twse": 1076,
- "tpex": 870,
- "high_full_history": 195,
- "news_fail": 0
+ "date": "2027-01-01",
+ "state": "holiday",
+ "message": "證交所當日無收盤行情（休市或尚未公布）",
+ "generated_at_taipei": "2027-01-01T15:56:09+08:00",
+ "twse_stat": "很抱歉，沒有符合條件的資料!",
+ "holiday_hit": [
+  [
+   "2027-01-01",
+   "中華民國開國紀念日",
+   "依規定放假1日。"
+  ]
+ ]
 }
