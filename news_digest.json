@@ -1,17 +1,78 @@
 {
  "version": 1,
- "generated_utc": "2027-01-02T13:18:28+00:00",
+ "generated_utc": "2027-01-02T17:18:23+00:00",
  "window_hours": 40,
  "global_news": {
-  "collected_utc": "2027-01-02T13:18:00+00:00",
-  "window_total": 167,
+  "collected_utc": "2027-01-02T17:18:02+00:00",
+  "window_total": 160,
   "evidence_counts": {
-   "article_excerpt": 646,
-   "publisher_feed_content": 202,
-   "headline_only": 3347,
+   "publisher_feed_content": 206,
+   "article_excerpt": 647,
+   "headline_only": 3354,
    "publisher_abstract": 46
   },
   "items": [
+   {
+    "region": "Global",
+    "published": "2027-01-02T16:30:00+00:00",
+    "source": "Tom’s Hardware",
+    "tags": [
+     "Chips"
+    ],
+    "title": "AMD isn't done with the AM4 socket yet — chipmaker plans to extend support in 2027 and expand low-end lineup as DDR5 prices bite",
+    "summary": "AMD apparently isn't quite ready to pull the plug on good ol' Socket AM4.",
+    "evidence_type": "publisher_feed_content",
+    "url": "https://www.tomshardware.com/pc-components/cpus/amd-isnt-done-with-the-am4-socket-yet-chipmaker-plans-to-extend-support-in-2027-and-expand-low-end-lineup-as-ddr5-prices-bite"
+   },
+   {
+    "region": "Global",
+    "published": "2027-01-02T16:00:00+00:00",
+    "source": "Tom’s Hardware",
+    "tags": [
+     "Chips",
+     "AI/DC"
+    ],
+    "title": "Southeast Asian data centers being sold at up to 50% discount due to uncertainty of AI chip supply — analyst claims unusually large sell-off of Nvidia GPUs, including B300-class chips",
+    "summary": "compute, while Congress has passed a new bill cracking down on China's access to advanced AI chips.",
+    "evidence_type": "publisher_feed_content",
+    "url": "https://www.tomshardware.com/tech-industry/data-centers/southeast-asian-data-centers-being-sold-at-up-to-50-percent-discount-due-to-uncertainty-of-ai-chip-supply-analyst-claims-unusually-large-sell-off-of-nvidia-gpus-including-b300-class-chips"
+   },
+   {
+    "region": "CN",
+    "published": "2027-01-02T15:54:00+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "科学家自认研究速度不及 AI：OpenAI 已不再给智能体指定题目，允许其自主探索数学和计算机科学",
+    "summary": "IT之家 1 月 2 日消息，据《纽约时报》当地时间 2026 年 12 月 31 日报道，OpenAI 在 2026 年秋季改变了其 AI 智能体的科研方式。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/051/009.htm"
+   },
+   {
+    "region": "Global",
+    "published": "2027-01-02T14:40:00+00:00",
+    "source": "Tom’s Hardware",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "China's draft AI law expands Beijing's oversight of 'critical' frontier models — planned legislation authorizes system restriction, interruption, and suspension during AI-related security incidents",
+    "summary": "In fact, the first category is described in such a way that it would encompass popular frontier AI models like GPT-6.3 Astra , Gemini 4 Carbon , and DeepSeek V4.1 Flash .",
+    "evidence_type": "publisher_feed_content",
+    "url": "https://www.tomshardware.com/tech-industry/policy/chinas-draft-ai-law-expands-beijings-oversight-of-critical-frontier-models-planned-legislation-authorizes-system-restriction-interruption-and-suspension-during-ai-related-security-incidents"
+   },
+   {
+    "region": "Global",
+    "published": "2027-01-02T13:30:00+00:00",
+    "source": "Tom’s Hardware",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "LimeWire offshoot builds a BitTorrent client for AI agents",
+    "summary": "FrostWire, an offshoot of LimeWire, has released a BitTorrent client that’s designed for AI agents first: tell your agent what you want, and it will find the torrent and start the download.",
+    "evidence_type": "publisher_feed_content",
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/limewire-offshoot-builds-a-bittorrent-client-for-ai-agents-defaults-to-searching-10-torrent-sites-including-the-pirate-bay-and-yts-leaving-copyright-checks-to-users"
+   },
    {
     "region": "CN",
     "published": "2027-01-02T13:10:57+00:00",
@@ -19,7 +80,7 @@
     "tags": [
      "AI/DC"
     ],
-    "title": "Steam 平台 2026 年上架 3.6 万款新游创新高，44.4% 标注使用生成式 AI",
+    "title": "Steam 平台 2026 年上架 3.6 万款新游创新高：同比增长 71%，使用生成式 AI 占比 44.4%",
     "summary": "AI 方面，SteamDB 统计显示，截至 2026 年 12 月 29 日，2026 年新游中约 15,860 款在商店页披露使用生成式 AI 内容， 占比 44.4% ；2025 年约为 4680 款、22.2%。",
     "evidence_type": "article_excerpt",
     "url": "https://www.ithome.com/1/050/998.htm"
@@ -55,7 +116,7 @@
     "tags": [
      "AI/DC"
     ],
-    "title": "AI data center firms dangle $10,000-per-household payouts and 10-year rebates to quell public backlash — OpenAI, Anthropic, and Meta also paying up to $295,000 for community outreach",
+    "title": "AI data center firms dangle $10,000-per-household payouts and 10-year rebates to quell public backlash",
     "summary": "Even though data center developers and hyperscalers have been investing billions of dollars in infrastructure, much of the public has also been pushing back on these projects, as evidenced by the comp…",
     "evidence_type": "publisher_feed_content",
     "url": "https://www.tomshardware.com/tech-industry/data-centers/ai-data-center-firms-dangle-usd10-000-per-household-payouts-and-10-year-rebates-to-quell-public-backlash-openai-anthropic-and-meta-also-paying-up-to-usd295-000-for-community-outreach"
@@ -91,7 +152,7 @@
     "tags": [
      "AI/DC"
     ],
-    "title": "PewDiePie releases ‘uncensored’ AI model he trained at home, free to run on your own PC — YouTuber says OpenAI banned him at least a dozen more times",
+    "title": "PewDiePie releases ‘uncensored’ AI model he trained at home, free to run on your own PC",
     "summary": "Ajax, which he credits “99.99%” to the Qwen team, is designed to work inside Odysseus, his free AI app that you can host yourself.",
     "evidence_type": "publisher_feed_content",
     "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/pewdiepie-releases-uncensored-ai-model-he-trained-at-home-free-to-run-on-your-own-pc-youtuber-says-openai-banned-him-at-least-a-dozen-more-times"
@@ -308,7 +369,7 @@
     "tags": [
      "AI/DC"
     ],
-    "title": "AMD’s next-gen RDNA 5 GPUs could pack 3X the compute units of the flagship RX 9070 XT — latest Adrenalin driver reportedly leaves room for up to 192",
+    "title": "AMD’s next-gen RDNA 5 GPUs could pack 3X the compute units of the flagship RX 9070 XT",
     "summary": "Hardware detective Tomasz Gawroński discovered in the kernel driver of AMD’s Adrenalin 26.12.1 package that RDNA 5 could have up to 12 shader engines, 2X the limit for RDNA 4, the architecture behind …",
     "evidence_type": "publisher_feed_content",
     "url": "https://www.tomshardware.com/pc-components/gpus/amds-next-gen-rdna-5-gpus-could-pack-3x-the-compute-units-of-the-flagship-rx-9070-xt-latest-adrenalin-driver-reportedly-leaves-room-for-up-to-192"
@@ -320,7 +381,7 @@
     "tags": [
      "AI/DC"
     ],
-    "title": "China releases full AI law draft, enables retaliation against foreign restrictions — proposed rules allow Beijing and State departments to tighten LLM guardrails, regulate offshore providers",
+    "title": "China releases full AI law draft, enables retaliation against foreign restrictions",
     "summary": "Congress’ passing of the Export Controls Modernization Act of 2026 , which tightens Washington’s export controls on advanced AI chips, among other issues.",
     "evidence_type": "publisher_feed_content",
     "url": "https://www.tomshardware.com/tech-industry/policy/china-releases-full-ai-law-draft-enables-retaliation-against-foreign-restrictions-proposed-rules-allow-beijing-and-state-departments-to-tighten-llm-guardrails-regulate-offshore-providers"
@@ -432,66 +493,6 @@
     "summary": "IT之家 1 月 1 日消息，科沃斯扫地机器人在经历新年第一天批量“罢工”后，IT之家网友今晚反馈官方已经给出解决方案，产品已陆续恢复使用。",
     "evidence_type": "article_excerpt",
     "url": "https://www.ithome.com/1/050/817.htm"
-   },
-   {
-    "region": "Global",
-    "published": "2027-01-01T12:40:00+00:00",
-    "source": "Tom’s Hardware",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "User details conning AI spambots out of about $960 in crypto after posing as their admin",
-    "summary": "A user known as QuantumEraser (QE) on Fedia, a Reddit-style forum, says they tricked a network of AI spambots into giving up their login keys, taking around $960 of its cryptocurrency.",
-    "evidence_type": "publisher_feed_content",
-    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/user-details-conning-ai-spambots-out-of-about-usd960-in-crypto-after-posing-as-their-admin-bot-said-no-three-times-before-leaking-its-login-key-and-later-thanked-the-thief"
-   },
-   {
-    "region": "Global",
-    "published": "2027-01-01T12:20:00+00:00",
-    "source": "Tom’s Hardware",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "Car buyers deploy AI agents to out-negotiate car dealerships, cutting potential upsells and revenue",
-    "summary": "AI agents are becoming more popular with the average person, especially with the arrival of easy-to-use tools like OpenAI’s Dots, Meta’s Muse, and Grok, which are quite adept at doing a lot of things,…",
-    "evidence_type": "publisher_feed_content",
-    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/auto-dealers-face-relentless-ai-negotiators-cutting-potential-upsells-and-revenue-would-be-customers-use-ai-agents-to-get-the-best-out-the-door-price"
-   },
-   {
-    "region": "Global",
-    "published": "2027-01-01T11:40:00+00:00",
-    "source": "Tom’s Hardware",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "Developer jams a sub-1MB AI model onto a TI-84 calculator that writes its own programs offline",
-    "summary": "In a blog post , a developer who goes by cwklurk shows an AI language model named CalcLM running on a TI-84 Plus CE, a popular graphing calculator made by Texas Instruments.",
-    "evidence_type": "publisher_feed_content",
-    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/developer-jams-a-sub-1mb-ai-model-onto-a-ti-84-calculator-that-writes-its-own-programs-offline-48-mhz-cpu-150kb-ram-and-3-74-million-weights-packed-under-1mb"
-   },
-   {
-    "region": "CN",
-    "published": "2027-01-01T11:24:59+00:00",
-    "source": "IT之家",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "（更新：已陆续恢复使用）新年第一天扫地机器人批量“罢工”，科沃斯回应称正在处理",
-    "summary": "20:27 更新： IT之家网友反馈，科沃斯扫地机器人已陆续恢复使用。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/050/811.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2027-01-01T09:36:56+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "中国移动拟采购 1.1 万张阿里平头哥加速卡，自筹资金加码 AI 服务器",
-    "summary": "IT之家 1 月 1 日消息，中国移动 2026 年 12 月 30 日发布 2027 年至 2028 年人工智能服务器（类 CUDA 生态）集中采购项目资格预审公告， 拟采购 1,375 台搭载平头哥 PPU 1.5 加速卡的人工智能服务器，对应加速卡总规模达 1.1 万张 。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/050/796.htm"
    }
   ]
  },
@@ -558,6 +559,18 @@
     "summary": "在官方推文中，特斯拉特别强调演示中所有动作，均由机器人依靠机载摄像头与本地 AI 算力自主完成，全程无人工远程操控。",
     "evidence_type": "article_excerpt",
     "url": "https://www.ithome.com/1/050/713.htm"
+   },
+   {
+    "region": "Global",
+    "published": "2027-01-02T13:02:41+00:00",
+    "source": "Universe Space Tech",
+    "tags": [
+     "Robotics",
+     "AI/DC"
+    ],
+    "title": "Isaac Asimov’s Three Laws of Robotics in the Context of Modern AI",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZjhsUlF6NksyeFVVQ1BwZTEtWWRvYUtaTkg2Q3preENRWGNTREtwaVlPVE1LbmF1Tm9NVmZwTGhFM1oyMW5PcWlsNE4taHNKVDZnQlhpQXVWbDNUQ1ZDc2VIZWtudFF4dTNvNGhSNjZWRVNjZFJUeW1GaEktOG9wTThib1FNVzNIaG9BcGZFVnVIczBVZnI3cFpsNTAzZw?oc=5"
    },
    {
     "region": "Global",
@@ -659,17 +672,6 @@
     "title": "ヒューマノイドロボットが制御を失い、花瓶を割り、人間を蹴り続ける【動画】",
     "evidence_type": "headline_only",
     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5vTkdTcDBtalBLcHFHWm1WSE8tTF9vMUd1TTlaOHR2Q0RjblpiYjVTdVhaVnRkTWlXZmJsRTVyanM3UjFmeXI2cG1RYlBzbGtNalNCSQ?oc=5"
-   },
-   {
-    "region": "JP",
-    "published": "2027-01-01T09:03:21+00:00",
-    "source": "ニコニコニュース",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "人型ロボット「NEO」がついに工場を出て家庭へ初出荷。家事の様子をモニタリング",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5HLXExSFJSdTU1WGlfUzFUVjNqZXgtZUpkM1lrc3ZiSVZBS0NrZUtNS1UzQTdfR2xSbXdSZnFxU3cwaExHOW9mTFhSNG16U0FGeVg1YQ?oc=5"
    }
   ]
  },
@@ -940,7 +942,7 @@
   "summary": {}
  },
  "ai_ir": {
-  "checked_utc": "2027-01-02T09:37:45+00:00",
+  "checked_utc": "2027-01-02T16:30:39+00:00",
   "status_counts": {
    "behind": 21,
    "unverified": 1
