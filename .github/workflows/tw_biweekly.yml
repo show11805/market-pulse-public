@@ -95,7 +95,12 @@ jobs:
               end -= timedelta(days=7)
           second = end - timedelta(days=4)
           start = second - timedelta(days=7)
-          earliest = start - timedelta(days=12 if smoke else 500)
+          from scripts.report_calendar import calendar, plan, verify
+          prior, required = plan(start, end, calendar())
+          if not required or required[-1] < second:
+              print('Confirmed closed week: retain previous ranking')
+              raise SystemExit(0)
+          earliest = min(prior, start - timedelta(days=12 if smoke else 500))
           cache = Path('.rank-quotes')
           cache.mkdir(exist_ok=True)
           last_request = 0
@@ -126,7 +131,7 @@ jobs:
 
           days = {}
           month = earliest.replace(day=1)
-          while month <= end:
+          while month <= required[-1]:
               data = fetch(f'{tw}afterTrading/FMTQIK?date={month:%Y%m%d}&response=json')
               if not data.get('data'):
                   if month != end.replace(day=1) or '沒有符合' not in data.get('stat', ''):
@@ -141,6 +146,7 @@ jobs:
           if not any(d >= second for d in period):
               raise ValueError('No confirmed trading session in the current week')
           baseline = max(d for d in sessions if d < start)
+          verify([baseline, *period], prior, required)
           last = period[-1]
           if not smoke and len(sessions) < 300:
               raise ValueError('Insufficient market history for MA240')

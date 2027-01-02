@@ -130,6 +130,16 @@ jobs:
           check('外資台指期網頁','foreign_tx_report',tx,wd<5 and 1630<=hm<2110 and not closed,tx==today,1520,'回讀公開頁交易日')
           j=load('tw_weekly.json'); days=[x['date'] for x in j.get('sessions',[]) if x.get('date')]; end=days[-1] if days else ''
           weekly=wd==5 and 1430<=hm<2200
+          if weekly:
+              from scripts.report_calendar import calendar, expected
+              try:
+                  target=expected(d-dt.timedelta(days=5),d-dt.timedelta(days=1),calendar())
+              except Exception:
+                  errors.append("交易日曆無法核對")
+              else:
+                  weekly=bool(target)
+                  if weekly and days!=list(map(str,target)):
+                      end=''
           check('台股週報','tw_weekly',end,weekly,j.get('week_end')==fri and bool(end) and not j.get('missing') and days==sorted(set(days)),1148,'週別、重複日及缺欄')
           k=load('tw_biweekly.json');check('雙週榜','tw_biweekly',k.get('end'),weekly,j.get('week_end')==fri and bool(end) and end==k.get('end') and len(k.get('gain',[]))==len(k.get('loss',[]))==100,1148,'與週報末日交叉核對')
           folder='insider_monthly/'+prev+'/'; j=load(folder+'meta.json')
