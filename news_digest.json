@@ -1,17 +1,125 @@
 {
  "version": 1,
- "generated_utc": "2027-01-02T09:18:27+00:00",
+ "generated_utc": "2027-01-02T13:18:28+00:00",
  "window_hours": 40,
  "global_news": {
-  "collected_utc": "2027-01-02T09:18:02+00:00",
-  "window_total": 166,
+  "collected_utc": "2027-01-02T13:18:00+00:00",
+  "window_total": 167,
   "evidence_counts": {
-   "headline_only": 3339,
-   "article_excerpt": 640,
-   "publisher_abstract": 46,
-   "publisher_feed_content": 199
+   "article_excerpt": 646,
+   "publisher_feed_content": 202,
+   "headline_only": 3347,
+   "publisher_abstract": 46
   },
   "items": [
+   {
+    "region": "CN",
+    "published": "2027-01-02T13:10:57+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "Steam 平台 2026 年上架 3.6 万款新游创新高，44.4% 标注使用生成式 AI",
+    "summary": "AI 方面，SteamDB 统计显示，截至 2026 年 12 月 29 日，2026 年新游中约 15,860 款在商店页披露使用生成式 AI 内容， 占比 44.4% ；2025 年约为 4680 款、22.2%。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/050/998.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2027-01-02T13:05:13+00:00",
+    "source": "IT之家",
+    "tags": [
+     "Chips"
+    ],
+    "title": "中国为最大出口市场：韩国 2026 年出口额首次突破万亿美元，半导体芯片同比猛增 208%",
+    "summary": "其中，半导体出口额同比猛增 208%，占出口总额的比重已逼近五成。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/050/996.htm"
+   },
+   {
+    "region": "Global",
+    "published": "2027-01-02T12:40:00+00:00",
+    "source": "Tom’s Hardware",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "Scientists played a driving game in an fMRI to fully map the brain’s navigation functions — volunteers drove through a virtual city for up to seven hours, GPU-accelerated math crunched 50GB of brain data every 10 minutes",
+    "summary": "While the neuroscientists were collecting this experimental information, others at the university were busy developing the mathematical tools and adapting them to run on GPUs to do the linear algebra …",
+    "evidence_type": "publisher_feed_content",
+    "url": "https://www.tomshardware.com/software/maps/scientists-played-a-driving-game-in-an-fmri-to-fully-map-the-brains-navigation-functions-volunteers-drove-through-a-virtual-city-for-up-to-seven-hours-gpu-accelerated-math-crunched-50gb-of-brain-data-every-10-minutes"
+   },
+   {
+    "region": "Global",
+    "published": "2027-01-02T12:20:00+00:00",
+    "source": "Tom’s Hardware",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "AI data center firms dangle $10,000-per-household payouts and 10-year rebates to quell public backlash — OpenAI, Anthropic, and Meta also paying up to $295,000 for community outreach",
+    "summary": "Even though data center developers and hyperscalers have been investing billions of dollars in infrastructure, much of the public has also been pushing back on these projects, as evidenced by the comp…",
+    "evidence_type": "publisher_feed_content",
+    "url": "https://www.tomshardware.com/tech-industry/data-centers/ai-data-center-firms-dangle-usd10-000-per-household-payouts-and-10-year-rebates-to-quell-public-backlash-openai-anthropic-and-meta-also-paying-up-to-usd295-000-for-community-outreach"
+   },
+   {
+    "region": "CN",
+    "published": "2027-01-02T11:51:51+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "OPPO“灵感构图”AI 拍照辅助功能适配公布：Find X10、一加 16 已支持，Find X9 系列后续跟进",
+    "summary": "适配计划方面，官方列出的后续机型为 OPPO Find X9、Find X9 Pro、Find X9s Pro、Find X9 Ultra（含卫星版与哈苏大地探索版），以及一加 15、一加 15T。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/050/990.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2027-01-02T11:36:01+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "微软高管谈 AI 转型：不喜欢新工作方式的员工可以另谋出路，没人能保证十年后还有多少工作岗位",
+    "summary": "而就在三周前，微软副董事长兼总裁布拉德 · 史密斯（Brad Smith）曾公开表示，不喜欢 AI 带来的新工作方式的员工可以另谋出路。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/050/989.htm"
+   },
+   {
+    "region": "Global",
+    "published": "2027-01-02T11:30:00+00:00",
+    "source": "Tom’s Hardware",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "PewDiePie releases ‘uncensored’ AI model he trained at home, free to run on your own PC — YouTuber says OpenAI banned him at least a dozen more times",
+    "summary": "Ajax, which he credits “99.99%” to the Qwen team, is designed to work inside Odysseus, his free AI app that you can host yourself.",
+    "evidence_type": "publisher_feed_content",
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/pewdiepie-releases-uncensored-ai-model-he-trained-at-home-free-to-run-on-your-own-pc-youtuber-says-openai-banned-him-at-least-a-dozen-more-times"
+   },
+   {
+    "region": "CN",
+    "published": "2027-01-02T09:38:37+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "欧盟拟修订版权法：增强创作者议价权，推动 AI 训练公平报酬",
+    "summary": "IT之家 1 月 2 日消息，据《金融时报》当地时间 1 月 2 日报道，欧盟委员会执行副主席、科技事务负责人亨娜 · 维尔库宁（Henna Virkkunen）表示，欧盟计划修订版权法，以增强出版商、音乐人及其他权利人 在作品被用于 AI 模型训练时的议价能力 ，从而确保相关权利人及创作者获得公平报酬。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/050/976.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2027-01-02T08:54:48+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "游戏 UI 数据库遭抓取后 AI 重绘：原作者称 6 年心血被拿走，连站名都没改",
+    "summary": "IT之家 1 月 2 日消息，据 PC Gamer 网站 2026 年 12 月 31 日报道，游戏 UI 数据库 Game UI Database 2.0 的创建者 Edd Coates 指控，有人抓取其站点数月， 用 AI 改动截图后 ，以同名上线了另一个数据库“OpenGame Game UI Database”。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/050/969.htm"
+   },
    {
     "region": "CN",
     "published": "2027-01-02T07:44:59+00:00",
@@ -384,115 +492,6 @@
     "summary": "IT之家 1 月 1 日消息，中国移动 2026 年 12 月 30 日发布 2027 年至 2028 年人工智能服务器（类 CUDA 生态）集中采购项目资格预审公告， 拟采购 1,375 台搭载平头哥 PPU 1.5 加速卡的人工智能服务器，对应加速卡总规模达 1.1 万张 。",
     "evidence_type": "article_excerpt",
     "url": "https://www.ithome.com/1/050/796.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2027-01-01T09:36:15+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "17 岁高龄苹果 iPhone 3G 被改造成服务器，成功撑起一个完整网站",
-    "summary": "IT之家 1 月 1 日消息，网友 u/Powermadlux 昨日（2026 年 12 月 31 日）在 Reddit 社区发帖， 成功改造苹果 2009 年款 iPhone 3G 手机（距今约 17 年），将其打造成为可正常运行的网络服务器。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/050/794.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2027-01-01T09:10:45+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "4 人 60 天训出 2.66T 开源 AI 基座：River-1-Base 登场，性能超 10 倍算力训练的 AI",
-    "summary": "背景方面，IT之家查询公开资料，该公司由 xAI 联合创始人 Igor Babuschkin 创立， 项目团队 4 人（暂未查询到具体人员）在英伟达 GB300 GPU 集群上训练，上耗时约 60 天完成端到端构建，训练平均使用效率达 57%。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/050/790.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2027-01-01T08:24:14+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "大水冲了龙王庙：安全厂商内部 AI 攻防演练失控，真把自家开源代码库给“黑”了",
-    "summary": "ProjectDiscovery 事后回应称， 这是其使用自有 AI 智能体开展的大规模红队演练，但智能体“超出了预定范围”。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/050/784.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2027-01-01T08:18:33+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "美国白宫出手，OpenAI、Anthropic 等头部科技公司已聘请独立机构监管 AI",
-    "summary": "IT之家 1 月 1 日消息，据 Semafor 当地时间周四援引美国国家情报总监 Jay Clayton（杰伊 · 克莱顿）的消息报道， OpenAI、Anthropic、Meta 及其他美国主要科技公司已聘请独立机构 ，对其 AI 安全性进行监测，这是今年早些时候科技公司与白宫签署的非约束性协议的一部分。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/050/780.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2027-01-01T07:16:07+00:00",
-    "source": "IT之家",
-    "tags": [
-     "Chips",
-     "AI/DC"
-    ],
-    "title": "AI 基建需求暴涨，韩国 12 月半导体出口首破 700 亿美元同比增 258.5%",
-    "summary": "IT之家 1 月 1 日消息，韩国产业通商部 1 月 1 日发布《2026 年 12 月及年度进出口动向》，2026 年 12 月半导体出口额达 744.5 亿美元 （IT之家注：现汇率约合 4,970.51 亿元人民币） ，同比增长 258.5%， 单一品目单月首次突破 700 亿美元 （现汇率约合 4,673.41 亿元人民币） ，并刷新月度历史最高纪录。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/050/773.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2027-01-01T06:37:05+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "国内首个全 AI 跨年晚会：安徽卫视主持人、演员、观众都是 AI，由爱奇艺打造",
-    "summary": "据极目新闻今日报道， 安徽卫视跨年晚会全程使用 AI 。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/050/766.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2027-01-01T06:36:54+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "微软：2027 年将是 Windows Server 2028 大有看头的一年",
-    "summary": "身份验证和系统管理方面，Windows Server 2028 允许 PowerShell 7 与 PowerShell 5.1 共存 ，确保现有自动化任务能够继续运行。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/050/765.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2027-01-01T06:02:44+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "拒绝“偷师”标签：马斯克回应“ Grok 蒸馏 Claude”，转发 AI 实测数据自证",
-    "summary": "半导体与人工智能研究机构 SemiAnalysis 创始人迪伦 · 帕特尔（Dylan Patel）今天（1 月 1 日）在 X 平台发布推文，表示外界一直有声音称 Grok 5 源自 Anthropic 的模型，但在他看来事实并非如此。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/050/761.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2027-01-01T05:42:05+00:00",
-    "source": "IT之家",
-    "tags": [
-     "Space"
-    ],
-    "title": "马斯克 SpaceX 晒 2026 成绩：人类首次“双回收”、火箭复用 37 次创纪录、平均约 2.7 天发射一次",
-    "summary": "IT之家 1 月 1 日消息，全球首富埃隆 · 马斯克（Elon Musk）旗下航天公司 SpaceX 今天（2027 年 1 月 1 日）在 X 平台发布推文， 宣布团队在 2026 年完成 136 次猎鹰火箭发射任务和 5 次星舰飞行任务。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/050/757.htm"
    }
   ]
  },
@@ -559,6 +558,17 @@
     "summary": "在官方推文中，特斯拉特别强调演示中所有动作，均由机器人依靠机载摄像头与本地 AI 算力自主完成，全程无人工远程操控。",
     "evidence_type": "article_excerpt",
     "url": "https://www.ithome.com/1/050/713.htm"
+   },
+   {
+    "region": "Global",
+    "published": "2027-01-02T11:17:10+00:00",
+    "source": "AI Insider",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "Humanoid Robot Makers Prepare New Models and Live Demonstrations for CES 2027",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOLUpqMTh5a0E4ejBPQ1Nvdk1aQ2UzV2FkOVZUTGt6TThlV3JJOGh1aFdrQTJOeDdjdWhiYk1HZmd6VXB4Qk44RnlRc1R3cVdaNXRMaEtXUkVjU2pFWDhQaEdXdHN5MndBOFZyajBZS2dfV1Q5c2JQTjBuNThuZ3NtS3pVakFTVUJ6dk1PZTdpcFNlUlg0b3I3RXQyYkN2S1hqNjJrRlE2bm9kamRYTEk5Tk1PUHdhdw?oc=5"
    },
    {
     "region": "JP",
@@ -660,22 +670,11 @@
     "title": "人型ロボット「NEO」がついに工場を出て家庭へ初出荷。家事の様子をモニタリング",
     "evidence_type": "headline_only",
     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5HLXExSFJSdTU1WGlfUzFUVjNqZXgtZUpkM1lrc3ZiSVZBS0NrZUtNS1UzQTdfR2xSbXdSZnFxU3cwaExHOW9mTFhSNG16U0FGeVg1YQ?oc=5"
-   },
-   {
-    "region": "Global",
-    "published": "2027-01-01T02:51:24+00:00",
-    "source": "36Kr",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "Why Are Shareholders of Robotics Companies Increasingly Aligning With Their Customers?",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBVWjlrX1JiMzk1Ny1JbzI4X1RNSUVrendBM0NMZHQyUDQ0dVI5enpGN3hBSGRPVzJnVi1JSEhLNm9VMmRjdVc3OVViX3lsTXpfRkVB?oc=5"
    }
   ]
  },
  "industry_primary": {
-  "collected_utc": "2027-01-02T08:44:06+00:00",
+  "collected_utc": "2027-01-02T12:44:05+00:00",
   "items": [
    {
     "source": "KR-IR",
@@ -941,7 +940,7 @@
   "summary": {}
  },
  "ai_ir": {
-  "checked_utc": "2027-01-02T02:09:08+00:00",
+  "checked_utc": "2027-01-02T09:37:45+00:00",
   "status_counts": {
    "behind": 21,
    "unverified": 1
