@@ -115,7 +115,7 @@ jobs:
           if wd<5 and 1630<=hm<2140:
               from scripts.report_calendar import calendar, closed_day
               try:
-                  closed=closed or closed_day(d,calendar())
+                  cal=calendar(); closed=today not in cal.get('manualOpen',[]) and (closed or closed_day(d,cal))
               except Exception:
                   saved=load('tw_calendar.json')
                   closed=closed or (saved.get('date')==today and saved.get('holiday')=='closed')
