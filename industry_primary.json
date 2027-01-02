@@ -1,6 +1,6 @@
 {
  "version": 1,
- "collected_utc": "2027-01-01T20:44:09+00:00",
+ "collected_utc": "2027-01-02T02:44:10+00:00",
  "status": {
   "JP 2027-01-01": {
    "state": "empty_or_unparsed",
@@ -159,8 +159,17 @@
   }
  },
  "current_matches": 331,
- "retained": 509,
+ "retained": 510,
  "items": [
+  {
+   "source": "KR-IR",
+   "issuer": "SK hynix",
+   "published": "2027-01-02",
+   "title": "CEO’s 2027 New Year Message",
+   "url": "https://news.skhynix.com/en/2027-new-year-message/",
+   "category": "company_release",
+   "signals": {}
+  },
   {
    "source": "CN-CNINFO",
    "issuer": "南亚新材",
