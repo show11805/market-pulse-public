@@ -1,17 +1,65 @@
 {
  "version": 1,
- "generated_utc": "2027-01-01T21:18:22+00:00",
+ "generated_utc": "2027-01-02T01:18:27+00:00",
  "window_hours": 40,
  "global_news": {
-  "collected_utc": "2027-01-01T21:18:01+00:00",
-  "window_total": 213,
+  "collected_utc": "2027-01-02T01:18:01+00:00",
+  "window_total": 187,
   "evidence_counts": {
+   "article_excerpt": 630,
+   "headline_only": 3300,
    "publisher_feed_content": 199,
-   "headline_only": 3282,
-   "article_excerpt": 626,
    "publisher_abstract": 45
   },
   "items": [
+   {
+    "region": "CN",
+    "published": "2027-01-02T00:45:32+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "马斯克：同行就该互帮互助，我不介意对手用 Grok 5 搞 AI 研发",
+    "summary": "北京时间 1 日凌晨，马斯克透露，即便用户拿 Grok 5 去研究 与 SpaceX 存在竞争关系的 AI ，SpaceX 也不会对模型加以限制。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/050/862.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2027-01-02T00:27:14+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "“全人类安全”优先：美国候任众议长杰弗里斯呼吁暂停先进 AI 模型研发",
+    "summary": "IT之家 1 月 2 日消息，据英国《金融时报》1 月 1 日报道，即将出任美国众议院议长的民主党人哈基姆 · 杰弗里斯呼吁暂停 AI 研发。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/050/858.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2027-01-02T00:04:56+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "马自达汽车通报内部服务器两度遭黑客入侵，10831 条账户记录外泄",
+    "summary": "IT之家 1 月 2 日消息，马自达汽车公司发布通报，称公司一台内部服务器遭到外部人员入侵。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/050/856.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2027-01-01T23:40:07+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "纽约州 AI 安全新法生效：重大安全事件 72 小时内必须上报州政府",
+    "summary": "按照新法规定，算上关联企业的收入， 年总营收超过 5 亿美元 （现汇率约合 33.38 亿元人民币） 的前沿 AI 开发商 均在此列。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/050/853.htm"
+   },
    {
     "region": "Global",
     "published": "2027-01-01T19:10:18+00:00",
@@ -445,54 +493,6 @@
     "summary": "IT之家 1 月 1 日消息，科技媒体 Notebookcheck 昨日（2026 年 12 月 31 日）发布博文，报道称由于配音演员（声优）和微软在 AI 训练条款上存在分歧， 《神鬼寓言》（Fable）游戏上线后不会提供法语、卡斯蒂利亚西班牙语和意大利语配音。",
     "evidence_type": "article_excerpt",
     "url": "https://www.ithome.com/1/050/675.htm"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-31T19:52:04+00:00",
-    "source": "Tom’s Hardware",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "NSA, CISA, and NIST confirm AI discovered weaknesses in public-key cryptography",
-    "summary": "federal agencies warned on December 30 that the private sector should accelerate its transition to post-quantum cryptography ( PQC ) due to undisclosed weaknesses in public-key cryptography uncovered …",
-    "evidence_type": "publisher_feed_content",
-    "url": "https://www.tomshardware.com/tech-industry/cyber-security/nsa-cisa-and-nist-confirm-ai-discovered-weaknesses-in-public-key-cryptography-us-government-urges-immediate-mitigation-as-chrome-and-firefox-prepare-to-drop-p-256-certificates-by-march-2027"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-31T19:07:12+00:00",
-    "source": "Tom’s Hardware",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "Meta’s AI chief apologizes for calling humans ‘so stupid’ and saying AI giants will hollow out the economy",
-    "summary": "At an event last summer, Alexandr Wang, Meta's chief AI officer, used a slur to refer to humans in comparison to AI.",
-    "evidence_type": "publisher_feed_content",
-    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/metas-ai-chief-called-humans-so-stupid-and-said-ai-giants-will-hollow-out-the-economy-he-now-apologizes-after-backlash-from-leaked-audio"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-31T18:10:58+00:00",
-    "source": "Tom’s Hardware",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "Oracle’s $43 billion Michigan data center has 12-year tax break halted",
-    "summary": "Oracle has been dealt a blow after a 12-year tax break for its $43 billion Saline Township, Chicago, data center was paused just two days before it was set to take effect.",
-    "evidence_type": "publisher_feed_content",
-    "url": "https://www.tomshardware.com/tech-industry/data-centers/oracles-usd43-billion-michigan-data-center-has-12-year-tax-break-halted-judge-orders-freeze-just-two-days-before-it-would-have-taken-effect"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-31T17:00:00+00:00",
-    "source": "Tom’s Hardware",
-    "tags": [
-     "Chips"
-    ],
-    "title": "High-NA EUV unlocks curved chip interconnects that improve chip frequencies",
-    "summary": "This curvilinear metal interconnect might also unlock further freedom for chipmakers to innovate on designs, and according to early figures, make chips ever so slightly faster.",
-    "evidence_type": "publisher_feed_content",
-    "url": "https://www.tomshardware.com/tech-industry/semiconductors/high-na-euv-unlocks-curved-chip-interconnects-that-improve-chip-frequencies-early-imec-design-study-demonstrates-2-5-percent-frequency-gain-on-1nm-class-process"
    }
   ]
  },
@@ -546,31 +546,6 @@
     "summary": "在官方推文中，特斯拉特别强调演示中所有动作，均由机器人依靠机载摄像头与本地 AI 算力自主完成，全程无人工远程操控。",
     "evidence_type": "article_excerpt",
     "url": "https://www.ithome.com/1/050/713.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-31T09:05:04+00:00",
-    "source": "IT之家",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "机器人送外卖上楼，骑手都发愁的 9000 户超大型小区打通配送“最后一百米”",
-    "summary": "据央视新闻今日报道，在四川成都， 一批配送机器人开始接手社区配送的“最后一百米” ，让末端配送更高效。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/050/465.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-31T06:33:52+00:00",
-    "source": "IT之家",
-    "tags": [
-     "Robotics",
-     "AI/DC"
-    ],
-    "title": "印度一服务员佩戴 5 台摄像头上班：被指用于训练机器人，引发“AI 取代人类”疑虑",
-    "summary": "” 不少网友担心，AI 机器人将来会抢走服务业从业者的饭碗。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/050/288.htm"
    },
    {
     "region": "Global",
@@ -670,6 +645,28 @@
     "title": "Humanoid Robot Magnet Supply Chain: US vs China",
     "evidence_type": "headline_only",
     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1kNUdNaTY1MFR2TGNyZjNhMi1mMUhqUmlGaW8wZjRndG5obmxpUVEzbHVod3hoblptV3RLckZZT3VvdDBueW1uUFlzNlRoS1o2SGRUMHRoSEhLaENUM0V2ODJsRWxROTB6Wk8xTWI3VlRna19TejRHaWMwNA?oc=5"
+   },
+   {
+    "region": "JP",
+    "published": "2026-12-31T19:05:00+00:00",
+    "source": "BigGo ファイナンス",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "ヒューマノイドロボットを次の成長の柱に据えるマイクロン、メモリー株は年末にかけて下落",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBmWHFiRXRSSWFqUWVnYnQ5VWtYcnhBNzFaOHYwQTZDaklOMHVQekR5QmZiM0k0amV2akFhUlR0R2NrQnk1bThnSW1ZcU5MU0gySF9pTXN0czBjMlptUm1Id2NUdTdHYnFESzVLYkVfSktmbG5U?oc=5"
+   },
+   {
+    "region": "Global",
+    "published": "2026-12-31T15:42:02+00:00",
+    "source": "The Detroit News",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "Elephant Robotics 2026 Year in Review: A Decade of Innovation, a New Chapter Ahead",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSTlqNUh6U3FkR0I3YzQ1V240ZGFmbGtjLTByQnJPQ3UxTEtLSjlhV3JXTkFoa21EYm4xRUoyYkFCRjJrY1ZuenRTdV9zWWRGaC1FeDcwdTZRZW9yRUlFaThVTEppTHpWYnZtajhkMzUtLXcxWGxyWFcweXNROGpSTkswOHFXZFVQdXI2YUFuYk5vaDU1TkF1d2tzQ19CV0hMaDQ5QVZvdzRoQ0VfQXFuLU9pQkhxMl83cFNqMFJNdVdpTFRSNm1MSmlVWk55N2VibkE?oc=5"
    }
   ]
  },
@@ -940,7 +937,7 @@
   "summary": {}
  },
  "ai_ir": {
-  "checked_utc": "2027-01-01T17:40:07+00:00",
+  "checked_utc": "2027-01-01T21:37:47+00:00",
   "status_counts": {
    "behind": 21,
    "unverified": 1
