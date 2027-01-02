@@ -1,17 +1,89 @@
 {
  "version": 1,
- "generated_utc": "2027-01-02T01:18:27+00:00",
+ "generated_utc": "2027-01-02T05:18:27+00:00",
  "window_hours": 40,
  "global_news": {
-  "collected_utc": "2027-01-02T01:18:01+00:00",
-  "window_total": 187,
+  "collected_utc": "2027-01-02T05:18:01+00:00",
+  "window_total": 167,
   "evidence_counts": {
-   "article_excerpt": 630,
-   "headline_only": 3300,
-   "publisher_feed_content": 199,
-   "publisher_abstract": 45
+   "headline_only": 3322,
+   "article_excerpt": 635,
+   "publisher_abstract": 46,
+   "publisher_feed_content": 199
   },
   "items": [
+   {
+    "region": "CN",
+    "published": "2027-01-02T04:40:45+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "砸千亿美元建数据中心还不够，印度首富阿达尼盯上 AI 模型和算力生意",
+    "summary": "IT之家 1 月 2 日消息，据彭博社报道，印度亿万富翁、阿达尼集团董事长高塔姆 · 阿达尼公布了决定集团未来扩张方向的五项“跨世代押注”，其中之一便是将 AI 业务从建设数据中心拓展至 对外提供 AI 模型和算力服务 。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/050/935.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2027-01-02T02:13:38+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "魅族 AI 小方块搭载 5000 万像素手机级主摄三星 JN1，纯平背板镜头无突起",
+    "summary": "IT之家 1 月 2 日消息，魅族 AI 小方块将于 1 月 6 日 14:30 发布，官方今日进行预热，宣布新品搭载 5000 万像素手机级主摄三星 JN1（IT之家注：1/2.76 英寸）。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/050/877.htm"
+   },
+   {
+    "region": "JP",
+    "published": "2027-01-02T02:00:00+00:00",
+    "source": "ITmedia",
+    "tags": [
+     "Chips"
+    ],
+    "title": "DRAM、NAND、HBM メモリ不足はいつ解消するのか",
+    "summary": "2027年も供給逼迫（ひっぱく）が続くとみられるHBMに対し、従来型DRAMでは価格上昇の鈍化、NAND型フラッシュメモリでは供給過剰に転じる可能性も指摘されている。",
+    "evidence_type": "publisher_abstract",
+    "url": "https://eetimes.itmedia.co.jp/ee/articles/2701/02/news007.html"
+   },
+   {
+    "region": "CN",
+    "published": "2027-01-02T01:50:44+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "从氛围编程到人肉代理：英国《卫报》教你读懂 AI 时代 40 个英文“流行语”",
+    "summary": "IT之家 1 月 2 日消息，当地时间 1 月 1 日，英国《卫报》整理了一份术语表，收录了势力日益壮大的 AI 寡头们向公众灌输的“行话”，详细解释了 AI 时代流行的 40 个英语词汇的背后含义。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/050/871.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2027-01-02T01:15:43+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "AI 越强律师越忙，美国私营律所就业人数创近 40 年新高",
+    "summary": "IT之家 1 月 2 日消息，据《华尔街日报》1 月 1 日报道，人们一度以为，人工智能的出现将让传统律师事务所成为历史。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/050/866.htm"
+   },
+   {
+    "region": "CN",
+    "published": "2027-01-02T01:08:13+00:00",
+    "source": "IT之家",
+    "tags": [
+     "AI/DC"
+    ],
+    "title": "Relay 发布 AI 智能体遥控器 Relay Q：主打按键式语音交互，按住说话松开直接发邮件",
+    "summary": "IT之家 1 月 2 日消息，制造商 Relay 宣布推出一款名为 Relay Q 的 AI 智能体遥控器，其主打按键式语音交互，能够将用户的口述内容转换为经过整理、润色的文字，还可以通过语音操作电脑应用，早期支持者套装售价为 150 美元 （IT之家注：现汇率约合 1,002 元人民币） 。",
+    "evidence_type": "article_excerpt",
+    "url": "https://www.ithome.com/1/050/864.htm"
+   },
    {
     "region": "CN",
     "published": "2027-01-02T00:45:32+00:00",
@@ -421,78 +493,6 @@
     "summary": "IT之家 1 月 1 日消息，在 2026 年最后 1 天，OpenAI 更新其 GitHub 数学研究项目，一次性公布 55 篇由内部 AI 模型生成的研究手稿，涵盖广义相对论、流体力学、牛顿引力与数论四大领域。",
     "evidence_type": "article_excerpt",
     "url": "https://www.ithome.com/1/050/719.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2027-01-01T02:49:58+00:00",
-    "source": "IT之家",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "特斯拉第三代“擎天柱”机器人年末王炸：全自主踢足球抬沙发，网友称“真实得像在骗人”",
-    "summary": "在官方推文中，特斯拉特别强调演示中所有动作，均由机器人依靠机载摄像头与本地 AI 算力自主完成，全程无人工远程操控。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/050/713.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2027-01-01T02:48:34+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "蔡磊发布致渐冻症病友的 2027 新年公开信：除了胜利别无选择，将全面拥抱人工智能 +",
-    "summary": "蔡磊在公开信中表示：“2027 年，站在新一轮科技爆发的浪潮之巅，我们将全面拥抱‘人工智能 +’，打造一台 永不停歇的‘全天候科研引擎’ 。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/050/712.htm"
-   },
-   {
-    "region": "JP",
-    "published": "2027-01-01T02:00:00+00:00",
-    "source": "ITmedia",
-    "tags": [
-     "Chips"
-    ],
-    "title": "2027年、半導体業界の7つの注目点",
-    "summary": "Rapidusは2nm半導体の量産を実現できるのか。",
-    "evidence_type": "publisher_abstract",
-    "url": "https://eetimes.itmedia.co.jp/ee/articles/2701/01/news004.html"
-   },
-   {
-    "region": "CN",
-    "published": "2027-01-01T00:01:35+00:00",
-    "source": "IT之家",
-    "tags": [
-     "Space"
-    ],
-    "title": "SpaceXSI 开年炸场！Grok 5 模型测试版上线：首次回复快 60%，还复刻了曼哈顿",
-    "summary": "IT之家 1 月 1 日消息，北京时间今天（1 日）凌晨，SpaceXSI 正式推出 Grok 5 测试版，首批面向 Ultra 订阅用户和受邀测试者 开放。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/050/682.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-31T23:57:28+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "微软高管承认 Excel AI 上线初期“不出色”，第三方测试算错高达 22.7 万美元",
-    "summary": "在此之前，这款 AI 功能已以每人每月 30 美元 （IT之家注：现汇率约合 200.3 元人民币） 的价格面向企业用户销售。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/050/681.htm"
-   },
-   {
-    "region": "CN",
-    "published": "2026-12-31T23:20:45+00:00",
-    "source": "IT之家",
-    "tags": [
-     "AI/DC"
-    ],
-    "title": "AI 训练条款成导火索：微软与声优谈崩，《神鬼寓言》游戏痛失多语种配音",
-    "summary": "IT之家 1 月 1 日消息，科技媒体 Notebookcheck 昨日（2026 年 12 月 31 日）发布博文，报道称由于配音演员（声优）和微软在 AI 训练条款上存在分歧， 《神鬼寓言》（Fable）游戏上线后不会提供法语、卡斯蒂利亚西班牙语和意大利语配音。",
-    "evidence_type": "article_excerpt",
-    "url": "https://www.ithome.com/1/050/675.htm"
    }
   ]
  },
@@ -546,6 +546,41 @@
     "summary": "在官方推文中，特斯拉特别强调演示中所有动作，均由机器人依靠机载摄像头与本地 AI 算力自主完成，全程无人工远程操控。",
     "evidence_type": "article_excerpt",
     "url": "https://www.ithome.com/1/050/713.htm"
+   },
+   {
+    "region": "KR",
+    "published": "2027-01-02T04:38:00+00:00",
+    "source": "Investing.com 한국어",
+    "tags": [
+     "Robotics",
+     "Chips",
+     "AI/DC"
+    ],
+    "title": "[CES 2027] 삼성전자·SK하이닉스·LG전자, AI 메모리·AI홈·로봇 총력전 By FinancialPost",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1hT2hhQ1QzM3VNd0phSmRtbGxwUElFVE5PQ0VhZ1VLcG51bWhZV01WSmhVZU5Gb2VaNGlWMkhoQ1lwTHlEa2NJS0RCR05zc25qV25lOTlaN2djOEVzUEllS3JGcnFmeFB2S01KOEV6Y3Y?oc=5"
+   },
+   {
+    "region": "JP",
+    "published": "2027-01-02T02:30:00+00:00",
+    "source": "マイナビニュース",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "【 2027年 未年生まれの企業トップたち 】安川電機会長兼社長・小笠原 浩さん",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAzSzBRcVZhQVRnUEVzWG5ESzBkYXN0dnpXajFzRk9rS3VjWWF3WUVua1J1SVFqX1BucU5lRTRERGF5SUJNeFZHWVB1cFpJSkxNNFR4OEZUWHQ2Q2I5YkZwMHJSNVFGaXpW?oc=5"
+   },
+   {
+    "region": "JP",
+    "published": "2027-01-02T01:09:27+00:00",
+    "source": "Yahoo!ファイナンス",
+    "tags": [
+     "Robotics"
+    ],
+    "title": "ファナック(株)【FANUY】：株価・株式情報",
+    "evidence_type": "headline_only",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9jYklCQjR6WGdtcWFLR2VsbS0xR1FlUWN5dlNscldFUFFXRk5VWGItX1k3UEstaDkzbFZBNm44LXlBVWpaaDNJOTNQZ29VMEZn?oc=5"
    },
    {
     "region": "Global",
@@ -634,45 +669,21 @@
     "title": "テスラ、自律デモ動画で「Optimus Gen 3」ヒューマノイドロボットを公開",
     "evidence_type": "headline_only",
     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9ZX0YwZVVQWTVHODY5T2Z0ZUpaUjlkU0w1YmwzQjRVcERkdmpLc3FvU05sXzNXZW5DemFDbkpaMDNzRGlrNnVhT1UwWTZrbnktZmM1RERaOGlYUUxpUUxndUNnejZQbkJNdVhPY0NUNG9lcHJV?oc=5"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-31T21:53:02+00:00",
-    "source": "Rare Earth Exchanges",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "Humanoid Robot Magnet Supply Chain: US vs China",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1kNUdNaTY1MFR2TGNyZjNhMi1mMUhqUmlGaW8wZjRndG5obmxpUVEzbHVod3hoblptV3RLckZZT3VvdDBueW1uUFlzNlRoS1o2SGRUMHRoSEhLaENUM0V2ODJsRWxROTB6Wk8xTWI3VlRna19TejRHaWMwNA?oc=5"
-   },
-   {
-    "region": "JP",
-    "published": "2026-12-31T19:05:00+00:00",
-    "source": "BigGo ファイナンス",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "ヒューマノイドロボットを次の成長の柱に据えるマイクロン、メモリー株は年末にかけて下落",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBmWHFiRXRSSWFqUWVnYnQ5VWtYcnhBNzFaOHYwQTZDaklOMHVQekR5QmZiM0k0amV2akFhUlR0R2NrQnk1bThnSW1ZcU5MU0gySF9pTXN0czBjMlptUm1Id2NUdTdHYnFESzVLYkVfSktmbG5U?oc=5"
-   },
-   {
-    "region": "Global",
-    "published": "2026-12-31T15:42:02+00:00",
-    "source": "The Detroit News",
-    "tags": [
-     "Robotics"
-    ],
-    "title": "Elephant Robotics 2026 Year in Review: A Decade of Innovation, a New Chapter Ahead",
-    "evidence_type": "headline_only",
-    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSTlqNUh6U3FkR0I3YzQ1V240ZGFmbGtjLTByQnJPQ3UxTEtLSjlhV3JXTkFoa21EYm4xRUoyYkFCRjJrY1ZuenRTdV9zWWRGaC1FeDcwdTZRZW9yRUlFaThVTEppTHpWYnZtajhkMzUtLXcxWGxyWFcweXNROGpSTkswOHFXZFVQdXI2YUFuYk5vaDU1TkF1d2tzQ19CV0hMaDQ5QVZvdzRoQ0VfQXFuLU9pQkhxMl83cFNqMFJNdVdpTFRSNm1MSmlVWk55N2VibkE?oc=5"
    }
   ]
  },
  "industry_primary": {
-  "collected_utc": "2027-01-01T20:44:09+00:00",
+  "collected_utc": "2027-01-02T02:44:10+00:00",
   "items": [
+   {
+    "source": "KR-IR",
+    "region": null,
+    "company": null,
+    "date": "2027-01-02",
+    "title": "CEO’s 2027 New Year Message",
+    "signals": {},
+    "url": "https://news.skhynix.com/en/2027-new-year-message/"
+   },
    {
     "source": "CN-CNINFO",
     "region": null,
@@ -919,15 +930,6 @@
     "title": "2026年度第四次临时股东会决议公告",
     "signals": {},
     "url": "https://static.cninfo.com.cn/finalpage/2026-12-30/1225754654.PDF"
-   },
-   {
-    "source": "KR-IR",
-    "region": null,
-    "company": null,
-    "date": "2026-12-30",
-    "title": "삼성전자, CES 2027서 차세대 ‘오디세이 게이밍 모니터’ 신제품 공개",
-    "signals": {},
-    "url": "https://news.samsung.com/kr/%ec%82%bc%ec%84%b1%ec%a0%84%ec%9e%90-ces-2027%ec%84%9c-%ec%b0%a8%ec%84%b8%eb%8c%80-%ec%98%a4%eb%94%94%ec%84%b8%ec%9d%b4-%ea%b2%8c%ec%9d%b4%eb%b0%8d-%eb%aa%a8%eb%8b%88%ed%84%b0-%ec%8b%a0%ec%a0%9c"
    }
   ]
  },
@@ -937,7 +939,7 @@
   "summary": {}
  },
  "ai_ir": {
-  "checked_utc": "2027-01-01T21:37:47+00:00",
+  "checked_utc": "2027-01-02T02:09:08+00:00",
   "status_counts": {
    "behind": 21,
    "unverified": 1
