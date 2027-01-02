@@ -6,6 +6,10 @@ on:
     - cron: '2 8 * * 1-5'
   workflow_dispatch:
     inputs:
+      reopen:
+        description: Recheck the missed session after a calendar correction
+        type: boolean
+        default: false
       cf_slot:
         description: Cloudflare UTC slot (leave empty for manual runs)
         required: false
@@ -19,7 +23,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   clock_guard:
-    if: github.event_name == 'schedule'
+    if: inputs.reopen == true || github.event_name == 'schedule'
     permissions:
       actions: read
     runs-on: ubuntu-latest
@@ -32,6 +36,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           CRON: ${{ github.event.schedule }}
+          REOPEN_SLOT: ${{ inputs.reopen && inputs.cf_slot || '' }}
         shell: python
         run: |
           import datetime as dt, json, os, subprocess
@@ -58,6 +63,25 @@ jobs:
               with open(os.environ['GITHUB_OUTPUT'],'a') as f: print('covered=yes',file=f)
               print('Taiwan market closed',day)
               raise SystemExit(0)
+          if os.environ.get('REOPEN_SLOT'):
+              key=os.environ['REOPEN_SLOT']
+              def covered():
+                  with open(os.environ['GITHUB_OUTPUT'],'a') as out: print('covered=yes',file=out)
+                  raise SystemExit(0)
+              try:
+                  start=dt.datetime.strptime(key,'CF %Y-%m-%dT%H:%MZ').replace(tzinfo=dt.timezone.utc)
+                  if (start+dt.timedelta(hours=8)).date()!=day: covered()
+                  def prior(path):
+                      return json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/actions/'+path],timeout=15))
+                  history=prior('workflows/foreign_tx_report.yml/runs?branch=main&status=success&per_page=30&created=%3E%3D'+key[3:-1]+':00Z')
+                  for run in history['workflow_runs']:
+                      if run['event'] not in ('schedule','workflow_dispatch','workflow_run'): continue
+                      if run['event']=='workflow_dispatch' and run['display_title'].startswith('CF ') and run['display_title']!=key: continue
+                      tasks=prior('runs/'+str(int(run['id']))+'/jobs?filter=latest')['jobs']
+                      if any(j['name']!='clock_guard' and j['conclusion']=='success' for j in tasks): covered()
+              except Exception:
+                  print('Could not confirm prior execution, defer to the normal fallback')
+                  covered()
           if os.environ.get('GITHUB_EVENT_NAME')!='schedule': raise SystemExit(0)
           def api(path):
               return json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/actions/'+path],timeout=25))
