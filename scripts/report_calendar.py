@@ -41,3 +41,10 @@ def verify(actual, prior, days):
     want = [prior, *days]
     if sorted(actual) != want:
         raise ValueError(f"Trading session mismatch: missing={sorted(set(want)-set(actual))}, unexpected={sorted(set(actual)-set(want))}")
+
+
+def closure_type(cal, day):
+    key = day.isoformat()
+    if key in cal["years"][str(day.year)]:
+        return "例行休市"
+    return (cal.get("causes") or {}).get(key) or "臨時休市"

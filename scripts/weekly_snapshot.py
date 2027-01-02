@@ -7,7 +7,7 @@ from decimal import Decimal
 from pathlib import Path
 from urllib.request import urlopen
 from scripts.identified_http import identified_request
-from scripts.report_calendar import calendar, plan, verify
+from scripts.report_calendar import calendar, plan, verify, closure_type
 from zoneinfo import ZoneInfo
 
 now = datetime.now(ZoneInfo('Asia/Taipei'))
@@ -22,7 +22,7 @@ for offset in range(5):
     day = monday + timedelta(days=offset)
     if day not in dates:
         key = str(day)
-        closures[key] = (cal.get("causes") or {}).get(key) or ("臨時休市" if key in cal.get("extra", []) else "休市")
+        closures[key] = closure_type(cal, day)
 if closures:
     print("Confirmed closures:", sorted(closures))
 if not dates:

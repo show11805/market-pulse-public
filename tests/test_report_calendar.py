@@ -1,6 +1,6 @@
 import unittest
 from datetime import date
-from scripts.report_calendar import plan, verify
+from scripts.report_calendar import plan, verify, closure_type
 
 D = date.fromisoformat
 CAL = {"years":{"2026":["2026-12-25"], "2027":["2027-01-01","2027-02-02","2027-02-03","2027-02-04","2027-02-05","2027-02-08","2027-02-09","2027-02-10"]},"extra":[]}
@@ -53,3 +53,8 @@ class CalendarTests(unittest.TestCase):
         prior, days=self.week("2026-12-28","2027-01-01")
         with self.assertRaises(ValueError):
             verify([prior,*[d for d in days if d.day != 30]],prior,days)
+
+    def test_calendar_overlap(self):
+        cal=dict(CAL,extra=["2027-01-01","2026-12-30"],causes={"2026-12-30":"颱風"})
+        self.assertEqual(closure_type(cal,D("2027-01-01")),"例行休市")
+        self.assertEqual(closure_type(cal,D("2026-12-30")),"颱風")
