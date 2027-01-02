@@ -43,6 +43,23 @@ jobs:
           key=slot(dt.datetime.fromisoformat(created.replace('Z','+00:00')))
           # Only successful dispatches since this UTC slot can cover the fallback.
           if not key: raise SystemExit(0)
+          # A Saturday run covers the preceding five weekdays, including shortened weeks.
+          import urllib.request
+          saturday=dt.date.fromisoformat(key[3:13])
+          try:
+              request=urllib.request.Request('https://warrant-screener.show11805.workers.dev/api/market-days',
+                  headers={'User-Agent':'show11805-market-calendar/1.0','Accept':'application/json'})
+              with urllib.request.urlopen(request,timeout=4) as resp:
+                  cal=json.load(resp)
+              closed=set(cal.get('extra',[]))
+              for days in cal['years'].values():
+                  closed.update(days)
+              if saturday.weekday()==5 and all(str(saturday-dt.timedelta(days=n)) in closed for n in range(1,6)):
+                  with open(os.environ['GITHUB_OUTPUT'],'a') as f: print('covered=yes',file=f)
+                  print('Confirmed closed week',saturday)
+                  raise SystemExit(0)
+          except Exception:
+              print('Calendar unavailable, keep report verification')
           since=key[3:-1]+':00Z'
           runs=api('workflows/tw_weekly.yml/runs?event=workflow_dispatch&branch=main&status=success&exclude_pull_requests=true&per_page=50&created=%3E%3D'+since)['workflow_runs']
           if key and any(r['display_title']==key and r['conclusion']=='success' for r in runs):

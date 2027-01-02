@@ -145,6 +145,11 @@ jobs:
               while day.weekday()>4: day-=dt.timedelta(days=1)
               return day
           tw=weekday(today-dt.timedelta(days=int(now.hour<16 or closed)))
+          from scripts.report_calendar import calendar, latest_session
+          try:
+              tw=latest_session(today-dt.timedelta(days=int(now.hour<16)),calendar())
+          except Exception:
+              print('::warning::Live closure check unavailable; keeping local fallback')
           ny=now.astimezone(ZoneInfo('America/New_York'))
           us=weekday(ny.date()-dt.timedelta(days=int(ny.hour<16)))
           def date(v):

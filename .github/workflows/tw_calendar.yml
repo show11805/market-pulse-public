@@ -107,6 +107,15 @@ jobs:
                   out['sources'].append(url)
               print('DGPA',txt[:105])
           except Exception as e: print(type(e).__name__)
+          import sys
+          sys.path.insert(0,str(pathlib.Path.cwd()))
+          from scripts.report_calendar import calendar, closed_day
+          try:
+              data=calendar()
+              if closed_day(day,data):
+                  out.update(holiday='closed',closure_reason=(data.get('causes') or {}).get(str(day),'休市'))
+          except Exception:
+              print('::warning::Live closure check unavailable; keeping exchange calendar')
           print(out)
           if 'unknown' in (out['holiday'],out['taipei']): print('::warning::休市或停班資料不完整')
           pathlib.Path('tw_calendar.json').write_text(json.dumps(out,ensure_ascii=False,indent=2)+'\n')

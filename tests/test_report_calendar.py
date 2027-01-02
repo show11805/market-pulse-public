@@ -58,3 +58,10 @@ class CalendarTests(unittest.TestCase):
         cal=dict(CAL,extra=["2027-01-01","2026-12-30"],causes={"2026-12-30":"颱風"})
         self.assertEqual(closure_type(cal,D("2027-01-01")),"例行休市")
         self.assertEqual(closure_type(cal,D("2026-12-30")),"颱風")
+
+    def test_emergency_closure_after_holiday(self):
+        from scripts.report_calendar import closed_day, latest_session
+        cal=dict(CAL,extra=['2027-01-04'],special={'2027':['2027-01-05']})
+        self.assertTrue(closed_day(D('2027-01-04'),cal))
+        self.assertEqual(latest_session(D('2027-01-04'),cal),D('2026-12-31'))
+        self.assertFalse(closed_day(D('2027-01-05'),cal))

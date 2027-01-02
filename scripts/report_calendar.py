@@ -48,3 +48,17 @@ def closure_type(cal, day):
     if key in cal["years"][str(day.year)]:
         return "例行休市"
     return (cal.get("causes") or {}).get(key) or "臨時休市"
+
+
+def closed_day(day, cal):
+    key = day.isoformat()
+    return (day.weekday() >= 5 or key in (cal.get("extra") or [])
+            or key in (cal.get("years") or {}).get(str(day.year), []))
+
+
+def latest_session(day, cal):
+    for _ in range(46):
+        if expected(day,day,cal):
+            return day
+        day -= timedelta(days=1)
+    raise ValueError("No confirmed session")

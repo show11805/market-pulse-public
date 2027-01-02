@@ -112,6 +112,13 @@ jobs:
               check('週日晚間快照' if sun else '共用市場快照','market_pulse',ts,due,ok,slot,'只驗產檔時段，行情日另核',('-f','sunday_snapshot=true') if sun else ())
           s=load('tw_double100_status.json'); j=load('tw_double100.json'); br=(j.get('B') or {}).get('br',{}); day=j.get('date','')
           closed=s.get('date')==today and s.get('state')=='holiday' and bool(s.get('holiday_hit'))
+          if wd<5 and 1630<=hm<2140:
+              from scripts.report_calendar import calendar, closed_day
+              try:
+                  closed=closed or closed_day(d,calendar())
+              except Exception:
+                  saved=load('tw_calendar.json')
+                  closed=closed or (saved.get('date')==today and saved.get('holiday')=='closed')
           mas=['5','10','20','60','120','240']; table=[]
           try:
               assert len(br['d'])>=1 and br['d'][-1]==day[5:].replace('-','/')
@@ -123,10 +130,12 @@ jobs:
           except Exception: table=[]
           valid=day==today and s.get('date')==today and s.get('state')=='ok' and len(j.get('S',[]))==200 and len(table)==6
           check('雙百與廣度','tw_double100',day,wd<5 and 1720<=hm<2140 and not closed,valid,1555,'休市紀錄' if closed else '200 筆、兩市場六條均線')
-          try:
+          tx=''
+          if not closed:
+            try:
               html=urllib.request.urlopen(identified_request('https://show11805.github.io/market-pulse-public/index.html?check='+str(int(now.timestamp())),headers={'User-Agent':'market-pulse-public/1.0'}),timeout=20).read().decode()
               tx=re.search(r'交易日 (\d{4}-\d{2}-\d{2})',html)[1]
-          except Exception: tx=''
+            except Exception: tx=''
           check('外資台指期網頁','foreign_tx_report',tx,wd<5 and 1630<=hm<2110 and not closed,tx==today,1520,'回讀公開頁交易日')
           j=load('tw_weekly.json'); days=[x['date'] for x in j.get('sessions',[]) if x.get('date')]; end=days[-1] if days else ''
           weekly=wd==5 and 1430<=hm<2200
