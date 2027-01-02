@@ -1,5 +1,5 @@
 {
-  "generated_at_taipei": "2027-01-02T07:13:01+08:00",
+  "generated_at_taipei": "2027-01-02T10:03:00+08:00",
   "mode": "all",
   "yahoo": {
     "us_indices": [
@@ -905,7 +905,7 @@
     "error": "curl failed (28): curl: (28) Connection timed out after 45001 milliseconds"
   },
   "sec_recent": {
-    "cutoff_date": "2026-12-25",
+    "cutoff_date": "2026-12-26",
     "filings": {
       "GOOGL": [
         {
@@ -984,11 +984,11 @@
       "fetch": "ok"
     },
     "mops_watchlist.tpex": {
-      "as_of": "2026-12-31",
+      "as_of": null,
       "expected": null,
-      "status": "dated",
+      "status": "unverified",
       "retried": true,
-      "fetch": "ok"
+      "fetch": "failed"
     },
     "us_indices.^DJI": {
       "as_of": "2026-12-31",
